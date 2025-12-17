@@ -1,5 +1,5 @@
 {
-    "name": "ecssolutions/ubl-toolset",
+    "name": "siteapps/ubl-toolset",
     "description": "UBL XML toolset using PHP",
     "type": "library",
     "license": "MIT",
@@ -9,7 +9,7 @@
     },
     "autoload": {
         "psr-4": {
-            "ECSSolutions\\UblToolset\\" : "./"
+            "Siteapps\\UblToolset\\" : "./"
         }
     }
 }
