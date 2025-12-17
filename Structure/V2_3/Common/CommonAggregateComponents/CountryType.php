@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CountryType
@@ -16,7 +16,7 @@ class CountryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode
      */
     private $identificationCode = null;
 
@@ -46,7 +46,7 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -56,9 +56,9 @@ class CountryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -95,7 +95,7 @@ class CountryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -107,7 +107,7 @@ class CountryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -129,7 +129,7 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode
      */
     public function getIdentificationCode()
     {
@@ -149,10 +149,10 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode
      * @return self
      */
-    public function setIdentificationCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode = null)
+    public function setIdentificationCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationCode $identificationCode = null)
     {
         $this->identificationCode = $identificationCode;
         return $this;
@@ -171,7 +171,7 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -191,10 +191,10 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;

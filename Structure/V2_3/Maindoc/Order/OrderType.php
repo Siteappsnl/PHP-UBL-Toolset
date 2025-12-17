@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\Order;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\Order;
 
 /**
  * Class representing OrderType
@@ -17,7 +17,7 @@ class OrderType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class OrderType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class OrderType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class OrderType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class OrderType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -92,7 +92,7 @@ class OrderType
      *  Identifier. Type
      *  Purchase Order Number, Order Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -107,7 +107,7 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      */
     private $salesOrderID = null;
 
@@ -136,7 +136,7 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -179,7 +179,7 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
      */
     private $orderTypeCode = null;
 
@@ -193,7 +193,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -211,7 +211,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode
      */
     private $requestedInvoiceCurrencyCode = null;
 
@@ -227,7 +227,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      */
     private $documentCurrencyCode = null;
 
@@ -243,7 +243,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
      */
     private $pricingCurrencyCode = null;
 
@@ -259,7 +259,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
      */
     private $taxCurrencyCode = null;
 
@@ -274,7 +274,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
      */
     private $customerReference = null;
 
@@ -288,7 +288,7 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -302,7 +302,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -316,7 +316,7 @@ class OrderType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      */
     private $lineCountNumeric = null;
 
@@ -331,7 +331,7 @@ class OrderType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      */
     private $validityPeriod = [
         
@@ -348,7 +348,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference
      */
     private $quotationDocumentReference = null;
 
@@ -363,7 +363,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[] $orderDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[] $orderDocumentReference
      */
     private $orderDocumentReference = [
         
@@ -380,7 +380,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
      */
     private $originatorDocumentReference = null;
 
@@ -394,7 +394,7 @@ class OrderType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference
      */
     private $catalogueReference = null;
 
@@ -409,7 +409,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -425,7 +425,7 @@ class OrderType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[] $contract
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[] $contract
      */
     private $contract = [
         
@@ -441,7 +441,7 @@ class OrderType
      *  Project Reference
      *  Project Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
      */
     private $projectReference = [
         
@@ -457,7 +457,7 @@ class OrderType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -474,7 +474,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -489,7 +489,7 @@ class OrderType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -504,7 +504,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
      */
     private $originatorCustomerParty = null;
 
@@ -520,7 +520,7 @@ class OrderType
      *  Party
      *  Carrier
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      */
     private $freightForwarderParty = null;
 
@@ -535,7 +535,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      */
     private $accountingCustomerParty = null;
 
@@ -549,7 +549,7 @@ class OrderType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
      */
     private $delivery = [
         
@@ -565,7 +565,7 @@ class OrderType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      */
     private $deliveryTerms = [
         
@@ -581,7 +581,7 @@ class OrderType
      *  Payment Means
      *  Payment Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      */
     private $paymentMeans = [
         
@@ -597,7 +597,7 @@ class OrderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -614,7 +614,7 @@ class OrderType
      *  Transaction Conditions
      *  Sales condition, procurement condition
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
      */
     private $transactionConditions = null;
 
@@ -628,7 +628,7 @@ class OrderType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -645,7 +645,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
      */
     private $taxExchangeRate = null;
 
@@ -660,7 +660,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      */
     private $pricingExchangeRate = null;
 
@@ -675,7 +675,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
      */
     private $paymentExchangeRate = null;
 
@@ -690,7 +690,7 @@ class OrderType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry
      */
     private $destinationCountry = null;
 
@@ -704,7 +704,7 @@ class OrderType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -721,7 +721,7 @@ class OrderType
      *  Monetary Total
      *  Monetary Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal
      */
     private $anticipatedMonetaryTotal = null;
 
@@ -735,7 +735,7 @@ class OrderType
      *  Order Line
      *  Order Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[] $orderLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[] $orderLine
      */
     private $orderLine = [
         
@@ -747,9 +747,9 @@ class OrderType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -786,7 +786,7 @@ class OrderType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -798,7 +798,7 @@ class OrderType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -820,7 +820,7 @@ class OrderType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -840,10 +840,10 @@ class OrderType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -862,7 +862,7 @@ class OrderType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -882,10 +882,10 @@ class OrderType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -904,7 +904,7 @@ class OrderType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -924,10 +924,10 @@ class OrderType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -946,7 +946,7 @@ class OrderType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -966,10 +966,10 @@ class OrderType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -988,7 +988,7 @@ class OrderType
      *  Identifier. Type
      *  Purchase Order Number, Order Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -1008,10 +1008,10 @@ class OrderType
      *  Identifier. Type
      *  Purchase Order Number, Order Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -1030,7 +1030,7 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID
      */
     public function getSalesOrderID()
     {
@@ -1050,10 +1050,10 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      * @return self
      */
-    public function setSalesOrderID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
+    public function setSalesOrderID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
     {
         $this->salesOrderID = $salesOrderID;
         return $this;
@@ -1113,7 +1113,7 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -1132,10 +1132,10 @@ class OrderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -1235,7 +1235,7 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode
      */
     public function getOrderTypeCode()
     {
@@ -1254,10 +1254,10 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
      * @return self
      */
-    public function setOrderTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode = null)
+    public function setOrderTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode = null)
     {
         $this->orderTypeCode = $orderTypeCode;
         return $this;
@@ -1276,9 +1276,9 @@ class OrderType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1336,7 +1336,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1355,7 +1355,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1378,7 +1378,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode
      */
     public function getRequestedInvoiceCurrencyCode()
     {
@@ -1399,10 +1399,10 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode
      * @return self
      */
-    public function setRequestedInvoiceCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode = null)
+    public function setRequestedInvoiceCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequestedInvoiceCurrencyCode $requestedInvoiceCurrencyCode = null)
     {
         $this->requestedInvoiceCurrencyCode = $requestedInvoiceCurrencyCode;
         return $this;
@@ -1422,7 +1422,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
      */
     public function getDocumentCurrencyCode()
     {
@@ -1443,10 +1443,10 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      * @return self
      */
-    public function setDocumentCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode = null)
+    public function setDocumentCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode = null)
     {
         $this->documentCurrencyCode = $documentCurrencyCode;
         return $this;
@@ -1466,7 +1466,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode
      */
     public function getPricingCurrencyCode()
     {
@@ -1487,10 +1487,10 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
      * @return self
      */
-    public function setPricingCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode = null)
+    public function setPricingCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode = null)
     {
         $this->pricingCurrencyCode = $pricingCurrencyCode;
         return $this;
@@ -1510,7 +1510,7 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode
      */
     public function getTaxCurrencyCode()
     {
@@ -1531,10 +1531,10 @@ class OrderType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
      * @return self
      */
-    public function setTaxCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode = null)
+    public function setTaxCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode = null)
     {
         $this->taxCurrencyCode = $taxCurrencyCode;
         return $this;
@@ -1553,7 +1553,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference
      */
     public function getCustomerReference()
     {
@@ -1573,10 +1573,10 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
      * @return self
      */
-    public function setCustomerReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference = null)
+    public function setCustomerReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference = null)
     {
         $this->customerReference = $customerReference;
         return $this;
@@ -1594,7 +1594,7 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -1613,10 +1613,10 @@ class OrderType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -1634,7 +1634,7 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -1653,10 +1653,10 @@ class OrderType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -1674,7 +1674,7 @@ class OrderType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
      */
     public function getLineCountNumeric()
     {
@@ -1693,10 +1693,10 @@ class OrderType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      * @return self
      */
-    public function setLineCountNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
+    public function setLineCountNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
     {
         $this->lineCountNumeric = $lineCountNumeric;
         return $this;
@@ -1716,9 +1716,9 @@ class OrderType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
-    public function addToValidityPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
+    public function addToValidityPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
     {
         $this->validityPeriod[] = $validityPeriod;
         return $this;
@@ -1779,7 +1779,7 @@ class OrderType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
      */
     public function getValidityPeriod()
     {
@@ -1799,7 +1799,7 @@ class OrderType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      * @return self
      */
     public function setValidityPeriod(?array $validityPeriod = null)
@@ -1821,7 +1821,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference
      */
     public function getQuotationDocumentReference()
     {
@@ -1841,10 +1841,10 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference
      * @return self
      */
-    public function setQuotationDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference = null)
+    public function setQuotationDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QuotationDocumentReference $quotationDocumentReference = null)
     {
         $this->quotationDocumentReference = $quotationDocumentReference;
         return $this;
@@ -1864,9 +1864,9 @@ class OrderType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference $orderDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference $orderDocumentReference
      */
-    public function addToOrderDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference $orderDocumentReference)
+    public function addToOrderDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference $orderDocumentReference)
     {
         $this->orderDocumentReference[] = $orderDocumentReference;
         return $this;
@@ -1927,7 +1927,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[]
      */
     public function getOrderDocumentReference()
     {
@@ -1947,7 +1947,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[] $orderDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderDocumentReference[] $orderDocumentReference
      * @return self
      */
     public function setOrderDocumentReference(?array $orderDocumentReference = null)
@@ -1969,7 +1969,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference
      */
     public function getOriginatorDocumentReference()
     {
@@ -1989,10 +1989,10 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
      * @return self
      */
-    public function setOriginatorDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference = null)
+    public function setOriginatorDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference = null)
     {
         $this->originatorDocumentReference = $originatorDocumentReference;
         return $this;
@@ -2010,7 +2010,7 @@ class OrderType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference
      */
     public function getCatalogueReference()
     {
@@ -2029,10 +2029,10 @@ class OrderType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference
      * @return self
      */
-    public function setCatalogueReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference = null)
+    public function setCatalogueReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueReference $catalogueReference = null)
     {
         $this->catalogueReference = $catalogueReference;
         return $this;
@@ -2052,9 +2052,9 @@ class OrderType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -2115,7 +2115,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -2135,7 +2135,7 @@ class OrderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -2157,9 +2157,9 @@ class OrderType
      *  Contract
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
      */
-    public function addToContract(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract)
+    public function addToContract(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract)
     {
         $this->contract[] = $contract;
         return $this;
@@ -2217,7 +2217,7 @@ class OrderType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[]
      */
     public function getContract()
     {
@@ -2236,7 +2236,7 @@ class OrderType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[] $contract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract[] $contract
      * @return self
      */
     public function setContract(?array $contract = null)
@@ -2258,9 +2258,9 @@ class OrderType
      *  Project Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference
      */
-    public function addToProjectReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference)
+    public function addToProjectReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference)
     {
         $this->projectReference[] = $projectReference;
         return $this;
@@ -2318,7 +2318,7 @@ class OrderType
      *  Project Reference
      *  Project Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[]
      */
     public function getProjectReference()
     {
@@ -2337,7 +2337,7 @@ class OrderType
      *  Project Reference
      *  Project Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
      * @return self
      */
     public function setProjectReference(?array $projectReference = null)
@@ -2359,9 +2359,9 @@ class OrderType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -2419,7 +2419,7 @@ class OrderType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -2438,7 +2438,7 @@ class OrderType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -2460,7 +2460,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -2480,10 +2480,10 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty)
+    public function setBuyerCustomerParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -2502,7 +2502,7 @@ class OrderType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -2522,10 +2522,10 @@ class OrderType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty)
+    public function setSellerSupplierParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -2544,7 +2544,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty
      */
     public function getOriginatorCustomerParty()
     {
@@ -2564,10 +2564,10 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
      * @return self
      */
-    public function setOriginatorCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty = null)
+    public function setOriginatorCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty = null)
     {
         $this->originatorCustomerParty = $originatorCustomerParty;
         return $this;
@@ -2587,7 +2587,7 @@ class OrderType
      *  Party
      *  Carrier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
      */
     public function getFreightForwarderParty()
     {
@@ -2608,10 +2608,10 @@ class OrderType
      *  Party
      *  Carrier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      * @return self
      */
-    public function setFreightForwarderParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
+    public function setFreightForwarderParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
     {
         $this->freightForwarderParty = $freightForwarderParty;
         return $this;
@@ -2630,7 +2630,7 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
      */
     public function getAccountingCustomerParty()
     {
@@ -2650,10 +2650,10 @@ class OrderType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      * @return self
      */
-    public function setAccountingCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty = null)
+    public function setAccountingCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty = null)
     {
         $this->accountingCustomerParty = $accountingCustomerParty;
         return $this;
@@ -2672,9 +2672,9 @@ class OrderType
      *  Delivery
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      */
-    public function addToDelivery(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery)
+    public function addToDelivery(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery)
     {
         $this->delivery[] = $delivery;
         return $this;
@@ -2732,7 +2732,7 @@ class OrderType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[]
      */
     public function getDelivery()
     {
@@ -2751,7 +2751,7 @@ class OrderType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
      * @return self
      */
     public function setDelivery(?array $delivery = null)
@@ -2773,9 +2773,9 @@ class OrderType
      *  Delivery Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
-    public function addToDeliveryTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
+    public function addToDeliveryTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
     {
         $this->deliveryTerms[] = $deliveryTerms;
         return $this;
@@ -2833,7 +2833,7 @@ class OrderType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
      */
     public function getDeliveryTerms()
     {
@@ -2852,7 +2852,7 @@ class OrderType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      * @return self
      */
     public function setDeliveryTerms(?array $deliveryTerms = null)
@@ -2874,9 +2874,9 @@ class OrderType
      *  Payment Means
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
      */
-    public function addToPaymentMeans(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
+    public function addToPaymentMeans(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
     {
         $this->paymentMeans[] = $paymentMeans;
         return $this;
@@ -2934,7 +2934,7 @@ class OrderType
      *  Payment Means
      *  Payment Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
      */
     public function getPaymentMeans()
     {
@@ -2953,7 +2953,7 @@ class OrderType
      *  Payment Means
      *  Payment Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      * @return self
      */
     public function setPaymentMeans(?array $paymentMeans = null)
@@ -2975,9 +2975,9 @@ class OrderType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -3035,7 +3035,7 @@ class OrderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -3054,7 +3054,7 @@ class OrderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(?array $paymentTerms = null)
@@ -3076,7 +3076,7 @@ class OrderType
      *  Transaction Conditions
      *  Sales condition, procurement condition
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions
      */
     public function getTransactionConditions()
     {
@@ -3096,10 +3096,10 @@ class OrderType
      *  Transaction Conditions
      *  Sales condition, procurement condition
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
      * @return self
      */
-    public function setTransactionConditions(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions = null)
+    public function setTransactionConditions(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions = null)
     {
         $this->transactionConditions = $transactionConditions;
         return $this;
@@ -3118,9 +3118,9 @@ class OrderType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -3178,7 +3178,7 @@ class OrderType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -3197,7 +3197,7 @@ class OrderType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -3219,7 +3219,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate
      */
     public function getTaxExchangeRate()
     {
@@ -3239,10 +3239,10 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
      * @return self
      */
-    public function setTaxExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate = null)
+    public function setTaxExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate = null)
     {
         $this->taxExchangeRate = $taxExchangeRate;
         return $this;
@@ -3261,7 +3261,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate
      */
     public function getPricingExchangeRate()
     {
@@ -3281,10 +3281,10 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      * @return self
      */
-    public function setPricingExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
+    public function setPricingExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
     {
         $this->pricingExchangeRate = $pricingExchangeRate;
         return $this;
@@ -3303,7 +3303,7 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate
      */
     public function getPaymentExchangeRate()
     {
@@ -3323,10 +3323,10 @@ class OrderType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
      * @return self
      */
-    public function setPaymentExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate = null)
+    public function setPaymentExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate = null)
     {
         $this->paymentExchangeRate = $paymentExchangeRate;
         return $this;
@@ -3345,7 +3345,7 @@ class OrderType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry
      */
     public function getDestinationCountry()
     {
@@ -3365,10 +3365,10 @@ class OrderType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry
      * @return self
      */
-    public function setDestinationCountry(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry = null)
+    public function setDestinationCountry(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationCountry $destinationCountry = null)
     {
         $this->destinationCountry = $destinationCountry;
         return $this;
@@ -3387,9 +3387,9 @@ class OrderType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -3447,7 +3447,7 @@ class OrderType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -3466,7 +3466,7 @@ class OrderType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -3488,7 +3488,7 @@ class OrderType
      *  Monetary Total
      *  Monetary Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal
      */
     public function getAnticipatedMonetaryTotal()
     {
@@ -3508,10 +3508,10 @@ class OrderType
      *  Monetary Total
      *  Monetary Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal
      * @return self
      */
-    public function setAnticipatedMonetaryTotal(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal = null)
+    public function setAnticipatedMonetaryTotal(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AnticipatedMonetaryTotal $anticipatedMonetaryTotal = null)
     {
         $this->anticipatedMonetaryTotal = $anticipatedMonetaryTotal;
         return $this;
@@ -3530,9 +3530,9 @@ class OrderType
      *  Order Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine $orderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine $orderLine
      */
-    public function addToOrderLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine $orderLine)
+    public function addToOrderLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine $orderLine)
     {
         $this->orderLine[] = $orderLine;
         return $this;
@@ -3590,7 +3590,7 @@ class OrderType
      *  Order Line
      *  Order Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[]
      */
     public function getOrderLine()
     {
@@ -3609,7 +3609,7 @@ class OrderType
      *  Order Line
      *  Order Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[] $orderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLine[] $orderLine
      * @return self
      */
     public function setOrderLine(array $orderLine)

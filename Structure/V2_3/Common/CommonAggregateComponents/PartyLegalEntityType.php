@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PartyLegalEntityType
@@ -16,7 +16,7 @@ class PartyLegalEntityType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class PartyLegalEntityType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName
      */
     private $registrationName = null;
 
@@ -48,7 +48,7 @@ class PartyLegalEntityType
      *  Business Registration Number, Company Number
      *  3556625
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID
      */
     private $companyID = null;
 
@@ -93,7 +93,7 @@ class PartyLegalEntityType
      *  Code. Type
      *  Legal Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
      */
     private $companyLegalFormCode = null;
 
@@ -107,7 +107,7 @@ class PartyLegalEntityType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[] $companyLegalForm
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[] $companyLegalForm
      */
     private $companyLegalForm = [
         
@@ -137,7 +137,7 @@ class PartyLegalEntityType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode
      */
     private $companyLiquidationStatusCode = null;
 
@@ -152,7 +152,7 @@ class PartyLegalEntityType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount
      */
     private $corporateStockAmount = null;
 
@@ -181,7 +181,7 @@ class PartyLegalEntityType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
      */
     private $registrationAddress = null;
 
@@ -195,7 +195,7 @@ class PartyLegalEntityType
      *  Corporate Registration Scheme
      *  Corporate Registration Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme
      */
     private $corporateRegistrationScheme = null;
 
@@ -210,7 +210,7 @@ class PartyLegalEntityType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty
      */
     private $headOfficeParty = null;
 
@@ -224,7 +224,7 @@ class PartyLegalEntityType
      *  Shareholder Party
      *  Shareholder Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[] $shareholderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[] $shareholderParty
      */
     private $shareholderParty = [
         
@@ -236,9 +236,9 @@ class PartyLegalEntityType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -275,7 +275,7 @@ class PartyLegalEntityType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -287,7 +287,7 @@ class PartyLegalEntityType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -310,7 +310,7 @@ class PartyLegalEntityType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName
      */
     public function getRegistrationName()
     {
@@ -331,10 +331,10 @@ class PartyLegalEntityType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName
      * @return self
      */
-    public function setRegistrationName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName = null)
+    public function setRegistrationName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RegistrationName $registrationName = null)
     {
         $this->registrationName = $registrationName;
         return $this;
@@ -354,7 +354,7 @@ class PartyLegalEntityType
      *  Business Registration Number, Company Number
      *  3556625
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID
      */
     public function getCompanyID()
     {
@@ -375,10 +375,10 @@ class PartyLegalEntityType
      *  Business Registration Number, Company Number
      *  3556625
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID
      * @return self
      */
-    public function setCompanyID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID = null)
+    public function setCompanyID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyID $companyID = null)
     {
         $this->companyID = $companyID;
         return $this;
@@ -481,7 +481,7 @@ class PartyLegalEntityType
      *  Code. Type
      *  Legal Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode
      */
     public function getCompanyLegalFormCode()
     {
@@ -501,10 +501,10 @@ class PartyLegalEntityType
      *  Code. Type
      *  Legal Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
      * @return self
      */
-    public function setCompanyLegalFormCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode = null)
+    public function setCompanyLegalFormCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode = null)
     {
         $this->companyLegalFormCode = $companyLegalFormCode;
         return $this;
@@ -523,9 +523,9 @@ class PartyLegalEntityType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
      */
-    public function addToCompanyLegalForm(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm)
+    public function addToCompanyLegalForm(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm)
     {
         $this->companyLegalForm[] = $companyLegalForm;
         return $this;
@@ -583,7 +583,7 @@ class PartyLegalEntityType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[]
      */
     public function getCompanyLegalForm()
     {
@@ -602,7 +602,7 @@ class PartyLegalEntityType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[] $companyLegalForm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLegalForm[] $companyLegalForm
      * @return self
      */
     public function setCompanyLegalForm(?array $companyLegalForm = null)
@@ -663,7 +663,7 @@ class PartyLegalEntityType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode
      */
     public function getCompanyLiquidationStatusCode()
     {
@@ -682,10 +682,10 @@ class PartyLegalEntityType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode
      * @return self
      */
-    public function setCompanyLiquidationStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode = null)
+    public function setCompanyLiquidationStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CompanyLiquidationStatusCode $companyLiquidationStatusCode = null)
     {
         $this->companyLiquidationStatusCode = $companyLiquidationStatusCode;
         return $this;
@@ -704,7 +704,7 @@ class PartyLegalEntityType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount
      */
     public function getCorporateStockAmount()
     {
@@ -724,10 +724,10 @@ class PartyLegalEntityType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount
      * @return self
      */
-    public function setCorporateStockAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount = null)
+    public function setCorporateStockAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CorporateStockAmount $corporateStockAmount = null)
     {
         $this->corporateStockAmount = $corporateStockAmount;
         return $this;
@@ -786,7 +786,7 @@ class PartyLegalEntityType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress
      */
     public function getRegistrationAddress()
     {
@@ -806,10 +806,10 @@ class PartyLegalEntityType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
      * @return self
      */
-    public function setRegistrationAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress = null)
+    public function setRegistrationAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress = null)
     {
         $this->registrationAddress = $registrationAddress;
         return $this;
@@ -827,7 +827,7 @@ class PartyLegalEntityType
      *  Corporate Registration Scheme
      *  Corporate Registration Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme
      */
     public function getCorporateRegistrationScheme()
     {
@@ -846,10 +846,10 @@ class PartyLegalEntityType
      *  Corporate Registration Scheme
      *  Corporate Registration Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme
      * @return self
      */
-    public function setCorporateRegistrationScheme(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme = null)
+    public function setCorporateRegistrationScheme(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CorporateRegistrationScheme $corporateRegistrationScheme = null)
     {
         $this->corporateRegistrationScheme = $corporateRegistrationScheme;
         return $this;
@@ -868,7 +868,7 @@ class PartyLegalEntityType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty
      */
     public function getHeadOfficeParty()
     {
@@ -888,10 +888,10 @@ class PartyLegalEntityType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty
      * @return self
      */
-    public function setHeadOfficeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty = null)
+    public function setHeadOfficeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HeadOfficeParty $headOfficeParty = null)
     {
         $this->headOfficeParty = $headOfficeParty;
         return $this;
@@ -910,9 +910,9 @@ class PartyLegalEntityType
      *  Shareholder Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty $shareholderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty $shareholderParty
      */
-    public function addToShareholderParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty $shareholderParty)
+    public function addToShareholderParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty $shareholderParty)
     {
         $this->shareholderParty[] = $shareholderParty;
         return $this;
@@ -970,7 +970,7 @@ class PartyLegalEntityType
      *  Shareholder Party
      *  Shareholder Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[]
      */
     public function getShareholderParty()
     {
@@ -989,7 +989,7 @@ class PartyLegalEntityType
      *  Shareholder Party
      *  Shareholder Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[] $shareholderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShareholderParty[] $shareholderParty
      * @return self
      */
     public function setShareholderParty(?array $shareholderParty = null)

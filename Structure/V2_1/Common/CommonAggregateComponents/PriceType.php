@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PriceType
@@ -25,7 +25,7 @@ class PriceType
      *  unit price
      *  23.45
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      */
     private $priceAmount = null;
 
@@ -40,7 +40,7 @@ class PriceType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity
      */
     private $baseQuantity = null;
 
@@ -56,7 +56,7 @@ class PriceType
      *  Text. Type
      *  Clearance of old stock , New contract applies
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[] $priceChangeReason
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[] $priceChangeReason
      */
     private $priceChangeReason = [
         
@@ -72,7 +72,7 @@ class PriceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode
      */
     private $priceTypeCode = null;
 
@@ -87,7 +87,7 @@ class PriceType
      *  Text. Type
      *  retail, wholesale, discount, contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType
      */
     private $priceType = null;
 
@@ -102,7 +102,7 @@ class PriceType
      *  Rate. Type
      *  Nails are priced by weight but ordered by quantity. So this would say how many nails per kilo
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate
      */
     private $orderableUnitFactorRate = null;
 
@@ -117,7 +117,7 @@ class PriceType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      */
     private $validityPeriod = [
         
@@ -133,7 +133,7 @@ class PriceType
      *  Price List
      *  Price List
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList
      */
     private $priceList = null;
 
@@ -147,7 +147,7 @@ class PriceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -164,7 +164,7 @@ class PriceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      */
     private $pricingExchangeRate = null;
 
@@ -182,7 +182,7 @@ class PriceType
      *  unit price
      *  23.45
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
      */
     public function getPriceAmount()
     {
@@ -203,10 +203,10 @@ class PriceType
      *  unit price
      *  23.45
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      * @return self
      */
-    public function setPriceAmount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount)
+    public function setPriceAmount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount)
     {
         $this->priceAmount = $priceAmount;
         return $this;
@@ -225,7 +225,7 @@ class PriceType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity
      */
     public function getBaseQuantity()
     {
@@ -245,10 +245,10 @@ class PriceType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity
      * @return self
      */
-    public function setBaseQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity = null)
+    public function setBaseQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseQuantity $baseQuantity = null)
     {
         $this->baseQuantity = $baseQuantity;
         return $this;
@@ -269,9 +269,9 @@ class PriceType
      *  Clearance of old stock , New contract applies
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason $priceChangeReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason $priceChangeReason
      */
-    public function addToPriceChangeReason(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason $priceChangeReason)
+    public function addToPriceChangeReason(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason $priceChangeReason)
     {
         $this->priceChangeReason[] = $priceChangeReason;
         return $this;
@@ -335,7 +335,7 @@ class PriceType
      *  Text. Type
      *  Clearance of old stock , New contract applies
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[]
      */
     public function getPriceChangeReason()
     {
@@ -356,7 +356,7 @@ class PriceType
      *  Text. Type
      *  Clearance of old stock , New contract applies
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[] $priceChangeReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceChangeReason[] $priceChangeReason
      * @return self
      */
     public function setPriceChangeReason(?array $priceChangeReason = null)
@@ -377,7 +377,7 @@ class PriceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode
      */
     public function getPriceTypeCode()
     {
@@ -396,10 +396,10 @@ class PriceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode
      * @return self
      */
-    public function setPriceTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode = null)
+    public function setPriceTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceTypeCode $priceTypeCode = null)
     {
         $this->priceTypeCode = $priceTypeCode;
         return $this;
@@ -418,7 +418,7 @@ class PriceType
      *  Text. Type
      *  retail, wholesale, discount, contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType
      */
     public function getPriceType()
     {
@@ -438,10 +438,10 @@ class PriceType
      *  Text. Type
      *  retail, wholesale, discount, contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType
      * @return self
      */
-    public function setPriceType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType = null)
+    public function setPriceType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceType $priceType = null)
     {
         $this->priceType = $priceType;
         return $this;
@@ -460,7 +460,7 @@ class PriceType
      *  Rate. Type
      *  Nails are priced by weight but ordered by quantity. So this would say how many nails per kilo
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate
      */
     public function getOrderableUnitFactorRate()
     {
@@ -480,10 +480,10 @@ class PriceType
      *  Rate. Type
      *  Nails are priced by weight but ordered by quantity. So this would say how many nails per kilo
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate
      * @return self
      */
-    public function setOrderableUnitFactorRate(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate = null)
+    public function setOrderableUnitFactorRate(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrderableUnitFactorRate $orderableUnitFactorRate = null)
     {
         $this->orderableUnitFactorRate = $orderableUnitFactorRate;
         return $this;
@@ -503,9 +503,9 @@ class PriceType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
-    public function addToValidityPeriod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
+    public function addToValidityPeriod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
     {
         $this->validityPeriod[] = $validityPeriod;
         return $this;
@@ -566,7 +566,7 @@ class PriceType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[]
      */
     public function getValidityPeriod()
     {
@@ -586,7 +586,7 @@ class PriceType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      * @return self
      */
     public function setValidityPeriod(?array $validityPeriod = null)
@@ -607,7 +607,7 @@ class PriceType
      *  Price List
      *  Price List
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList
      */
     public function getPriceList()
     {
@@ -626,10 +626,10 @@ class PriceType
      *  Price List
      *  Price List
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList
      * @return self
      */
-    public function setPriceList(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList = null)
+    public function setPriceList(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PriceList $priceList = null)
     {
         $this->priceList = $priceList;
         return $this;
@@ -648,9 +648,9 @@ class PriceType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -708,7 +708,7 @@ class PriceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -727,7 +727,7 @@ class PriceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -749,7 +749,7 @@ class PriceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate
      */
     public function getPricingExchangeRate()
     {
@@ -769,10 +769,10 @@ class PriceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      * @return self
      */
-    public function setPricingExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
+    public function setPricingExchangeRate(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
     {
         $this->pricingExchangeRate = $pricingExchangeRate;
         return $this;

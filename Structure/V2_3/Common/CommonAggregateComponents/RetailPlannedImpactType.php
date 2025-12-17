@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RetailPlannedImpactType
@@ -16,7 +16,7 @@ class RetailPlannedImpactType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class RetailPlannedImpactType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -45,7 +45,7 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
      */
     private $forecastPurposeCode = null;
 
@@ -59,7 +59,7 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      */
     private $forecastTypeCode = null;
 
@@ -73,7 +73,7 @@ class RetailPlannedImpactType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -83,9 +83,9 @@ class RetailPlannedImpactType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -122,7 +122,7 @@ class RetailPlannedImpactType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -134,7 +134,7 @@ class RetailPlannedImpactType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -155,7 +155,7 @@ class RetailPlannedImpactType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -174,10 +174,10 @@ class RetailPlannedImpactType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
+    public function setAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
     {
         $this->amount = $amount;
         return $this;
@@ -196,7 +196,7 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode
      */
     public function getForecastPurposeCode()
     {
@@ -216,10 +216,10 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
      * @return self
      */
-    public function setForecastPurposeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode)
+    public function setForecastPurposeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode)
     {
         $this->forecastPurposeCode = $forecastPurposeCode;
         return $this;
@@ -237,7 +237,7 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode
      */
     public function getForecastTypeCode()
     {
@@ -256,10 +256,10 @@ class RetailPlannedImpactType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      * @return self
      */
-    public function setForecastTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
+    public function setForecastTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
     {
         $this->forecastTypeCode = $forecastTypeCode;
         return $this;
@@ -277,7 +277,7 @@ class RetailPlannedImpactType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -296,10 +296,10 @@ class RetailPlannedImpactType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;

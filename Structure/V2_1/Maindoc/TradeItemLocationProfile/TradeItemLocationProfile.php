@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\TradeItemLocationProfile;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\TradeItemLocationProfile;
 
 /**
  * Class representing TradeItemLocationProfile

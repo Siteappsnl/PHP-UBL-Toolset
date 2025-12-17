@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AuthorizationType
@@ -16,7 +16,7 @@ class AuthorizationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class AuthorizationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
      */
     private $purposeCode = null;
 
@@ -45,7 +45,7 @@ class AuthorizationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[] $purpose
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[] $purpose
      */
     private $purpose = [
         
@@ -62,7 +62,7 @@ class AuthorizationType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -76,7 +76,7 @@ class AuthorizationType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      */
     private $certificate = [
         
@@ -88,9 +88,9 @@ class AuthorizationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -127,7 +127,7 @@ class AuthorizationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -139,7 +139,7 @@ class AuthorizationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -161,7 +161,7 @@ class AuthorizationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode
      */
     public function getPurposeCode()
     {
@@ -181,10 +181,10 @@ class AuthorizationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
      * @return self
      */
-    public function setPurposeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode = null)
+    public function setPurposeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode = null)
     {
         $this->purposeCode = $purposeCode;
         return $this;
@@ -203,9 +203,9 @@ class AuthorizationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose $purpose
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose $purpose
      */
-    public function addToPurpose(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose $purpose)
+    public function addToPurpose(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose $purpose)
     {
         $this->purpose[] = $purpose;
         return $this;
@@ -263,7 +263,7 @@ class AuthorizationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[]
      */
     public function getPurpose()
     {
@@ -282,7 +282,7 @@ class AuthorizationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[] $purpose
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Purpose[] $purpose
      * @return self
      */
     public function setPurpose(?array $purpose = null)
@@ -304,7 +304,7 @@ class AuthorizationType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -324,10 +324,10 @@ class AuthorizationType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -346,9 +346,9 @@ class AuthorizationType
      *  Certificate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
      */
-    public function addToCertificate(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
+    public function addToCertificate(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
     {
         $this->certificate[] = $certificate;
         return $this;
@@ -406,7 +406,7 @@ class AuthorizationType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
      */
     public function getCertificate()
     {
@@ -425,7 +425,7 @@ class AuthorizationType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      * @return self
      */
     public function setCertificate(?array $certificate = null)

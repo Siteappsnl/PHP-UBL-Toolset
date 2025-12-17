@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CommunicationType
@@ -16,7 +16,7 @@ class CommunicationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class CommunicationType
      *  Channel_ Code. Type
      *  Phone Fax Email
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode
      */
     private $channelCode = null;
 
@@ -47,7 +47,7 @@ class CommunicationType
      *  Text. Type
      *  Skype
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel
      */
     private $channel = null;
 
@@ -62,7 +62,7 @@ class CommunicationType
      *  Text. Type
      *  +44 1 2345 6789 president@whitehouse.com
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      */
     private $value = null;
 
@@ -72,9 +72,9 @@ class CommunicationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -111,7 +111,7 @@ class CommunicationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -123,7 +123,7 @@ class CommunicationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -146,7 +146,7 @@ class CommunicationType
      *  Channel_ Code. Type
      *  Phone Fax Email
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode
      */
     public function getChannelCode()
     {
@@ -167,10 +167,10 @@ class CommunicationType
      *  Channel_ Code. Type
      *  Phone Fax Email
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode
      * @return self
      */
-    public function setChannelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode = null)
+    public function setChannelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChannelCode $channelCode = null)
     {
         $this->channelCode = $channelCode;
         return $this;
@@ -189,7 +189,7 @@ class CommunicationType
      *  Text. Type
      *  Skype
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel
      */
     public function getChannel()
     {
@@ -209,10 +209,10 @@ class CommunicationType
      *  Text. Type
      *  Skype
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel
      * @return self
      */
-    public function setChannel(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel = null)
+    public function setChannel(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Channel $channel = null)
     {
         $this->channel = $channel;
         return $this;
@@ -231,7 +231,7 @@ class CommunicationType
      *  Text. Type
      *  +44 1 2345 6789 president@whitehouse.com
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
      */
     public function getValue()
     {
@@ -251,10 +251,10 @@ class CommunicationType
      *  Text. Type
      *  +44 1 2345 6789 president@whitehouse.com
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      * @return self
      */
-    public function setValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
+    public function setValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
     {
         $this->value = $value;
         return $this;

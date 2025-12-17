@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ItemInformationRequest;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ItemInformationRequest;
 
 /**
  * Class representing ItemInformationRequestType
@@ -17,7 +17,7 @@ class ItemInformationRequestType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -92,7 +92,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  Item Information Request Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -121,7 +121,7 @@ class ItemInformationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -164,7 +164,7 @@ class ItemInformationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -180,7 +180,7 @@ class ItemInformationRequestType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -194,7 +194,7 @@ class ItemInformationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -210,7 +210,7 @@ class ItemInformationRequestType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -227,7 +227,7 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -242,7 +242,7 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -257,7 +257,7 @@ class ItemInformationRequestType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -272,7 +272,7 @@ class ItemInformationRequestType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -286,7 +286,7 @@ class ItemInformationRequestType
      *  Item Information Request Line
      *  Item Information Request Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[] $itemInformationRequestLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[] $itemInformationRequestLine
      */
     private $itemInformationRequestLine = [
         
@@ -298,9 +298,9 @@ class ItemInformationRequestType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -337,7 +337,7 @@ class ItemInformationRequestType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -349,7 +349,7 @@ class ItemInformationRequestType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -371,7 +371,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -391,10 +391,10 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -413,7 +413,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -433,10 +433,10 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -455,7 +455,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -475,10 +475,10 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -497,7 +497,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -517,10 +517,10 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -539,7 +539,7 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  Item Information Request Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -559,10 +559,10 @@ class ItemInformationRequestType
      *  Identifier. Type
      *  Item Information Request Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -622,7 +622,7 @@ class ItemInformationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -641,10 +641,10 @@ class ItemInformationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -745,9 +745,9 @@ class ItemInformationRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -805,7 +805,7 @@ class ItemInformationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -824,7 +824,7 @@ class ItemInformationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -845,7 +845,7 @@ class ItemInformationRequestType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -864,10 +864,10 @@ class ItemInformationRequestType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
+    public function setPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
     {
         $this->period = $period;
         return $this;
@@ -886,9 +886,9 @@ class ItemInformationRequestType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -946,7 +946,7 @@ class ItemInformationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -965,7 +965,7 @@ class ItemInformationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -987,9 +987,9 @@ class ItemInformationRequestType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1047,7 +1047,7 @@ class ItemInformationRequestType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1066,7 +1066,7 @@ class ItemInformationRequestType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1088,7 +1088,7 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1108,10 +1108,10 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
+    public function setSenderParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1130,7 +1130,7 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1150,10 +1150,10 @@ class ItemInformationRequestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1172,7 +1172,7 @@ class ItemInformationRequestType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -1192,10 +1192,10 @@ class ItemInformationRequestType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
+    public function setBuyerCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -1214,7 +1214,7 @@ class ItemInformationRequestType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -1234,10 +1234,10 @@ class ItemInformationRequestType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -1256,9 +1256,9 @@ class ItemInformationRequestType
      *  Item Information Request Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine $itemInformationRequestLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine $itemInformationRequestLine
      */
-    public function addToItemInformationRequestLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine $itemInformationRequestLine)
+    public function addToItemInformationRequestLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine $itemInformationRequestLine)
     {
         $this->itemInformationRequestLine[] = $itemInformationRequestLine;
         return $this;
@@ -1316,7 +1316,7 @@ class ItemInformationRequestType
      *  Item Information Request Line
      *  Item Information Request Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[]
      */
     public function getItemInformationRequestLine()
     {
@@ -1335,7 +1335,7 @@ class ItemInformationRequestType
      *  Item Information Request Line
      *  Item Information Request Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[] $itemInformationRequestLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInformationRequestLine[] $itemInformationRequestLine
      * @return self
      */
     public function setItemInformationRequestLine(array $itemInformationRequestLine)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LineResponseType
@@ -16,7 +16,7 @@ class LineResponseType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LineResponseType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference
      */
     private $lineReference = null;
 
@@ -44,7 +44,7 @@ class LineResponseType
      *  Response
      *  Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[] $response
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[] $response
      */
     private $response = [
         
@@ -56,9 +56,9 @@ class LineResponseType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -95,7 +95,7 @@ class LineResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -107,7 +107,7 @@ class LineResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -128,7 +128,7 @@ class LineResponseType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference
      */
     public function getLineReference()
     {
@@ -147,10 +147,10 @@ class LineResponseType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference
      * @return self
      */
-    public function setLineReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference)
+    public function setLineReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineReference $lineReference)
     {
         $this->lineReference = $lineReference;
         return $this;
@@ -169,9 +169,9 @@ class LineResponseType
      *  Response
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
      */
-    public function addToResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response)
+    public function addToResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response)
     {
         $this->response[] = $response;
         return $this;
@@ -229,7 +229,7 @@ class LineResponseType
      *  Response
      *  Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[]
      */
     public function getResponse()
     {
@@ -248,7 +248,7 @@ class LineResponseType
      *  Response
      *  Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[] $response
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response[] $response
      * @return self
      */
     public function setResponse(array $response)

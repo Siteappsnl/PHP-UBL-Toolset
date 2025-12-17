@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EnergyWaterSupplyType
@@ -16,7 +16,7 @@ class EnergyWaterSupplyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class EnergyWaterSupplyType
      *  Consumption Report
      *  Consumption Report
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[] $consumptionReport
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[] $consumptionReport
      */
     private $consumptionReport = [
         
@@ -46,7 +46,7 @@ class EnergyWaterSupplyType
      *  Energy Tax Report
      *  Energy Tax Report
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[] $energyTaxReport
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[] $energyTaxReport
      */
     private $energyTaxReport = [
         
@@ -62,7 +62,7 @@ class EnergyWaterSupplyType
      *  Consumption Average
      *  Consumption Average
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[] $consumptionAverage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[] $consumptionAverage
      */
     private $consumptionAverage = [
         
@@ -79,7 +79,7 @@ class EnergyWaterSupplyType
      *  Consumption Correction
      *  Consumption Correction
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[] $energyWaterConsumptionCorrection
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[] $energyWaterConsumptionCorrection
      */
     private $energyWaterConsumptionCorrection = [
         
@@ -91,9 +91,9 @@ class EnergyWaterSupplyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -130,7 +130,7 @@ class EnergyWaterSupplyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -142,7 +142,7 @@ class EnergyWaterSupplyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -164,9 +164,9 @@ class EnergyWaterSupplyType
      *  Consumption Report
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport $consumptionReport
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport $consumptionReport
      */
-    public function addToConsumptionReport(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport $consumptionReport)
+    public function addToConsumptionReport(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport $consumptionReport)
     {
         $this->consumptionReport[] = $consumptionReport;
         return $this;
@@ -224,7 +224,7 @@ class EnergyWaterSupplyType
      *  Consumption Report
      *  Consumption Report
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[]
      */
     public function getConsumptionReport()
     {
@@ -243,7 +243,7 @@ class EnergyWaterSupplyType
      *  Consumption Report
      *  Consumption Report
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[] $consumptionReport
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionReport[] $consumptionReport
      * @return self
      */
     public function setConsumptionReport(?array $consumptionReport = null)
@@ -265,9 +265,9 @@ class EnergyWaterSupplyType
      *  Energy Tax Report
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport $energyTaxReport
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport $energyTaxReport
      */
-    public function addToEnergyTaxReport(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport $energyTaxReport)
+    public function addToEnergyTaxReport(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport $energyTaxReport)
     {
         $this->energyTaxReport[] = $energyTaxReport;
         return $this;
@@ -325,7 +325,7 @@ class EnergyWaterSupplyType
      *  Energy Tax Report
      *  Energy Tax Report
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[]
      */
     public function getEnergyTaxReport()
     {
@@ -344,7 +344,7 @@ class EnergyWaterSupplyType
      *  Energy Tax Report
      *  Energy Tax Report
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[] $energyTaxReport
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyTaxReport[] $energyTaxReport
      * @return self
      */
     public function setEnergyTaxReport(?array $energyTaxReport = null)
@@ -366,9 +366,9 @@ class EnergyWaterSupplyType
      *  Consumption Average
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage $consumptionAverage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage $consumptionAverage
      */
-    public function addToConsumptionAverage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage $consumptionAverage)
+    public function addToConsumptionAverage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage $consumptionAverage)
     {
         $this->consumptionAverage[] = $consumptionAverage;
         return $this;
@@ -426,7 +426,7 @@ class EnergyWaterSupplyType
      *  Consumption Average
      *  Consumption Average
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[]
      */
     public function getConsumptionAverage()
     {
@@ -445,7 +445,7 @@ class EnergyWaterSupplyType
      *  Consumption Average
      *  Consumption Average
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[] $consumptionAverage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsumptionAverage[] $consumptionAverage
      * @return self
      */
     public function setConsumptionAverage(?array $consumptionAverage = null)
@@ -468,9 +468,9 @@ class EnergyWaterSupplyType
      *  Consumption Correction
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection $energyWaterConsumptionCorrection
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection $energyWaterConsumptionCorrection
      */
-    public function addToEnergyWaterConsumptionCorrection(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection $energyWaterConsumptionCorrection)
+    public function addToEnergyWaterConsumptionCorrection(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection $energyWaterConsumptionCorrection)
     {
         $this->energyWaterConsumptionCorrection[] = $energyWaterConsumptionCorrection;
         return $this;
@@ -531,7 +531,7 @@ class EnergyWaterSupplyType
      *  Consumption Correction
      *  Consumption Correction
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[]
      */
     public function getEnergyWaterConsumptionCorrection()
     {
@@ -551,7 +551,7 @@ class EnergyWaterSupplyType
      *  Consumption Correction
      *  Consumption Correction
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[] $energyWaterConsumptionCorrection
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterConsumptionCorrection[] $energyWaterConsumptionCorrection
      * @return self
      */
     public function setEnergyWaterConsumptionCorrection(?array $energyWaterConsumptionCorrection = null)

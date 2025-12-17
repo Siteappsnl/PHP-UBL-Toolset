@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\Manifest;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\Manifest;
 
 /**
  * Class representing ManifestType
@@ -16,7 +16,7 @@ class ManifestType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ManifestType
      *  Identifier. Type
      *  2.3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -45,7 +45,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -59,7 +59,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -73,7 +73,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -87,7 +87,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -101,7 +101,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -143,7 +143,7 @@ class ManifestType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode
      */
     private $manifestTypeCode = null;
 
@@ -157,7 +157,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[] $manifestType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[] $manifestType
      */
     private $manifestType = [
         
@@ -173,7 +173,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -189,7 +189,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -205,7 +205,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -236,7 +236,7 @@ class ManifestType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
      */
     private $declaredCarriageValueAmount = null;
 
@@ -251,7 +251,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty
      */
     private $sendingLogisticsOperatorParty = null;
 
@@ -266,7 +266,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty
      */
     private $authorityParty = null;
 
@@ -281,7 +281,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      */
     private $consignorParty = null;
 
@@ -296,7 +296,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      */
     private $consigneeParty = null;
 
@@ -311,7 +311,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[] $crewPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[] $crewPerson
      */
     private $crewPerson = [
         
@@ -328,7 +328,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
      */
     private $passengerPerson = [
         
@@ -344,7 +344,7 @@ class ManifestType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -358,7 +358,7 @@ class ManifestType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -374,7 +374,7 @@ class ManifestType
      *  Document Distribution
      *  Document Distribution
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
      */
     private $documentDistribution = [
         
@@ -390,7 +390,7 @@ class ManifestType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -402,9 +402,9 @@ class ManifestType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -441,7 +441,7 @@ class ManifestType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -453,7 +453,7 @@ class ManifestType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -475,7 +475,7 @@ class ManifestType
      *  Identifier. Type
      *  2.3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -495,10 +495,10 @@ class ManifestType
      *  Identifier. Type
      *  2.3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -516,7 +516,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -535,10 +535,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -556,7 +556,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -575,10 +575,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -596,7 +596,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -615,10 +615,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -636,7 +636,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -655,10 +655,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -676,7 +676,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -695,10 +695,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -796,7 +796,7 @@ class ManifestType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode
      */
     public function getManifestTypeCode()
     {
@@ -815,10 +815,10 @@ class ManifestType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode
      * @return self
      */
-    public function setManifestTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode = null)
+    public function setManifestTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestTypeCode $manifestTypeCode = null)
     {
         $this->manifestTypeCode = $manifestTypeCode;
         return $this;
@@ -837,9 +837,9 @@ class ManifestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType $manifestType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType $manifestType
      */
-    public function addToManifestType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType $manifestType)
+    public function addToManifestType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType $manifestType)
     {
         $this->manifestType[] = $manifestType;
         return $this;
@@ -897,7 +897,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[]
      */
     public function getManifestType()
     {
@@ -916,7 +916,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[] $manifestType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ManifestType[] $manifestType
      * @return self
      */
     public function setManifestType(?array $manifestType = null)
@@ -938,9 +938,9 @@ class ManifestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -998,7 +998,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -1017,7 +1017,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -1039,9 +1039,9 @@ class ManifestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1099,7 +1099,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1118,7 +1118,7 @@ class ManifestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1139,7 +1139,7 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -1158,10 +1158,10 @@ class ManifestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -1223,7 +1223,7 @@ class ManifestType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount
      */
     public function getDeclaredCarriageValueAmount()
     {
@@ -1244,10 +1244,10 @@ class ManifestType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
      * @return self
      */
-    public function setDeclaredCarriageValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount = null)
+    public function setDeclaredCarriageValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount = null)
     {
         $this->declaredCarriageValueAmount = $declaredCarriageValueAmount;
         return $this;
@@ -1266,7 +1266,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty
      */
     public function getSendingLogisticsOperatorParty()
     {
@@ -1286,10 +1286,10 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty
      * @return self
      */
-    public function setSendingLogisticsOperatorParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty)
+    public function setSendingLogisticsOperatorParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingLogisticsOperatorParty $sendingLogisticsOperatorParty)
     {
         $this->sendingLogisticsOperatorParty = $sendingLogisticsOperatorParty;
         return $this;
@@ -1308,7 +1308,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty
      */
     public function getAuthorityParty()
     {
@@ -1328,10 +1328,10 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty
      * @return self
      */
-    public function setAuthorityParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty = null)
+    public function setAuthorityParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AuthorityParty $authorityParty = null)
     {
         $this->authorityParty = $authorityParty;
         return $this;
@@ -1350,7 +1350,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
      */
     public function getConsignorParty()
     {
@@ -1370,10 +1370,10 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      * @return self
      */
-    public function setConsignorParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
+    public function setConsignorParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
     {
         $this->consignorParty = $consignorParty;
         return $this;
@@ -1392,7 +1392,7 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
      */
     public function getConsigneeParty()
     {
@@ -1412,10 +1412,10 @@ class ManifestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      * @return self
      */
-    public function setConsigneeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
+    public function setConsigneeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
     {
         $this->consigneeParty = $consigneeParty;
         return $this;
@@ -1435,9 +1435,9 @@ class ManifestType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
      */
-    public function addToCrewPerson(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson)
+    public function addToCrewPerson(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson)
     {
         $this->crewPerson[] = $crewPerson;
         return $this;
@@ -1498,7 +1498,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[]
      */
     public function getCrewPerson()
     {
@@ -1518,7 +1518,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[] $crewPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson[] $crewPerson
      * @return self
      */
     public function setCrewPerson(?array $crewPerson = null)
@@ -1541,9 +1541,9 @@ class ManifestType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson
      */
-    public function addToPassengerPerson(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson)
+    public function addToPassengerPerson(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson)
     {
         $this->passengerPerson[] = $passengerPerson;
         return $this;
@@ -1604,7 +1604,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[]
      */
     public function getPassengerPerson()
     {
@@ -1624,7 +1624,7 @@ class ManifestType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
      * @return self
      */
     public function setPassengerPerson(?array $passengerPerson = null)
@@ -1645,7 +1645,7 @@ class ManifestType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -1664,10 +1664,10 @@ class ManifestType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
+    public function setShipment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
     {
         $this->shipment = $shipment;
         return $this;
@@ -1686,9 +1686,9 @@ class ManifestType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1746,7 +1746,7 @@ class ManifestType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1765,7 +1765,7 @@ class ManifestType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1787,9 +1787,9 @@ class ManifestType
      *  Document Distribution
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution
      */
-    public function addToDocumentDistribution(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution)
+    public function addToDocumentDistribution(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution)
     {
         $this->documentDistribution[] = $documentDistribution;
         return $this;
@@ -1847,7 +1847,7 @@ class ManifestType
      *  Document Distribution
      *  Document Distribution
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[]
      */
     public function getDocumentDistribution()
     {
@@ -1866,7 +1866,7 @@ class ManifestType
      *  Document Distribution
      *  Document Distribution
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
      * @return self
      */
     public function setDocumentDistribution(?array $documentDistribution = null)
@@ -1888,9 +1888,9 @@ class ManifestType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1948,7 +1948,7 @@ class ManifestType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1967,7 +1967,7 @@ class ManifestType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

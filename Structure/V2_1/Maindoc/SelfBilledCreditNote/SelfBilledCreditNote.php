@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\SelfBilledCreditNote;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\SelfBilledCreditNote;
 
 /**
  * Class representing SelfBilledCreditNote

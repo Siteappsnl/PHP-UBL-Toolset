@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 
 /**
  * Class representing X509DataType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 class X509DataType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[] $x509IssuerSerial
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[] $x509IssuerSerial
      */
     private $x509IssuerSerial = [
         
@@ -49,9 +49,9 @@ class X509DataType
      * Adds as x509IssuerSerial
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType $x509IssuerSerial
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType $x509IssuerSerial
      */
-    public function addToX509IssuerSerial(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType $x509IssuerSerial)
+    public function addToX509IssuerSerial(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType $x509IssuerSerial)
     {
         $this->x509IssuerSerial[] = $x509IssuerSerial;
         return $this;
@@ -82,7 +82,7 @@ class X509DataType
     /**
      * Gets as x509IssuerSerial
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[]
      */
     public function getX509IssuerSerial()
     {
@@ -92,7 +92,7 @@ class X509DataType
     /**
      * Sets a new x509IssuerSerial
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[] $x509IssuerSerial
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\X509IssuerSerialType[] $x509IssuerSerial
      * @return self
      */
     public function setX509IssuerSerial(?array $x509IssuerSerial = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing RenewalType
@@ -23,7 +23,7 @@ class RenewalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -37,7 +37,7 @@ class RenewalType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -53,7 +53,7 @@ class RenewalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -72,10 +72,10 @@ class RenewalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -93,7 +93,7 @@ class RenewalType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -112,10 +112,10 @@ class RenewalType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;

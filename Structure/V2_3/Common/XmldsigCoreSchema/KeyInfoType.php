@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing KeyInfoType
@@ -23,35 +23,35 @@ class KeyInfoType
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[] $keyValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[] $keyValue
      */
     private $keyValue = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[] $retrievalMethod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[] $retrievalMethod
      */
     private $retrievalMethod = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[] $x509Data
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[] $x509Data
      */
     private $x509Data = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[] $pGPData
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[] $pGPData
      */
     private $pGPData = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[] $sPKIData
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[] $sPKIData
      */
     private $sPKIData = [
         
@@ -146,9 +146,9 @@ class KeyInfoType
      * Adds as keyValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue $keyValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue $keyValue
      */
-    public function addToKeyValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue $keyValue)
+    public function addToKeyValue(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue $keyValue)
     {
         $this->keyValue[] = $keyValue;
         return $this;
@@ -179,7 +179,7 @@ class KeyInfoType
     /**
      * Gets as keyValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[]
      */
     public function getKeyValue()
     {
@@ -189,7 +189,7 @@ class KeyInfoType
     /**
      * Sets a new keyValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[] $keyValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyValue[] $keyValue
      * @return self
      */
     public function setKeyValue(?array $keyValue = null)
@@ -202,9 +202,9 @@ class KeyInfoType
      * Adds as retrievalMethod
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod $retrievalMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod $retrievalMethod
      */
-    public function addToRetrievalMethod(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod $retrievalMethod)
+    public function addToRetrievalMethod(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod $retrievalMethod)
     {
         $this->retrievalMethod[] = $retrievalMethod;
         return $this;
@@ -235,7 +235,7 @@ class KeyInfoType
     /**
      * Gets as retrievalMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[]
      */
     public function getRetrievalMethod()
     {
@@ -245,7 +245,7 @@ class KeyInfoType
     /**
      * Sets a new retrievalMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[] $retrievalMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\RetrievalMethod[] $retrievalMethod
      * @return self
      */
     public function setRetrievalMethod(?array $retrievalMethod = null)
@@ -258,9 +258,9 @@ class KeyInfoType
      * Adds as x509Data
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data $x509Data
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data $x509Data
      */
-    public function addToX509Data(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data $x509Data)
+    public function addToX509Data(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data $x509Data)
     {
         $this->x509Data[] = $x509Data;
         return $this;
@@ -291,7 +291,7 @@ class KeyInfoType
     /**
      * Gets as x509Data
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[]
      */
     public function getX509Data()
     {
@@ -301,7 +301,7 @@ class KeyInfoType
     /**
      * Sets a new x509Data
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[] $x509Data
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509Data[] $x509Data
      * @return self
      */
     public function setX509Data(?array $x509Data = null)
@@ -314,9 +314,9 @@ class KeyInfoType
      * Adds as pGPData
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData $pGPData
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData $pGPData
      */
-    public function addToPGPData(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData $pGPData)
+    public function addToPGPData(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData $pGPData)
     {
         $this->pGPData[] = $pGPData;
         return $this;
@@ -347,7 +347,7 @@ class KeyInfoType
     /**
      * Gets as pGPData
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[]
      */
     public function getPGPData()
     {
@@ -357,7 +357,7 @@ class KeyInfoType
     /**
      * Sets a new pGPData
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[] $pGPData
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PGPData[] $pGPData
      * @return self
      */
     public function setPGPData(?array $pGPData = null)
@@ -370,9 +370,9 @@ class KeyInfoType
      * Adds as sPKIData
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData $sPKIData
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData $sPKIData
      */
-    public function addToSPKIData(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData $sPKIData)
+    public function addToSPKIData(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData $sPKIData)
     {
         $this->sPKIData[] = $sPKIData;
         return $this;
@@ -403,7 +403,7 @@ class KeyInfoType
     /**
      * Gets as sPKIData
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[]
      */
     public function getSPKIData()
     {
@@ -413,7 +413,7 @@ class KeyInfoType
     /**
      * Sets a new sPKIData
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[] $sPKIData
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SPKIData[] $sPKIData
      * @return self
      */
     public function setSPKIData(?array $sPKIData = null)

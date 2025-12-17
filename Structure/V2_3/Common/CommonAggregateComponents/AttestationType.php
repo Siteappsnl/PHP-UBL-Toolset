@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AttestationType
@@ -16,7 +16,7 @@ class AttestationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class AttestationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class AttestationType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,7 +74,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -105,7 +105,7 @@ class AttestationType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -120,7 +120,7 @@ class AttestationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -134,7 +134,7 @@ class AttestationType
      *  Attestation Line
      *  Attestation Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[] $attestationLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[] $attestationLine
      */
     private $attestationLine = [
         
@@ -146,9 +146,9 @@ class AttestationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -185,7 +185,7 @@ class AttestationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -197,7 +197,7 @@ class AttestationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -218,7 +218,7 @@ class AttestationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -237,10 +237,10 @@ class AttestationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -258,7 +258,7 @@ class AttestationType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -277,10 +277,10 @@ class AttestationType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -299,9 +299,9 @@ class AttestationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -359,7 +359,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -378,7 +378,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -400,9 +400,9 @@ class AttestationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -460,7 +460,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -479,7 +479,7 @@ class AttestationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -541,7 +541,7 @@ class AttestationType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -561,10 +561,10 @@ class AttestationType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -583,7 +583,7 @@ class AttestationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -603,10 +603,10 @@ class AttestationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;
@@ -625,9 +625,9 @@ class AttestationType
      *  Attestation Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine $attestationLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine $attestationLine
      */
-    public function addToAttestationLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine $attestationLine)
+    public function addToAttestationLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine $attestationLine)
     {
         $this->attestationLine[] = $attestationLine;
         return $this;
@@ -685,7 +685,7 @@ class AttestationType
      *  Attestation Line
      *  Attestation Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[]
      */
     public function getAttestationLine()
     {
@@ -704,7 +704,7 @@ class AttestationType
      *  Attestation Line
      *  Attestation Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[] $attestationLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AttestationLine[] $attestationLine
      * @return self
      */
     public function setAttestationLine(array $attestationLine)

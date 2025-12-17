@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionAverageType
@@ -25,7 +25,7 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount
      */
     private $averageAmount = null;
 
@@ -40,7 +40,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -60,7 +60,7 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount
      */
     public function getAverageAmount()
     {
@@ -81,10 +81,10 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount
      * @return self
      */
-    public function setAverageAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount = null)
+    public function setAverageAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AverageAmount $averageAmount = null)
     {
         $this->averageAmount = $averageAmount;
         return $this;
@@ -104,9 +104,9 @@ class ConsumptionAverageType
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -167,7 +167,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -187,7 +187,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

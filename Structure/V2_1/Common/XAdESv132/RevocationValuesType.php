@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing RevocationValuesType
@@ -16,17 +16,17 @@ class RevocationValuesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $cRLValues
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $cRLValues
      */
     private $cRLValues = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $oCSPValues
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $oCSPValues
      */
     private $oCSPValues = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValues
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValues
      */
     private $otherValues = null;
 
@@ -56,9 +56,9 @@ class RevocationValuesType
      * Adds as encapsulatedCRLValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue
      */
-    public function addToCRLValues(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue)
+    public function addToCRLValues(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue)
     {
         $this->cRLValues[] = $encapsulatedCRLValue;
         return $this;
@@ -89,7 +89,7 @@ class RevocationValuesType
     /**
      * Gets as cRLValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getCRLValues()
     {
@@ -99,7 +99,7 @@ class RevocationValuesType
     /**
      * Sets a new cRLValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $cRLValues
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $cRLValues
      * @return self
      */
     public function setCRLValues(?array $cRLValues = null)
@@ -112,9 +112,9 @@ class RevocationValuesType
      * Adds as encapsulatedOCSPValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue
      */
-    public function addToOCSPValues(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue)
+    public function addToOCSPValues(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue)
     {
         $this->oCSPValues[] = $encapsulatedOCSPValue;
         return $this;
@@ -145,7 +145,7 @@ class RevocationValuesType
     /**
      * Gets as oCSPValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getOCSPValues()
     {
@@ -155,7 +155,7 @@ class RevocationValuesType
     /**
      * Sets a new oCSPValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $oCSPValues
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $oCSPValues
      * @return self
      */
     public function setOCSPValues(?array $oCSPValues = null)
@@ -168,9 +168,9 @@ class RevocationValuesType
      * Adds as otherValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue
      */
-    public function addToOtherValues(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue)
+    public function addToOtherValues(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue)
     {
         $this->otherValues[] = $otherValue;
         return $this;
@@ -201,7 +201,7 @@ class RevocationValuesType
     /**
      * Gets as otherValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getOtherValues()
     {
@@ -211,7 +211,7 @@ class RevocationValuesType
     /**
      * Sets a new otherValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValues
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValues
      * @return self
      */
     public function setOtherValues(?array $otherValues = null)

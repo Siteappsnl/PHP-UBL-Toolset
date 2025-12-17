@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DocumentResponseType
@@ -16,7 +16,7 @@ class DocumentResponseType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DocumentResponseType
      *  Response
      *  Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
      */
     private $response = null;
 
@@ -44,7 +44,7 @@ class DocumentResponseType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -61,7 +61,7 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -76,7 +76,7 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty
      */
     private $recipientParty = null;
 
@@ -90,7 +90,7 @@ class DocumentResponseType
      *  Line Response
      *  Line Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[] $lineResponse
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[] $lineResponse
      */
     private $lineResponse = [
         
@@ -102,9 +102,9 @@ class DocumentResponseType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -141,7 +141,7 @@ class DocumentResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -153,7 +153,7 @@ class DocumentResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -174,7 +174,7 @@ class DocumentResponseType
      *  Response
      *  Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response
      */
     public function getResponse()
     {
@@ -193,10 +193,10 @@ class DocumentResponseType
      *  Response
      *  Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response
      * @return self
      */
-    public function setResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response)
+    public function setResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Response $response)
     {
         $this->response = $response;
         return $this;
@@ -215,9 +215,9 @@ class DocumentResponseType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -275,7 +275,7 @@ class DocumentResponseType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -294,7 +294,7 @@ class DocumentResponseType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(array $documentReference)
@@ -316,7 +316,7 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -336,10 +336,10 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;
@@ -358,7 +358,7 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty
      */
     public function getRecipientParty()
     {
@@ -378,10 +378,10 @@ class DocumentResponseType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty
      * @return self
      */
-    public function setRecipientParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty = null)
+    public function setRecipientParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RecipientParty $recipientParty = null)
     {
         $this->recipientParty = $recipientParty;
         return $this;
@@ -400,9 +400,9 @@ class DocumentResponseType
      *  Line Response
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse $lineResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse $lineResponse
      */
-    public function addToLineResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse $lineResponse)
+    public function addToLineResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse $lineResponse)
     {
         $this->lineResponse[] = $lineResponse;
         return $this;
@@ -460,7 +460,7 @@ class DocumentResponseType
      *  Line Response
      *  Line Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[]
      */
     public function getLineResponse()
     {
@@ -479,7 +479,7 @@ class DocumentResponseType
      *  Line Response
      *  Line Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[] $lineResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineResponse[] $lineResponse
      * @return self
      */
     public function setLineResponse(?array $lineResponse = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportEquipmentSealType
@@ -25,7 +25,7 @@ class TransportEquipmentSealType
      *  Identifier. Type
      *  ACS1234
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode
      */
     private $sealIssuerTypeCode = null;
 
@@ -53,7 +53,7 @@ class TransportEquipmentSealType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition
      */
     private $condition = null;
 
@@ -67,7 +67,7 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode
      */
     private $sealStatusCode = null;
 
@@ -82,7 +82,7 @@ class TransportEquipmentSealType
      *  Text. Type
      *  Sealing Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType
      */
     private $sealingPartyType = null;
 
@@ -99,7 +99,7 @@ class TransportEquipmentSealType
      *  Identifier. Type
      *  ACS1234
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -119,10 +119,10 @@ class TransportEquipmentSealType
      *  Identifier. Type
      *  ACS1234
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -140,7 +140,7 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode
      */
     public function getSealIssuerTypeCode()
     {
@@ -159,10 +159,10 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode
      * @return self
      */
-    public function setSealIssuerTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode = null)
+    public function setSealIssuerTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealIssuerTypeCode $sealIssuerTypeCode = null)
     {
         $this->sealIssuerTypeCode = $sealIssuerTypeCode;
         return $this;
@@ -180,7 +180,7 @@ class TransportEquipmentSealType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition
      */
     public function getCondition()
     {
@@ -199,10 +199,10 @@ class TransportEquipmentSealType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition
      * @return self
      */
-    public function setCondition(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition = null)
+    public function setCondition(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Condition $condition = null)
     {
         $this->condition = $condition;
         return $this;
@@ -220,7 +220,7 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode
      */
     public function getSealStatusCode()
     {
@@ -239,10 +239,10 @@ class TransportEquipmentSealType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode
      * @return self
      */
-    public function setSealStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode = null)
+    public function setSealStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealStatusCode $sealStatusCode = null)
     {
         $this->sealStatusCode = $sealStatusCode;
         return $this;
@@ -261,7 +261,7 @@ class TransportEquipmentSealType
      *  Text. Type
      *  Sealing Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType
      */
     public function getSealingPartyType()
     {
@@ -281,10 +281,10 @@ class TransportEquipmentSealType
      *  Text. Type
      *  Sealing Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType
      * @return self
      */
-    public function setSealingPartyType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType = null)
+    public function setSealingPartyType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SealingPartyType $sealingPartyType = null)
     {
         $this->sealingPartyType = $sealingPartyType;
         return $this;

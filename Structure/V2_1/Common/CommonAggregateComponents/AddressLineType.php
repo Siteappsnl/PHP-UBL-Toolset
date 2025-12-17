@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AddressLineType
@@ -24,7 +24,7 @@ class AddressLineType
      *  Text. Type
      *  123 Standard Chartered Tower
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line
      */
     private $line = null;
 
@@ -41,7 +41,7 @@ class AddressLineType
      *  Text. Type
      *  123 Standard Chartered Tower
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line
      */
     public function getLine()
     {
@@ -61,10 +61,10 @@ class AddressLineType
      *  Text. Type
      *  123 Standard Chartered Tower
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line
      * @return self
      */
-    public function setLine(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line)
+    public function setLine(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Line $line)
     {
         $this->line = $line;
         return $this;

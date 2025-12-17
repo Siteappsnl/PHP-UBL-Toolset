@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemManagementProfileType
@@ -16,7 +16,7 @@ class ItemManagementProfileType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric
      */
     private $frozenPeriodDaysNumeric = null;
 
@@ -45,7 +45,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity
      */
     private $minimumInventoryQuantity = null;
 
@@ -60,7 +60,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity
      */
     private $multipleOrderQuantity = null;
 
@@ -74,7 +74,7 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric
      */
     private $orderIntervalDaysNumeric = null;
 
@@ -88,7 +88,7 @@ class ItemManagementProfileType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[] $replenishmentOwnerDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[] $replenishmentOwnerDescription
      */
     private $replenishmentOwnerDescription = [
         
@@ -104,7 +104,7 @@ class ItemManagementProfileType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent
      */
     private $targetServicePercent = null;
 
@@ -119,7 +119,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity
      */
     private $targetInventoryQuantity = null;
 
@@ -134,7 +134,7 @@ class ItemManagementProfileType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
      */
     private $effectivePeriod = null;
 
@@ -148,7 +148,7 @@ class ItemManagementProfileType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -162,7 +162,7 @@ class ItemManagementProfileType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity
      */
     private $itemLocationQuantity = null;
 
@@ -172,9 +172,9 @@ class ItemManagementProfileType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -211,7 +211,7 @@ class ItemManagementProfileType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -223,7 +223,7 @@ class ItemManagementProfileType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -244,7 +244,7 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric
      */
     public function getFrozenPeriodDaysNumeric()
     {
@@ -263,10 +263,10 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric
      * @return self
      */
-    public function setFrozenPeriodDaysNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric = null)
+    public function setFrozenPeriodDaysNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FrozenPeriodDaysNumeric $frozenPeriodDaysNumeric = null)
     {
         $this->frozenPeriodDaysNumeric = $frozenPeriodDaysNumeric;
         return $this;
@@ -285,7 +285,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity
      */
     public function getMinimumInventoryQuantity()
     {
@@ -305,10 +305,10 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity
      * @return self
      */
-    public function setMinimumInventoryQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity = null)
+    public function setMinimumInventoryQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumInventoryQuantity $minimumInventoryQuantity = null)
     {
         $this->minimumInventoryQuantity = $minimumInventoryQuantity;
         return $this;
@@ -327,7 +327,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity
      */
     public function getMultipleOrderQuantity()
     {
@@ -347,10 +347,10 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity
      * @return self
      */
-    public function setMultipleOrderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity = null)
+    public function setMultipleOrderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleOrderQuantity $multipleOrderQuantity = null)
     {
         $this->multipleOrderQuantity = $multipleOrderQuantity;
         return $this;
@@ -368,7 +368,7 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric
      */
     public function getOrderIntervalDaysNumeric()
     {
@@ -387,10 +387,10 @@ class ItemManagementProfileType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric
      * @return self
      */
-    public function setOrderIntervalDaysNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric = null)
+    public function setOrderIntervalDaysNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderIntervalDaysNumeric $orderIntervalDaysNumeric = null)
     {
         $this->orderIntervalDaysNumeric = $orderIntervalDaysNumeric;
         return $this;
@@ -409,9 +409,9 @@ class ItemManagementProfileType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription $replenishmentOwnerDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription $replenishmentOwnerDescription
      */
-    public function addToReplenishmentOwnerDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription $replenishmentOwnerDescription)
+    public function addToReplenishmentOwnerDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription $replenishmentOwnerDescription)
     {
         $this->replenishmentOwnerDescription[] = $replenishmentOwnerDescription;
         return $this;
@@ -469,7 +469,7 @@ class ItemManagementProfileType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[]
      */
     public function getReplenishmentOwnerDescription()
     {
@@ -488,7 +488,7 @@ class ItemManagementProfileType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[] $replenishmentOwnerDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReplenishmentOwnerDescription[] $replenishmentOwnerDescription
      * @return self
      */
     public function setReplenishmentOwnerDescription(?array $replenishmentOwnerDescription = null)
@@ -509,7 +509,7 @@ class ItemManagementProfileType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent
      */
     public function getTargetServicePercent()
     {
@@ -528,10 +528,10 @@ class ItemManagementProfileType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent
      * @return self
      */
-    public function setTargetServicePercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent = null)
+    public function setTargetServicePercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetServicePercent $targetServicePercent = null)
     {
         $this->targetServicePercent = $targetServicePercent;
         return $this;
@@ -550,7 +550,7 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity
      */
     public function getTargetInventoryQuantity()
     {
@@ -570,10 +570,10 @@ class ItemManagementProfileType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity
      * @return self
      */
-    public function setTargetInventoryQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity = null)
+    public function setTargetInventoryQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetInventoryQuantity $targetInventoryQuantity = null)
     {
         $this->targetInventoryQuantity = $targetInventoryQuantity;
         return $this;
@@ -592,7 +592,7 @@ class ItemManagementProfileType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod
      */
     public function getEffectivePeriod()
     {
@@ -612,10 +612,10 @@ class ItemManagementProfileType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
      * @return self
      */
-    public function setEffectivePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod)
+    public function setEffectivePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod)
     {
         $this->effectivePeriod = $effectivePeriod;
         return $this;
@@ -633,7 +633,7 @@ class ItemManagementProfileType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -652,10 +652,10 @@ class ItemManagementProfileType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;
@@ -673,7 +673,7 @@ class ItemManagementProfileType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity
      */
     public function getItemLocationQuantity()
     {
@@ -692,10 +692,10 @@ class ItemManagementProfileType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity
      * @return self
      */
-    public function setItemLocationQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity = null)
+    public function setItemLocationQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemLocationQuantity $itemLocationQuantity = null)
     {
         $this->itemLocationQuantity = $itemLocationQuantity;
         return $this;

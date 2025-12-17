@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportMeansType
@@ -25,7 +25,7 @@ class TransportMeansType
      *  Identifier. Type
      *  Voyage Number, Scheduled Conveyance Identifier (WCO ID 205), Flight Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID
      */
     private $journeyID = null;
 
@@ -42,7 +42,7 @@ class TransportMeansType
      *  Nationality of Means of Transport (WCO 175, 178 and 179)
      *  LIB
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID
      */
     private $registrationNationalityID = null;
 
@@ -59,7 +59,7 @@ class TransportMeansType
      *  Flag of Vessel, Nationality of Ship
      *  Liberia
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[] $registrationNationality
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[] $registrationNationality
      */
     private $registrationNationality = [
         
@@ -77,7 +77,7 @@ class TransportMeansType
      *  Transit Direction
      *  North , East
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode
      */
     private $directionCode = null;
 
@@ -91,7 +91,7 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
      */
     private $transportMeansTypeCode = null;
 
@@ -105,7 +105,7 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode
      */
     private $tradeServiceCode = null;
 
@@ -119,7 +119,7 @@ class TransportMeansType
      *  Stowage
      *  Stowage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage
      */
     private $stowage = null;
 
@@ -133,7 +133,7 @@ class TransportMeansType
      *  Air Transport
      *  Air Transport
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport
      */
     private $airTransport = null;
 
@@ -147,7 +147,7 @@ class TransportMeansType
      *  Road Transport
      *  Road Transport
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport
      */
     private $roadTransport = null;
 
@@ -161,7 +161,7 @@ class TransportMeansType
      *  Rail Transport
      *  Rail Transport
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport
      */
     private $railTransport = null;
 
@@ -175,7 +175,7 @@ class TransportMeansType
      *  Maritime Transport
      *  Maritime Transport
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport
      */
     private $maritimeTransport = null;
 
@@ -190,7 +190,7 @@ class TransportMeansType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty
      */
     private $ownerParty = null;
 
@@ -205,7 +205,7 @@ class TransportMeansType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -224,7 +224,7 @@ class TransportMeansType
      *  Identifier. Type
      *  Voyage Number, Scheduled Conveyance Identifier (WCO ID 205), Flight Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID
      */
     public function getJourneyID()
     {
@@ -244,10 +244,10 @@ class TransportMeansType
      *  Identifier. Type
      *  Voyage Number, Scheduled Conveyance Identifier (WCO ID 205), Flight Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID
      * @return self
      */
-    public function setJourneyID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID = null)
+    public function setJourneyID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JourneyID $journeyID = null)
     {
         $this->journeyID = $journeyID;
         return $this;
@@ -268,7 +268,7 @@ class TransportMeansType
      *  Nationality of Means of Transport (WCO 175, 178 and 179)
      *  LIB
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID
      */
     public function getRegistrationNationalityID()
     {
@@ -290,10 +290,10 @@ class TransportMeansType
      *  Nationality of Means of Transport (WCO 175, 178 and 179)
      *  LIB
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID
      * @return self
      */
-    public function setRegistrationNationalityID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID = null)
+    public function setRegistrationNationalityID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationalityID $registrationNationalityID = null)
     {
         $this->registrationNationalityID = $registrationNationalityID;
         return $this;
@@ -315,9 +315,9 @@ class TransportMeansType
      *  Liberia
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality $registrationNationality
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality $registrationNationality
      */
-    public function addToRegistrationNationality(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality $registrationNationality)
+    public function addToRegistrationNationality(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality $registrationNationality)
     {
         $this->registrationNationality[] = $registrationNationality;
         return $this;
@@ -384,7 +384,7 @@ class TransportMeansType
      *  Flag of Vessel, Nationality of Ship
      *  Liberia
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[]
      */
     public function getRegistrationNationality()
     {
@@ -406,7 +406,7 @@ class TransportMeansType
      *  Flag of Vessel, Nationality of Ship
      *  Liberia
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[] $registrationNationality
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationNationality[] $registrationNationality
      * @return self
      */
     public function setRegistrationNationality(?array $registrationNationality = null)
@@ -429,7 +429,7 @@ class TransportMeansType
      *  Transit Direction
      *  North , East
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode
      */
     public function getDirectionCode()
     {
@@ -450,10 +450,10 @@ class TransportMeansType
      *  Transit Direction
      *  North , East
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode
      * @return self
      */
-    public function setDirectionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode = null)
+    public function setDirectionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DirectionCode $directionCode = null)
     {
         $this->directionCode = $directionCode;
         return $this;
@@ -471,7 +471,7 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode
      */
     public function getTransportMeansTypeCode()
     {
@@ -490,10 +490,10 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
      * @return self
      */
-    public function setTransportMeansTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode = null)
+    public function setTransportMeansTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode = null)
     {
         $this->transportMeansTypeCode = $transportMeansTypeCode;
         return $this;
@@ -511,7 +511,7 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode
      */
     public function getTradeServiceCode()
     {
@@ -530,10 +530,10 @@ class TransportMeansType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode
      * @return self
      */
-    public function setTradeServiceCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode = null)
+    public function setTradeServiceCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeServiceCode $tradeServiceCode = null)
     {
         $this->tradeServiceCode = $tradeServiceCode;
         return $this;
@@ -551,7 +551,7 @@ class TransportMeansType
      *  Stowage
      *  Stowage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage
      */
     public function getStowage()
     {
@@ -570,10 +570,10 @@ class TransportMeansType
      *  Stowage
      *  Stowage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage
      * @return self
      */
-    public function setStowage(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage = null)
+    public function setStowage(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Stowage $stowage = null)
     {
         $this->stowage = $stowage;
         return $this;
@@ -591,7 +591,7 @@ class TransportMeansType
      *  Air Transport
      *  Air Transport
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport
      */
     public function getAirTransport()
     {
@@ -610,10 +610,10 @@ class TransportMeansType
      *  Air Transport
      *  Air Transport
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport
      * @return self
      */
-    public function setAirTransport(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport = null)
+    public function setAirTransport(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AirTransport $airTransport = null)
     {
         $this->airTransport = $airTransport;
         return $this;
@@ -631,7 +631,7 @@ class TransportMeansType
      *  Road Transport
      *  Road Transport
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport
      */
     public function getRoadTransport()
     {
@@ -650,10 +650,10 @@ class TransportMeansType
      *  Road Transport
      *  Road Transport
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport
      * @return self
      */
-    public function setRoadTransport(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport = null)
+    public function setRoadTransport(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RoadTransport $roadTransport = null)
     {
         $this->roadTransport = $roadTransport;
         return $this;
@@ -671,7 +671,7 @@ class TransportMeansType
      *  Rail Transport
      *  Rail Transport
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport
      */
     public function getRailTransport()
     {
@@ -690,10 +690,10 @@ class TransportMeansType
      *  Rail Transport
      *  Rail Transport
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport
      * @return self
      */
-    public function setRailTransport(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport = null)
+    public function setRailTransport(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RailTransport $railTransport = null)
     {
         $this->railTransport = $railTransport;
         return $this;
@@ -711,7 +711,7 @@ class TransportMeansType
      *  Maritime Transport
      *  Maritime Transport
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport
      */
     public function getMaritimeTransport()
     {
@@ -730,10 +730,10 @@ class TransportMeansType
      *  Maritime Transport
      *  Maritime Transport
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport
      * @return self
      */
-    public function setMaritimeTransport(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport = null)
+    public function setMaritimeTransport(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaritimeTransport $maritimeTransport = null)
     {
         $this->maritimeTransport = $maritimeTransport;
         return $this;
@@ -752,7 +752,7 @@ class TransportMeansType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty
      */
     public function getOwnerParty()
     {
@@ -772,10 +772,10 @@ class TransportMeansType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty
      * @return self
      */
-    public function setOwnerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty = null)
+    public function setOwnerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OwnerParty $ownerParty = null)
     {
         $this->ownerParty = $ownerParty;
         return $this;
@@ -795,9 +795,9 @@ class TransportMeansType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -858,7 +858,7 @@ class TransportMeansType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -878,7 +878,7 @@ class TransportMeansType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)

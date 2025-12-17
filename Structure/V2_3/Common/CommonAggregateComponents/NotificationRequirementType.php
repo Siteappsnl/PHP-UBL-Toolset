@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing NotificationRequirementType
@@ -16,7 +16,7 @@ class NotificationRequirementType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class NotificationRequirementType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode
      */
     private $notificationTypeCode = null;
 
@@ -44,7 +44,7 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure
      */
     private $postEventNotificationDurationMeasure = null;
 
@@ -58,7 +58,7 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure
      */
     private $preEventNotificationDurationMeasure = null;
 
@@ -73,7 +73,7 @@ class NotificationRequirementType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      */
     private $notifyParty = [
         
@@ -90,7 +90,7 @@ class NotificationRequirementType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[] $notificationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[] $notificationPeriod
      */
     private $notificationPeriod = [
         
@@ -107,7 +107,7 @@ class NotificationRequirementType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[] $notificationLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[] $notificationLocation
      */
     private $notificationLocation = [
         
@@ -119,9 +119,9 @@ class NotificationRequirementType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -158,7 +158,7 @@ class NotificationRequirementType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -170,7 +170,7 @@ class NotificationRequirementType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -191,7 +191,7 @@ class NotificationRequirementType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode
      */
     public function getNotificationTypeCode()
     {
@@ -210,10 +210,10 @@ class NotificationRequirementType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode
      * @return self
      */
-    public function setNotificationTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode)
+    public function setNotificationTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NotificationTypeCode $notificationTypeCode)
     {
         $this->notificationTypeCode = $notificationTypeCode;
         return $this;
@@ -231,7 +231,7 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure
      */
     public function getPostEventNotificationDurationMeasure()
     {
@@ -250,10 +250,10 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure
      * @return self
      */
-    public function setPostEventNotificationDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure = null)
+    public function setPostEventNotificationDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PostEventNotificationDurationMeasure $postEventNotificationDurationMeasure = null)
     {
         $this->postEventNotificationDurationMeasure = $postEventNotificationDurationMeasure;
         return $this;
@@ -271,7 +271,7 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure
      */
     public function getPreEventNotificationDurationMeasure()
     {
@@ -290,10 +290,10 @@ class NotificationRequirementType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure
      * @return self
      */
-    public function setPreEventNotificationDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure = null)
+    public function setPreEventNotificationDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreEventNotificationDurationMeasure $preEventNotificationDurationMeasure = null)
     {
         $this->preEventNotificationDurationMeasure = $preEventNotificationDurationMeasure;
         return $this;
@@ -313,9 +313,9 @@ class NotificationRequirementType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty
      */
-    public function addToNotifyParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty)
+    public function addToNotifyParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty)
     {
         $this->notifyParty[] = $notifyParty;
         return $this;
@@ -376,7 +376,7 @@ class NotificationRequirementType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[]
      */
     public function getNotifyParty()
     {
@@ -396,7 +396,7 @@ class NotificationRequirementType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      * @return self
      */
     public function setNotifyParty(?array $notifyParty = null)
@@ -419,9 +419,9 @@ class NotificationRequirementType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod $notificationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod $notificationPeriod
      */
-    public function addToNotificationPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod $notificationPeriod)
+    public function addToNotificationPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod $notificationPeriod)
     {
         $this->notificationPeriod[] = $notificationPeriod;
         return $this;
@@ -482,7 +482,7 @@ class NotificationRequirementType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[]
      */
     public function getNotificationPeriod()
     {
@@ -502,7 +502,7 @@ class NotificationRequirementType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[] $notificationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationPeriod[] $notificationPeriod
      * @return self
      */
     public function setNotificationPeriod(?array $notificationPeriod = null)
@@ -525,9 +525,9 @@ class NotificationRequirementType
      *  Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation $notificationLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation $notificationLocation
      */
-    public function addToNotificationLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation $notificationLocation)
+    public function addToNotificationLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation $notificationLocation)
     {
         $this->notificationLocation[] = $notificationLocation;
         return $this;
@@ -588,7 +588,7 @@ class NotificationRequirementType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[]
      */
     public function getNotificationLocation()
     {
@@ -608,7 +608,7 @@ class NotificationRequirementType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[] $notificationLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotificationLocation[] $notificationLocation
      * @return self
      */
     public function setNotificationLocation(?array $notificationLocation = null)

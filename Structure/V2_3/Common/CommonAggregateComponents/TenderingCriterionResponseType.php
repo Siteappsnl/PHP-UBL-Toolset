@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderingCriterionResponseType
@@ -16,7 +16,7 @@ class TenderingCriterionResponseType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class TenderingCriterionResponseType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class TenderingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,7 +74,7 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID
      */
     private $validatedCriterionPropertyID = null;
 
@@ -88,7 +88,7 @@ class TenderingCriterionResponseType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode
      */
     private $confidentialityLevelCode = null;
 
@@ -102,7 +102,7 @@ class TenderingCriterionResponseType
      *  Response Value
      *  Response Value
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[] $responseValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[] $responseValue
      */
     private $responseValue = [
         
@@ -119,7 +119,7 @@ class TenderingCriterionResponseType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
      */
     private $applicablePeriod = [
         
@@ -135,7 +135,7 @@ class TenderingCriterionResponseType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      */
     private $evidenceSupplied = [
         
@@ -151,7 +151,7 @@ class TenderingCriterionResponseType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
      */
     private $procurementProjectLotReference = [
         
@@ -167,7 +167,7 @@ class TenderingCriterionResponseType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
      */
     private $commodityClassification = [
         
@@ -179,9 +179,9 @@ class TenderingCriterionResponseType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -218,7 +218,7 @@ class TenderingCriterionResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -230,7 +230,7 @@ class TenderingCriterionResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -251,7 +251,7 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -270,10 +270,10 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -291,7 +291,7 @@ class TenderingCriterionResponseType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -310,10 +310,10 @@ class TenderingCriterionResponseType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -332,9 +332,9 @@ class TenderingCriterionResponseType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -392,7 +392,7 @@ class TenderingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -411,7 +411,7 @@ class TenderingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -432,7 +432,7 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID
      */
     public function getValidatedCriterionPropertyID()
     {
@@ -451,10 +451,10 @@ class TenderingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID
      * @return self
      */
-    public function setValidatedCriterionPropertyID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID = null)
+    public function setValidatedCriterionPropertyID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatedCriterionPropertyID $validatedCriterionPropertyID = null)
     {
         $this->validatedCriterionPropertyID = $validatedCriterionPropertyID;
         return $this;
@@ -472,7 +472,7 @@ class TenderingCriterionResponseType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode
      */
     public function getConfidentialityLevelCode()
     {
@@ -491,10 +491,10 @@ class TenderingCriterionResponseType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode
      * @return self
      */
-    public function setConfidentialityLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode = null)
+    public function setConfidentialityLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConfidentialityLevelCode $confidentialityLevelCode = null)
     {
         $this->confidentialityLevelCode = $confidentialityLevelCode;
         return $this;
@@ -513,9 +513,9 @@ class TenderingCriterionResponseType
      *  Response Value
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue $responseValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue $responseValue
      */
-    public function addToResponseValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue $responseValue)
+    public function addToResponseValue(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue $responseValue)
     {
         $this->responseValue[] = $responseValue;
         return $this;
@@ -573,7 +573,7 @@ class TenderingCriterionResponseType
      *  Response Value
      *  Response Value
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[]
      */
     public function getResponseValue()
     {
@@ -592,7 +592,7 @@ class TenderingCriterionResponseType
      *  Response Value
      *  Response Value
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[] $responseValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResponseValue[] $responseValue
      * @return self
      */
     public function setResponseValue(?array $responseValue = null)
@@ -615,9 +615,9 @@ class TenderingCriterionResponseType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
      */
-    public function addToApplicablePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod)
+    public function addToApplicablePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod)
     {
         $this->applicablePeriod[] = $applicablePeriod;
         return $this;
@@ -678,7 +678,7 @@ class TenderingCriterionResponseType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[]
      */
     public function getApplicablePeriod()
     {
@@ -698,7 +698,7 @@ class TenderingCriterionResponseType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
      * @return self
      */
     public function setApplicablePeriod(?array $applicablePeriod = null)
@@ -720,9 +720,9 @@ class TenderingCriterionResponseType
      *  Evidence Supplied
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
      */
-    public function addToEvidenceSupplied(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
+    public function addToEvidenceSupplied(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
     {
         $this->evidenceSupplied[] = $evidenceSupplied;
         return $this;
@@ -780,7 +780,7 @@ class TenderingCriterionResponseType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[]
      */
     public function getEvidenceSupplied()
     {
@@ -799,7 +799,7 @@ class TenderingCriterionResponseType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      * @return self
      */
     public function setEvidenceSupplied(?array $evidenceSupplied = null)
@@ -821,9 +821,9 @@ class TenderingCriterionResponseType
      *  Procurement Project Lot Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference
      */
-    public function addToProcurementProjectLotReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference)
+    public function addToProcurementProjectLotReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference)
     {
         $this->procurementProjectLotReference[] = $procurementProjectLotReference;
         return $this;
@@ -881,7 +881,7 @@ class TenderingCriterionResponseType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[]
      */
     public function getProcurementProjectLotReference()
     {
@@ -900,7 +900,7 @@ class TenderingCriterionResponseType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
      * @return self
      */
     public function setProcurementProjectLotReference(?array $procurementProjectLotReference = null)
@@ -922,9 +922,9 @@ class TenderingCriterionResponseType
      *  Commodity Classification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification
      */
-    public function addToCommodityClassification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification)
+    public function addToCommodityClassification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification)
     {
         $this->commodityClassification[] = $commodityClassification;
         return $this;
@@ -982,7 +982,7 @@ class TenderingCriterionResponseType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[]
      */
     public function getCommodityClassification()
     {
@@ -1001,7 +1001,7 @@ class TenderingCriterionResponseType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
      * @return self
      */
     public function setCommodityClassification(?array $commodityClassification = null)

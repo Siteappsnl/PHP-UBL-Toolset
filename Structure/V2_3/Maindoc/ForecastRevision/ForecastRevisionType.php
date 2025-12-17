@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ForecastRevision;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ForecastRevision;
 
 /**
  * Class representing ForecastRevisionType
@@ -17,7 +17,7 @@ class ForecastRevisionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -92,7 +92,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  Forecast Revision Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -121,7 +121,7 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -164,7 +164,7 @@ class ForecastRevisionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -180,7 +180,7 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
      */
     private $sequenceNumberID = null;
 
@@ -195,7 +195,7 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode
      */
     private $revisionStatusCode = null;
 
@@ -209,7 +209,7 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
      */
     private $purposeCode = null;
 
@@ -224,7 +224,7 @@ class ForecastRevisionType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
      */
     private $forecastPeriod = null;
 
@@ -239,7 +239,7 @@ class ForecastRevisionType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
      */
     private $originalDocumentReference = [
         
@@ -255,7 +255,7 @@ class ForecastRevisionType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -272,7 +272,7 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -287,7 +287,7 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -302,7 +302,7 @@ class ForecastRevisionType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -317,7 +317,7 @@ class ForecastRevisionType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -331,7 +331,7 @@ class ForecastRevisionType
      *  Forecast Revision Line
      *  Forecast Revision Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[] $forecastRevisionLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[] $forecastRevisionLine
      */
     private $forecastRevisionLine = [
         
@@ -343,9 +343,9 @@ class ForecastRevisionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -382,7 +382,7 @@ class ForecastRevisionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -394,7 +394,7 @@ class ForecastRevisionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -416,7 +416,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -436,10 +436,10 @@ class ForecastRevisionType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -458,7 +458,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -478,10 +478,10 @@ class ForecastRevisionType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -500,7 +500,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -520,10 +520,10 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -542,7 +542,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -562,10 +562,10 @@ class ForecastRevisionType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -584,7 +584,7 @@ class ForecastRevisionType
      *  Identifier. Type
      *  Forecast Revision Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -604,10 +604,10 @@ class ForecastRevisionType
      *  Identifier. Type
      *  Forecast Revision Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -667,7 +667,7 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -686,10 +686,10 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -790,9 +790,9 @@ class ForecastRevisionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -850,7 +850,7 @@ class ForecastRevisionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -869,7 +869,7 @@ class ForecastRevisionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -890,7 +890,7 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID
      */
     public function getSequenceNumberID()
     {
@@ -909,10 +909,10 @@ class ForecastRevisionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
      * @return self
      */
-    public function setSequenceNumberID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID)
+    public function setSequenceNumberID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID)
     {
         $this->sequenceNumberID = $sequenceNumberID;
         return $this;
@@ -931,7 +931,7 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode
      */
     public function getRevisionStatusCode()
     {
@@ -951,10 +951,10 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode
      * @return self
      */
-    public function setRevisionStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode = null)
+    public function setRevisionStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RevisionStatusCode $revisionStatusCode = null)
     {
         $this->revisionStatusCode = $revisionStatusCode;
         return $this;
@@ -972,7 +972,7 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode
      */
     public function getPurposeCode()
     {
@@ -991,10 +991,10 @@ class ForecastRevisionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode
      * @return self
      */
-    public function setPurposeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode = null)
+    public function setPurposeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeCode $purposeCode = null)
     {
         $this->purposeCode = $purposeCode;
         return $this;
@@ -1013,7 +1013,7 @@ class ForecastRevisionType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod
      */
     public function getForecastPeriod()
     {
@@ -1033,10 +1033,10 @@ class ForecastRevisionType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
      * @return self
      */
-    public function setForecastPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod)
+    public function setForecastPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod)
     {
         $this->forecastPeriod = $forecastPeriod;
         return $this;
@@ -1056,9 +1056,9 @@ class ForecastRevisionType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      */
-    public function addToOriginalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference)
+    public function addToOriginalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference)
     {
         $this->originalDocumentReference[] = $originalDocumentReference;
         return $this;
@@ -1119,7 +1119,7 @@ class ForecastRevisionType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[]
      */
     public function getOriginalDocumentReference()
     {
@@ -1139,7 +1139,7 @@ class ForecastRevisionType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
      * @return self
      */
     public function setOriginalDocumentReference(?array $originalDocumentReference = null)
@@ -1161,9 +1161,9 @@ class ForecastRevisionType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1221,7 +1221,7 @@ class ForecastRevisionType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1240,7 +1240,7 @@ class ForecastRevisionType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1262,7 +1262,7 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1282,10 +1282,10 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
+    public function setSenderParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1304,7 +1304,7 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1324,10 +1324,10 @@ class ForecastRevisionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1346,7 +1346,7 @@ class ForecastRevisionType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -1366,10 +1366,10 @@ class ForecastRevisionType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
+    public function setBuyerCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -1388,7 +1388,7 @@ class ForecastRevisionType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -1408,10 +1408,10 @@ class ForecastRevisionType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -1430,9 +1430,9 @@ class ForecastRevisionType
      *  Forecast Revision Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine $forecastRevisionLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine $forecastRevisionLine
      */
-    public function addToForecastRevisionLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine $forecastRevisionLine)
+    public function addToForecastRevisionLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine $forecastRevisionLine)
     {
         $this->forecastRevisionLine[] = $forecastRevisionLine;
         return $this;
@@ -1490,7 +1490,7 @@ class ForecastRevisionType
      *  Forecast Revision Line
      *  Forecast Revision Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[]
      */
     public function getForecastRevisionLine()
     {
@@ -1509,7 +1509,7 @@ class ForecastRevisionType
      *  Forecast Revision Line
      *  Forecast Revision Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[] $forecastRevisionLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastRevisionLine[] $forecastRevisionLine
      * @return self
      */
     public function setForecastRevisionLine(array $forecastRevisionLine)

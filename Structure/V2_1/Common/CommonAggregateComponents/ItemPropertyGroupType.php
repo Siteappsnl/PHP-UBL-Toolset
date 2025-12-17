@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemPropertyGroupType
@@ -24,7 +24,7 @@ class ItemPropertyGroupType
      *  Identifier. Type
      *  233-004
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class ItemPropertyGroupType
      *  Name. Type
      *  Electrical Specifications , Dietary Content
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -53,7 +53,7 @@ class ItemPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode
      */
     private $importanceCode = null;
 
@@ -70,7 +70,7 @@ class ItemPropertyGroupType
      *  Identifier. Type
      *  233-004
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -90,10 +90,10 @@ class ItemPropertyGroupType
      *  Identifier. Type
      *  233-004
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -112,7 +112,7 @@ class ItemPropertyGroupType
      *  Name. Type
      *  Electrical Specifications , Dietary Content
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -132,10 +132,10 @@ class ItemPropertyGroupType
      *  Name. Type
      *  Electrical Specifications , Dietary Content
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -153,7 +153,7 @@ class ItemPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode
      */
     public function getImportanceCode()
     {
@@ -172,10 +172,10 @@ class ItemPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode
      * @return self
      */
-    public function setImportanceCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode = null)
+    public function setImportanceCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImportanceCode $importanceCode = null)
     {
         $this->importanceCode = $importanceCode;
         return $this;

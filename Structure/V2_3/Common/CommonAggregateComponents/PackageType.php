@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PackageType
@@ -16,7 +16,7 @@ class PackageType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class PackageType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -73,7 +73,7 @@ class PackageType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode
      */
     private $packageLevelCode = null;
 
@@ -89,7 +89,7 @@ class PackageType
      *  Packaging Type_ Code. Type
      *  Package classification code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode
      */
     private $packagingTypeCode = null;
 
@@ -103,7 +103,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[] $packagingType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[] $packagingType
      */
     private $packagingType = [
         
@@ -119,7 +119,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[] $packingMaterial
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[] $packingMaterial
      */
     private $packingMaterial = [
         
@@ -136,7 +136,7 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      */
     private $traceID = null;
 
@@ -151,7 +151,7 @@ class PackageType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[] $containedPackage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[] $containedPackage
      */
     private $containedPackage = [
         
@@ -168,7 +168,7 @@ class PackageType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment
      */
     private $containingTransportEquipment = null;
 
@@ -182,7 +182,7 @@ class PackageType
      *  Goods Item
      *  Goods Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
      */
     private $goodsItem = [
         
@@ -199,7 +199,7 @@ class PackageType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -215,7 +215,7 @@ class PackageType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
      */
     private $deliveryUnit = [
         
@@ -231,7 +231,7 @@ class PackageType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      */
     private $delivery = null;
 
@@ -245,7 +245,7 @@ class PackageType
      *  Pickup
      *  Pickup
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
      */
     private $pickup = null;
 
@@ -259,7 +259,7 @@ class PackageType
      *  Despatch
      *  Despatch
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      */
     private $despatch = null;
 
@@ -269,9 +269,9 @@ class PackageType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -308,7 +308,7 @@ class PackageType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -320,7 +320,7 @@ class PackageType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -341,7 +341,7 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -360,10 +360,10 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -381,7 +381,7 @@ class PackageType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -400,10 +400,10 @@ class PackageType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -463,7 +463,7 @@ class PackageType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode
      */
     public function getPackageLevelCode()
     {
@@ -482,10 +482,10 @@ class PackageType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode
      * @return self
      */
-    public function setPackageLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode = null)
+    public function setPackageLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackageLevelCode $packageLevelCode = null)
     {
         $this->packageLevelCode = $packageLevelCode;
         return $this;
@@ -505,7 +505,7 @@ class PackageType
      *  Packaging Type_ Code. Type
      *  Package classification code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode
      */
     public function getPackagingTypeCode()
     {
@@ -526,10 +526,10 @@ class PackageType
      *  Packaging Type_ Code. Type
      *  Package classification code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode
      * @return self
      */
-    public function setPackagingTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode = null)
+    public function setPackagingTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingTypeCode $packagingTypeCode = null)
     {
         $this->packagingTypeCode = $packagingTypeCode;
         return $this;
@@ -548,9 +548,9 @@ class PackageType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType $packagingType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType $packagingType
      */
-    public function addToPackagingType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType $packagingType)
+    public function addToPackagingType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType $packagingType)
     {
         $this->packagingType[] = $packagingType;
         return $this;
@@ -608,7 +608,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[]
      */
     public function getPackagingType()
     {
@@ -627,7 +627,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[] $packagingType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackagingType[] $packagingType
      * @return self
      */
     public function setPackagingType(?array $packagingType = null)
@@ -649,9 +649,9 @@ class PackageType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial $packingMaterial
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial $packingMaterial
      */
-    public function addToPackingMaterial(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial $packingMaterial)
+    public function addToPackingMaterial(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial $packingMaterial)
     {
         $this->packingMaterial[] = $packingMaterial;
         return $this;
@@ -709,7 +709,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[]
      */
     public function getPackingMaterial()
     {
@@ -728,7 +728,7 @@ class PackageType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[] $packingMaterial
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackingMaterial[] $packingMaterial
      * @return self
      */
     public function setPackingMaterial(?array $packingMaterial = null)
@@ -750,7 +750,7 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
      */
     public function getTraceID()
     {
@@ -770,10 +770,10 @@ class PackageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      * @return self
      */
-    public function setTraceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
+    public function setTraceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
     {
         $this->traceID = $traceID;
         return $this;
@@ -793,9 +793,9 @@ class PackageType
      *  Package
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage $containedPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage $containedPackage
      */
-    public function addToContainedPackage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage $containedPackage)
+    public function addToContainedPackage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage $containedPackage)
     {
         $this->containedPackage[] = $containedPackage;
         return $this;
@@ -856,7 +856,7 @@ class PackageType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[]
      */
     public function getContainedPackage()
     {
@@ -876,7 +876,7 @@ class PackageType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[] $containedPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedPackage[] $containedPackage
      * @return self
      */
     public function setContainedPackage(?array $containedPackage = null)
@@ -898,7 +898,7 @@ class PackageType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment
      */
     public function getContainingTransportEquipment()
     {
@@ -918,10 +918,10 @@ class PackageType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment
      * @return self
      */
-    public function setContainingTransportEquipment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment = null)
+    public function setContainingTransportEquipment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingTransportEquipment $containingTransportEquipment = null)
     {
         $this->containingTransportEquipment = $containingTransportEquipment;
         return $this;
@@ -940,9 +940,9 @@ class PackageType
      *  Goods Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
      */
-    public function addToGoodsItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem)
+    public function addToGoodsItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem)
     {
         $this->goodsItem[] = $goodsItem;
         return $this;
@@ -1000,7 +1000,7 @@ class PackageType
      *  Goods Item
      *  Goods Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[]
      */
     public function getGoodsItem()
     {
@@ -1019,7 +1019,7 @@ class PackageType
      *  Goods Item
      *  Goods Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
      * @return self
      */
     public function setGoodsItem(?array $goodsItem = null)
@@ -1042,9 +1042,9 @@ class PackageType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -1105,7 +1105,7 @@ class PackageType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -1125,7 +1125,7 @@ class PackageType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)
@@ -1147,9 +1147,9 @@ class PackageType
      *  Delivery Unit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit
      */
-    public function addToDeliveryUnit(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit)
+    public function addToDeliveryUnit(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit)
     {
         $this->deliveryUnit[] = $deliveryUnit;
         return $this;
@@ -1207,7 +1207,7 @@ class PackageType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[]
      */
     public function getDeliveryUnit()
     {
@@ -1226,7 +1226,7 @@ class PackageType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
      * @return self
      */
     public function setDeliveryUnit(?array $deliveryUnit = null)
@@ -1247,7 +1247,7 @@ class PackageType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery
      */
     public function getDelivery()
     {
@@ -1266,10 +1266,10 @@ class PackageType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      * @return self
      */
-    public function setDelivery(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery = null)
+    public function setDelivery(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery = null)
     {
         $this->delivery = $delivery;
         return $this;
@@ -1287,7 +1287,7 @@ class PackageType
      *  Pickup
      *  Pickup
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup
      */
     public function getPickup()
     {
@@ -1306,10 +1306,10 @@ class PackageType
      *  Pickup
      *  Pickup
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
      * @return self
      */
-    public function setPickup(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup = null)
+    public function setPickup(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup = null)
     {
         $this->pickup = $pickup;
         return $this;
@@ -1327,7 +1327,7 @@ class PackageType
      *  Despatch
      *  Despatch
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
      */
     public function getDespatch()
     {
@@ -1346,10 +1346,10 @@ class PackageType
      *  Despatch
      *  Despatch
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      * @return self
      */
-    public function setDespatch(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
+    public function setDespatch(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
     {
         $this->despatch = $despatch;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OtherCertStatusRefsType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class OtherCertStatusRefsType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherRef
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherRef
      */
     private $otherRef = [
         
@@ -21,9 +21,9 @@ class OtherCertStatusRefsType
      * Adds as otherRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherRef
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherRef
      */
-    public function addToOtherRef(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherRef)
+    public function addToOtherRef(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherRef)
     {
         $this->otherRef[] = $otherRef;
         return $this;
@@ -54,7 +54,7 @@ class OtherCertStatusRefsType
     /**
      * Gets as otherRef
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getOtherRef()
     {
@@ -64,7 +64,7 @@ class OtherCertStatusRefsType
     /**
      * Sets a new otherRef
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherRef
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherRef
      * @return self
      */
     public function setOtherRef(array $otherRef)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CatalogueLineType
@@ -16,7 +16,7 @@ class CatalogueLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class CatalogueLineType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class CatalogueLineType
      *  Code. Type
      *  Replace , Update , Delete , Add
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode
      */
     private $actionCode = null;
 
@@ -61,7 +61,7 @@ class CatalogueLineType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode
      */
     private $lifeCycleStatusCode = null;
 
@@ -76,7 +76,7 @@ class CatalogueLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
      */
     private $contractSubdivision = null;
 
@@ -90,7 +90,7 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -123,7 +123,7 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit
      */
     private $orderableUnit = null;
 
@@ -138,7 +138,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  If order unit measure identifier is each , then content unit quantity is 1 .
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity
      */
     private $contentUnitQuantity = null;
 
@@ -152,7 +152,7 @@ class CatalogueLineType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric
      */
     private $orderQuantityIncrementNumeric = null;
 
@@ -168,7 +168,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  10 boxes
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity
      */
     private $minimumOrderQuantity = null;
 
@@ -184,7 +184,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  1 tonne
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity
      */
     private $maximumOrderQuantity = null;
 
@@ -200,7 +200,7 @@ class CatalogueLineType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
      */
     private $warrantyInformation = [
         
@@ -218,7 +218,7 @@ class CatalogueLineType
      *  Consumer Unit, Trading Unit
      *  level 2 , Group 4
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode
      */
     private $packLevelCode = null;
 
@@ -233,7 +233,7 @@ class CatalogueLineType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      */
     private $contractorCustomerParty = null;
 
@@ -248,7 +248,7 @@ class CatalogueLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -263,7 +263,7 @@ class CatalogueLineType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
      */
     private $warrantyParty = null;
 
@@ -278,7 +278,7 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      */
     private $warrantyValidityPeriod = null;
 
@@ -293,7 +293,7 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
      */
     private $lineValidityPeriod = null;
 
@@ -307,7 +307,7 @@ class CatalogueLineType
      *  Item Comparison
      *  Item Comparison
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[] $itemComparison
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[] $itemComparison
      */
     private $itemComparison = [
         
@@ -324,7 +324,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[] $componentRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[] $componentRelatedItem
      */
     private $componentRelatedItem = [
         
@@ -341,7 +341,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[] $accessoryRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[] $accessoryRelatedItem
      */
     private $accessoryRelatedItem = [
         
@@ -358,7 +358,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[] $requiredRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[] $requiredRelatedItem
      */
     private $requiredRelatedItem = [
         
@@ -375,7 +375,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[] $replacementRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[] $replacementRelatedItem
      */
     private $replacementRelatedItem = [
         
@@ -392,7 +392,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[] $complementaryRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[] $complementaryRelatedItem
      */
     private $complementaryRelatedItem = [
         
@@ -409,7 +409,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[] $replacedRelatedItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[] $replacedRelatedItem
      */
     private $replacedRelatedItem = [
         
@@ -426,7 +426,7 @@ class CatalogueLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      */
     private $requiredItemLocationQuantity = [
         
@@ -442,7 +442,7 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -458,7 +458,7 @@ class CatalogueLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -473,7 +473,7 @@ class CatalogueLineType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[] $keywordItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[] $keywordItemProperty
      */
     private $keywordItemProperty = [
         
@@ -490,7 +490,7 @@ class CatalogueLineType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference
      */
     private $callForTendersLineReference = null;
 
@@ -505,7 +505,7 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
      */
     private $callForTendersDocumentReference = null;
 
@@ -515,9 +515,9 @@ class CatalogueLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -554,7 +554,7 @@ class CatalogueLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -566,7 +566,7 @@ class CatalogueLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -588,7 +588,7 @@ class CatalogueLineType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -608,10 +608,10 @@ class CatalogueLineType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -630,7 +630,7 @@ class CatalogueLineType
      *  Code. Type
      *  Replace , Update , Delete , Add
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode
      */
     public function getActionCode()
     {
@@ -650,10 +650,10 @@ class CatalogueLineType
      *  Code. Type
      *  Replace , Update , Delete , Add
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode
      * @return self
      */
-    public function setActionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode = null)
+    public function setActionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ActionCode $actionCode = null)
     {
         $this->actionCode = $actionCode;
         return $this;
@@ -672,7 +672,7 @@ class CatalogueLineType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode
      */
     public function getLifeCycleStatusCode()
     {
@@ -692,10 +692,10 @@ class CatalogueLineType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode
      * @return self
      */
-    public function setLifeCycleStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode = null)
+    public function setLifeCycleStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LifeCycleStatusCode $lifeCycleStatusCode = null)
     {
         $this->lifeCycleStatusCode = $lifeCycleStatusCode;
         return $this;
@@ -714,7 +714,7 @@ class CatalogueLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision
      */
     public function getContractSubdivision()
     {
@@ -734,10 +734,10 @@ class CatalogueLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
      * @return self
      */
-    public function setContractSubdivision(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision = null)
+    public function setContractSubdivision(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision = null)
     {
         $this->contractSubdivision = $contractSubdivision;
         return $this;
@@ -756,9 +756,9 @@ class CatalogueLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -816,7 +816,7 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -835,7 +835,7 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -901,7 +901,7 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit
      */
     public function getOrderableUnit()
     {
@@ -921,10 +921,10 @@ class CatalogueLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit
      * @return self
      */
-    public function setOrderableUnit(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit = null)
+    public function setOrderableUnit(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderableUnit $orderableUnit = null)
     {
         $this->orderableUnit = $orderableUnit;
         return $this;
@@ -943,7 +943,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  If order unit measure identifier is each , then content unit quantity is 1 .
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity
      */
     public function getContentUnitQuantity()
     {
@@ -963,10 +963,10 @@ class CatalogueLineType
      *  Quantity. Type
      *  If order unit measure identifier is each , then content unit quantity is 1 .
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity
      * @return self
      */
-    public function setContentUnitQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity = null)
+    public function setContentUnitQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContentUnitQuantity $contentUnitQuantity = null)
     {
         $this->contentUnitQuantity = $contentUnitQuantity;
         return $this;
@@ -984,7 +984,7 @@ class CatalogueLineType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric
      */
     public function getOrderQuantityIncrementNumeric()
     {
@@ -1003,10 +1003,10 @@ class CatalogueLineType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric
      * @return self
      */
-    public function setOrderQuantityIncrementNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric = null)
+    public function setOrderQuantityIncrementNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderQuantityIncrementNumeric $orderQuantityIncrementNumeric = null)
     {
         $this->orderQuantityIncrementNumeric = $orderQuantityIncrementNumeric;
         return $this;
@@ -1026,7 +1026,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  10 boxes
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity
      */
     public function getMinimumOrderQuantity()
     {
@@ -1047,10 +1047,10 @@ class CatalogueLineType
      *  Quantity. Type
      *  10 boxes
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity
      * @return self
      */
-    public function setMinimumOrderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity = null)
+    public function setMinimumOrderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumOrderQuantity $minimumOrderQuantity = null)
     {
         $this->minimumOrderQuantity = $minimumOrderQuantity;
         return $this;
@@ -1070,7 +1070,7 @@ class CatalogueLineType
      *  Quantity. Type
      *  1 tonne
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity
      */
     public function getMaximumOrderQuantity()
     {
@@ -1091,10 +1091,10 @@ class CatalogueLineType
      *  Quantity. Type
      *  1 tonne
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity
      * @return self
      */
-    public function setMaximumOrderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity = null)
+    public function setMaximumOrderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOrderQuantity $maximumOrderQuantity = null)
     {
         $this->maximumOrderQuantity = $maximumOrderQuantity;
         return $this;
@@ -1115,9 +1115,9 @@ class CatalogueLineType
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation
      */
-    public function addToWarrantyInformation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation)
+    public function addToWarrantyInformation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation)
     {
         $this->warrantyInformation[] = $warrantyInformation;
         return $this;
@@ -1181,7 +1181,7 @@ class CatalogueLineType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[]
      */
     public function getWarrantyInformation()
     {
@@ -1202,7 +1202,7 @@ class CatalogueLineType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
      * @return self
      */
     public function setWarrantyInformation(?array $warrantyInformation = null)
@@ -1225,7 +1225,7 @@ class CatalogueLineType
      *  Consumer Unit, Trading Unit
      *  level 2 , Group 4
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode
      */
     public function getPackLevelCode()
     {
@@ -1246,10 +1246,10 @@ class CatalogueLineType
      *  Consumer Unit, Trading Unit
      *  level 2 , Group 4
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode
      * @return self
      */
-    public function setPackLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode = null)
+    public function setPackLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackLevelCode $packLevelCode = null)
     {
         $this->packLevelCode = $packLevelCode;
         return $this;
@@ -1268,7 +1268,7 @@ class CatalogueLineType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty
      */
     public function getContractorCustomerParty()
     {
@@ -1288,10 +1288,10 @@ class CatalogueLineType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      * @return self
      */
-    public function setContractorCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
+    public function setContractorCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
     {
         $this->contractorCustomerParty = $contractorCustomerParty;
         return $this;
@@ -1310,7 +1310,7 @@ class CatalogueLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -1330,10 +1330,10 @@ class CatalogueLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -1352,7 +1352,7 @@ class CatalogueLineType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty
      */
     public function getWarrantyParty()
     {
@@ -1372,10 +1372,10 @@ class CatalogueLineType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
      * @return self
      */
-    public function setWarrantyParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty = null)
+    public function setWarrantyParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyParty $warrantyParty = null)
     {
         $this->warrantyParty = $warrantyParty;
         return $this;
@@ -1394,7 +1394,7 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
      */
     public function getWarrantyValidityPeriod()
     {
@@ -1414,10 +1414,10 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      * @return self
      */
-    public function setWarrantyValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
+    public function setWarrantyValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
     {
         $this->warrantyValidityPeriod = $warrantyValidityPeriod;
         return $this;
@@ -1436,7 +1436,7 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod
      */
     public function getLineValidityPeriod()
     {
@@ -1456,10 +1456,10 @@ class CatalogueLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
      * @return self
      */
-    public function setLineValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod = null)
+    public function setLineValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod = null)
     {
         $this->lineValidityPeriod = $lineValidityPeriod;
         return $this;
@@ -1478,9 +1478,9 @@ class CatalogueLineType
      *  Item Comparison
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison $itemComparison
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison $itemComparison
      */
-    public function addToItemComparison(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison $itemComparison)
+    public function addToItemComparison(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison $itemComparison)
     {
         $this->itemComparison[] = $itemComparison;
         return $this;
@@ -1538,7 +1538,7 @@ class CatalogueLineType
      *  Item Comparison
      *  Item Comparison
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[]
      */
     public function getItemComparison()
     {
@@ -1557,7 +1557,7 @@ class CatalogueLineType
      *  Item Comparison
      *  Item Comparison
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[] $itemComparison
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemComparison[] $itemComparison
      * @return self
      */
     public function setItemComparison(?array $itemComparison = null)
@@ -1580,9 +1580,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem $componentRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem $componentRelatedItem
      */
-    public function addToComponentRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem $componentRelatedItem)
+    public function addToComponentRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem $componentRelatedItem)
     {
         $this->componentRelatedItem[] = $componentRelatedItem;
         return $this;
@@ -1643,7 +1643,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[]
      */
     public function getComponentRelatedItem()
     {
@@ -1663,7 +1663,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[] $componentRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComponentRelatedItem[] $componentRelatedItem
      * @return self
      */
     public function setComponentRelatedItem(?array $componentRelatedItem = null)
@@ -1686,9 +1686,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem $accessoryRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem $accessoryRelatedItem
      */
-    public function addToAccessoryRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem $accessoryRelatedItem)
+    public function addToAccessoryRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem $accessoryRelatedItem)
     {
         $this->accessoryRelatedItem[] = $accessoryRelatedItem;
         return $this;
@@ -1749,7 +1749,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[]
      */
     public function getAccessoryRelatedItem()
     {
@@ -1769,7 +1769,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[] $accessoryRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccessoryRelatedItem[] $accessoryRelatedItem
      * @return self
      */
     public function setAccessoryRelatedItem(?array $accessoryRelatedItem = null)
@@ -1792,9 +1792,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem $requiredRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem $requiredRelatedItem
      */
-    public function addToRequiredRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem $requiredRelatedItem)
+    public function addToRequiredRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem $requiredRelatedItem)
     {
         $this->requiredRelatedItem[] = $requiredRelatedItem;
         return $this;
@@ -1855,7 +1855,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[]
      */
     public function getRequiredRelatedItem()
     {
@@ -1875,7 +1875,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[] $requiredRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredRelatedItem[] $requiredRelatedItem
      * @return self
      */
     public function setRequiredRelatedItem(?array $requiredRelatedItem = null)
@@ -1898,9 +1898,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem $replacementRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem $replacementRelatedItem
      */
-    public function addToReplacementRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem $replacementRelatedItem)
+    public function addToReplacementRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem $replacementRelatedItem)
     {
         $this->replacementRelatedItem[] = $replacementRelatedItem;
         return $this;
@@ -1961,7 +1961,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[]
      */
     public function getReplacementRelatedItem()
     {
@@ -1981,7 +1981,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[] $replacementRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacementRelatedItem[] $replacementRelatedItem
      * @return self
      */
     public function setReplacementRelatedItem(?array $replacementRelatedItem = null)
@@ -2004,9 +2004,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem $complementaryRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem $complementaryRelatedItem
      */
-    public function addToComplementaryRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem $complementaryRelatedItem)
+    public function addToComplementaryRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem $complementaryRelatedItem)
     {
         $this->complementaryRelatedItem[] = $complementaryRelatedItem;
         return $this;
@@ -2067,7 +2067,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[]
      */
     public function getComplementaryRelatedItem()
     {
@@ -2087,7 +2087,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[] $complementaryRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ComplementaryRelatedItem[] $complementaryRelatedItem
      * @return self
      */
     public function setComplementaryRelatedItem(?array $complementaryRelatedItem = null)
@@ -2110,9 +2110,9 @@ class CatalogueLineType
      *  Related Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem $replacedRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem $replacedRelatedItem
      */
-    public function addToReplacedRelatedItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem $replacedRelatedItem)
+    public function addToReplacedRelatedItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem $replacedRelatedItem)
     {
         $this->replacedRelatedItem[] = $replacedRelatedItem;
         return $this;
@@ -2173,7 +2173,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[]
      */
     public function getReplacedRelatedItem()
     {
@@ -2193,7 +2193,7 @@ class CatalogueLineType
      *  Related Item
      *  Related Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[] $replacedRelatedItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedRelatedItem[] $replacedRelatedItem
      * @return self
      */
     public function setReplacedRelatedItem(?array $replacedRelatedItem = null)
@@ -2216,9 +2216,9 @@ class CatalogueLineType
      *  Item Location Quantity
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
      */
-    public function addToRequiredItemLocationQuantity(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
+    public function addToRequiredItemLocationQuantity(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
     {
         $this->requiredItemLocationQuantity[] = $requiredItemLocationQuantity;
         return $this;
@@ -2279,7 +2279,7 @@ class CatalogueLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
      */
     public function getRequiredItemLocationQuantity()
     {
@@ -2299,7 +2299,7 @@ class CatalogueLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      * @return self
      */
     public function setRequiredItemLocationQuantity(?array $requiredItemLocationQuantity = null)
@@ -2321,9 +2321,9 @@ class CatalogueLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -2381,7 +2381,7 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -2400,7 +2400,7 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -2421,7 +2421,7 @@ class CatalogueLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -2440,10 +2440,10 @@ class CatalogueLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;
@@ -2463,9 +2463,9 @@ class CatalogueLineType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty $keywordItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty $keywordItemProperty
      */
-    public function addToKeywordItemProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty $keywordItemProperty)
+    public function addToKeywordItemProperty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty $keywordItemProperty)
     {
         $this->keywordItemProperty[] = $keywordItemProperty;
         return $this;
@@ -2526,7 +2526,7 @@ class CatalogueLineType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[]
      */
     public function getKeywordItemProperty()
     {
@@ -2546,7 +2546,7 @@ class CatalogueLineType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[] $keywordItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\KeywordItemProperty[] $keywordItemProperty
      * @return self
      */
     public function setKeywordItemProperty(?array $keywordItemProperty = null)
@@ -2568,7 +2568,7 @@ class CatalogueLineType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference
      */
     public function getCallForTendersLineReference()
     {
@@ -2588,10 +2588,10 @@ class CatalogueLineType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference
      * @return self
      */
-    public function setCallForTendersLineReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference = null)
+    public function setCallForTendersLineReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersLineReference $callForTendersLineReference = null)
     {
         $this->callForTendersLineReference = $callForTendersLineReference;
         return $this;
@@ -2610,7 +2610,7 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference
      */
     public function getCallForTendersDocumentReference()
     {
@@ -2630,10 +2630,10 @@ class CatalogueLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
      * @return self
      */
-    public function setCallForTendersDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference = null)
+    public function setCallForTendersDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference = null)
     {
         $this->callForTendersDocumentReference = $callForTendersDocumentReference;
         return $this;

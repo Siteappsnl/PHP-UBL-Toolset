@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RoadTransportType
@@ -16,7 +16,7 @@ class RoadTransportType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID
      */
     private $licensePlateID = null;
 
@@ -41,9 +41,9 @@ class RoadTransportType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -80,7 +80,7 @@ class RoadTransportType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -92,7 +92,7 @@ class RoadTransportType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -114,7 +114,7 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID
      */
     public function getLicensePlateID()
     {
@@ -134,10 +134,10 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID
      * @return self
      */
-    public function setLicensePlateID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID)
+    public function setLicensePlateID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LicensePlateID $licensePlateID)
     {
         $this->licensePlateID = $licensePlateID;
         return $this;

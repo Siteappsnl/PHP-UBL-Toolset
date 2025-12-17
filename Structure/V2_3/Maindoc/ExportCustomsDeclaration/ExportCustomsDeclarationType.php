@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ExportCustomsDeclaration;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ExportCustomsDeclaration;
 
 /**
  * Class representing ExportCustomsDeclarationType
@@ -16,7 +16,7 @@ class ExportCustomsDeclarationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  2.3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -45,7 +45,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -59,7 +59,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -74,7 +74,7 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -88,7 +88,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -102,7 +102,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -145,7 +145,7 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode
      */
     private $exportTypeCode = null;
 
@@ -160,7 +160,7 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode
      */
     private $exportReasonCode = null;
 
@@ -174,7 +174,7 @@ class ExportCustomsDeclarationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -190,7 +190,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -206,7 +206,7 @@ class ExportCustomsDeclarationType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      */
     private $exporterParty = null;
 
@@ -220,7 +220,7 @@ class ExportCustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
      */
     private $customsDeclaration = null;
 
@@ -234,7 +234,7 @@ class ExportCustomsDeclarationType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -246,9 +246,9 @@ class ExportCustomsDeclarationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -285,7 +285,7 @@ class ExportCustomsDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -297,7 +297,7 @@ class ExportCustomsDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -319,7 +319,7 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  2.3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -339,10 +339,10 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  2.3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -360,7 +360,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -379,10 +379,10 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -400,7 +400,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -419,10 +419,10 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -441,7 +441,7 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -461,10 +461,10 @@ class ExportCustomsDeclarationType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -482,7 +482,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -501,10 +501,10 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -522,7 +522,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -541,10 +541,10 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -643,7 +643,7 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode
      */
     public function getExportTypeCode()
     {
@@ -663,10 +663,10 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode
      * @return self
      */
-    public function setExportTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode = null)
+    public function setExportTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportTypeCode $exportTypeCode = null)
     {
         $this->exportTypeCode = $exportTypeCode;
         return $this;
@@ -685,7 +685,7 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode
      */
     public function getExportReasonCode()
     {
@@ -705,10 +705,10 @@ class ExportCustomsDeclarationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode
      * @return self
      */
-    public function setExportReasonCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode = null)
+    public function setExportReasonCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExportReasonCode $exportReasonCode = null)
     {
         $this->exportReasonCode = $exportReasonCode;
         return $this;
@@ -727,9 +727,9 @@ class ExportCustomsDeclarationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -787,7 +787,7 @@ class ExportCustomsDeclarationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -806,7 +806,7 @@ class ExportCustomsDeclarationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -827,7 +827,7 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -846,10 +846,10 @@ class ExportCustomsDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -869,7 +869,7 @@ class ExportCustomsDeclarationType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
      */
     public function getExporterParty()
     {
@@ -890,10 +890,10 @@ class ExportCustomsDeclarationType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      * @return self
      */
-    public function setExporterParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty)
+    public function setExporterParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty)
     {
         $this->exporterParty = $exporterParty;
         return $this;
@@ -911,7 +911,7 @@ class ExportCustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration
      */
     public function getCustomsDeclaration()
     {
@@ -930,10 +930,10 @@ class ExportCustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
      * @return self
      */
-    public function setCustomsDeclaration(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
+    public function setCustomsDeclaration(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
     {
         $this->customsDeclaration = $customsDeclaration;
         return $this;
@@ -952,9 +952,9 @@ class ExportCustomsDeclarationType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1012,7 +1012,7 @@ class ExportCustomsDeclarationType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1031,7 +1031,7 @@ class ExportCustomsDeclarationType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

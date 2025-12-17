@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PowerOfAttorneyType
@@ -16,7 +16,7 @@ class PowerOfAttorneyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PowerOfAttorneyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -72,7 +72,7 @@ class PowerOfAttorneyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -89,7 +89,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty
      */
     private $notaryParty = null;
 
@@ -104,7 +104,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty
      */
     private $agentParty = null;
 
@@ -119,7 +119,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[] $witnessParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[] $witnessParty
      */
     private $witnessParty = [
         
@@ -136,7 +136,7 @@ class PowerOfAttorneyType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[] $mandateDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[] $mandateDocumentReference
      */
     private $mandateDocumentReference = [
         
@@ -148,9 +148,9 @@ class PowerOfAttorneyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -187,7 +187,7 @@ class PowerOfAttorneyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -199,7 +199,7 @@ class PowerOfAttorneyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -220,7 +220,7 @@ class PowerOfAttorneyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -239,10 +239,10 @@ class PowerOfAttorneyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -341,9 +341,9 @@ class PowerOfAttorneyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -401,7 +401,7 @@ class PowerOfAttorneyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -420,7 +420,7 @@ class PowerOfAttorneyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -442,7 +442,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty
      */
     public function getNotaryParty()
     {
@@ -462,10 +462,10 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty
      * @return self
      */
-    public function setNotaryParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty = null)
+    public function setNotaryParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotaryParty $notaryParty = null)
     {
         $this->notaryParty = $notaryParty;
         return $this;
@@ -484,7 +484,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty
      */
     public function getAgentParty()
     {
@@ -504,10 +504,10 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty
      * @return self
      */
-    public function setAgentParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty)
+    public function setAgentParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgentParty $agentParty)
     {
         $this->agentParty = $agentParty;
         return $this;
@@ -527,9 +527,9 @@ class PowerOfAttorneyType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty $witnessParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty $witnessParty
      */
-    public function addToWitnessParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty $witnessParty)
+    public function addToWitnessParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty $witnessParty)
     {
         $this->witnessParty[] = $witnessParty;
         return $this;
@@ -590,7 +590,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[]
      */
     public function getWitnessParty()
     {
@@ -610,7 +610,7 @@ class PowerOfAttorneyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[] $witnessParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WitnessParty[] $witnessParty
      * @return self
      */
     public function setWitnessParty(?array $witnessParty = null)
@@ -633,9 +633,9 @@ class PowerOfAttorneyType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference $mandateDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference $mandateDocumentReference
      */
-    public function addToMandateDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference $mandateDocumentReference)
+    public function addToMandateDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference $mandateDocumentReference)
     {
         $this->mandateDocumentReference[] = $mandateDocumentReference;
         return $this;
@@ -696,7 +696,7 @@ class PowerOfAttorneyType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[]
      */
     public function getMandateDocumentReference()
     {
@@ -716,7 +716,7 @@ class PowerOfAttorneyType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[] $mandateDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MandateDocumentReference[] $mandateDocumentReference
      * @return self
      */
     public function setMandateDocumentReference(?array $mandateDocumentReference = null)

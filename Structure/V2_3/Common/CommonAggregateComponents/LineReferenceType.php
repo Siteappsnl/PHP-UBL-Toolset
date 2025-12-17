@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LineReferenceType
@@ -16,7 +16,7 @@ class LineReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID
      */
     private $lineID = null;
 
@@ -44,7 +44,7 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -59,7 +59,7 @@ class LineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      */
     private $lineStatusCode = null;
 
@@ -73,7 +73,7 @@ class LineReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
     private $documentReference = null;
 
@@ -83,9 +83,9 @@ class LineReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -122,7 +122,7 @@ class LineReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -134,7 +134,7 @@ class LineReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -155,7 +155,7 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID
      */
     public function getLineID()
     {
@@ -174,10 +174,10 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID
      * @return self
      */
-    public function setLineID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID)
+    public function setLineID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineID $lineID)
     {
         $this->lineID = $lineID;
         return $this;
@@ -195,7 +195,7 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -214,10 +214,10 @@ class LineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -236,7 +236,7 @@ class LineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode
      */
     public function getLineStatusCode()
     {
@@ -256,10 +256,10 @@ class LineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      * @return self
      */
-    public function setLineStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
+    public function setLineStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
     {
         $this->lineStatusCode = $lineStatusCode;
         return $this;
@@ -277,7 +277,7 @@ class LineReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference
      */
     public function getDocumentReference()
     {
@@ -296,10 +296,10 @@ class LineReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      * @return self
      */
-    public function setDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
+    public function setDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
     {
         $this->documentReference = $documentReference;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\QualificationApplicationRequest;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\QualificationApplicationRequest;
 
 /**
  * Class representing QualificationApplicationRequestType
@@ -16,7 +16,7 @@ class QualificationApplicationRequestType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -119,7 +119,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -133,7 +133,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      */
     private $contractFolderID = null;
 
@@ -147,7 +147,7 @@ class QualificationApplicationRequestType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[] $contractName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[] $contractName
      */
     private $contractName = [
         
@@ -192,7 +192,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -208,7 +208,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
      */
     private $previousVersionID = null;
 
@@ -223,7 +223,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
      */
     private $procedureCode = null;
 
@@ -238,7 +238,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode
      */
     private $qualificationApplicationTypeCode = null;
 
@@ -252,7 +252,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[] $weightScoringMethodologyNote
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[] $weightScoringMethodologyNote
      */
     private $weightScoringMethodologyNote = [
         
@@ -269,7 +269,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode
      */
     private $weightingTypeCode = null;
 
@@ -283,7 +283,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -299,7 +299,7 @@ class QualificationApplicationRequestType
      *  Contracting Party
      *  Contracting Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[] $contractingParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[] $contractingParty
      */
     private $contractingParty = [
         
@@ -315,7 +315,7 @@ class QualificationApplicationRequestType
      *  Economic Operator Party
      *  Economic Operator Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[] $economicOperatorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[] $economicOperatorParty
      */
     private $economicOperatorParty = [
         
@@ -331,7 +331,7 @@ class QualificationApplicationRequestType
      *  Procurement Project
      *  Procurement Project
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      */
     private $procurementProject = null;
 
@@ -345,7 +345,7 @@ class QualificationApplicationRequestType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      */
     private $procurementProjectLot = [
         
@@ -361,7 +361,7 @@ class QualificationApplicationRequestType
      *  Tendering Criterion
      *  Tendering Criterion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[] $tenderingCriterion
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[] $tenderingCriterion
      */
     private $tenderingCriterion = [
         
@@ -378,7 +378,7 @@ class QualificationApplicationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -394,7 +394,7 @@ class QualificationApplicationRequestType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -406,9 +406,9 @@ class QualificationApplicationRequestType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -445,7 +445,7 @@ class QualificationApplicationRequestType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -457,7 +457,7 @@ class QualificationApplicationRequestType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -479,7 +479,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -499,10 +499,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -521,7 +521,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -541,10 +541,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -563,7 +563,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -583,10 +583,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -605,7 +605,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -625,10 +625,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -646,7 +646,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -665,10 +665,10 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -728,7 +728,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -747,10 +747,10 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -768,7 +768,7 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID
      */
     public function getContractFolderID()
     {
@@ -787,10 +787,10 @@ class QualificationApplicationRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      * @return self
      */
-    public function setContractFolderID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID)
+    public function setContractFolderID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractFolderID $contractFolderID)
     {
         $this->contractFolderID = $contractFolderID;
         return $this;
@@ -809,9 +809,9 @@ class QualificationApplicationRequestType
      *  Name. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName $contractName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName $contractName
      */
-    public function addToContractName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName $contractName)
+    public function addToContractName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName $contractName)
     {
         $this->contractName[] = $contractName;
         return $this;
@@ -869,7 +869,7 @@ class QualificationApplicationRequestType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[]
      */
     public function getContractName()
     {
@@ -888,7 +888,7 @@ class QualificationApplicationRequestType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[] $contractName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ContractName[] $contractName
      * @return self
      */
     public function setContractName(?array $contractName = null)
@@ -990,7 +990,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -1010,10 +1010,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -1033,7 +1033,7 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID
      */
     public function getPreviousVersionID()
     {
@@ -1054,10 +1054,10 @@ class QualificationApplicationRequestType
      *  Identifier. Type
      *  1.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
      * @return self
      */
-    public function setPreviousVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID = null)
+    public function setPreviousVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID = null)
     {
         $this->previousVersionID = $previousVersionID;
         return $this;
@@ -1076,7 +1076,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode
      */
     public function getProcedureCode()
     {
@@ -1096,10 +1096,10 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
      * @return self
      */
-    public function setProcedureCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode = null)
+    public function setProcedureCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode = null)
     {
         $this->procedureCode = $procedureCode;
         return $this;
@@ -1118,7 +1118,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode
      */
     public function getQualificationApplicationTypeCode()
     {
@@ -1138,10 +1138,10 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode
      * @return self
      */
-    public function setQualificationApplicationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode = null)
+    public function setQualificationApplicationTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualificationApplicationTypeCode $qualificationApplicationTypeCode = null)
     {
         $this->qualificationApplicationTypeCode = $qualificationApplicationTypeCode;
         return $this;
@@ -1160,9 +1160,9 @@ class QualificationApplicationRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote $weightScoringMethodologyNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote $weightScoringMethodologyNote
      */
-    public function addToWeightScoringMethodologyNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote $weightScoringMethodologyNote)
+    public function addToWeightScoringMethodologyNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote $weightScoringMethodologyNote)
     {
         $this->weightScoringMethodologyNote[] = $weightScoringMethodologyNote;
         return $this;
@@ -1220,7 +1220,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[]
      */
     public function getWeightScoringMethodologyNote()
     {
@@ -1239,7 +1239,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[] $weightScoringMethodologyNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightScoringMethodologyNote[] $weightScoringMethodologyNote
      * @return self
      */
     public function setWeightScoringMethodologyNote(?array $weightScoringMethodologyNote = null)
@@ -1261,7 +1261,7 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode
      */
     public function getWeightingTypeCode()
     {
@@ -1281,10 +1281,10 @@ class QualificationApplicationRequestType
      *  Code. Type
      *  "Regulated", "Self-contained"
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode
      * @return self
      */
-    public function setWeightingTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode = null)
+    public function setWeightingTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeightingTypeCode $weightingTypeCode = null)
     {
         $this->weightingTypeCode = $weightingTypeCode;
         return $this;
@@ -1303,9 +1303,9 @@ class QualificationApplicationRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1363,7 +1363,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1382,7 +1382,7 @@ class QualificationApplicationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1404,9 +1404,9 @@ class QualificationApplicationRequestType
      *  Contracting Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty $contractingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty $contractingParty
      */
-    public function addToContractingParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty $contractingParty)
+    public function addToContractingParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty $contractingParty)
     {
         $this->contractingParty[] = $contractingParty;
         return $this;
@@ -1464,7 +1464,7 @@ class QualificationApplicationRequestType
      *  Contracting Party
      *  Contracting Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[]
      */
     public function getContractingParty()
     {
@@ -1483,7 +1483,7 @@ class QualificationApplicationRequestType
      *  Contracting Party
      *  Contracting Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[] $contractingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractingParty[] $contractingParty
      * @return self
      */
     public function setContractingParty(array $contractingParty)
@@ -1505,9 +1505,9 @@ class QualificationApplicationRequestType
      *  Economic Operator Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty $economicOperatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty $economicOperatorParty
      */
-    public function addToEconomicOperatorParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty $economicOperatorParty)
+    public function addToEconomicOperatorParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty $economicOperatorParty)
     {
         $this->economicOperatorParty[] = $economicOperatorParty;
         return $this;
@@ -1565,7 +1565,7 @@ class QualificationApplicationRequestType
      *  Economic Operator Party
      *  Economic Operator Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[]
      */
     public function getEconomicOperatorParty()
     {
@@ -1584,7 +1584,7 @@ class QualificationApplicationRequestType
      *  Economic Operator Party
      *  Economic Operator Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[] $economicOperatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorParty[] $economicOperatorParty
      * @return self
      */
     public function setEconomicOperatorParty(?array $economicOperatorParty = null)
@@ -1605,7 +1605,7 @@ class QualificationApplicationRequestType
      *  Procurement Project
      *  Procurement Project
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject
      */
     public function getProcurementProject()
     {
@@ -1624,10 +1624,10 @@ class QualificationApplicationRequestType
      *  Procurement Project
      *  Procurement Project
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      * @return self
      */
-    public function setProcurementProject(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
+    public function setProcurementProject(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
     {
         $this->procurementProject = $procurementProject;
         return $this;
@@ -1646,9 +1646,9 @@ class QualificationApplicationRequestType
      *  Procurement Project Lot
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      */
-    public function addToProcurementProjectLot(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
+    public function addToProcurementProjectLot(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
     {
         $this->procurementProjectLot[] = $procurementProjectLot;
         return $this;
@@ -1706,7 +1706,7 @@ class QualificationApplicationRequestType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[]
      */
     public function getProcurementProjectLot()
     {
@@ -1725,7 +1725,7 @@ class QualificationApplicationRequestType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      * @return self
      */
     public function setProcurementProjectLot(?array $procurementProjectLot = null)
@@ -1747,9 +1747,9 @@ class QualificationApplicationRequestType
      *  Tendering Criterion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion $tenderingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion $tenderingCriterion
      */
-    public function addToTenderingCriterion(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion $tenderingCriterion)
+    public function addToTenderingCriterion(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion $tenderingCriterion)
     {
         $this->tenderingCriterion[] = $tenderingCriterion;
         return $this;
@@ -1807,7 +1807,7 @@ class QualificationApplicationRequestType
      *  Tendering Criterion
      *  Tendering Criterion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[]
      */
     public function getTenderingCriterion()
     {
@@ -1826,7 +1826,7 @@ class QualificationApplicationRequestType
      *  Tendering Criterion
      *  Tendering Criterion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[] $tenderingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterion[] $tenderingCriterion
      * @return self
      */
     public function setTenderingCriterion(?array $tenderingCriterion = null)
@@ -1849,9 +1849,9 @@ class QualificationApplicationRequestType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -1912,7 +1912,7 @@ class QualificationApplicationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -1932,7 +1932,7 @@ class QualificationApplicationRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -1954,9 +1954,9 @@ class QualificationApplicationRequestType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -2014,7 +2014,7 @@ class QualificationApplicationRequestType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -2033,7 +2033,7 @@ class QualificationApplicationRequestType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

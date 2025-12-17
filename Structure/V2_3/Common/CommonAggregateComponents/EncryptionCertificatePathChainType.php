@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EncryptionCertificatePathChainType
@@ -16,7 +16,7 @@ class EncryptionCertificatePathChainType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class EncryptionCertificatePathChainType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      */
     private $value = null;
 
@@ -44,7 +44,7 @@ class EncryptionCertificatePathChainType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -54,9 +54,9 @@ class EncryptionCertificatePathChainType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -93,7 +93,7 @@ class EncryptionCertificatePathChainType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -105,7 +105,7 @@ class EncryptionCertificatePathChainType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -126,7 +126,7 @@ class EncryptionCertificatePathChainType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
      */
     public function getValue()
     {
@@ -145,10 +145,10 @@ class EncryptionCertificatePathChainType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      * @return self
      */
-    public function setValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
+    public function setValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
     {
         $this->value = $value;
         return $this;
@@ -166,7 +166,7 @@ class EncryptionCertificatePathChainType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -185,10 +185,10 @@ class EncryptionCertificatePathChainType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI = null)
+    public function setURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI = null)
     {
         $this->uRI = $uRI;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing SigPolicyQualifiersListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class SigPolicyQualifiersListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifier
      */
     private $sigPolicyQualifier = [
         
@@ -21,9 +21,9 @@ class SigPolicyQualifiersListType
      * Adds as sigPolicyQualifier
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier
      */
-    public function addToSigPolicyQualifier(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier)
+    public function addToSigPolicyQualifier(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier)
     {
         $this->sigPolicyQualifier[] = $sigPolicyQualifier;
         return $this;
@@ -54,7 +54,7 @@ class SigPolicyQualifiersListType
     /**
      * Gets as sigPolicyQualifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getSigPolicyQualifier()
     {
@@ -64,7 +64,7 @@ class SigPolicyQualifiersListType
     /**
      * Sets a new sigPolicyQualifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifier
      * @return self
      */
     public function setSigPolicyQualifier(array $sigPolicyQualifier)

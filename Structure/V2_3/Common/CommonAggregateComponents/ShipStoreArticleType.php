@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ShipStoreArticleType
@@ -16,7 +16,7 @@ class ShipStoreArticleType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ShipStoreArticleType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ShipStoreArticleType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class ShipStoreArticleType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -72,7 +72,7 @@ class ShipStoreArticleType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[] $officialUse
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[] $officialUse
      */
     private $officialUse = [
         
@@ -88,7 +88,7 @@ class ShipStoreArticleType
      *  Stowage
      *  Stowage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage
      */
     private $stowage = null;
 
@@ -98,9 +98,9 @@ class ShipStoreArticleType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -137,7 +137,7 @@ class ShipStoreArticleType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -149,7 +149,7 @@ class ShipStoreArticleType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -170,7 +170,7 @@ class ShipStoreArticleType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -189,10 +189,10 @@ class ShipStoreArticleType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -210,7 +210,7 @@ class ShipStoreArticleType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -229,10 +229,10 @@ class ShipStoreArticleType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -250,7 +250,7 @@ class ShipStoreArticleType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -269,10 +269,10 @@ class ShipStoreArticleType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -291,9 +291,9 @@ class ShipStoreArticleType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse $officialUse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse $officialUse
      */
-    public function addToOfficialUse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse $officialUse)
+    public function addToOfficialUse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse $officialUse)
     {
         $this->officialUse[] = $officialUse;
         return $this;
@@ -351,7 +351,7 @@ class ShipStoreArticleType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[]
      */
     public function getOfficialUse()
     {
@@ -370,7 +370,7 @@ class ShipStoreArticleType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[] $officialUse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OfficialUse[] $officialUse
      * @return self
      */
     public function setOfficialUse(?array $officialUse = null)
@@ -391,7 +391,7 @@ class ShipStoreArticleType
      *  Stowage
      *  Stowage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage
      */
     public function getStowage()
     {
@@ -410,10 +410,10 @@ class ShipStoreArticleType
      *  Stowage
      *  Stowage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage
      * @return self
      */
-    public function setStowage(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage = null)
+    public function setStowage(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Stowage $stowage = null)
     {
         $this->stowage = $stowage;
         return $this;

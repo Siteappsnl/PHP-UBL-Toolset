@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CommitmentTypeQualifiersListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CommitmentTypeQualifiersListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $commitmentTypeQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $commitmentTypeQualifier
      */
     private $commitmentTypeQualifier = [
         
@@ -21,9 +21,9 @@ class CommitmentTypeQualifiersListType
      * Adds as commitmentTypeQualifier
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $commitmentTypeQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $commitmentTypeQualifier
      */
-    public function addToCommitmentTypeQualifier(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $commitmentTypeQualifier)
+    public function addToCommitmentTypeQualifier(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $commitmentTypeQualifier)
     {
         $this->commitmentTypeQualifier[] = $commitmentTypeQualifier;
         return $this;
@@ -54,7 +54,7 @@ class CommitmentTypeQualifiersListType
     /**
      * Gets as commitmentTypeQualifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getCommitmentTypeQualifier()
     {
@@ -64,7 +64,7 @@ class CommitmentTypeQualifiersListType
     /**
      * Sets a new commitmentTypeQualifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $commitmentTypeQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $commitmentTypeQualifier
      * @return self
      */
     public function setCommitmentTypeQualifier(?array $commitmentTypeQualifier = null)

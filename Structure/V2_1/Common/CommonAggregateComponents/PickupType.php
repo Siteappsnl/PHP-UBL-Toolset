@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PickupType
@@ -24,7 +24,7 @@ class PickupType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -129,7 +129,7 @@ class PickupType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation
      */
     private $pickupLocation = null;
 
@@ -144,7 +144,7 @@ class PickupType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty
      */
     private $pickupParty = null;
 
@@ -160,7 +160,7 @@ class PickupType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -179,10 +179,10 @@ class PickupType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -453,7 +453,7 @@ class PickupType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation
      */
     public function getPickupLocation()
     {
@@ -473,10 +473,10 @@ class PickupType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation
      * @return self
      */
-    public function setPickupLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation = null)
+    public function setPickupLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupLocation $pickupLocation = null)
     {
         $this->pickupLocation = $pickupLocation;
         return $this;
@@ -495,7 +495,7 @@ class PickupType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty
      */
     public function getPickupParty()
     {
@@ -515,10 +515,10 @@ class PickupType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty
      * @return self
      */
-    public function setPickupParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty = null)
+    public function setPickupParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PickupParty $pickupParty = null)
     {
         $this->pickupParty = $pickupParty;
         return $this;

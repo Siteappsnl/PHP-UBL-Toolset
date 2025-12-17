@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DeliveryType
@@ -16,7 +16,7 @@ class DeliveryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -59,7 +59,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -74,7 +74,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -148,7 +148,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID
      */
     private $releaseID = null;
 
@@ -162,7 +162,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID
      */
     private $trackingID = null;
 
@@ -177,7 +177,7 @@ class DeliveryType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress
      */
     private $deliveryAddress = null;
 
@@ -192,7 +192,7 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
      */
     private $deliveryLocation = null;
 
@@ -207,7 +207,7 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation
      */
     private $alternativeDeliveryLocation = null;
 
@@ -222,7 +222,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod
      */
     private $requestedDeliveryPeriod = null;
 
@@ -237,7 +237,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod
      */
     private $promisedDeliveryPeriod = null;
 
@@ -252,7 +252,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod
      */
     private $estimatedDeliveryPeriod = null;
 
@@ -267,7 +267,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
      */
     private $carrierParty = null;
 
@@ -282,7 +282,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty
      */
     private $deliveryParty = null;
 
@@ -297,7 +297,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      */
     private $notifyParty = [
         
@@ -313,7 +313,7 @@ class DeliveryType
      *  Despatch
      *  Despatch
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      */
     private $despatch = null;
 
@@ -327,7 +327,7 @@ class DeliveryType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      */
     private $deliveryTerms = [
         
@@ -344,7 +344,7 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit
      */
     private $minimumDeliveryUnit = null;
 
@@ -359,7 +359,7 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit
      */
     private $maximumDeliveryUnit = null;
 
@@ -373,7 +373,7 @@ class DeliveryType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -383,9 +383,9 @@ class DeliveryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -422,7 +422,7 @@ class DeliveryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -434,7 +434,7 @@ class DeliveryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -455,7 +455,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -474,10 +474,10 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -495,7 +495,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -514,10 +514,10 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -536,7 +536,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -556,10 +556,10 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -578,7 +578,7 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -598,10 +598,10 @@ class DeliveryType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -787,7 +787,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID
      */
     public function getReleaseID()
     {
@@ -806,10 +806,10 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID
      * @return self
      */
-    public function setReleaseID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID = null)
+    public function setReleaseID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReleaseID $releaseID = null)
     {
         $this->releaseID = $releaseID;
         return $this;
@@ -827,7 +827,7 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID
      */
     public function getTrackingID()
     {
@@ -846,10 +846,10 @@ class DeliveryType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID
      * @return self
      */
-    public function setTrackingID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID = null)
+    public function setTrackingID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TrackingID $trackingID = null)
     {
         $this->trackingID = $trackingID;
         return $this;
@@ -868,7 +868,7 @@ class DeliveryType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress
      */
     public function getDeliveryAddress()
     {
@@ -888,10 +888,10 @@ class DeliveryType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress
      * @return self
      */
-    public function setDeliveryAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress = null)
+    public function setDeliveryAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryAddress $deliveryAddress = null)
     {
         $this->deliveryAddress = $deliveryAddress;
         return $this;
@@ -910,7 +910,7 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation
      */
     public function getDeliveryLocation()
     {
@@ -930,10 +930,10 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
      * @return self
      */
-    public function setDeliveryLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation = null)
+    public function setDeliveryLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation = null)
     {
         $this->deliveryLocation = $deliveryLocation;
         return $this;
@@ -952,7 +952,7 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation
      */
     public function getAlternativeDeliveryLocation()
     {
@@ -972,10 +972,10 @@ class DeliveryType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation
      * @return self
      */
-    public function setAlternativeDeliveryLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation = null)
+    public function setAlternativeDeliveryLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeDeliveryLocation $alternativeDeliveryLocation = null)
     {
         $this->alternativeDeliveryLocation = $alternativeDeliveryLocation;
         return $this;
@@ -994,7 +994,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod
      */
     public function getRequestedDeliveryPeriod()
     {
@@ -1014,10 +1014,10 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod
      * @return self
      */
-    public function setRequestedDeliveryPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod = null)
+    public function setRequestedDeliveryPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDeliveryPeriod $requestedDeliveryPeriod = null)
     {
         $this->requestedDeliveryPeriod = $requestedDeliveryPeriod;
         return $this;
@@ -1036,7 +1036,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod
      */
     public function getPromisedDeliveryPeriod()
     {
@@ -1056,10 +1056,10 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod
      * @return self
      */
-    public function setPromisedDeliveryPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod = null)
+    public function setPromisedDeliveryPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromisedDeliveryPeriod $promisedDeliveryPeriod = null)
     {
         $this->promisedDeliveryPeriod = $promisedDeliveryPeriod;
         return $this;
@@ -1078,7 +1078,7 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod
      */
     public function getEstimatedDeliveryPeriod()
     {
@@ -1098,10 +1098,10 @@ class DeliveryType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod
      * @return self
      */
-    public function setEstimatedDeliveryPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod = null)
+    public function setEstimatedDeliveryPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDeliveryPeriod $estimatedDeliveryPeriod = null)
     {
         $this->estimatedDeliveryPeriod = $estimatedDeliveryPeriod;
         return $this;
@@ -1120,7 +1120,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty
      */
     public function getCarrierParty()
     {
@@ -1140,10 +1140,10 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
      * @return self
      */
-    public function setCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
+    public function setCarrierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
     {
         $this->carrierParty = $carrierParty;
         return $this;
@@ -1162,7 +1162,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty
      */
     public function getDeliveryParty()
     {
@@ -1182,10 +1182,10 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty
      * @return self
      */
-    public function setDeliveryParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty = null)
+    public function setDeliveryParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryParty $deliveryParty = null)
     {
         $this->deliveryParty = $deliveryParty;
         return $this;
@@ -1205,9 +1205,9 @@ class DeliveryType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty
      */
-    public function addToNotifyParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty)
+    public function addToNotifyParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty $notifyParty)
     {
         $this->notifyParty[] = $notifyParty;
         return $this;
@@ -1268,7 +1268,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[]
      */
     public function getNotifyParty()
     {
@@ -1288,7 +1288,7 @@ class DeliveryType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      * @return self
      */
     public function setNotifyParty(?array $notifyParty = null)
@@ -1309,7 +1309,7 @@ class DeliveryType
      *  Despatch
      *  Despatch
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
      */
     public function getDespatch()
     {
@@ -1328,10 +1328,10 @@ class DeliveryType
      *  Despatch
      *  Despatch
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      * @return self
      */
-    public function setDespatch(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
+    public function setDespatch(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
     {
         $this->despatch = $despatch;
         return $this;
@@ -1350,9 +1350,9 @@ class DeliveryType
      *  Delivery Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
-    public function addToDeliveryTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
+    public function addToDeliveryTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
     {
         $this->deliveryTerms[] = $deliveryTerms;
         return $this;
@@ -1410,7 +1410,7 @@ class DeliveryType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
      */
     public function getDeliveryTerms()
     {
@@ -1429,7 +1429,7 @@ class DeliveryType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      * @return self
      */
     public function setDeliveryTerms(?array $deliveryTerms = null)
@@ -1451,7 +1451,7 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit
      */
     public function getMinimumDeliveryUnit()
     {
@@ -1471,10 +1471,10 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit
      * @return self
      */
-    public function setMinimumDeliveryUnit(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit = null)
+    public function setMinimumDeliveryUnit(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumDeliveryUnit $minimumDeliveryUnit = null)
     {
         $this->minimumDeliveryUnit = $minimumDeliveryUnit;
         return $this;
@@ -1493,7 +1493,7 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit
      */
     public function getMaximumDeliveryUnit()
     {
@@ -1513,10 +1513,10 @@ class DeliveryType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit
      * @return self
      */
-    public function setMaximumDeliveryUnit(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit = null)
+    public function setMaximumDeliveryUnit(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumDeliveryUnit $maximumDeliveryUnit = null)
     {
         $this->maximumDeliveryUnit = $maximumDeliveryUnit;
         return $this;
@@ -1534,7 +1534,7 @@ class DeliveryType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -1553,10 +1553,10 @@ class DeliveryType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
+    public function setShipment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
     {
         $this->shipment = $shipment;
         return $this;

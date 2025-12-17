@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ActivityDataLineType
@@ -16,7 +16,7 @@ class ActivityDataLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ActivityDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ActivityDataLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      */
     private $supplyChainActivityTypeCode = null;
 
@@ -59,7 +59,7 @@ class ActivityDataLineType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -74,7 +74,7 @@ class ActivityDataLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -89,7 +89,7 @@ class ActivityDataLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod
      */
     private $activityPeriod = null;
 
@@ -104,7 +104,7 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation
      */
     private $activityOriginLocation = null;
 
@@ -119,7 +119,7 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation
      */
     private $activityFinalLocation = null;
 
@@ -133,7 +133,7 @@ class ActivityDataLineType
      *  Sales Item
      *  Sales Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[] $salesItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[] $salesItem
      */
     private $salesItem = [
         
@@ -145,9 +145,9 @@ class ActivityDataLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -184,7 +184,7 @@ class ActivityDataLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -196,7 +196,7 @@ class ActivityDataLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -217,7 +217,7 @@ class ActivityDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -236,10 +236,10 @@ class ActivityDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -257,7 +257,7 @@ class ActivityDataLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode
      */
     public function getSupplyChainActivityTypeCode()
     {
@@ -276,10 +276,10 @@ class ActivityDataLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      * @return self
      */
-    public function setSupplyChainActivityTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode)
+    public function setSupplyChainActivityTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode)
     {
         $this->supplyChainActivityTypeCode = $supplyChainActivityTypeCode;
         return $this;
@@ -298,7 +298,7 @@ class ActivityDataLineType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -318,10 +318,10 @@ class ActivityDataLineType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
+    public function setBuyerCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -340,7 +340,7 @@ class ActivityDataLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -360,10 +360,10 @@ class ActivityDataLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -382,7 +382,7 @@ class ActivityDataLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod
      */
     public function getActivityPeriod()
     {
@@ -402,10 +402,10 @@ class ActivityDataLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod
      * @return self
      */
-    public function setActivityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod = null)
+    public function setActivityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityPeriod $activityPeriod = null)
     {
         $this->activityPeriod = $activityPeriod;
         return $this;
@@ -424,7 +424,7 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation
      */
     public function getActivityOriginLocation()
     {
@@ -444,10 +444,10 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation
      * @return self
      */
-    public function setActivityOriginLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation)
+    public function setActivityOriginLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityOriginLocation $activityOriginLocation)
     {
         $this->activityOriginLocation = $activityOriginLocation;
         return $this;
@@ -466,7 +466,7 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation
      */
     public function getActivityFinalLocation()
     {
@@ -486,10 +486,10 @@ class ActivityDataLineType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation
      * @return self
      */
-    public function setActivityFinalLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation = null)
+    public function setActivityFinalLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActivityFinalLocation $activityFinalLocation = null)
     {
         $this->activityFinalLocation = $activityFinalLocation;
         return $this;
@@ -508,9 +508,9 @@ class ActivityDataLineType
      *  Sales Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem $salesItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem $salesItem
      */
-    public function addToSalesItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem $salesItem)
+    public function addToSalesItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem $salesItem)
     {
         $this->salesItem[] = $salesItem;
         return $this;
@@ -568,7 +568,7 @@ class ActivityDataLineType
      *  Sales Item
      *  Sales Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[]
      */
     public function getSalesItem()
     {
@@ -587,7 +587,7 @@ class ActivityDataLineType
      *  Sales Item
      *  Sales Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[] $salesItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SalesItem[] $salesItem
      * @return self
      */
     public function setSalesItem(array $salesItem)

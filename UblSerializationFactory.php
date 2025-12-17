@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ECSSolutions\UblToolset;
+namespace Siteapps\UblToolset;
 
 use JMS\Serializer\AbstractVisitor;
 use JMS\Serializer\Exception\NotAcceptableException;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing MaritimeTransportType
@@ -25,7 +25,7 @@ class MaritimeTransportType
      *  Lloyds Number, Registration Number (WCO ID 167)
      *  International Maritime Organisation number of a vessel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID
      */
     private $vesselID = null;
 
@@ -40,7 +40,7 @@ class MaritimeTransportType
      *  Name. Type
      *  Ships Name
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName
      */
     private $vesselName = null;
 
@@ -55,7 +55,7 @@ class MaritimeTransportType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID
      */
     private $radioCallSignID = null;
 
@@ -69,7 +69,7 @@ class MaritimeTransportType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[] $shipsRequirements
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[] $shipsRequirements
      */
     private $shipsRequirements = [
         
@@ -85,7 +85,7 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure
      */
     private $grossTonnageMeasure = null;
 
@@ -99,7 +99,7 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure
      */
     private $netTonnageMeasure = null;
 
@@ -114,7 +114,7 @@ class MaritimeTransportType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference
      */
     private $registryCertificateDocumentReference = null;
 
@@ -129,7 +129,7 @@ class MaritimeTransportType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation
      */
     private $registryPortLocation = null;
 
@@ -147,7 +147,7 @@ class MaritimeTransportType
      *  Lloyds Number, Registration Number (WCO ID 167)
      *  International Maritime Organisation number of a vessel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID
      */
     public function getVesselID()
     {
@@ -168,10 +168,10 @@ class MaritimeTransportType
      *  Lloyds Number, Registration Number (WCO ID 167)
      *  International Maritime Organisation number of a vessel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID
      * @return self
      */
-    public function setVesselID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID = null)
+    public function setVesselID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselID $vesselID = null)
     {
         $this->vesselID = $vesselID;
         return $this;
@@ -190,7 +190,7 @@ class MaritimeTransportType
      *  Name. Type
      *  Ships Name
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName
      */
     public function getVesselName()
     {
@@ -210,10 +210,10 @@ class MaritimeTransportType
      *  Name. Type
      *  Ships Name
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName
      * @return self
      */
-    public function setVesselName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName = null)
+    public function setVesselName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VesselName $vesselName = null)
     {
         $this->vesselName = $vesselName;
         return $this;
@@ -232,7 +232,7 @@ class MaritimeTransportType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID
      */
     public function getRadioCallSignID()
     {
@@ -252,10 +252,10 @@ class MaritimeTransportType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID
      * @return self
      */
-    public function setRadioCallSignID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID = null)
+    public function setRadioCallSignID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RadioCallSignID $radioCallSignID = null)
     {
         $this->radioCallSignID = $radioCallSignID;
         return $this;
@@ -274,9 +274,9 @@ class MaritimeTransportType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements $shipsRequirements
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements $shipsRequirements
      */
-    public function addToShipsRequirements(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements $shipsRequirements)
+    public function addToShipsRequirements(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements $shipsRequirements)
     {
         $this->shipsRequirements[] = $shipsRequirements;
         return $this;
@@ -334,7 +334,7 @@ class MaritimeTransportType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[]
      */
     public function getShipsRequirements()
     {
@@ -353,7 +353,7 @@ class MaritimeTransportType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[] $shipsRequirements
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShipsRequirements[] $shipsRequirements
      * @return self
      */
     public function setShipsRequirements(?array $shipsRequirements = null)
@@ -374,7 +374,7 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure
      */
     public function getGrossTonnageMeasure()
     {
@@ -393,10 +393,10 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure
      * @return self
      */
-    public function setGrossTonnageMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure = null)
+    public function setGrossTonnageMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossTonnageMeasure $grossTonnageMeasure = null)
     {
         $this->grossTonnageMeasure = $grossTonnageMeasure;
         return $this;
@@ -414,7 +414,7 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure
      */
     public function getNetTonnageMeasure()
     {
@@ -433,10 +433,10 @@ class MaritimeTransportType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure
      * @return self
      */
-    public function setNetTonnageMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure = null)
+    public function setNetTonnageMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetTonnageMeasure $netTonnageMeasure = null)
     {
         $this->netTonnageMeasure = $netTonnageMeasure;
         return $this;
@@ -455,7 +455,7 @@ class MaritimeTransportType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference
      */
     public function getRegistryCertificateDocumentReference()
     {
@@ -475,10 +475,10 @@ class MaritimeTransportType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference
      * @return self
      */
-    public function setRegistryCertificateDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference = null)
+    public function setRegistryCertificateDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryCertificateDocumentReference $registryCertificateDocumentReference = null)
     {
         $this->registryCertificateDocumentReference = $registryCertificateDocumentReference;
         return $this;
@@ -497,7 +497,7 @@ class MaritimeTransportType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation
      */
     public function getRegistryPortLocation()
     {
@@ -517,10 +517,10 @@ class MaritimeTransportType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation
      * @return self
      */
-    public function setRegistryPortLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation = null)
+    public function setRegistryPortLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistryPortLocation $registryPortLocation = null)
     {
         $this->registryPortLocation = $registryPortLocation;
         return $this;

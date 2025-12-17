@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\QualificationApplicationResponse;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\QualificationApplicationResponse;
 
 /**
  * Class representing QualificationApplicationResponse

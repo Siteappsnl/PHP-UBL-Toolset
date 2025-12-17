@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EconomicOperatorRoleType
@@ -23,7 +23,7 @@ class EconomicOperatorRoleType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
      */
     private $roleCode = null;
 
@@ -37,7 +37,7 @@ class EconomicOperatorRoleType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[] $roleDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[] $roleDescription
      */
     private $roleDescription = [
         
@@ -55,7 +55,7 @@ class EconomicOperatorRoleType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode
      */
     public function getRoleCode()
     {
@@ -74,10 +74,10 @@ class EconomicOperatorRoleType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
      * @return self
      */
-    public function setRoleCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode = null)
+    public function setRoleCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode = null)
     {
         $this->roleCode = $roleCode;
         return $this;
@@ -96,9 +96,9 @@ class EconomicOperatorRoleType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription $roleDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription $roleDescription
      */
-    public function addToRoleDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription $roleDescription)
+    public function addToRoleDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription $roleDescription)
     {
         $this->roleDescription[] = $roleDescription;
         return $this;
@@ -156,7 +156,7 @@ class EconomicOperatorRoleType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[]
      */
     public function getRoleDescription()
     {
@@ -175,7 +175,7 @@ class EconomicOperatorRoleType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[] $roleDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleDescription[] $roleDescription
      * @return self
      */
     public function setRoleDescription(?array $roleDescription = null)

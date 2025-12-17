@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PaymentType
@@ -23,7 +23,7 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class PaymentType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount
      */
     private $paidAmount = null;
 
@@ -97,7 +97,7 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID
      */
     private $instructionID = null;
 
@@ -113,7 +113,7 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -132,10 +132,10 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -154,7 +154,7 @@ class PaymentType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount
      */
     public function getPaidAmount()
     {
@@ -174,10 +174,10 @@ class PaymentType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount
      * @return self
      */
-    public function setPaidAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount = null)
+    public function setPaidAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaidAmount $paidAmount = null)
     {
         $this->paidAmount = $paidAmount;
         return $this;
@@ -321,7 +321,7 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID
      */
     public function getInstructionID()
     {
@@ -340,10 +340,10 @@ class PaymentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID
      * @return self
      */
-    public function setInstructionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID = null)
+    public function setInstructionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InstructionID $instructionID = null)
     {
         $this->instructionID = $instructionID;
         return $this;

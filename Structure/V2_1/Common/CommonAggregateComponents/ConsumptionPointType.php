@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionPointType
@@ -24,7 +24,7 @@ class ConsumptionPointType
      *  Identifier. Type
      *  7411013716x
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class ConsumptionPointType
      *  Text. Type
      *  Additional informations concerning the consumption point
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -56,7 +56,7 @@ class ConsumptionPointType
      *  Identifier. Type
      *  98143211
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
      */
     private $subscriberID = null;
 
@@ -70,7 +70,7 @@ class ConsumptionPointType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
      */
     private $subscriberType = null;
 
@@ -85,7 +85,7 @@ class ConsumptionPointType
      *  Code. Type
      *  APL
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
      */
     private $subscriberTypeCode = null;
 
@@ -101,7 +101,7 @@ class ConsumptionPointType
      *  Quantity. Type
      *  5761.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
      */
     private $totalDeliveredQuantity = null;
 
@@ -115,7 +115,7 @@ class ConsumptionPointType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
      */
     private $address = null;
 
@@ -129,7 +129,7 @@ class ConsumptionPointType
      *  Web Site Access
      *  Web Site Access
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
      */
     private $webSiteAccess = null;
 
@@ -144,7 +144,7 @@ class ConsumptionPointType
      *  Meter
      *  Meter
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[] $utilityMeter
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[] $utilityMeter
      */
     private $utilityMeter = [
         
@@ -163,7 +163,7 @@ class ConsumptionPointType
      *  Identifier. Type
      *  7411013716x
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -183,10 +183,10 @@ class ConsumptionPointType
      *  Identifier. Type
      *  7411013716x
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -206,9 +206,9 @@ class ConsumptionPointType
      *  Additional informations concerning the consumption point
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -269,7 +269,7 @@ class ConsumptionPointType
      *  Text. Type
      *  Additional informations concerning the consumption point
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -289,7 +289,7 @@ class ConsumptionPointType
      *  Text. Type
      *  Additional informations concerning the consumption point
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -311,7 +311,7 @@ class ConsumptionPointType
      *  Identifier. Type
      *  98143211
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID
      */
     public function getSubscriberID()
     {
@@ -331,10 +331,10 @@ class ConsumptionPointType
      *  Identifier. Type
      *  98143211
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
      * @return self
      */
-    public function setSubscriberID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID = null)
+    public function setSubscriberID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID = null)
     {
         $this->subscriberID = $subscriberID;
         return $this;
@@ -352,7 +352,7 @@ class ConsumptionPointType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType
      */
     public function getSubscriberType()
     {
@@ -371,10 +371,10 @@ class ConsumptionPointType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
      * @return self
      */
-    public function setSubscriberType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType = null)
+    public function setSubscriberType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType = null)
     {
         $this->subscriberType = $subscriberType;
         return $this;
@@ -393,7 +393,7 @@ class ConsumptionPointType
      *  Code. Type
      *  APL
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode
      */
     public function getSubscriberTypeCode()
     {
@@ -413,10 +413,10 @@ class ConsumptionPointType
      *  Code. Type
      *  APL
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
      * @return self
      */
-    public function setSubscriberTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode = null)
+    public function setSubscriberTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode = null)
     {
         $this->subscriberTypeCode = $subscriberTypeCode;
         return $this;
@@ -436,7 +436,7 @@ class ConsumptionPointType
      *  Quantity. Type
      *  5761.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity
      */
     public function getTotalDeliveredQuantity()
     {
@@ -457,10 +457,10 @@ class ConsumptionPointType
      *  Quantity. Type
      *  5761.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
      * @return self
      */
-    public function setTotalDeliveredQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity = null)
+    public function setTotalDeliveredQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity = null)
     {
         $this->totalDeliveredQuantity = $totalDeliveredQuantity;
         return $this;
@@ -478,7 +478,7 @@ class ConsumptionPointType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address
      */
     public function getAddress()
     {
@@ -497,10 +497,10 @@ class ConsumptionPointType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
      * @return self
      */
-    public function setAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address = null)
+    public function setAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address = null)
     {
         $this->address = $address;
         return $this;
@@ -518,7 +518,7 @@ class ConsumptionPointType
      *  Web Site Access
      *  Web Site Access
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess
      */
     public function getWebSiteAccess()
     {
@@ -537,10 +537,10 @@ class ConsumptionPointType
      *  Web Site Access
      *  Web Site Access
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
      * @return self
      */
-    public function setWebSiteAccess(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess = null)
+    public function setWebSiteAccess(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess = null)
     {
         $this->webSiteAccess = $webSiteAccess;
         return $this;
@@ -560,9 +560,9 @@ class ConsumptionPointType
      *  Meter
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter $utilityMeter
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter $utilityMeter
      */
-    public function addToUtilityMeter(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter $utilityMeter)
+    public function addToUtilityMeter(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter $utilityMeter)
     {
         $this->utilityMeter[] = $utilityMeter;
         return $this;
@@ -623,7 +623,7 @@ class ConsumptionPointType
      *  Meter
      *  Meter
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[]
      */
     public function getUtilityMeter()
     {
@@ -643,7 +643,7 @@ class ConsumptionPointType
      *  Meter
      *  Meter
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[] $utilityMeter
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityMeter[] $utilityMeter
      * @return self
      */
     public function setUtilityMeter(?array $utilityMeter = null)

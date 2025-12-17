@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ForecastLineType
@@ -23,7 +23,7 @@ class ForecastLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ForecastLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -68,7 +68,7 @@ class ForecastLineType
      *  Code. Type
      *  seasonal, total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      */
     private $forecastTypeCode = null;
 
@@ -83,7 +83,7 @@ class ForecastLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
      */
     private $forecastPeriod = null;
 
@@ -97,7 +97,7 @@ class ForecastLineType
      *  Sales Item
      *  Sales Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
      */
     private $salesItem = null;
 
@@ -113,7 +113,7 @@ class ForecastLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -132,10 +132,10 @@ class ForecastLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -154,9 +154,9 @@ class ForecastLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -214,7 +214,7 @@ class ForecastLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -233,7 +233,7 @@ class ForecastLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -295,7 +295,7 @@ class ForecastLineType
      *  Code. Type
      *  seasonal, total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
      */
     public function getForecastTypeCode()
     {
@@ -315,10 +315,10 @@ class ForecastLineType
      *  Code. Type
      *  seasonal, total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      * @return self
      */
-    public function setForecastTypeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
+    public function setForecastTypeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
     {
         $this->forecastTypeCode = $forecastTypeCode;
         return $this;
@@ -337,7 +337,7 @@ class ForecastLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod
      */
     public function getForecastPeriod()
     {
@@ -357,10 +357,10 @@ class ForecastLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod
      * @return self
      */
-    public function setForecastPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod = null)
+    public function setForecastPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastPeriod $forecastPeriod = null)
     {
         $this->forecastPeriod = $forecastPeriod;
         return $this;
@@ -378,7 +378,7 @@ class ForecastLineType
      *  Sales Item
      *  Sales Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem
      */
     public function getSalesItem()
     {
@@ -397,10 +397,10 @@ class ForecastLineType
      *  Sales Item
      *  Sales Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
      * @return self
      */
-    public function setSalesItem(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem = null)
+    public function setSalesItem(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem = null)
     {
         $this->salesItem = $salesItem;
         return $this;

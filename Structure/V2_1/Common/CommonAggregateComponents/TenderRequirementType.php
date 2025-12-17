@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderRequirementType
@@ -23,7 +23,7 @@ class TenderRequirementType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -37,7 +37,7 @@ class TenderRequirementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -54,7 +54,7 @@ class TenderRequirementType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference
      */
     private $templateDocumentReference = null;
 
@@ -70,7 +70,7 @@ class TenderRequirementType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -89,10 +89,10 @@ class TenderRequirementType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
+    public function setName(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
     {
         $this->name = $name;
         return $this;
@@ -111,9 +111,9 @@ class TenderRequirementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -171,7 +171,7 @@ class TenderRequirementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -190,7 +190,7 @@ class TenderRequirementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -212,7 +212,7 @@ class TenderRequirementType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference
      */
     public function getTemplateDocumentReference()
     {
@@ -232,10 +232,10 @@ class TenderRequirementType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference
      * @return self
      */
-    public function setTemplateDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference = null)
+    public function setTemplateDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TemplateDocumentReference $templateDocumentReference = null)
     {
         $this->templateDocumentReference = $templateDocumentReference;
         return $this;

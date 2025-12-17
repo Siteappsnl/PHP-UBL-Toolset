@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\SignatureBasicComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\SignatureBasicComponents;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\IdentifierType;
+use Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\IdentifierType;
 
 /**
  * Class representing ReferencedSignatureIDType

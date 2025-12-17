@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PersonnelHealthIncidentType
@@ -16,7 +16,7 @@ class PersonnelHealthIncidentType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PersonnelHealthIncidentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -58,7 +58,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[] $natureOfIllnessDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[] $natureOfIllnessDescription
      */
     private $natureOfIllnessDescription = [
         
@@ -102,7 +102,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[] $givenTreatmentDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[] $givenTreatmentDescription
      */
     private $givenTreatmentDescription = [
         
@@ -188,7 +188,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -204,7 +204,7 @@ class PersonnelHealthIncidentType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person
      */
     private $person = null;
 
@@ -214,9 +214,9 @@ class PersonnelHealthIncidentType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -253,7 +253,7 @@ class PersonnelHealthIncidentType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -265,7 +265,7 @@ class PersonnelHealthIncidentType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -286,7 +286,7 @@ class PersonnelHealthIncidentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -305,10 +305,10 @@ class PersonnelHealthIncidentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -367,9 +367,9 @@ class PersonnelHealthIncidentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription $natureOfIllnessDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription $natureOfIllnessDescription
      */
-    public function addToNatureOfIllnessDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription $natureOfIllnessDescription)
+    public function addToNatureOfIllnessDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription $natureOfIllnessDescription)
     {
         $this->natureOfIllnessDescription[] = $natureOfIllnessDescription;
         return $this;
@@ -427,7 +427,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[]
      */
     public function getNatureOfIllnessDescription()
     {
@@ -446,7 +446,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[] $natureOfIllnessDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NatureOfIllnessDescription[] $natureOfIllnessDescription
      * @return self
      */
     public function setNatureOfIllnessDescription(array $natureOfIllnessDescription)
@@ -548,9 +548,9 @@ class PersonnelHealthIncidentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription $givenTreatmentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription $givenTreatmentDescription
      */
-    public function addToGivenTreatmentDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription $givenTreatmentDescription)
+    public function addToGivenTreatmentDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription $givenTreatmentDescription)
     {
         $this->givenTreatmentDescription[] = $givenTreatmentDescription;
         return $this;
@@ -608,7 +608,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[]
      */
     public function getGivenTreatmentDescription()
     {
@@ -627,7 +627,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[] $givenTreatmentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GivenTreatmentDescription[] $givenTreatmentDescription
      * @return self
      */
     public function setGivenTreatmentDescription(?array $givenTreatmentDescription = null)
@@ -849,9 +849,9 @@ class PersonnelHealthIncidentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -909,7 +909,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -928,7 +928,7 @@ class PersonnelHealthIncidentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -949,7 +949,7 @@ class PersonnelHealthIncidentType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person
      */
     public function getPerson()
     {
@@ -968,10 +968,10 @@ class PersonnelHealthIncidentType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person
      * @return self
      */
-    public function setPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person = null)
+    public function setPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Person $person = null)
     {
         $this->person = $person;
         return $this;

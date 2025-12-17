@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\TransportationStatus;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\TransportationStatus;
 
 /**
  * Class representing TransportationStatus

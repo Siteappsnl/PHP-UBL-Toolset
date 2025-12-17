@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing ECKeyValueType
@@ -16,12 +16,12 @@ class ECKeyValueType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters
      */
     private $eCParameters = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve
      */
     private $namedCurve = null;
 
@@ -55,7 +55,7 @@ class ECKeyValueType
     /**
      * Gets as eCParameters
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType
      */
     public function getECParameters()
     {
@@ -65,10 +65,10 @@ class ECKeyValueType
     /**
      * Sets a new eCParameters
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters
      * @return self
      */
-    public function setECParameters(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters = null)
+    public function setECParameters(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECParametersType $eCParameters = null)
     {
         $this->eCParameters = $eCParameters;
         return $this;
@@ -77,7 +77,7 @@ class ECKeyValueType
     /**
      * Gets as namedCurve
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType
      */
     public function getNamedCurve()
     {
@@ -87,10 +87,10 @@ class ECKeyValueType
     /**
      * Sets a new namedCurve
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve
      * @return self
      */
-    public function setNamedCurve(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve = null)
+    public function setNamedCurve(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\NamedCurveType $namedCurve = null)
     {
         $this->namedCurve = $namedCurve;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing CommitmentTypeIndicationType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class CommitmentTypeIndicationType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId
      */
     private $commitmentTypeId = null;
 
@@ -28,14 +28,14 @@ class CommitmentTypeIndicationType
     private $allSignedDataObjects = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $commitmentTypeQualifiers
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $commitmentTypeQualifiers
      */
     private $commitmentTypeQualifiers = null;
 
     /**
      * Gets as commitmentTypeId
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType
      */
     public function getCommitmentTypeId()
     {
@@ -45,10 +45,10 @@ class CommitmentTypeIndicationType
     /**
      * Sets a new commitmentTypeId
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId
      * @return self
      */
-    public function setCommitmentTypeId(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId)
+    public function setCommitmentTypeId(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ObjectIdentifierType $commitmentTypeId)
     {
         $this->commitmentTypeId = $commitmentTypeId;
         return $this;
@@ -136,9 +136,9 @@ class CommitmentTypeIndicationType
      * Adds as commitmentTypeQualifier
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $commitmentTypeQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $commitmentTypeQualifier
      */
-    public function addToCommitmentTypeQualifiers(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $commitmentTypeQualifier)
+    public function addToCommitmentTypeQualifiers(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $commitmentTypeQualifier)
     {
         $this->commitmentTypeQualifiers[] = $commitmentTypeQualifier;
         return $this;
@@ -169,7 +169,7 @@ class CommitmentTypeIndicationType
     /**
      * Gets as commitmentTypeQualifiers
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getCommitmentTypeQualifiers()
     {
@@ -179,7 +179,7 @@ class CommitmentTypeIndicationType
     /**
      * Sets a new commitmentTypeQualifiers
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $commitmentTypeQualifiers
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $commitmentTypeQualifiers
      * @return self
      */
     public function setCommitmentTypeQualifiers(?array $commitmentTypeQualifiers = null)

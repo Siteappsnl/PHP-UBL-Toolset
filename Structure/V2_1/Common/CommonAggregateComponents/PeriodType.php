@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PeriodType
@@ -79,7 +79,7 @@ class PeriodType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure
      */
     private $durationMeasure = null;
 
@@ -93,7 +93,7 @@ class PeriodType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[] $descriptionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[] $descriptionCode
      */
     private $descriptionCode = [
         
@@ -109,7 +109,7 @@ class PeriodType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -287,7 +287,7 @@ class PeriodType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure
      */
     public function getDurationMeasure()
     {
@@ -306,10 +306,10 @@ class PeriodType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure
      * @return self
      */
-    public function setDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure = null)
+    public function setDurationMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DurationMeasure $durationMeasure = null)
     {
         $this->durationMeasure = $durationMeasure;
         return $this;
@@ -328,9 +328,9 @@ class PeriodType
      *  Code. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode $descriptionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode $descriptionCode
      */
-    public function addToDescriptionCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode $descriptionCode)
+    public function addToDescriptionCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode $descriptionCode)
     {
         $this->descriptionCode[] = $descriptionCode;
         return $this;
@@ -388,7 +388,7 @@ class PeriodType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[]
      */
     public function getDescriptionCode()
     {
@@ -407,7 +407,7 @@ class PeriodType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[] $descriptionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DescriptionCode[] $descriptionCode
      * @return self
      */
     public function setDescriptionCode(?array $descriptionCode = null)
@@ -429,9 +429,9 @@ class PeriodType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -489,7 +489,7 @@ class PeriodType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -508,7 +508,7 @@ class PeriodType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

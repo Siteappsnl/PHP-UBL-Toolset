@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing MeterReadingType
@@ -24,7 +24,7 @@ class MeterReadingType
      *  Identifier. Type
      *  7411013716x
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class MeterReadingType
      *  Text. Type
      *  Electricity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType
      */
     private $meterReadingType = null;
 
@@ -54,7 +54,7 @@ class MeterReadingType
      *  Code. Type
      *  Electricity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode
      */
     private $meterReadingTypeCode = null;
 
@@ -86,7 +86,7 @@ class MeterReadingType
      *  Quantity. Type
      *  122604.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity
      */
     private $previousMeterQuantity = null;
 
@@ -118,7 +118,7 @@ class MeterReadingType
      *  Quantity. Type
      *  128365.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity
      */
     private $latestMeterQuantity = null;
 
@@ -134,7 +134,7 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod
      */
     private $previousMeterReadingMethod = null;
 
@@ -150,7 +150,7 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode
      */
     private $previousMeterReadingMethodCode = null;
 
@@ -166,7 +166,7 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod
      */
     private $latestMeterReadingMethod = null;
 
@@ -182,7 +182,7 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode
      */
     private $latestMeterReadingMethodCode = null;
 
@@ -198,7 +198,7 @@ class MeterReadingType
      *  Text. Type
      *  The last stated meterstand is estimated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[] $meterReadingComments
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[] $meterReadingComments
      */
     private $meterReadingComments = [
         
@@ -215,7 +215,7 @@ class MeterReadingType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
      */
     private $deliveredQuantity = null;
 
@@ -232,7 +232,7 @@ class MeterReadingType
      *  Identifier. Type
      *  7411013716x
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -252,10 +252,10 @@ class MeterReadingType
      *  Identifier. Type
      *  7411013716x
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -274,7 +274,7 @@ class MeterReadingType
      *  Text. Type
      *  Electricity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType
      */
     public function getMeterReadingType()
     {
@@ -294,10 +294,10 @@ class MeterReadingType
      *  Text. Type
      *  Electricity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType
      * @return self
      */
-    public function setMeterReadingType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType = null)
+    public function setMeterReadingType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingType $meterReadingType = null)
     {
         $this->meterReadingType = $meterReadingType;
         return $this;
@@ -316,7 +316,7 @@ class MeterReadingType
      *  Code. Type
      *  Electricity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode
      */
     public function getMeterReadingTypeCode()
     {
@@ -336,10 +336,10 @@ class MeterReadingType
      *  Code. Type
      *  Electricity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode
      * @return self
      */
-    public function setMeterReadingTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode = null)
+    public function setMeterReadingTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingTypeCode $meterReadingTypeCode = null)
     {
         $this->meterReadingTypeCode = $meterReadingTypeCode;
         return $this;
@@ -403,7 +403,7 @@ class MeterReadingType
      *  Quantity. Type
      *  122604.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity
      */
     public function getPreviousMeterQuantity()
     {
@@ -424,10 +424,10 @@ class MeterReadingType
      *  Quantity. Type
      *  122604.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity
      * @return self
      */
-    public function setPreviousMeterQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity)
+    public function setPreviousMeterQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterQuantity $previousMeterQuantity)
     {
         $this->previousMeterQuantity = $previousMeterQuantity;
         return $this;
@@ -491,7 +491,7 @@ class MeterReadingType
      *  Quantity. Type
      *  128365.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity
      */
     public function getLatestMeterQuantity()
     {
@@ -512,10 +512,10 @@ class MeterReadingType
      *  Quantity. Type
      *  128365.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity
      * @return self
      */
-    public function setLatestMeterQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity)
+    public function setLatestMeterQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterQuantity $latestMeterQuantity)
     {
         $this->latestMeterQuantity = $latestMeterQuantity;
         return $this;
@@ -535,7 +535,7 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod
      */
     public function getPreviousMeterReadingMethod()
     {
@@ -556,10 +556,10 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod
      * @return self
      */
-    public function setPreviousMeterReadingMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod = null)
+    public function setPreviousMeterReadingMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethod $previousMeterReadingMethod = null)
     {
         $this->previousMeterReadingMethod = $previousMeterReadingMethod;
         return $this;
@@ -579,7 +579,7 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode
      */
     public function getPreviousMeterReadingMethodCode()
     {
@@ -600,10 +600,10 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode
      * @return self
      */
-    public function setPreviousMeterReadingMethodCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode = null)
+    public function setPreviousMeterReadingMethodCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousMeterReadingMethodCode $previousMeterReadingMethodCode = null)
     {
         $this->previousMeterReadingMethodCode = $previousMeterReadingMethodCode;
         return $this;
@@ -623,7 +623,7 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod
      */
     public function getLatestMeterReadingMethod()
     {
@@ -644,10 +644,10 @@ class MeterReadingType
      *  Text. Type
      *  Manuel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod
      * @return self
      */
-    public function setLatestMeterReadingMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod = null)
+    public function setLatestMeterReadingMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethod $latestMeterReadingMethod = null)
     {
         $this->latestMeterReadingMethod = $latestMeterReadingMethod;
         return $this;
@@ -667,7 +667,7 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode
      */
     public function getLatestMeterReadingMethodCode()
     {
@@ -688,10 +688,10 @@ class MeterReadingType
      *  Code. Type
      *  Estimated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode
      * @return self
      */
-    public function setLatestMeterReadingMethodCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode = null)
+    public function setLatestMeterReadingMethodCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LatestMeterReadingMethodCode $latestMeterReadingMethodCode = null)
     {
         $this->latestMeterReadingMethodCode = $latestMeterReadingMethodCode;
         return $this;
@@ -712,9 +712,9 @@ class MeterReadingType
      *  The last stated meterstand is estimated
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments $meterReadingComments
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments $meterReadingComments
      */
-    public function addToMeterReadingComments(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments $meterReadingComments)
+    public function addToMeterReadingComments(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments $meterReadingComments)
     {
         $this->meterReadingComments[] = $meterReadingComments;
         return $this;
@@ -778,7 +778,7 @@ class MeterReadingType
      *  Text. Type
      *  The last stated meterstand is estimated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[]
      */
     public function getMeterReadingComments()
     {
@@ -799,7 +799,7 @@ class MeterReadingType
      *  Text. Type
      *  The last stated meterstand is estimated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[] $meterReadingComments
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterReadingComments[] $meterReadingComments
      * @return self
      */
     public function setMeterReadingComments(?array $meterReadingComments = null)
@@ -821,7 +821,7 @@ class MeterReadingType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity
      */
     public function getDeliveredQuantity()
     {
@@ -841,10 +841,10 @@ class MeterReadingType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
      * @return self
      */
-    public function setDeliveredQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity)
+    public function setDeliveredQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity)
     {
         $this->deliveredQuantity = $deliveredQuantity;
         return $this;

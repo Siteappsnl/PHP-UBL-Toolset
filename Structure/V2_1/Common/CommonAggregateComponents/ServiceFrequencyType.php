@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ServiceFrequencyType
@@ -24,7 +24,7 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode
      */
     private $weekDayCode = null;
 
@@ -41,7 +41,7 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode
      */
     public function getWeekDayCode()
     {
@@ -61,10 +61,10 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode
      * @return self
      */
-    public function setWeekDayCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode)
+    public function setWeekDayCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeekDayCode $weekDayCode)
     {
         $this->weekDayCode = $weekDayCode;
         return $this;

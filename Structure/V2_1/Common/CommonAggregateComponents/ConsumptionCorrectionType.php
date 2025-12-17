@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionCorrectionType
@@ -24,7 +24,7 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  Heating Correction
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType
      */
     private $correctionType = null;
 
@@ -39,7 +39,7 @@ class ConsumptionCorrectionType
      *  Code. Type
      *  HeatingCorrection
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode
      */
     private $correctionTypeCode = null;
 
@@ -54,7 +54,7 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  530071575
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
      */
     private $meterNumber = null;
 
@@ -68,7 +68,7 @@ class ConsumptionCorrectionType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity
      */
     private $gasPressureQuantity = null;
 
@@ -84,7 +84,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -36.69
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity
      */
     private $actualTemperatureReductionQuantity = null;
 
@@ -100,7 +100,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -37.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity
      */
     private $normalTemperatureReductionQuantity = null;
 
@@ -116,7 +116,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  0.31
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity
      */
     private $differenceTemperatureReductionQuantity = null;
 
@@ -130,7 +130,7 @@ class ConsumptionCorrectionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -147,7 +147,7 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.0000
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount
      */
     private $correctionUnitAmount = null;
 
@@ -162,7 +162,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  563.6240
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity
      */
     private $consumptionEnergyQuantity = null;
 
@@ -177,7 +177,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  13212.14
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity
      */
     private $consumptionWaterQuantity = null;
 
@@ -192,7 +192,7 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount
      */
     private $correctionAmount = null;
 
@@ -209,7 +209,7 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  Heating Correction
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType
      */
     public function getCorrectionType()
     {
@@ -229,10 +229,10 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  Heating Correction
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType
      * @return self
      */
-    public function setCorrectionType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType = null)
+    public function setCorrectionType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionType $correctionType = null)
     {
         $this->correctionType = $correctionType;
         return $this;
@@ -251,7 +251,7 @@ class ConsumptionCorrectionType
      *  Code. Type
      *  HeatingCorrection
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode
      */
     public function getCorrectionTypeCode()
     {
@@ -271,10 +271,10 @@ class ConsumptionCorrectionType
      *  Code. Type
      *  HeatingCorrection
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode
      * @return self
      */
-    public function setCorrectionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode = null)
+    public function setCorrectionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionTypeCode $correctionTypeCode = null)
     {
         $this->correctionTypeCode = $correctionTypeCode;
         return $this;
@@ -293,7 +293,7 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  530071575
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber
      */
     public function getMeterNumber()
     {
@@ -313,10 +313,10 @@ class ConsumptionCorrectionType
      *  Text. Type
      *  530071575
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
      * @return self
      */
-    public function setMeterNumber(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
+    public function setMeterNumber(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
     {
         $this->meterNumber = $meterNumber;
         return $this;
@@ -334,7 +334,7 @@ class ConsumptionCorrectionType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity
      */
     public function getGasPressureQuantity()
     {
@@ -353,10 +353,10 @@ class ConsumptionCorrectionType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity
      * @return self
      */
-    public function setGasPressureQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity = null)
+    public function setGasPressureQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GasPressureQuantity $gasPressureQuantity = null)
     {
         $this->gasPressureQuantity = $gasPressureQuantity;
         return $this;
@@ -376,7 +376,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -36.69
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity
      */
     public function getActualTemperatureReductionQuantity()
     {
@@ -397,10 +397,10 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -36.69
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity
      * @return self
      */
-    public function setActualTemperatureReductionQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity = null)
+    public function setActualTemperatureReductionQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActualTemperatureReductionQuantity $actualTemperatureReductionQuantity = null)
     {
         $this->actualTemperatureReductionQuantity = $actualTemperatureReductionQuantity;
         return $this;
@@ -420,7 +420,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -37.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity
      */
     public function getNormalTemperatureReductionQuantity()
     {
@@ -441,10 +441,10 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  -37.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity
      * @return self
      */
-    public function setNormalTemperatureReductionQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity = null)
+    public function setNormalTemperatureReductionQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NormalTemperatureReductionQuantity $normalTemperatureReductionQuantity = null)
     {
         $this->normalTemperatureReductionQuantity = $normalTemperatureReductionQuantity;
         return $this;
@@ -464,7 +464,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  0.31
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity
      */
     public function getDifferenceTemperatureReductionQuantity()
     {
@@ -485,10 +485,10 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  0.31
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity
      * @return self
      */
-    public function setDifferenceTemperatureReductionQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity = null)
+    public function setDifferenceTemperatureReductionQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DifferenceTemperatureReductionQuantity $differenceTemperatureReductionQuantity = null)
     {
         $this->differenceTemperatureReductionQuantity = $differenceTemperatureReductionQuantity;
         return $this;
@@ -507,9 +507,9 @@ class ConsumptionCorrectionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -567,7 +567,7 @@ class ConsumptionCorrectionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -586,7 +586,7 @@ class ConsumptionCorrectionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -608,7 +608,7 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.0000
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount
      */
     public function getCorrectionUnitAmount()
     {
@@ -628,10 +628,10 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.0000
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount
      * @return self
      */
-    public function setCorrectionUnitAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount = null)
+    public function setCorrectionUnitAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionUnitAmount $correctionUnitAmount = null)
     {
         $this->correctionUnitAmount = $correctionUnitAmount;
         return $this;
@@ -650,7 +650,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  563.6240
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity
      */
     public function getConsumptionEnergyQuantity()
     {
@@ -670,10 +670,10 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  563.6240
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity
      * @return self
      */
-    public function setConsumptionEnergyQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity = null)
+    public function setConsumptionEnergyQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionEnergyQuantity $consumptionEnergyQuantity = null)
     {
         $this->consumptionEnergyQuantity = $consumptionEnergyQuantity;
         return $this;
@@ -692,7 +692,7 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  13212.14
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity
      */
     public function getConsumptionWaterQuantity()
     {
@@ -712,10 +712,10 @@ class ConsumptionCorrectionType
      *  Quantity. Type
      *  13212.14
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity
      * @return self
      */
-    public function setConsumptionWaterQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity = null)
+    public function setConsumptionWaterQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionWaterQuantity $consumptionWaterQuantity = null)
     {
         $this->consumptionWaterQuantity = $consumptionWaterQuantity;
         return $this;
@@ -734,7 +734,7 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount
      */
     public function getCorrectionAmount()
     {
@@ -754,10 +754,10 @@ class ConsumptionCorrectionType
      *  Amount. Type
      *  0.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount
      * @return self
      */
-    public function setCorrectionAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount = null)
+    public function setCorrectionAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorrectionAmount $correctionAmount = null)
     {
         $this->correctionAmount = $correctionAmount;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AuctionTermsType
@@ -16,7 +16,7 @@ class AuctionTermsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -46,7 +46,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[] $justificationDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[] $justificationDescription
      */
     private $justificationDescription = [
         
@@ -62,7 +62,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -79,7 +79,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[] $processDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[] $processDescription
      */
     private $processDescription = [
         
@@ -96,7 +96,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[] $conditionsDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[] $conditionsDescription
      */
     private $conditionsDescription = [
         
@@ -113,7 +113,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[] $electronicDeviceDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[] $electronicDeviceDescription
      */
     private $electronicDeviceDescription = [
         
@@ -130,7 +130,7 @@ class AuctionTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI
      */
     private $auctionURI = null;
 
@@ -140,9 +140,9 @@ class AuctionTermsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -179,7 +179,7 @@ class AuctionTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -191,7 +191,7 @@ class AuctionTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -256,9 +256,9 @@ class AuctionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription $justificationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription $justificationDescription
      */
-    public function addToJustificationDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription $justificationDescription)
+    public function addToJustificationDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription $justificationDescription)
     {
         $this->justificationDescription[] = $justificationDescription;
         return $this;
@@ -319,7 +319,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[]
      */
     public function getJustificationDescription()
     {
@@ -339,7 +339,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[] $justificationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JustificationDescription[] $justificationDescription
      * @return self
      */
     public function setJustificationDescription(?array $justificationDescription = null)
@@ -361,9 +361,9 @@ class AuctionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -421,7 +421,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -440,7 +440,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -463,9 +463,9 @@ class AuctionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription $processDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription $processDescription
      */
-    public function addToProcessDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription $processDescription)
+    public function addToProcessDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription $processDescription)
     {
         $this->processDescription[] = $processDescription;
         return $this;
@@ -526,7 +526,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[]
      */
     public function getProcessDescription()
     {
@@ -546,7 +546,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[] $processDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcessDescription[] $processDescription
      * @return self
      */
     public function setProcessDescription(?array $processDescription = null)
@@ -569,9 +569,9 @@ class AuctionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription $conditionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription $conditionsDescription
      */
-    public function addToConditionsDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription $conditionsDescription)
+    public function addToConditionsDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription $conditionsDescription)
     {
         $this->conditionsDescription[] = $conditionsDescription;
         return $this;
@@ -632,7 +632,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[]
      */
     public function getConditionsDescription()
     {
@@ -652,7 +652,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[] $conditionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConditionsDescription[] $conditionsDescription
      * @return self
      */
     public function setConditionsDescription(?array $conditionsDescription = null)
@@ -675,9 +675,9 @@ class AuctionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription $electronicDeviceDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription $electronicDeviceDescription
      */
-    public function addToElectronicDeviceDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription $electronicDeviceDescription)
+    public function addToElectronicDeviceDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription $electronicDeviceDescription)
     {
         $this->electronicDeviceDescription[] = $electronicDeviceDescription;
         return $this;
@@ -738,7 +738,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[]
      */
     public function getElectronicDeviceDescription()
     {
@@ -758,7 +758,7 @@ class AuctionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[] $electronicDeviceDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ElectronicDeviceDescription[] $electronicDeviceDescription
      * @return self
      */
     public function setElectronicDeviceDescription(?array $electronicDeviceDescription = null)
@@ -780,7 +780,7 @@ class AuctionTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI
      */
     public function getAuctionURI()
     {
@@ -800,10 +800,10 @@ class AuctionTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI
      * @return self
      */
-    public function setAuctionURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI = null)
+    public function setAuctionURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AuctionURI $auctionURI = null)
     {
         $this->auctionURI = $auctionURI;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
 
 /**
  * Class representing UBLExtensionType
@@ -13,70 +13,70 @@ class UBLExtensionType
     /**
      * An identifier for the Extension assigned by the creator of the extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
     /**
      * A name for the Extension assigned by the creator of the extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
     /**
      * An agency that maintains one or more Extensions.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID
      */
     private $extensionAgencyID = null;
 
     /**
      * The name of the agency that maintains the Extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName
      */
     private $extensionAgencyName = null;
 
     /**
      * The version of the Extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID
      */
     private $extensionVersionID = null;
 
     /**
      * A URI for the Agency that maintains the Extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI
      */
     private $extensionAgencyURI = null;
 
     /**
      * A URI for the Extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI
      */
     private $extensionURI = null;
 
     /**
      * A code for reason the Extension is being included.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode
      */
     private $extensionReasonCode = null;
 
     /**
      * A description of the reason for the Extension.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason
      */
     private $extensionReason = null;
 
     /**
      * The definition of the extension content.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent
      */
     private $extensionContent = null;
 
@@ -85,7 +85,7 @@ class UBLExtensionType
      *
      * An identifier for the Extension assigned by the creator of the extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -97,10 +97,10 @@ class UBLExtensionType
      *
      * An identifier for the Extension assigned by the creator of the extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -111,7 +111,7 @@ class UBLExtensionType
      *
      * A name for the Extension assigned by the creator of the extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -123,10 +123,10 @@ class UBLExtensionType
      *
      * A name for the Extension assigned by the creator of the extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -137,7 +137,7 @@ class UBLExtensionType
      *
      * An agency that maintains one or more Extensions.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID
      */
     public function getExtensionAgencyID()
     {
@@ -149,10 +149,10 @@ class UBLExtensionType
      *
      * An agency that maintains one or more Extensions.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID
      * @return self
      */
-    public function setExtensionAgencyID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID = null)
+    public function setExtensionAgencyID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyID $extensionAgencyID = null)
     {
         $this->extensionAgencyID = $extensionAgencyID;
         return $this;
@@ -163,7 +163,7 @@ class UBLExtensionType
      *
      * The name of the agency that maintains the Extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName
      */
     public function getExtensionAgencyName()
     {
@@ -175,10 +175,10 @@ class UBLExtensionType
      *
      * The name of the agency that maintains the Extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName
      * @return self
      */
-    public function setExtensionAgencyName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName = null)
+    public function setExtensionAgencyName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyName $extensionAgencyName = null)
     {
         $this->extensionAgencyName = $extensionAgencyName;
         return $this;
@@ -189,7 +189,7 @@ class UBLExtensionType
      *
      * The version of the Extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID
      */
     public function getExtensionVersionID()
     {
@@ -201,10 +201,10 @@ class UBLExtensionType
      *
      * The version of the Extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID
      * @return self
      */
-    public function setExtensionVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID = null)
+    public function setExtensionVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionVersionID $extensionVersionID = null)
     {
         $this->extensionVersionID = $extensionVersionID;
         return $this;
@@ -215,7 +215,7 @@ class UBLExtensionType
      *
      * A URI for the Agency that maintains the Extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI
      */
     public function getExtensionAgencyURI()
     {
@@ -227,10 +227,10 @@ class UBLExtensionType
      *
      * A URI for the Agency that maintains the Extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI
      * @return self
      */
-    public function setExtensionAgencyURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI = null)
+    public function setExtensionAgencyURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionAgencyURI $extensionAgencyURI = null)
     {
         $this->extensionAgencyURI = $extensionAgencyURI;
         return $this;
@@ -241,7 +241,7 @@ class UBLExtensionType
      *
      * A URI for the Extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI
      */
     public function getExtensionURI()
     {
@@ -253,10 +253,10 @@ class UBLExtensionType
      *
      * A URI for the Extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI
      * @return self
      */
-    public function setExtensionURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI = null)
+    public function setExtensionURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionURI $extensionURI = null)
     {
         $this->extensionURI = $extensionURI;
         return $this;
@@ -267,7 +267,7 @@ class UBLExtensionType
      *
      * A code for reason the Extension is being included.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode
      */
     public function getExtensionReasonCode()
     {
@@ -279,10 +279,10 @@ class UBLExtensionType
      *
      * A code for reason the Extension is being included.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode
      * @return self
      */
-    public function setExtensionReasonCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode = null)
+    public function setExtensionReasonCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReasonCode $extensionReasonCode = null)
     {
         $this->extensionReasonCode = $extensionReasonCode;
         return $this;
@@ -293,7 +293,7 @@ class UBLExtensionType
      *
      * A description of the reason for the Extension.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason
      */
     public function getExtensionReason()
     {
@@ -305,10 +305,10 @@ class UBLExtensionType
      *
      * A description of the reason for the Extension.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason
      * @return self
      */
-    public function setExtensionReason(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason = null)
+    public function setExtensionReason(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionReason $extensionReason = null)
     {
         $this->extensionReason = $extensionReason;
         return $this;
@@ -319,7 +319,7 @@ class UBLExtensionType
      *
      * The definition of the extension content.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent
      */
     public function getExtensionContent()
     {
@@ -331,10 +331,10 @@ class UBLExtensionType
      *
      * The definition of the extension content.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent
      * @return self
      */
-    public function setExtensionContent(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent)
+    public function setExtensionContent(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\ExtensionContent $extensionContent)
     {
         $this->extensionContent = $extensionContent;
         return $this;

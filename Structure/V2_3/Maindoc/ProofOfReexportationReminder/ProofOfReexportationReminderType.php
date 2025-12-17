@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ProofOfReexportationReminder;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ProofOfReexportationReminder;
 
 /**
  * Class representing ProofOfReexportationReminderType
@@ -16,7 +16,7 @@ class ProofOfReexportationReminderType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ProofOfReexportationReminderType
      *  Identifier. Type
      *  2.3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -45,7 +45,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -59,7 +59,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -73,7 +73,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -87,7 +87,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -116,7 +116,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -159,7 +159,7 @@ class ProofOfReexportationReminderType
      *  Code. Type
      *  "A-letter", "B-letter"
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
      */
     private $procedureCode = null;
 
@@ -173,7 +173,7 @@ class ProofOfReexportationReminderType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -189,7 +189,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -203,7 +203,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
      */
     private $goodsItemPassportID = null;
 
@@ -218,7 +218,7 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference
      */
     private $proofOfReexportationRequestDocumentReference = null;
 
@@ -233,7 +233,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty
      */
     private $importingGuarantorParty = null;
 
@@ -248,7 +248,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty
      */
     private $exportingGuarantorParty = null;
 
@@ -263,7 +263,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty
      */
     private $importingCustomsParty = null;
 
@@ -278,7 +278,7 @@ class ProofOfReexportationReminderType
      *  Endorsement
      *  Endorsement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
      */
     private $issuerEndorsement = null;
 
@@ -292,7 +292,7 @@ class ProofOfReexportationReminderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -309,7 +309,7 @@ class ProofOfReexportationReminderType
      *  Goods Item Passport Counterfoil
      *  Travel set
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[] $goodsItemPassportCounterfoil
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[] $goodsItemPassportCounterfoil
      */
     private $goodsItemPassportCounterfoil = [
         
@@ -326,7 +326,7 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -342,7 +342,7 @@ class ProofOfReexportationReminderType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -354,9 +354,9 @@ class ProofOfReexportationReminderType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -393,7 +393,7 @@ class ProofOfReexportationReminderType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -405,7 +405,7 @@ class ProofOfReexportationReminderType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -427,7 +427,7 @@ class ProofOfReexportationReminderType
      *  Identifier. Type
      *  2.3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -447,10 +447,10 @@ class ProofOfReexportationReminderType
      *  Identifier. Type
      *  2.3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -468,7 +468,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -487,10 +487,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -508,7 +508,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -527,10 +527,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -548,7 +548,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -567,10 +567,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -588,7 +588,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -607,10 +607,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -670,7 +670,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -689,10 +689,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -791,7 +791,7 @@ class ProofOfReexportationReminderType
      *  Code. Type
      *  "A-letter", "B-letter"
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode
      */
     public function getProcedureCode()
     {
@@ -811,10 +811,10 @@ class ProofOfReexportationReminderType
      *  Code. Type
      *  "A-letter", "B-letter"
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode
      * @return self
      */
-    public function setProcedureCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode)
+    public function setProcedureCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcedureCode $procedureCode)
     {
         $this->procedureCode = $procedureCode;
         return $this;
@@ -833,9 +833,9 @@ class ProofOfReexportationReminderType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -893,7 +893,7 @@ class ProofOfReexportationReminderType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -912,7 +912,7 @@ class ProofOfReexportationReminderType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -933,7 +933,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -952,10 +952,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -973,7 +973,7 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID
      */
     public function getGoodsItemPassportID()
     {
@@ -992,10 +992,10 @@ class ProofOfReexportationReminderType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
      * @return self
      */
-    public function setGoodsItemPassportID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID = null)
+    public function setGoodsItemPassportID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID = null)
     {
         $this->goodsItemPassportID = $goodsItemPassportID;
         return $this;
@@ -1014,7 +1014,7 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference
      */
     public function getProofOfReexportationRequestDocumentReference()
     {
@@ -1034,10 +1034,10 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference
      * @return self
      */
-    public function setProofOfReexportationRequestDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference)
+    public function setProofOfReexportationRequestDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProofOfReexportationRequestDocumentReference $proofOfReexportationRequestDocumentReference)
     {
         $this->proofOfReexportationRequestDocumentReference = $proofOfReexportationRequestDocumentReference;
         return $this;
@@ -1056,7 +1056,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty
      */
     public function getImportingGuarantorParty()
     {
@@ -1076,10 +1076,10 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty
      * @return self
      */
-    public function setImportingGuarantorParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty)
+    public function setImportingGuarantorParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingGuarantorParty $importingGuarantorParty)
     {
         $this->importingGuarantorParty = $importingGuarantorParty;
         return $this;
@@ -1098,7 +1098,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty
      */
     public function getExportingGuarantorParty()
     {
@@ -1118,10 +1118,10 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty
      * @return self
      */
-    public function setExportingGuarantorParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty)
+    public function setExportingGuarantorParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportingGuarantorParty $exportingGuarantorParty)
     {
         $this->exportingGuarantorParty = $exportingGuarantorParty;
         return $this;
@@ -1140,7 +1140,7 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty
      */
     public function getImportingCustomsParty()
     {
@@ -1160,10 +1160,10 @@ class ProofOfReexportationReminderType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty
      * @return self
      */
-    public function setImportingCustomsParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty = null)
+    public function setImportingCustomsParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportingCustomsParty $importingCustomsParty = null)
     {
         $this->importingCustomsParty = $importingCustomsParty;
         return $this;
@@ -1182,7 +1182,7 @@ class ProofOfReexportationReminderType
      *  Endorsement
      *  Endorsement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement
      */
     public function getIssuerEndorsement()
     {
@@ -1202,10 +1202,10 @@ class ProofOfReexportationReminderType
      *  Endorsement
      *  Endorsement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
      * @return self
      */
-    public function setIssuerEndorsement(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement = null)
+    public function setIssuerEndorsement(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement = null)
     {
         $this->issuerEndorsement = $issuerEndorsement;
         return $this;
@@ -1224,9 +1224,9 @@ class ProofOfReexportationReminderType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -1284,7 +1284,7 @@ class ProofOfReexportationReminderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -1303,7 +1303,7 @@ class ProofOfReexportationReminderType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(?array $paymentTerms = null)
@@ -1326,9 +1326,9 @@ class ProofOfReexportationReminderType
      *  Travel set
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil $goodsItemPassportCounterfoil
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil $goodsItemPassportCounterfoil
      */
-    public function addToGoodsItemPassportCounterfoil(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil $goodsItemPassportCounterfoil)
+    public function addToGoodsItemPassportCounterfoil(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil $goodsItemPassportCounterfoil)
     {
         $this->goodsItemPassportCounterfoil[] = $goodsItemPassportCounterfoil;
         return $this;
@@ -1389,7 +1389,7 @@ class ProofOfReexportationReminderType
      *  Goods Item Passport Counterfoil
      *  Travel set
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[]
      */
     public function getGoodsItemPassportCounterfoil()
     {
@@ -1409,7 +1409,7 @@ class ProofOfReexportationReminderType
      *  Goods Item Passport Counterfoil
      *  Travel set
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[] $goodsItemPassportCounterfoil
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemPassportCounterfoil[] $goodsItemPassportCounterfoil
      * @return self
      */
     public function setGoodsItemPassportCounterfoil(array $goodsItemPassportCounterfoil)
@@ -1432,9 +1432,9 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -1495,7 +1495,7 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -1515,7 +1515,7 @@ class ProofOfReexportationReminderType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -1537,9 +1537,9 @@ class ProofOfReexportationReminderType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1597,7 +1597,7 @@ class ProofOfReexportationReminderType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1616,7 +1616,7 @@ class ProofOfReexportationReminderType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

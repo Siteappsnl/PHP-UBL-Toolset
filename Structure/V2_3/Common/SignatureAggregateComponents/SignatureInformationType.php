@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\SignatureAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\SignatureAggregateComponents;
 
 /**
  * Class representing SignatureInformationType
@@ -23,7 +23,7 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,14 +37,14 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID
      */
     private $referencedSignatureID = null;
 
     /**
      * This is a single digital signature as defined by the W3C specification.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature
      */
     private $signature = null;
 
@@ -60,7 +60,7 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -79,10 +79,10 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -100,7 +100,7 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID
      */
     public function getReferencedSignatureID()
     {
@@ -119,10 +119,10 @@ class SignatureInformationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID
      * @return self
      */
-    public function setReferencedSignatureID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID = null)
+    public function setReferencedSignatureID(?\Siteapps\UblToolset\Structure\V2_3\Common\SignatureBasicComponents\ReferencedSignatureID $referencedSignatureID = null)
     {
         $this->referencedSignatureID = $referencedSignatureID;
         return $this;
@@ -133,7 +133,7 @@ class SignatureInformationType
      *
      * This is a single digital signature as defined by the W3C specification.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature
      */
     public function getSignature()
     {
@@ -145,10 +145,10 @@ class SignatureInformationType
      *
      * This is a single digital signature as defined by the W3C specification.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature
      * @return self
      */
-    public function setSignature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature = null)
+    public function setSignature(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Signature $signature = null)
     {
         $this->signature = $signature;
         return $this;

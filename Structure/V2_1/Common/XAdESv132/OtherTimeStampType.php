@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OtherTimeStampType
@@ -16,24 +16,24 @@ class OtherTimeStampType extends GenericTimeStampType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[] $referenceInfo
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[] $referenceInfo
      */
     private $referenceInfo = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
      */
     private $canonicalizationMethod = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp
      */
     private $encapsulatedTimeStamp = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp
      */
     private $xMLTimeStamp = null;
 
@@ -63,9 +63,9 @@ class OtherTimeStampType extends GenericTimeStampType
      * Adds as referenceInfo
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo $referenceInfo
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo $referenceInfo
      */
-    public function addToReferenceInfo(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo $referenceInfo)
+    public function addToReferenceInfo(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo $referenceInfo)
     {
         $this->referenceInfo[] = $referenceInfo;
         return $this;
@@ -96,7 +96,7 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Gets as referenceInfo
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[]
      */
     public function getReferenceInfo()
     {
@@ -106,7 +106,7 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Sets a new referenceInfo
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[] $referenceInfo
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\ReferenceInfo[] $referenceInfo
      * @return self
      */
     public function setReferenceInfo(array $referenceInfo)
@@ -118,7 +118,7 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Gets as canonicalizationMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod
      */
     public function getCanonicalizationMethod()
     {
@@ -128,10 +128,10 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Sets a new canonicalizationMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
      * @return self
      */
-    public function setCanonicalizationMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod = null)
+    public function setCanonicalizationMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod = null)
     {
         $this->canonicalizationMethod = $canonicalizationMethod;
         return $this;
@@ -140,7 +140,7 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Gets as encapsulatedTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType
      */
     public function getEncapsulatedTimeStamp()
     {
@@ -150,10 +150,10 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Sets a new encapsulatedTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp
      * @return self
      */
-    public function setEncapsulatedTimeStamp(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp = null)
+    public function setEncapsulatedTimeStamp(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedTimeStamp = null)
     {
         $this->encapsulatedTimeStamp = $encapsulatedTimeStamp;
         return $this;
@@ -162,7 +162,7 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Gets as xMLTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType
      */
     public function getXMLTimeStamp()
     {
@@ -172,10 +172,10 @@ class OtherTimeStampType extends GenericTimeStampType
     /**
      * Sets a new xMLTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp
      * @return self
      */
-    public function setXMLTimeStamp(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp = null)
+    public function setXMLTimeStamp(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $xMLTimeStamp = null)
     {
         $this->xMLTimeStamp = $xMLTimeStamp;
         return $this;

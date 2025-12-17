@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemType
@@ -17,7 +17,7 @@ class ItemType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -47,7 +47,7 @@ class ItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity
      */
     private $packQuantity = null;
 
@@ -61,7 +61,7 @@ class ItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
      */
     private $packSizeNumeric = null;
 
@@ -90,7 +90,7 @@ class ItemType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -121,7 +121,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
      */
     private $additionalInformation = [
         
@@ -137,7 +137,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[] $keyword
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[] $keyword
      */
     private $keyword = [
         
@@ -154,7 +154,7 @@ class ItemType
      *  Name. Type
      *  Coca-Cola
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[] $brandName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[] $brandName
      */
     private $brandName = [
         
@@ -171,7 +171,7 @@ class ItemType
      *  Name. Type
      *  VW Beetle
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[] $modelName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[] $modelName
      */
     private $modelName = [
         
@@ -188,7 +188,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification
      */
     private $buyersItemIdentification = null;
 
@@ -203,7 +203,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification
      */
     private $sellersItemIdentification = null;
 
@@ -218,7 +218,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[] $manufacturersItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[] $manufacturersItemIdentification
      */
     private $manufacturersItemIdentification = [
         
@@ -235,7 +235,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification
      */
     private $standardItemIdentification = null;
 
@@ -250,7 +250,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification
      */
     private $catalogueItemIdentification = null;
 
@@ -265,7 +265,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[] $additionalItemIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[] $additionalItemIdentification
      */
     private $additionalItemIdentification = [
         
@@ -282,7 +282,7 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference
      */
     private $catalogueDocumentReference = null;
 
@@ -297,7 +297,7 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[] $itemSpecificationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[] $itemSpecificationDocumentReference
      */
     private $itemSpecificationDocumentReference = [
         
@@ -314,7 +314,7 @@ class ItemType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry
      */
     private $originCountry = null;
 
@@ -328,7 +328,7 @@ class ItemType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
      */
     private $commodityClassification = [
         
@@ -344,7 +344,7 @@ class ItemType
      *  Transaction Conditions
      *  Transaction Conditions
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[] $transactionConditions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[] $transactionConditions
      */
     private $transactionConditions = [
         
@@ -360,7 +360,7 @@ class ItemType
      *  Hazardous Item
      *  Hazardous Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[] $hazardousItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[] $hazardousItem
      */
     private $hazardousItem = [
         
@@ -377,7 +377,7 @@ class ItemType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[] $classifiedTaxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[] $classifiedTaxCategory
      */
     private $classifiedTaxCategory = [
         
@@ -394,7 +394,7 @@ class ItemType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      */
     private $additionalItemProperty = [
         
@@ -411,7 +411,7 @@ class ItemType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[] $manufacturerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[] $manufacturerParty
      */
     private $manufacturerParty = [
         
@@ -428,7 +428,7 @@ class ItemType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty
      */
     private $informationContentProviderParty = null;
 
@@ -443,7 +443,7 @@ class ItemType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[] $originAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[] $originAddress
      */
     private $originAddress = [
         
@@ -459,7 +459,7 @@ class ItemType
      *  Item Instance
      *  Item Instance
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[] $itemInstance
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[] $itemInstance
      */
     private $itemInstance = [
         
@@ -475,7 +475,7 @@ class ItemType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      */
     private $certificate = [
         
@@ -491,7 +491,7 @@ class ItemType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[] $dimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[] $dimension
      */
     private $dimension = [
         
@@ -503,9 +503,9 @@ class ItemType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -542,7 +542,7 @@ class ItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -554,7 +554,7 @@ class ItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -576,9 +576,9 @@ class ItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -636,7 +636,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -655,7 +655,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -676,7 +676,7 @@ class ItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity
      */
     public function getPackQuantity()
     {
@@ -695,10 +695,10 @@ class ItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity
      * @return self
      */
-    public function setPackQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity = null)
+    public function setPackQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackQuantity $packQuantity = null)
     {
         $this->packQuantity = $packQuantity;
         return $this;
@@ -716,7 +716,7 @@ class ItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric
      */
     public function getPackSizeNumeric()
     {
@@ -735,10 +735,10 @@ class ItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
      * @return self
      */
-    public function setPackSizeNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric = null)
+    public function setPackSizeNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric = null)
     {
         $this->packSizeNumeric = $packSizeNumeric;
         return $this;
@@ -798,7 +798,7 @@ class ItemType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -817,10 +817,10 @@ class ItemType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -884,9 +884,9 @@ class ItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation
      */
-    public function addToAdditionalInformation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation)
+    public function addToAdditionalInformation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation)
     {
         $this->additionalInformation[] = $additionalInformation;
         return $this;
@@ -947,7 +947,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[]
      */
     public function getAdditionalInformation()
     {
@@ -967,7 +967,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
      * @return self
      */
     public function setAdditionalInformation(?array $additionalInformation = null)
@@ -989,9 +989,9 @@ class ItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword $keyword
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword $keyword
      */
-    public function addToKeyword(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword $keyword)
+    public function addToKeyword(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword $keyword)
     {
         $this->keyword[] = $keyword;
         return $this;
@@ -1049,7 +1049,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[]
      */
     public function getKeyword()
     {
@@ -1068,7 +1068,7 @@ class ItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[] $keyword
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Keyword[] $keyword
      * @return self
      */
     public function setKeyword(?array $keyword = null)
@@ -1091,9 +1091,9 @@ class ItemType
      *  Coca-Cola
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName $brandName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName $brandName
      */
-    public function addToBrandName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName $brandName)
+    public function addToBrandName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName $brandName)
     {
         $this->brandName[] = $brandName;
         return $this;
@@ -1154,7 +1154,7 @@ class ItemType
      *  Name. Type
      *  Coca-Cola
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[]
      */
     public function getBrandName()
     {
@@ -1174,7 +1174,7 @@ class ItemType
      *  Name. Type
      *  Coca-Cola
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[] $brandName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BrandName[] $brandName
      * @return self
      */
     public function setBrandName(?array $brandName = null)
@@ -1197,9 +1197,9 @@ class ItemType
      *  VW Beetle
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName $modelName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName $modelName
      */
-    public function addToModelName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName $modelName)
+    public function addToModelName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName $modelName)
     {
         $this->modelName[] = $modelName;
         return $this;
@@ -1260,7 +1260,7 @@ class ItemType
      *  Name. Type
      *  VW Beetle
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[]
      */
     public function getModelName()
     {
@@ -1280,7 +1280,7 @@ class ItemType
      *  Name. Type
      *  VW Beetle
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[] $modelName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ModelName[] $modelName
      * @return self
      */
     public function setModelName(?array $modelName = null)
@@ -1302,7 +1302,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification
      */
     public function getBuyersItemIdentification()
     {
@@ -1322,10 +1322,10 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification
      * @return self
      */
-    public function setBuyersItemIdentification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification = null)
+    public function setBuyersItemIdentification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyersItemIdentification $buyersItemIdentification = null)
     {
         $this->buyersItemIdentification = $buyersItemIdentification;
         return $this;
@@ -1344,7 +1344,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification
      */
     public function getSellersItemIdentification()
     {
@@ -1364,10 +1364,10 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification
      * @return self
      */
-    public function setSellersItemIdentification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification = null)
+    public function setSellersItemIdentification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellersItemIdentification $sellersItemIdentification = null)
     {
         $this->sellersItemIdentification = $sellersItemIdentification;
         return $this;
@@ -1387,9 +1387,9 @@ class ItemType
      *  Item Identification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification $manufacturersItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification $manufacturersItemIdentification
      */
-    public function addToManufacturersItemIdentification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification $manufacturersItemIdentification)
+    public function addToManufacturersItemIdentification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification $manufacturersItemIdentification)
     {
         $this->manufacturersItemIdentification[] = $manufacturersItemIdentification;
         return $this;
@@ -1450,7 +1450,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[]
      */
     public function getManufacturersItemIdentification()
     {
@@ -1470,7 +1470,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[] $manufacturersItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturersItemIdentification[] $manufacturersItemIdentification
      * @return self
      */
     public function setManufacturersItemIdentification(?array $manufacturersItemIdentification = null)
@@ -1492,7 +1492,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification
      */
     public function getStandardItemIdentification()
     {
@@ -1512,10 +1512,10 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification
      * @return self
      */
-    public function setStandardItemIdentification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification = null)
+    public function setStandardItemIdentification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardItemIdentification $standardItemIdentification = null)
     {
         $this->standardItemIdentification = $standardItemIdentification;
         return $this;
@@ -1534,7 +1534,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification
      */
     public function getCatalogueItemIdentification()
     {
@@ -1554,10 +1554,10 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification
      * @return self
      */
-    public function setCatalogueItemIdentification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification = null)
+    public function setCatalogueItemIdentification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueItemIdentification $catalogueItemIdentification = null)
     {
         $this->catalogueItemIdentification = $catalogueItemIdentification;
         return $this;
@@ -1577,9 +1577,9 @@ class ItemType
      *  Item Identification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification $additionalItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification $additionalItemIdentification
      */
-    public function addToAdditionalItemIdentification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification $additionalItemIdentification)
+    public function addToAdditionalItemIdentification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification $additionalItemIdentification)
     {
         $this->additionalItemIdentification[] = $additionalItemIdentification;
         return $this;
@@ -1640,7 +1640,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[]
      */
     public function getAdditionalItemIdentification()
     {
@@ -1660,7 +1660,7 @@ class ItemType
      *  Item Identification
      *  Item Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[] $additionalItemIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemIdentification[] $additionalItemIdentification
      * @return self
      */
     public function setAdditionalItemIdentification(?array $additionalItemIdentification = null)
@@ -1682,7 +1682,7 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference
      */
     public function getCatalogueDocumentReference()
     {
@@ -1702,10 +1702,10 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference
      * @return self
      */
-    public function setCatalogueDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference = null)
+    public function setCatalogueDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CatalogueDocumentReference $catalogueDocumentReference = null)
     {
         $this->catalogueDocumentReference = $catalogueDocumentReference;
         return $this;
@@ -1725,9 +1725,9 @@ class ItemType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference $itemSpecificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference $itemSpecificationDocumentReference
      */
-    public function addToItemSpecificationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference $itemSpecificationDocumentReference)
+    public function addToItemSpecificationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference $itemSpecificationDocumentReference)
     {
         $this->itemSpecificationDocumentReference[] = $itemSpecificationDocumentReference;
         return $this;
@@ -1788,7 +1788,7 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[]
      */
     public function getItemSpecificationDocumentReference()
     {
@@ -1808,7 +1808,7 @@ class ItemType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[] $itemSpecificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemSpecificationDocumentReference[] $itemSpecificationDocumentReference
      * @return self
      */
     public function setItemSpecificationDocumentReference(?array $itemSpecificationDocumentReference = null)
@@ -1830,7 +1830,7 @@ class ItemType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry
      */
     public function getOriginCountry()
     {
@@ -1850,10 +1850,10 @@ class ItemType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry
      * @return self
      */
-    public function setOriginCountry(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry = null)
+    public function setOriginCountry(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginCountry $originCountry = null)
     {
         $this->originCountry = $originCountry;
         return $this;
@@ -1872,9 +1872,9 @@ class ItemType
      *  Commodity Classification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification
      */
-    public function addToCommodityClassification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification)
+    public function addToCommodityClassification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification $commodityClassification)
     {
         $this->commodityClassification[] = $commodityClassification;
         return $this;
@@ -1932,7 +1932,7 @@ class ItemType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[]
      */
     public function getCommodityClassification()
     {
@@ -1951,7 +1951,7 @@ class ItemType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommodityClassification[] $commodityClassification
      * @return self
      */
     public function setCommodityClassification(?array $commodityClassification = null)
@@ -1973,9 +1973,9 @@ class ItemType
      *  Transaction Conditions
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions
      */
-    public function addToTransactionConditions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions)
+    public function addToTransactionConditions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions $transactionConditions)
     {
         $this->transactionConditions[] = $transactionConditions;
         return $this;
@@ -2033,7 +2033,7 @@ class ItemType
      *  Transaction Conditions
      *  Transaction Conditions
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[]
      */
     public function getTransactionConditions()
     {
@@ -2052,7 +2052,7 @@ class ItemType
      *  Transaction Conditions
      *  Transaction Conditions
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[] $transactionConditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransactionConditions[] $transactionConditions
      * @return self
      */
     public function setTransactionConditions(?array $transactionConditions = null)
@@ -2074,9 +2074,9 @@ class ItemType
      *  Hazardous Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem $hazardousItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem $hazardousItem
      */
-    public function addToHazardousItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem $hazardousItem)
+    public function addToHazardousItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem $hazardousItem)
     {
         $this->hazardousItem[] = $hazardousItem;
         return $this;
@@ -2134,7 +2134,7 @@ class ItemType
      *  Hazardous Item
      *  Hazardous Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[]
      */
     public function getHazardousItem()
     {
@@ -2153,7 +2153,7 @@ class ItemType
      *  Hazardous Item
      *  Hazardous Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[] $hazardousItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousItem[] $hazardousItem
      * @return self
      */
     public function setHazardousItem(?array $hazardousItem = null)
@@ -2176,9 +2176,9 @@ class ItemType
      *  Tax Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory $classifiedTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory $classifiedTaxCategory
      */
-    public function addToClassifiedTaxCategory(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory $classifiedTaxCategory)
+    public function addToClassifiedTaxCategory(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory $classifiedTaxCategory)
     {
         $this->classifiedTaxCategory[] = $classifiedTaxCategory;
         return $this;
@@ -2239,7 +2239,7 @@ class ItemType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[]
      */
     public function getClassifiedTaxCategory()
     {
@@ -2259,7 +2259,7 @@ class ItemType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[] $classifiedTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ClassifiedTaxCategory[] $classifiedTaxCategory
      * @return self
      */
     public function setClassifiedTaxCategory(?array $classifiedTaxCategory = null)
@@ -2282,9 +2282,9 @@ class ItemType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
      */
-    public function addToAdditionalItemProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
+    public function addToAdditionalItemProperty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
     {
         $this->additionalItemProperty[] = $additionalItemProperty;
         return $this;
@@ -2345,7 +2345,7 @@ class ItemType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[]
      */
     public function getAdditionalItemProperty()
     {
@@ -2365,7 +2365,7 @@ class ItemType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      * @return self
      */
     public function setAdditionalItemProperty(?array $additionalItemProperty = null)
@@ -2388,9 +2388,9 @@ class ItemType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty $manufacturerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty $manufacturerParty
      */
-    public function addToManufacturerParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty $manufacturerParty)
+    public function addToManufacturerParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty $manufacturerParty)
     {
         $this->manufacturerParty[] = $manufacturerParty;
         return $this;
@@ -2451,7 +2451,7 @@ class ItemType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[]
      */
     public function getManufacturerParty()
     {
@@ -2471,7 +2471,7 @@ class ItemType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[] $manufacturerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ManufacturerParty[] $manufacturerParty
      * @return self
      */
     public function setManufacturerParty(?array $manufacturerParty = null)
@@ -2493,7 +2493,7 @@ class ItemType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty
      */
     public function getInformationContentProviderParty()
     {
@@ -2513,10 +2513,10 @@ class ItemType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty
      * @return self
      */
-    public function setInformationContentProviderParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty = null)
+    public function setInformationContentProviderParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InformationContentProviderParty $informationContentProviderParty = null)
     {
         $this->informationContentProviderParty = $informationContentProviderParty;
         return $this;
@@ -2536,9 +2536,9 @@ class ItemType
      *  Address
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
      */
-    public function addToOriginAddress(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress)
+    public function addToOriginAddress(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress)
     {
         $this->originAddress[] = $originAddress;
         return $this;
@@ -2599,7 +2599,7 @@ class ItemType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[]
      */
     public function getOriginAddress()
     {
@@ -2619,7 +2619,7 @@ class ItemType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[] $originAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress[] $originAddress
      * @return self
      */
     public function setOriginAddress(?array $originAddress = null)
@@ -2641,9 +2641,9 @@ class ItemType
      *  Item Instance
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance $itemInstance
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance $itemInstance
      */
-    public function addToItemInstance(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance $itemInstance)
+    public function addToItemInstance(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance $itemInstance)
     {
         $this->itemInstance[] = $itemInstance;
         return $this;
@@ -2701,7 +2701,7 @@ class ItemType
      *  Item Instance
      *  Item Instance
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[]
      */
     public function getItemInstance()
     {
@@ -2720,7 +2720,7 @@ class ItemType
      *  Item Instance
      *  Item Instance
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[] $itemInstance
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemInstance[] $itemInstance
      * @return self
      */
     public function setItemInstance(?array $itemInstance = null)
@@ -2742,9 +2742,9 @@ class ItemType
      *  Certificate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
      */
-    public function addToCertificate(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
+    public function addToCertificate(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
     {
         $this->certificate[] = $certificate;
         return $this;
@@ -2802,7 +2802,7 @@ class ItemType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
      */
     public function getCertificate()
     {
@@ -2821,7 +2821,7 @@ class ItemType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      * @return self
      */
     public function setCertificate(?array $certificate = null)
@@ -2843,9 +2843,9 @@ class ItemType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension $dimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension $dimension
      */
-    public function addToDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension $dimension)
+    public function addToDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension $dimension)
     {
         $this->dimension[] = $dimension;
         return $this;
@@ -2903,7 +2903,7 @@ class ItemType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[]
      */
     public function getDimension()
     {
@@ -2922,7 +2922,7 @@ class ItemType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[] $dimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Dimension[] $dimension
      * @return self
      */
     public function setDimension(?array $dimension = null)

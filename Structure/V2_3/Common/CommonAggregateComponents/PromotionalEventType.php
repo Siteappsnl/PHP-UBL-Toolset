@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PromotionalEventType
@@ -16,7 +16,7 @@ class PromotionalEventType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PromotionalEventType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode
      */
     private $promotionalEventTypeCode = null;
 
@@ -87,7 +87,7 @@ class PromotionalEventType
      *  Promotional Specification
      *  Promotional Specification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[] $promotionalSpecification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[] $promotionalSpecification
      */
     private $promotionalSpecification = [
         
@@ -99,9 +99,9 @@ class PromotionalEventType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -138,7 +138,7 @@ class PromotionalEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -150,7 +150,7 @@ class PromotionalEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -171,7 +171,7 @@ class PromotionalEventType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode
      */
     public function getPromotionalEventTypeCode()
     {
@@ -190,10 +190,10 @@ class PromotionalEventType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode
      * @return self
      */
-    public function setPromotionalEventTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode)
+    public function setPromotionalEventTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PromotionalEventTypeCode $promotionalEventTypeCode)
     {
         $this->promotionalEventTypeCode = $promotionalEventTypeCode;
         return $this;
@@ -334,9 +334,9 @@ class PromotionalEventType
      *  Promotional Specification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification $promotionalSpecification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification $promotionalSpecification
      */
-    public function addToPromotionalSpecification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification $promotionalSpecification)
+    public function addToPromotionalSpecification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification $promotionalSpecification)
     {
         $this->promotionalSpecification[] = $promotionalSpecification;
         return $this;
@@ -394,7 +394,7 @@ class PromotionalEventType
      *  Promotional Specification
      *  Promotional Specification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[]
      */
     public function getPromotionalSpecification()
     {
@@ -413,7 +413,7 @@ class PromotionalEventType
      *  Promotional Specification
      *  Promotional Specification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[] $promotionalSpecification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalSpecification[] $promotionalSpecification
      * @return self
      */
     public function setPromotionalSpecification(array $promotionalSpecification)

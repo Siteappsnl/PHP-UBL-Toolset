@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing OrderReferenceType
@@ -16,7 +16,7 @@ class OrderReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class OrderReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      */
     private $salesOrderID = null;
 
@@ -75,7 +75,7 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -118,7 +118,7 @@ class OrderReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
      */
     private $customerReference = null;
 
@@ -132,7 +132,7 @@ class OrderReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
      */
     private $orderTypeCode = null;
 
@@ -146,7 +146,7 @@ class OrderReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
     private $documentReference = null;
 
@@ -156,9 +156,9 @@ class OrderReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -195,7 +195,7 @@ class OrderReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -207,7 +207,7 @@ class OrderReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -229,7 +229,7 @@ class OrderReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -249,10 +249,10 @@ class OrderReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -271,7 +271,7 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID
      */
     public function getSalesOrderID()
     {
@@ -291,10 +291,10 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      * @return self
      */
-    public function setSalesOrderID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
+    public function setSalesOrderID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
     {
         $this->salesOrderID = $salesOrderID;
         return $this;
@@ -354,7 +354,7 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -373,10 +373,10 @@ class OrderReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -475,7 +475,7 @@ class OrderReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference
      */
     public function getCustomerReference()
     {
@@ -495,10 +495,10 @@ class OrderReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference
      * @return self
      */
-    public function setCustomerReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference = null)
+    public function setCustomerReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerReference $customerReference = null)
     {
         $this->customerReference = $customerReference;
         return $this;
@@ -516,7 +516,7 @@ class OrderReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode
      */
     public function getOrderTypeCode()
     {
@@ -535,10 +535,10 @@ class OrderReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode
      * @return self
      */
-    public function setOrderTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode = null)
+    public function setOrderTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OrderTypeCode $orderTypeCode = null)
     {
         $this->orderTypeCode = $orderTypeCode;
         return $this;
@@ -556,7 +556,7 @@ class OrderReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference
      */
     public function getDocumentReference()
     {
@@ -575,10 +575,10 @@ class OrderReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      * @return self
      */
-    public function setDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
+    public function setDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
     {
         $this->documentReference = $documentReference;
         return $this;

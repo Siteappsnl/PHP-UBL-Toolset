@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing DeliveryUnitType
@@ -24,7 +24,7 @@ class DeliveryUnitType
      *  Quantity. Type
      *  100 units , by the dozen
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity
      */
     private $batchQuantity = null;
 
@@ -40,7 +40,7 @@ class DeliveryUnitType
      *  Quantity. Type
      *  packs of 10
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity
      */
     private $consumerUnitQuantity = null;
 
@@ -73,7 +73,7 @@ class DeliveryUnitType
      *  Quantity. Type
      *  100 units , by the dozen
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity
      */
     public function getBatchQuantity()
     {
@@ -93,10 +93,10 @@ class DeliveryUnitType
      *  Quantity. Type
      *  100 units , by the dozen
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity
      * @return self
      */
-    public function setBatchQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity)
+    public function setBatchQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BatchQuantity $batchQuantity)
     {
         $this->batchQuantity = $batchQuantity;
         return $this;
@@ -116,7 +116,7 @@ class DeliveryUnitType
      *  Quantity. Type
      *  packs of 10
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity
      */
     public function getConsumerUnitQuantity()
     {
@@ -137,10 +137,10 @@ class DeliveryUnitType
      *  Quantity. Type
      *  packs of 10
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity
      * @return self
      */
-    public function setConsumerUnitQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity = null)
+    public function setConsumerUnitQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerUnitQuantity $consumerUnitQuantity = null)
     {
         $this->consumerUnitQuantity = $consumerUnitQuantity;
         return $this;

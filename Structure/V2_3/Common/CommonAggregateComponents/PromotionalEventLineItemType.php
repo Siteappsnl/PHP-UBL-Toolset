@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PromotionalEventLineItemType
@@ -16,7 +16,7 @@ class PromotionalEventLineItemType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -44,7 +44,7 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem
      */
     private $eventLineItem = null;
 
@@ -54,9 +54,9 @@ class PromotionalEventLineItemType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -93,7 +93,7 @@ class PromotionalEventLineItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -105,7 +105,7 @@ class PromotionalEventLineItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -126,7 +126,7 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -145,10 +145,10 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
+    public function setAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
     {
         $this->amount = $amount;
         return $this;
@@ -166,7 +166,7 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem
      */
     public function getEventLineItem()
     {
@@ -185,10 +185,10 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem
      * @return self
      */
-    public function setEventLineItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem)
+    public function setEventLineItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventLineItem $eventLineItem)
     {
         $this->eventLineItem = $eventLineItem;
         return $this;

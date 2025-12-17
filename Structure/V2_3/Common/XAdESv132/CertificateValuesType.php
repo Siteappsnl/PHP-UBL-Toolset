@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertificateValuesType
@@ -16,14 +16,14 @@ class CertificateValuesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedX509Certificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedX509Certificate
      */
     private $encapsulatedX509Certificate = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherCertificate
      */
     private $otherCertificate = [
         
@@ -55,9 +55,9 @@ class CertificateValuesType
      * Adds as encapsulatedX509Certificate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedX509Certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedX509Certificate
      */
-    public function addToEncapsulatedX509Certificate(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedX509Certificate)
+    public function addToEncapsulatedX509Certificate(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedX509Certificate)
     {
         $this->encapsulatedX509Certificate[] = $encapsulatedX509Certificate;
         return $this;
@@ -88,7 +88,7 @@ class CertificateValuesType
     /**
      * Gets as encapsulatedX509Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getEncapsulatedX509Certificate()
     {
@@ -98,7 +98,7 @@ class CertificateValuesType
     /**
      * Sets a new encapsulatedX509Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedX509Certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedX509Certificate
      * @return self
      */
     public function setEncapsulatedX509Certificate(?array $encapsulatedX509Certificate = null)
@@ -111,9 +111,9 @@ class CertificateValuesType
      * Adds as otherCertificate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherCertificate
      */
-    public function addToOtherCertificate(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherCertificate)
+    public function addToOtherCertificate(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherCertificate)
     {
         $this->otherCertificate[] = $otherCertificate;
         return $this;
@@ -144,7 +144,7 @@ class CertificateValuesType
     /**
      * Gets as otherCertificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getOtherCertificate()
     {
@@ -154,7 +154,7 @@ class CertificateValuesType
     /**
      * Sets a new otherCertificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherCertificate
      * @return self
      */
     public function setOtherCertificate(?array $otherCertificate = null)

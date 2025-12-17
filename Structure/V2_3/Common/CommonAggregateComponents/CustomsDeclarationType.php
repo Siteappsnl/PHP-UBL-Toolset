@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CustomsDeclarationType
@@ -17,7 +17,7 @@ class CustomsDeclarationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class CustomsDeclarationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -47,7 +47,7 @@ class CustomsDeclarationType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -62,7 +62,7 @@ class CustomsDeclarationType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
      */
     private $applicableTerritoryAddress = null;
 
@@ -76,7 +76,7 @@ class CustomsDeclarationType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -92,7 +92,7 @@ class CustomsDeclarationType
      *  Location
      *  Customs office of exit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation
      */
     private $customsExitOfficeLocation = null;
 
@@ -107,7 +107,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -122,7 +122,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      */
     private $consignorParty = null;
 
@@ -137,7 +137,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      */
     private $consigneeParty = null;
 
@@ -152,7 +152,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      */
     private $freightForwarderParty = null;
 
@@ -167,7 +167,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty
      */
     private $customsParty = null;
 
@@ -182,7 +182,7 @@ class CustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration
      */
     private $previousCustomsDeclaration = null;
 
@@ -197,7 +197,7 @@ class CustomsDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -209,9 +209,9 @@ class CustomsDeclarationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -248,7 +248,7 @@ class CustomsDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -260,7 +260,7 @@ class CustomsDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -282,7 +282,7 @@ class CustomsDeclarationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -302,10 +302,10 @@ class CustomsDeclarationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -324,7 +324,7 @@ class CustomsDeclarationType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -344,10 +344,10 @@ class CustomsDeclarationType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -366,7 +366,7 @@ class CustomsDeclarationType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress
      */
     public function getApplicableTerritoryAddress()
     {
@@ -386,10 +386,10 @@ class CustomsDeclarationType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
      * @return self
      */
-    public function setApplicableTerritoryAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress = null)
+    public function setApplicableTerritoryAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress = null)
     {
         $this->applicableTerritoryAddress = $applicableTerritoryAddress;
         return $this;
@@ -407,7 +407,7 @@ class CustomsDeclarationType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -426,10 +426,10 @@ class CustomsDeclarationType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
+    public function setShipment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment = null)
     {
         $this->shipment = $shipment;
         return $this;
@@ -449,7 +449,7 @@ class CustomsDeclarationType
      *  Location
      *  Customs office of exit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation
      */
     public function getCustomsExitOfficeLocation()
     {
@@ -470,10 +470,10 @@ class CustomsDeclarationType
      *  Location
      *  Customs office of exit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation
      * @return self
      */
-    public function setCustomsExitOfficeLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation = null)
+    public function setCustomsExitOfficeLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsExitOfficeLocation $customsExitOfficeLocation = null)
     {
         $this->customsExitOfficeLocation = $customsExitOfficeLocation;
         return $this;
@@ -492,7 +492,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -512,10 +512,10 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;
@@ -534,7 +534,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
      */
     public function getConsignorParty()
     {
@@ -554,10 +554,10 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      * @return self
      */
-    public function setConsignorParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
+    public function setConsignorParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
     {
         $this->consignorParty = $consignorParty;
         return $this;
@@ -576,7 +576,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
      */
     public function getConsigneeParty()
     {
@@ -596,10 +596,10 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      * @return self
      */
-    public function setConsigneeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
+    public function setConsigneeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
     {
         $this->consigneeParty = $consigneeParty;
         return $this;
@@ -618,7 +618,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
      */
     public function getFreightForwarderParty()
     {
@@ -638,10 +638,10 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      * @return self
      */
-    public function setFreightForwarderParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
+    public function setFreightForwarderParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
     {
         $this->freightForwarderParty = $freightForwarderParty;
         return $this;
@@ -660,7 +660,7 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty
      */
     public function getCustomsParty()
     {
@@ -680,10 +680,10 @@ class CustomsDeclarationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty
      * @return self
      */
-    public function setCustomsParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty = null)
+    public function setCustomsParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsParty $customsParty = null)
     {
         $this->customsParty = $customsParty;
         return $this;
@@ -702,7 +702,7 @@ class CustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration
      */
     public function getPreviousCustomsDeclaration()
     {
@@ -722,10 +722,10 @@ class CustomsDeclarationType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration
      * @return self
      */
-    public function setPreviousCustomsDeclaration(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration = null)
+    public function setPreviousCustomsDeclaration(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousCustomsDeclaration $previousCustomsDeclaration = null)
     {
         $this->previousCustomsDeclaration = $previousCustomsDeclaration;
         return $this;
@@ -745,9 +745,9 @@ class CustomsDeclarationType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -808,7 +808,7 @@ class CustomsDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -828,7 +828,7 @@ class CustomsDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)

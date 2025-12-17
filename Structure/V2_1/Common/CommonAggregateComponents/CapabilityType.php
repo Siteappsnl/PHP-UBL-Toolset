@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CapabilityType
@@ -23,7 +23,7 @@ class CapabilityType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode
      */
     private $capabilityTypeCode = null;
 
@@ -37,7 +37,7 @@ class CapabilityType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -53,7 +53,7 @@ class CapabilityType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount
      */
     private $valueAmount = null;
 
@@ -68,7 +68,7 @@ class CapabilityType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      */
     private $valueQuantity = null;
 
@@ -82,7 +82,7 @@ class CapabilityType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      */
     private $evidenceSupplied = [
         
@@ -99,7 +99,7 @@ class CapabilityType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -115,7 +115,7 @@ class CapabilityType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode
      */
     public function getCapabilityTypeCode()
     {
@@ -134,10 +134,10 @@ class CapabilityType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode
      * @return self
      */
-    public function setCapabilityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode = null)
+    public function setCapabilityTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CapabilityTypeCode $capabilityTypeCode = null)
     {
         $this->capabilityTypeCode = $capabilityTypeCode;
         return $this;
@@ -156,9 +156,9 @@ class CapabilityType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -216,7 +216,7 @@ class CapabilityType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -235,7 +235,7 @@ class CapabilityType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -256,7 +256,7 @@ class CapabilityType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount
      */
     public function getValueAmount()
     {
@@ -275,10 +275,10 @@ class CapabilityType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount
      * @return self
      */
-    public function setValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
+    public function setValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
     {
         $this->valueAmount = $valueAmount;
         return $this;
@@ -297,7 +297,7 @@ class CapabilityType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity
      */
     public function getValueQuantity()
     {
@@ -317,10 +317,10 @@ class CapabilityType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      * @return self
      */
-    public function setValueQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
+    public function setValueQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
     {
         $this->valueQuantity = $valueQuantity;
         return $this;
@@ -339,9 +339,9 @@ class CapabilityType
      *  Evidence Supplied
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
      */
-    public function addToEvidenceSupplied(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
+    public function addToEvidenceSupplied(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
     {
         $this->evidenceSupplied[] = $evidenceSupplied;
         return $this;
@@ -399,7 +399,7 @@ class CapabilityType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[]
      */
     public function getEvidenceSupplied()
     {
@@ -418,7 +418,7 @@ class CapabilityType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      * @return self
      */
     public function setEvidenceSupplied(?array $evidenceSupplied = null)
@@ -440,7 +440,7 @@ class CapabilityType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -460,10 +460,10 @@ class CapabilityType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;

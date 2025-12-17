@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderedProjectType
@@ -16,7 +16,7 @@ class TenderedProjectType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID
      */
     private $variantID = null;
 
@@ -44,7 +44,7 @@ class TenderedProjectType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
      */
     private $feeAmount = null;
 
@@ -59,7 +59,7 @@ class TenderedProjectType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      */
     private $feeDescription = [
         
@@ -75,7 +75,7 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
      */
     private $tenderEnvelopeID = null;
 
@@ -89,7 +89,7 @@ class TenderedProjectType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
      */
     private $tenderEnvelopeTypeCode = null;
 
@@ -104,7 +104,7 @@ class TenderedProjectType
      *  Fee
      *  Fee
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[] $additionalFee
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[] $additionalFee
      */
     private $additionalFee = [
         
@@ -120,7 +120,7 @@ class TenderedProjectType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      */
     private $procurementProjectLot = [
         
@@ -137,7 +137,7 @@ class TenderedProjectType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[] $evidenceDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[] $evidenceDocumentReference
      */
     private $evidenceDocumentReference = [
         
@@ -153,7 +153,7 @@ class TenderedProjectType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -170,7 +170,7 @@ class TenderedProjectType
      *  Monetary Total
      *  Monetary Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      */
     private $legalMonetaryTotal = null;
 
@@ -184,7 +184,7 @@ class TenderedProjectType
      *  Tender Line
      *  Tender Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[] $tenderLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[] $tenderLine
      */
     private $tenderLine = [
         
@@ -200,7 +200,7 @@ class TenderedProjectType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[] $awardingCriterionResponse
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[] $awardingCriterionResponse
      */
     private $awardingCriterionResponse = [
         
@@ -212,9 +212,9 @@ class TenderedProjectType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -251,7 +251,7 @@ class TenderedProjectType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -263,7 +263,7 @@ class TenderedProjectType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -284,7 +284,7 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID
      */
     public function getVariantID()
     {
@@ -303,10 +303,10 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID
      * @return self
      */
-    public function setVariantID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID = null)
+    public function setVariantID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantID $variantID = null)
     {
         $this->variantID = $variantID;
         return $this;
@@ -324,7 +324,7 @@ class TenderedProjectType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount
      */
     public function getFeeAmount()
     {
@@ -343,10 +343,10 @@ class TenderedProjectType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
      * @return self
      */
-    public function setFeeAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount = null)
+    public function setFeeAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount = null)
     {
         $this->feeAmount = $feeAmount;
         return $this;
@@ -366,9 +366,9 @@ class TenderedProjectType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
      */
-    public function addToFeeDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
+    public function addToFeeDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
     {
         $this->feeDescription[] = $feeDescription;
         return $this;
@@ -429,7 +429,7 @@ class TenderedProjectType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
      */
     public function getFeeDescription()
     {
@@ -449,7 +449,7 @@ class TenderedProjectType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      * @return self
      */
     public function setFeeDescription(?array $feeDescription = null)
@@ -470,7 +470,7 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID
      */
     public function getTenderEnvelopeID()
     {
@@ -489,10 +489,10 @@ class TenderedProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
      * @return self
      */
-    public function setTenderEnvelopeID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID = null)
+    public function setTenderEnvelopeID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID = null)
     {
         $this->tenderEnvelopeID = $tenderEnvelopeID;
         return $this;
@@ -510,7 +510,7 @@ class TenderedProjectType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode
      */
     public function getTenderEnvelopeTypeCode()
     {
@@ -529,10 +529,10 @@ class TenderedProjectType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
      * @return self
      */
-    public function setTenderEnvelopeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode = null)
+    public function setTenderEnvelopeTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode = null)
     {
         $this->tenderEnvelopeTypeCode = $tenderEnvelopeTypeCode;
         return $this;
@@ -552,9 +552,9 @@ class TenderedProjectType
      *  Fee
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee $additionalFee
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee $additionalFee
      */
-    public function addToAdditionalFee(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee $additionalFee)
+    public function addToAdditionalFee(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee $additionalFee)
     {
         $this->additionalFee[] = $additionalFee;
         return $this;
@@ -615,7 +615,7 @@ class TenderedProjectType
      *  Fee
      *  Fee
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[]
      */
     public function getAdditionalFee()
     {
@@ -635,7 +635,7 @@ class TenderedProjectType
      *  Fee
      *  Fee
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[] $additionalFee
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalFee[] $additionalFee
      * @return self
      */
     public function setAdditionalFee(?array $additionalFee = null)
@@ -657,9 +657,9 @@ class TenderedProjectType
      *  Procurement Project Lot
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      */
-    public function addToProcurementProjectLot(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
+    public function addToProcurementProjectLot(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
     {
         $this->procurementProjectLot[] = $procurementProjectLot;
         return $this;
@@ -717,7 +717,7 @@ class TenderedProjectType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[]
      */
     public function getProcurementProjectLot()
     {
@@ -736,7 +736,7 @@ class TenderedProjectType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      * @return self
      */
     public function setProcurementProjectLot(?array $procurementProjectLot = null)
@@ -759,9 +759,9 @@ class TenderedProjectType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference $evidenceDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference $evidenceDocumentReference
      */
-    public function addToEvidenceDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference $evidenceDocumentReference)
+    public function addToEvidenceDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference $evidenceDocumentReference)
     {
         $this->evidenceDocumentReference[] = $evidenceDocumentReference;
         return $this;
@@ -822,7 +822,7 @@ class TenderedProjectType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[]
      */
     public function getEvidenceDocumentReference()
     {
@@ -842,7 +842,7 @@ class TenderedProjectType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[] $evidenceDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EvidenceDocumentReference[] $evidenceDocumentReference
      * @return self
      */
     public function setEvidenceDocumentReference(?array $evidenceDocumentReference = null)
@@ -864,9 +864,9 @@ class TenderedProjectType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -924,7 +924,7 @@ class TenderedProjectType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -943,7 +943,7 @@ class TenderedProjectType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -965,7 +965,7 @@ class TenderedProjectType
      *  Monetary Total
      *  Monetary Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
      */
     public function getLegalMonetaryTotal()
     {
@@ -985,10 +985,10 @@ class TenderedProjectType
      *  Monetary Total
      *  Monetary Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      * @return self
      */
-    public function setLegalMonetaryTotal(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal = null)
+    public function setLegalMonetaryTotal(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal = null)
     {
         $this->legalMonetaryTotal = $legalMonetaryTotal;
         return $this;
@@ -1007,9 +1007,9 @@ class TenderedProjectType
      *  Tender Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine $tenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine $tenderLine
      */
-    public function addToTenderLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine $tenderLine)
+    public function addToTenderLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine $tenderLine)
     {
         $this->tenderLine[] = $tenderLine;
         return $this;
@@ -1067,7 +1067,7 @@ class TenderedProjectType
      *  Tender Line
      *  Tender Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[]
      */
     public function getTenderLine()
     {
@@ -1086,7 +1086,7 @@ class TenderedProjectType
      *  Tender Line
      *  Tender Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[] $tenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderLine[] $tenderLine
      * @return self
      */
     public function setTenderLine(?array $tenderLine = null)
@@ -1108,9 +1108,9 @@ class TenderedProjectType
      *  Awarding Criterion Response
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse $awardingCriterionResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse $awardingCriterionResponse
      */
-    public function addToAwardingCriterionResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse $awardingCriterionResponse)
+    public function addToAwardingCriterionResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse $awardingCriterionResponse)
     {
         $this->awardingCriterionResponse[] = $awardingCriterionResponse;
         return $this;
@@ -1168,7 +1168,7 @@ class TenderedProjectType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[]
      */
     public function getAwardingCriterionResponse()
     {
@@ -1187,7 +1187,7 @@ class TenderedProjectType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[] $awardingCriterionResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingCriterionResponse[] $awardingCriterionResponse
      * @return self
      */
     public function setAwardingCriterionResponse(?array $awardingCriterionResponse = null)

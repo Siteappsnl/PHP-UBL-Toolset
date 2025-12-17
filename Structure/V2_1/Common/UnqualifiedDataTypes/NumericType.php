@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\CoreComponentTypeSchemaModule\NumericType as NumericTypeBase;
+use Siteapps\UblToolset\Structure\V2_1\Common\CoreComponentTypeSchemaModule\NumericType as NumericTypeBase;
 
 /**
  * Class representing NumericType

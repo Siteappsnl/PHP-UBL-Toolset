@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing ManifestType
@@ -16,7 +16,7 @@ class ManifestType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[] $reference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[] $reference
      */
     private $reference = [
         
@@ -48,9 +48,9 @@ class ManifestType
      * Adds as reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference $reference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference $reference
      */
-    public function addToReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference $reference)
+    public function addToReference(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference $reference)
     {
         $this->reference[] = $reference;
         return $this;
@@ -81,7 +81,7 @@ class ManifestType
     /**
      * Gets as reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[]
      */
     public function getReference()
     {
@@ -91,7 +91,7 @@ class ManifestType
     /**
      * Sets a new reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[] $reference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Reference[] $reference
      * @return self
      */
     public function setReference(array $reference)

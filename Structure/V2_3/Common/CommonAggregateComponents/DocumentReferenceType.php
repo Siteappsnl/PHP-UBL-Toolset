@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DocumentReferenceType
@@ -16,7 +16,7 @@ class DocumentReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DocumentReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -60,7 +60,7 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -102,7 +102,7 @@ class DocumentReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      */
     private $documentTypeCode = null;
 
@@ -116,7 +116,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[] $documentType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[] $documentType
      */
     private $documentType = [
         
@@ -132,7 +132,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[] $xPath
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[] $xPath
      */
     private $xPath = [
         
@@ -149,7 +149,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress
      */
     private $referencedDocumentInternalAddress = null;
 
@@ -163,7 +163,7 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID
      */
     private $languageID = null;
 
@@ -178,7 +178,7 @@ class DocumentReferenceType
      *  Language
      *  Language_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode
      */
     private $localeCode = null;
 
@@ -193,7 +193,7 @@ class DocumentReferenceType
      *  Identifier. Type
      *  1.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -208,7 +208,7 @@ class DocumentReferenceType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
      */
     private $documentStatusCode = null;
 
@@ -224,7 +224,7 @@ class DocumentReferenceType
      *  Text. Type
      *  stock no longer provided
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[] $documentDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[] $documentDescription
      */
     private $documentDescription = [
         
@@ -240,7 +240,7 @@ class DocumentReferenceType
      *  Attachment
      *  Attachment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment
      */
     private $attachment = null;
 
@@ -255,7 +255,7 @@ class DocumentReferenceType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -270,7 +270,7 @@ class DocumentReferenceType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -284,7 +284,7 @@ class DocumentReferenceType
      *  Result Of Verification
      *  Result Of Verification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification
      */
     private $resultOfVerification = null;
 
@@ -294,9 +294,9 @@ class DocumentReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -333,7 +333,7 @@ class DocumentReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -345,7 +345,7 @@ class DocumentReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -367,7 +367,7 @@ class DocumentReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -387,10 +387,10 @@ class DocumentReferenceType
      *  Identifier. Type
      *  PO-001 3333-44-123
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -450,7 +450,7 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -469,10 +469,10 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -570,7 +570,7 @@ class DocumentReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
      */
     public function getDocumentTypeCode()
     {
@@ -589,10 +589,10 @@ class DocumentReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      * @return self
      */
-    public function setDocumentTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
+    public function setDocumentTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
     {
         $this->documentTypeCode = $documentTypeCode;
         return $this;
@@ -611,9 +611,9 @@ class DocumentReferenceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType $documentType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType $documentType
      */
-    public function addToDocumentType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType $documentType)
+    public function addToDocumentType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType $documentType)
     {
         $this->documentType[] = $documentType;
         return $this;
@@ -671,7 +671,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[]
      */
     public function getDocumentType()
     {
@@ -690,7 +690,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[] $documentType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentType[] $documentType
      * @return self
      */
     public function setDocumentType(?array $documentType = null)
@@ -712,9 +712,9 @@ class DocumentReferenceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath $xPath
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath $xPath
      */
-    public function addToXPath(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath $xPath)
+    public function addToXPath(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath $xPath)
     {
         $this->xPath[] = $xPath;
         return $this;
@@ -772,7 +772,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[]
      */
     public function getXPath()
     {
@@ -791,7 +791,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[] $xPath
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\XPath[] $xPath
      * @return self
      */
     public function setXPath(?array $xPath = null)
@@ -813,7 +813,7 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress
      */
     public function getReferencedDocumentInternalAddress()
     {
@@ -833,10 +833,10 @@ class DocumentReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress
      * @return self
      */
-    public function setReferencedDocumentInternalAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress = null)
+    public function setReferencedDocumentInternalAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferencedDocumentInternalAddress $referencedDocumentInternalAddress = null)
     {
         $this->referencedDocumentInternalAddress = $referencedDocumentInternalAddress;
         return $this;
@@ -854,7 +854,7 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID
      */
     public function getLanguageID()
     {
@@ -873,10 +873,10 @@ class DocumentReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID
      * @return self
      */
-    public function setLanguageID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID = null)
+    public function setLanguageID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LanguageID $languageID = null)
     {
         $this->languageID = $languageID;
         return $this;
@@ -895,7 +895,7 @@ class DocumentReferenceType
      *  Language
      *  Language_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode
      */
     public function getLocaleCode()
     {
@@ -915,10 +915,10 @@ class DocumentReferenceType
      *  Language
      *  Language_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode
      * @return self
      */
-    public function setLocaleCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode = null)
+    public function setLocaleCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocaleCode $localeCode = null)
     {
         $this->localeCode = $localeCode;
         return $this;
@@ -937,7 +937,7 @@ class DocumentReferenceType
      *  Identifier. Type
      *  1.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -957,10 +957,10 @@ class DocumentReferenceType
      *  Identifier. Type
      *  1.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -979,7 +979,7 @@ class DocumentReferenceType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode
      */
     public function getDocumentStatusCode()
     {
@@ -999,10 +999,10 @@ class DocumentReferenceType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
      * @return self
      */
-    public function setDocumentStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode = null)
+    public function setDocumentStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode = null)
     {
         $this->documentStatusCode = $documentStatusCode;
         return $this;
@@ -1023,9 +1023,9 @@ class DocumentReferenceType
      *  stock no longer provided
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription $documentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription $documentDescription
      */
-    public function addToDocumentDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription $documentDescription)
+    public function addToDocumentDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription $documentDescription)
     {
         $this->documentDescription[] = $documentDescription;
         return $this;
@@ -1089,7 +1089,7 @@ class DocumentReferenceType
      *  Text. Type
      *  stock no longer provided
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[]
      */
     public function getDocumentDescription()
     {
@@ -1110,7 +1110,7 @@ class DocumentReferenceType
      *  Text. Type
      *  stock no longer provided
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[] $documentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentDescription[] $documentDescription
      * @return self
      */
     public function setDocumentDescription(?array $documentDescription = null)
@@ -1131,7 +1131,7 @@ class DocumentReferenceType
      *  Attachment
      *  Attachment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment
      */
     public function getAttachment()
     {
@@ -1150,10 +1150,10 @@ class DocumentReferenceType
      *  Attachment
      *  Attachment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment
      * @return self
      */
-    public function setAttachment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment = null)
+    public function setAttachment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attachment $attachment = null)
     {
         $this->attachment = $attachment;
         return $this;
@@ -1172,7 +1172,7 @@ class DocumentReferenceType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -1192,10 +1192,10 @@ class DocumentReferenceType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -1214,7 +1214,7 @@ class DocumentReferenceType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -1234,10 +1234,10 @@ class DocumentReferenceType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;
@@ -1255,7 +1255,7 @@ class DocumentReferenceType
      *  Result Of Verification
      *  Result Of Verification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification
      */
     public function getResultOfVerification()
     {
@@ -1274,10 +1274,10 @@ class DocumentReferenceType
      *  Result Of Verification
      *  Result Of Verification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification
      * @return self
      */
-    public function setResultOfVerification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification = null)
+    public function setResultOfVerification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ResultOfVerification $resultOfVerification = null)
     {
         $this->resultOfVerification = $resultOfVerification;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing SubscriberConsumptionType
@@ -16,7 +16,7 @@ class SubscriberConsumptionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class SubscriberConsumptionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID
      */
     private $consumptionID = null;
 
@@ -44,7 +44,7 @@ class SubscriberConsumptionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode
      */
     private $specificationTypeCode = null;
 
@@ -59,7 +59,7 @@ class SubscriberConsumptionType
      *  Text. Type
      *  This is how we have calculating your yearly statement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -76,7 +76,7 @@ class SubscriberConsumptionType
      *  Quantity. Type
      *  2000.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity
      */
     private $totalMeteredQuantity = null;
 
@@ -91,7 +91,7 @@ class SubscriberConsumptionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
      */
     private $subscriberParty = null;
 
@@ -106,7 +106,7 @@ class SubscriberConsumptionType
      *  Consumption Point
      *  Consumption Point
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint
      */
     private $utilityConsumptionPoint = null;
 
@@ -120,7 +120,7 @@ class SubscriberConsumptionType
      *  On Account Payment
      *  On Account Payment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[] $onAccountPayment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[] $onAccountPayment
      */
     private $onAccountPayment = [
         
@@ -136,7 +136,7 @@ class SubscriberConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption
      */
     private $consumption = null;
 
@@ -150,7 +150,7 @@ class SubscriberConsumptionType
      *  Supplier Consumption
      *  Supplier Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[] $supplierConsumption
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[] $supplierConsumption
      */
     private $supplierConsumption = [
         
@@ -162,9 +162,9 @@ class SubscriberConsumptionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -201,7 +201,7 @@ class SubscriberConsumptionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -213,7 +213,7 @@ class SubscriberConsumptionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -234,7 +234,7 @@ class SubscriberConsumptionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID
      */
     public function getConsumptionID()
     {
@@ -253,10 +253,10 @@ class SubscriberConsumptionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID
      * @return self
      */
-    public function setConsumptionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID = null)
+    public function setConsumptionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionID $consumptionID = null)
     {
         $this->consumptionID = $consumptionID;
         return $this;
@@ -274,7 +274,7 @@ class SubscriberConsumptionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode
      */
     public function getSpecificationTypeCode()
     {
@@ -293,10 +293,10 @@ class SubscriberConsumptionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode
      * @return self
      */
-    public function setSpecificationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode = null)
+    public function setSpecificationTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpecificationTypeCode $specificationTypeCode = null)
     {
         $this->specificationTypeCode = $specificationTypeCode;
         return $this;
@@ -316,9 +316,9 @@ class SubscriberConsumptionType
      *  This is how we have calculating your yearly statement
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -379,7 +379,7 @@ class SubscriberConsumptionType
      *  Text. Type
      *  This is how we have calculating your yearly statement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -399,7 +399,7 @@ class SubscriberConsumptionType
      *  Text. Type
      *  This is how we have calculating your yearly statement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -421,7 +421,7 @@ class SubscriberConsumptionType
      *  Quantity. Type
      *  2000.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity
      */
     public function getTotalMeteredQuantity()
     {
@@ -441,10 +441,10 @@ class SubscriberConsumptionType
      *  Quantity. Type
      *  2000.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity
      * @return self
      */
-    public function setTotalMeteredQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity = null)
+    public function setTotalMeteredQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalMeteredQuantity $totalMeteredQuantity = null)
     {
         $this->totalMeteredQuantity = $totalMeteredQuantity;
         return $this;
@@ -463,7 +463,7 @@ class SubscriberConsumptionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty
      */
     public function getSubscriberParty()
     {
@@ -483,10 +483,10 @@ class SubscriberConsumptionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
      * @return self
      */
-    public function setSubscriberParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty = null)
+    public function setSubscriberParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubscriberParty $subscriberParty = null)
     {
         $this->subscriberParty = $subscriberParty;
         return $this;
@@ -505,7 +505,7 @@ class SubscriberConsumptionType
      *  Consumption Point
      *  Consumption Point
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint
      */
     public function getUtilityConsumptionPoint()
     {
@@ -525,10 +525,10 @@ class SubscriberConsumptionType
      *  Consumption Point
      *  Consumption Point
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint
      * @return self
      */
-    public function setUtilityConsumptionPoint(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint)
+    public function setUtilityConsumptionPoint(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UtilityConsumptionPoint $utilityConsumptionPoint)
     {
         $this->utilityConsumptionPoint = $utilityConsumptionPoint;
         return $this;
@@ -547,9 +547,9 @@ class SubscriberConsumptionType
      *  On Account Payment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment $onAccountPayment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment $onAccountPayment
      */
-    public function addToOnAccountPayment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment $onAccountPayment)
+    public function addToOnAccountPayment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment $onAccountPayment)
     {
         $this->onAccountPayment[] = $onAccountPayment;
         return $this;
@@ -607,7 +607,7 @@ class SubscriberConsumptionType
      *  On Account Payment
      *  On Account Payment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[]
      */
     public function getOnAccountPayment()
     {
@@ -626,7 +626,7 @@ class SubscriberConsumptionType
      *  On Account Payment
      *  On Account Payment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[] $onAccountPayment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OnAccountPayment[] $onAccountPayment
      * @return self
      */
     public function setOnAccountPayment(?array $onAccountPayment = null)
@@ -647,7 +647,7 @@ class SubscriberConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption
      */
     public function getConsumption()
     {
@@ -666,10 +666,10 @@ class SubscriberConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption
      * @return self
      */
-    public function setConsumption(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption = null)
+    public function setConsumption(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Consumption $consumption = null)
     {
         $this->consumption = $consumption;
         return $this;
@@ -688,9 +688,9 @@ class SubscriberConsumptionType
      *  Supplier Consumption
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption $supplierConsumption
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption $supplierConsumption
      */
-    public function addToSupplierConsumption(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption $supplierConsumption)
+    public function addToSupplierConsumption(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption $supplierConsumption)
     {
         $this->supplierConsumption[] = $supplierConsumption;
         return $this;
@@ -748,7 +748,7 @@ class SubscriberConsumptionType
      *  Supplier Consumption
      *  Supplier Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[]
      */
     public function getSupplierConsumption()
     {
@@ -767,7 +767,7 @@ class SubscriberConsumptionType
      *  Supplier Consumption
      *  Supplier Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[] $supplierConsumption
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplierConsumption[] $supplierConsumption
      * @return self
      */
     public function setSupplierConsumption(?array $supplierConsumption = null)

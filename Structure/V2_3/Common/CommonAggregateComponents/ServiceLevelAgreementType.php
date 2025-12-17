@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ServiceLevelAgreementType
@@ -17,7 +17,7 @@ class ServiceLevelAgreementType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ServiceLevelAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class ServiceLevelAgreementType
      *  Code. Type
      *  AP, SMP
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
      */
     private $serviceTypeCode = null;
 
@@ -60,7 +60,7 @@ class ServiceLevelAgreementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[] $serviceType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[] $serviceType
      */
     private $serviceType = [
         
@@ -79,7 +79,7 @@ class ServiceLevelAgreementType
      *  Time Service Factor
      *  98.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent
      */
     private $availabilityTimePercent = null;
 
@@ -200,7 +200,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  300
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure
      */
     private $minimumResponseTimeDurationMeasure = null;
 
@@ -216,7 +216,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure
      */
     private $minimumDownTimeScheduleDurationMeasure = null;
 
@@ -232,7 +232,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  4
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure
      */
     private $maximumIncidentNotificationDurationMeasure = null;
 
@@ -248,7 +248,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  24
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure
      */
     private $maximumDataLossDurationMeasure = null;
 
@@ -265,7 +265,7 @@ class ServiceLevelAgreementType
      *  MTTR
      *  3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure
      */
     private $meanTimeToRecoverDurationMeasure = null;
 
@@ -281,7 +281,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Uptime
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[] $serviceAvailabilityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[] $serviceAvailabilityPeriod
      */
     private $serviceAvailabilityPeriod = [
         
@@ -299,7 +299,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Downtime
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[] $serviceMaintenancePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[] $serviceMaintenancePeriod
      */
     private $serviceMaintenancePeriod = [
         
@@ -311,9 +311,9 @@ class ServiceLevelAgreementType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -350,7 +350,7 @@ class ServiceLevelAgreementType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -362,7 +362,7 @@ class ServiceLevelAgreementType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -383,7 +383,7 @@ class ServiceLevelAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -402,10 +402,10 @@ class ServiceLevelAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -424,7 +424,7 @@ class ServiceLevelAgreementType
      *  Code. Type
      *  AP, SMP
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode
      */
     public function getServiceTypeCode()
     {
@@ -444,10 +444,10 @@ class ServiceLevelAgreementType
      *  Code. Type
      *  AP, SMP
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
      * @return self
      */
-    public function setServiceTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode = null)
+    public function setServiceTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode = null)
     {
         $this->serviceTypeCode = $serviceTypeCode;
         return $this;
@@ -466,9 +466,9 @@ class ServiceLevelAgreementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType $serviceType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType $serviceType
      */
-    public function addToServiceType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType $serviceType)
+    public function addToServiceType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType $serviceType)
     {
         $this->serviceType[] = $serviceType;
         return $this;
@@ -526,7 +526,7 @@ class ServiceLevelAgreementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[]
      */
     public function getServiceType()
     {
@@ -545,7 +545,7 @@ class ServiceLevelAgreementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[] $serviceType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceType[] $serviceType
      * @return self
      */
     public function setServiceType(?array $serviceType = null)
@@ -569,7 +569,7 @@ class ServiceLevelAgreementType
      *  Time Service Factor
      *  98.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent
      */
     public function getAvailabilityTimePercent()
     {
@@ -591,10 +591,10 @@ class ServiceLevelAgreementType
      *  Time Service Factor
      *  98.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent
      * @return self
      */
-    public function setAvailabilityTimePercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent = null)
+    public function setAvailabilityTimePercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AvailabilityTimePercent $availabilityTimePercent = null)
     {
         $this->availabilityTimePercent = $availabilityTimePercent;
         return $this;
@@ -908,7 +908,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  300
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure
      */
     public function getMinimumResponseTimeDurationMeasure()
     {
@@ -929,10 +929,10 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  300
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure
      * @return self
      */
-    public function setMinimumResponseTimeDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure = null)
+    public function setMinimumResponseTimeDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumResponseTimeDurationMeasure $minimumResponseTimeDurationMeasure = null)
     {
         $this->minimumResponseTimeDurationMeasure = $minimumResponseTimeDurationMeasure;
         return $this;
@@ -952,7 +952,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure
      */
     public function getMinimumDownTimeScheduleDurationMeasure()
     {
@@ -973,10 +973,10 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure
      * @return self
      */
-    public function setMinimumDownTimeScheduleDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure = null)
+    public function setMinimumDownTimeScheduleDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumDownTimeScheduleDurationMeasure $minimumDownTimeScheduleDurationMeasure = null)
     {
         $this->minimumDownTimeScheduleDurationMeasure = $minimumDownTimeScheduleDurationMeasure;
         return $this;
@@ -996,7 +996,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  4
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure
      */
     public function getMaximumIncidentNotificationDurationMeasure()
     {
@@ -1017,10 +1017,10 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  4
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure
      * @return self
      */
-    public function setMaximumIncidentNotificationDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure = null)
+    public function setMaximumIncidentNotificationDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumIncidentNotificationDurationMeasure $maximumIncidentNotificationDurationMeasure = null)
     {
         $this->maximumIncidentNotificationDurationMeasure = $maximumIncidentNotificationDurationMeasure;
         return $this;
@@ -1040,7 +1040,7 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  24
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure
      */
     public function getMaximumDataLossDurationMeasure()
     {
@@ -1061,10 +1061,10 @@ class ServiceLevelAgreementType
      *  Measure. Type
      *  24
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure
      * @return self
      */
-    public function setMaximumDataLossDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure = null)
+    public function setMaximumDataLossDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumDataLossDurationMeasure $maximumDataLossDurationMeasure = null)
     {
         $this->maximumDataLossDurationMeasure = $maximumDataLossDurationMeasure;
         return $this;
@@ -1085,7 +1085,7 @@ class ServiceLevelAgreementType
      *  MTTR
      *  3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure
      */
     public function getMeanTimeToRecoverDurationMeasure()
     {
@@ -1107,10 +1107,10 @@ class ServiceLevelAgreementType
      *  MTTR
      *  3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure
      * @return self
      */
-    public function setMeanTimeToRecoverDurationMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure = null)
+    public function setMeanTimeToRecoverDurationMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeanTimeToRecoverDurationMeasure $meanTimeToRecoverDurationMeasure = null)
     {
         $this->meanTimeToRecoverDurationMeasure = $meanTimeToRecoverDurationMeasure;
         return $this;
@@ -1131,9 +1131,9 @@ class ServiceLevelAgreementType
      *  Uptime
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod $serviceAvailabilityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod $serviceAvailabilityPeriod
      */
-    public function addToServiceAvailabilityPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod $serviceAvailabilityPeriod)
+    public function addToServiceAvailabilityPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod $serviceAvailabilityPeriod)
     {
         $this->serviceAvailabilityPeriod[] = $serviceAvailabilityPeriod;
         return $this;
@@ -1197,7 +1197,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Uptime
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[]
      */
     public function getServiceAvailabilityPeriod()
     {
@@ -1218,7 +1218,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Uptime
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[] $serviceAvailabilityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceAvailabilityPeriod[] $serviceAvailabilityPeriod
      * @return self
      */
     public function setServiceAvailabilityPeriod(?array $serviceAvailabilityPeriod = null)
@@ -1242,9 +1242,9 @@ class ServiceLevelAgreementType
      *  Downtime
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod $serviceMaintenancePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod $serviceMaintenancePeriod
      */
-    public function addToServiceMaintenancePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod $serviceMaintenancePeriod)
+    public function addToServiceMaintenancePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod $serviceMaintenancePeriod)
     {
         $this->serviceMaintenancePeriod[] = $serviceMaintenancePeriod;
         return $this;
@@ -1308,7 +1308,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Downtime
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[]
      */
     public function getServiceMaintenancePeriod()
     {
@@ -1329,7 +1329,7 @@ class ServiceLevelAgreementType
      *  Period
      *  Downtime
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[] $serviceMaintenancePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceMaintenancePeriod[] $serviceMaintenancePeriod
      * @return self
      */
     public function setServiceMaintenancePeriod(?array $serviceMaintenancePeriod = null)

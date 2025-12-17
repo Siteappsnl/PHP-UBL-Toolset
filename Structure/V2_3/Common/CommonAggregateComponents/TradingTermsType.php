@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TradingTermsType
@@ -16,7 +16,7 @@ class TradingTermsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TradingTermsType
      *  Text. Type
      *  Unless credit terms have been expressly agreed by Dell, payment for the products or services shall be made in full before physical delivery of products or services. Customer shall pay for all shipping and handling charges.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[] $information
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[] $information
      */
     private $information = [
         
@@ -48,7 +48,7 @@ class TradingTermsType
      *  Text. Type
      *  http://www1.ap.dell.com/content/topics/topic.aspx/ap/policy/en/au/sales_terms_au
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference
      */
     private $reference = null;
 
@@ -63,7 +63,7 @@ class TradingTermsType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress
      */
     private $applicableAddress = null;
 
@@ -73,9 +73,9 @@ class TradingTermsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -112,7 +112,7 @@ class TradingTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -124,7 +124,7 @@ class TradingTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -147,9 +147,9 @@ class TradingTermsType
      *  Unless credit terms have been expressly agreed by Dell, payment for the products or services shall be made in full before physical delivery of products or services. Customer shall pay for all shipping and handling charges.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information $information
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information $information
      */
-    public function addToInformation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information $information)
+    public function addToInformation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information $information)
     {
         $this->information[] = $information;
         return $this;
@@ -210,7 +210,7 @@ class TradingTermsType
      *  Text. Type
      *  Unless credit terms have been expressly agreed by Dell, payment for the products or services shall be made in full before physical delivery of products or services. Customer shall pay for all shipping and handling charges.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[]
      */
     public function getInformation()
     {
@@ -230,7 +230,7 @@ class TradingTermsType
      *  Text. Type
      *  Unless credit terms have been expressly agreed by Dell, payment for the products or services shall be made in full before physical delivery of products or services. Customer shall pay for all shipping and handling charges.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[] $information
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Information[] $information
      * @return self
      */
     public function setInformation(?array $information = null)
@@ -252,7 +252,7 @@ class TradingTermsType
      *  Text. Type
      *  http://www1.ap.dell.com/content/topics/topic.aspx/ap/policy/en/au/sales_terms_au
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference
      */
     public function getReference()
     {
@@ -272,10 +272,10 @@ class TradingTermsType
      *  Text. Type
      *  http://www1.ap.dell.com/content/topics/topic.aspx/ap/policy/en/au/sales_terms_au
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference
      * @return self
      */
-    public function setReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference = null)
+    public function setReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Reference $reference = null)
     {
         $this->reference = $reference;
         return $this;
@@ -294,7 +294,7 @@ class TradingTermsType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress
      */
     public function getApplicableAddress()
     {
@@ -314,10 +314,10 @@ class TradingTermsType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress
      * @return self
      */
-    public function setApplicableAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress = null)
+    public function setApplicableAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableAddress $applicableAddress = null)
     {
         $this->applicableAddress = $applicableAddress;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PhysicalAttributeType
@@ -16,7 +16,7 @@ class PhysicalAttributeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class PhysicalAttributeType
      *  Identifier. Type
      *  colour style
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
      */
     private $attributeID = null;
 
@@ -45,7 +45,7 @@ class PhysicalAttributeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode
      */
     private $positionCode = null;
 
@@ -60,7 +60,7 @@ class PhysicalAttributeType
      *  Code. Type
      *  XXL , Small
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode
      */
     private $descriptionCode = null;
 
@@ -74,7 +74,7 @@ class PhysicalAttributeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -86,9 +86,9 @@ class PhysicalAttributeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -125,7 +125,7 @@ class PhysicalAttributeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -137,7 +137,7 @@ class PhysicalAttributeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -159,7 +159,7 @@ class PhysicalAttributeType
      *  Identifier. Type
      *  colour style
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID
      */
     public function getAttributeID()
     {
@@ -179,10 +179,10 @@ class PhysicalAttributeType
      *  Identifier. Type
      *  colour style
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
      * @return self
      */
-    public function setAttributeID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID)
+    public function setAttributeID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID)
     {
         $this->attributeID = $attributeID;
         return $this;
@@ -200,7 +200,7 @@ class PhysicalAttributeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode
      */
     public function getPositionCode()
     {
@@ -219,10 +219,10 @@ class PhysicalAttributeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode
      * @return self
      */
-    public function setPositionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode = null)
+    public function setPositionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionCode $positionCode = null)
     {
         $this->positionCode = $positionCode;
         return $this;
@@ -241,7 +241,7 @@ class PhysicalAttributeType
      *  Code. Type
      *  XXL , Small
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode
      */
     public function getDescriptionCode()
     {
@@ -261,10 +261,10 @@ class PhysicalAttributeType
      *  Code. Type
      *  XXL , Small
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode
      * @return self
      */
-    public function setDescriptionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode = null)
+    public function setDescriptionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DescriptionCode $descriptionCode = null)
     {
         $this->descriptionCode = $descriptionCode;
         return $this;
@@ -283,9 +283,9 @@ class PhysicalAttributeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -343,7 +343,7 @@ class PhysicalAttributeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -362,7 +362,7 @@ class PhysicalAttributeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

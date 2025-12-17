@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemInformationRequestLineType
@@ -23,7 +23,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode
      */
     private $timeFrequencyCode = null;
 
@@ -37,7 +37,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      */
     private $supplyChainActivityTypeCode = null;
 
@@ -51,7 +51,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      */
     private $forecastTypeCode = null;
 
@@ -65,7 +65,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      */
     private $performanceMetricTypeCode = null;
 
@@ -79,7 +79,7 @@ class ItemInformationRequestLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[] $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[] $period
      */
     private $period = [
         
@@ -95,7 +95,7 @@ class ItemInformationRequestLineType
      *  Sales Item
      *  Sales Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[] $salesItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[] $salesItem
      */
     private $salesItem = [
         
@@ -113,7 +113,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode
      */
     public function getTimeFrequencyCode()
     {
@@ -132,10 +132,10 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode
      * @return self
      */
-    public function setTimeFrequencyCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode = null)
+    public function setTimeFrequencyCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeFrequencyCode $timeFrequencyCode = null)
     {
         $this->timeFrequencyCode = $timeFrequencyCode;
         return $this;
@@ -153,7 +153,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode
      */
     public function getSupplyChainActivityTypeCode()
     {
@@ -172,10 +172,10 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      * @return self
      */
-    public function setSupplyChainActivityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
+    public function setSupplyChainActivityTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
     {
         $this->supplyChainActivityTypeCode = $supplyChainActivityTypeCode;
         return $this;
@@ -193,7 +193,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
      */
     public function getForecastTypeCode()
     {
@@ -212,10 +212,10 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      * @return self
      */
-    public function setForecastTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode = null)
+    public function setForecastTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode = null)
     {
         $this->forecastTypeCode = $forecastTypeCode;
         return $this;
@@ -233,7 +233,7 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
      */
     public function getPerformanceMetricTypeCode()
     {
@@ -252,10 +252,10 @@ class ItemInformationRequestLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      * @return self
      */
-    public function setPerformanceMetricTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
+    public function setPerformanceMetricTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
     {
         $this->performanceMetricTypeCode = $performanceMetricTypeCode;
         return $this;
@@ -274,9 +274,9 @@ class ItemInformationRequestLineType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
-    public function addToPeriod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period)
+    public function addToPeriod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period)
     {
         $this->period[] = $period;
         return $this;
@@ -334,7 +334,7 @@ class ItemInformationRequestLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[]
      */
     public function getPeriod()
     {
@@ -353,7 +353,7 @@ class ItemInformationRequestLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[] $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period[] $period
      * @return self
      */
     public function setPeriod(array $period)
@@ -375,9 +375,9 @@ class ItemInformationRequestLineType
      *  Sales Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem
      */
-    public function addToSalesItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem)
+    public function addToSalesItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem $salesItem)
     {
         $this->salesItem[] = $salesItem;
         return $this;
@@ -435,7 +435,7 @@ class ItemInformationRequestLineType
      *  Sales Item
      *  Sales Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[]
      */
     public function getSalesItem()
     {
@@ -454,7 +454,7 @@ class ItemInformationRequestLineType
      *  Sales Item
      *  Sales Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[] $salesItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SalesItem[] $salesItem
      * @return self
      */
     public function setSalesItem(array $salesItem)

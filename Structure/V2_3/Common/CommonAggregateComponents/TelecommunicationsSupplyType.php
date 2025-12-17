@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TelecommunicationsSupplyType
@@ -16,7 +16,7 @@ class TelecommunicationsSupplyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Itemized tele Statement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType
      */
     private $telecommunicationsSupplyType = null;
 
@@ -46,7 +46,7 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  TeleExtended
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode
      */
     private $telecommunicationsSupplyTypeCode = null;
 
@@ -61,7 +61,7 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  CompanyLevel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
      */
     private $privacyCode = null;
 
@@ -76,7 +76,7 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Extended conversation Statement January quarter 2008.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -93,7 +93,7 @@ class TelecommunicationsSupplyType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
      */
     private $totalAmount = null;
 
@@ -107,7 +107,7 @@ class TelecommunicationsSupplyType
      *  Telecommunications Supply Line
      *  Telecommunications Supply Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[] $telecommunicationsSupplyLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[] $telecommunicationsSupplyLine
      */
     private $telecommunicationsSupplyLine = [
         
@@ -119,9 +119,9 @@ class TelecommunicationsSupplyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -158,7 +158,7 @@ class TelecommunicationsSupplyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -170,7 +170,7 @@ class TelecommunicationsSupplyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -192,7 +192,7 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Itemized tele Statement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType
      */
     public function getTelecommunicationsSupplyType()
     {
@@ -212,10 +212,10 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Itemized tele Statement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType
      * @return self
      */
-    public function setTelecommunicationsSupplyType(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType = null)
+    public function setTelecommunicationsSupplyType(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyType $telecommunicationsSupplyType = null)
     {
         $this->telecommunicationsSupplyType = $telecommunicationsSupplyType;
         return $this;
@@ -234,7 +234,7 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  TeleExtended
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode
      */
     public function getTelecommunicationsSupplyTypeCode()
     {
@@ -254,10 +254,10 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  TeleExtended
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode
      * @return self
      */
-    public function setTelecommunicationsSupplyTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode = null)
+    public function setTelecommunicationsSupplyTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsSupplyTypeCode $telecommunicationsSupplyTypeCode = null)
     {
         $this->telecommunicationsSupplyTypeCode = $telecommunicationsSupplyTypeCode;
         return $this;
@@ -276,7 +276,7 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  CompanyLevel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode
      */
     public function getPrivacyCode()
     {
@@ -296,10 +296,10 @@ class TelecommunicationsSupplyType
      *  Code. Type
      *  CompanyLevel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
      * @return self
      */
-    public function setPrivacyCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode)
+    public function setPrivacyCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode)
     {
         $this->privacyCode = $privacyCode;
         return $this;
@@ -319,9 +319,9 @@ class TelecommunicationsSupplyType
      *  Extended conversation Statement January quarter 2008.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -382,7 +382,7 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Extended conversation Statement January quarter 2008.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -402,7 +402,7 @@ class TelecommunicationsSupplyType
      *  Text. Type
      *  Extended conversation Statement January quarter 2008.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -424,7 +424,7 @@ class TelecommunicationsSupplyType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount
      */
     public function getTotalAmount()
     {
@@ -444,10 +444,10 @@ class TelecommunicationsSupplyType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
      * @return self
      */
-    public function setTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
+    public function setTotalAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
     {
         $this->totalAmount = $totalAmount;
         return $this;
@@ -466,9 +466,9 @@ class TelecommunicationsSupplyType
      *  Telecommunications Supply Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine $telecommunicationsSupplyLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine $telecommunicationsSupplyLine
      */
-    public function addToTelecommunicationsSupplyLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine $telecommunicationsSupplyLine)
+    public function addToTelecommunicationsSupplyLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine $telecommunicationsSupplyLine)
     {
         $this->telecommunicationsSupplyLine[] = $telecommunicationsSupplyLine;
         return $this;
@@ -526,7 +526,7 @@ class TelecommunicationsSupplyType
      *  Telecommunications Supply Line
      *  Telecommunications Supply Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[]
      */
     public function getTelecommunicationsSupplyLine()
     {
@@ -545,7 +545,7 @@ class TelecommunicationsSupplyType
      *  Telecommunications Supply Line
      *  Telecommunications Supply Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[] $telecommunicationsSupplyLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupplyLine[] $telecommunicationsSupplyLine
      * @return self
      */
     public function setTelecommunicationsSupplyLine(array $telecommunicationsSupplyLine)

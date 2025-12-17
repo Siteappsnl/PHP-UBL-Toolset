@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CataloguePricingUpdateLineType
@@ -24,7 +24,7 @@ class CataloguePricingUpdateLineType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class CataloguePricingUpdateLineType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      */
     private $contractorCustomerParty = null;
 
@@ -54,7 +54,7 @@ class CataloguePricingUpdateLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -69,7 +69,7 @@ class CataloguePricingUpdateLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      */
     private $requiredItemLocationQuantity = [
         
@@ -88,7 +88,7 @@ class CataloguePricingUpdateLineType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -108,10 +108,10 @@ class CataloguePricingUpdateLineType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -130,7 +130,7 @@ class CataloguePricingUpdateLineType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty
      */
     public function getContractorCustomerParty()
     {
@@ -150,10 +150,10 @@ class CataloguePricingUpdateLineType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      * @return self
      */
-    public function setContractorCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
+    public function setContractorCustomerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
     {
         $this->contractorCustomerParty = $contractorCustomerParty;
         return $this;
@@ -172,7 +172,7 @@ class CataloguePricingUpdateLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -192,10 +192,10 @@ class CataloguePricingUpdateLineType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -215,9 +215,9 @@ class CataloguePricingUpdateLineType
      *  Item Location Quantity
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
      */
-    public function addToRequiredItemLocationQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
+    public function addToRequiredItemLocationQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
     {
         $this->requiredItemLocationQuantity[] = $requiredItemLocationQuantity;
         return $this;
@@ -278,7 +278,7 @@ class CataloguePricingUpdateLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
      */
     public function getRequiredItemLocationQuantity()
     {
@@ -298,7 +298,7 @@ class CataloguePricingUpdateLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      * @return self
      */
     public function setRequiredItemLocationQuantity(?array $requiredItemLocationQuantity = null)

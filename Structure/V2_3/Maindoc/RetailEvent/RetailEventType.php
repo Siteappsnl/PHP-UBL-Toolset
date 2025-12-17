@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\RetailEvent;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\RetailEvent;
 
 /**
  * Class representing RetailEventType
@@ -17,7 +17,7 @@ class RetailEventType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class RetailEventType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class RetailEventType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class RetailEventType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class RetailEventType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -92,7 +92,7 @@ class RetailEventType
      *  Identifier. Type
      *  Retail Event Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -121,7 +121,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -164,7 +164,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -180,7 +180,7 @@ class RetailEventType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName
      */
     private $retailEventName = null;
 
@@ -194,7 +194,7 @@ class RetailEventType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode
      */
     private $retailEventStatusCode = null;
 
@@ -208,7 +208,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID
      */
     private $sellerEventID = null;
 
@@ -222,7 +222,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID
      */
     private $buyerEventID = null;
 
@@ -236,7 +236,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -252,7 +252,7 @@ class RetailEventType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -267,7 +267,7 @@ class RetailEventType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
      */
     private $originalDocumentReference = [
         
@@ -283,7 +283,7 @@ class RetailEventType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -300,7 +300,7 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -315,7 +315,7 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -330,7 +330,7 @@ class RetailEventType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -345,7 +345,7 @@ class RetailEventType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -359,7 +359,7 @@ class RetailEventType
      *  Event Comment
      *  Event Comment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[] $eventComment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[] $eventComment
      */
     private $eventComment = [
         
@@ -375,7 +375,7 @@ class RetailEventType
      *  Promotional Event
      *  Promotional Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent
      */
     private $promotionalEvent = null;
 
@@ -389,7 +389,7 @@ class RetailEventType
      *  Miscellaneous Event
      *  Miscellaneous Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent
      */
     private $miscellaneousEvent = null;
 
@@ -399,9 +399,9 @@ class RetailEventType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -438,7 +438,7 @@ class RetailEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -450,7 +450,7 @@ class RetailEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -472,7 +472,7 @@ class RetailEventType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -492,10 +492,10 @@ class RetailEventType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -514,7 +514,7 @@ class RetailEventType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -534,10 +534,10 @@ class RetailEventType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -556,7 +556,7 @@ class RetailEventType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -576,10 +576,10 @@ class RetailEventType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -598,7 +598,7 @@ class RetailEventType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -618,10 +618,10 @@ class RetailEventType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -640,7 +640,7 @@ class RetailEventType
      *  Identifier. Type
      *  Retail Event Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -660,10 +660,10 @@ class RetailEventType
      *  Identifier. Type
      *  Retail Event Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -723,7 +723,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -742,10 +742,10 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -846,9 +846,9 @@ class RetailEventType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -906,7 +906,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -925,7 +925,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -946,7 +946,7 @@ class RetailEventType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName
      */
     public function getRetailEventName()
     {
@@ -965,10 +965,10 @@ class RetailEventType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName
      * @return self
      */
-    public function setRetailEventName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName = null)
+    public function setRetailEventName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventName $retailEventName = null)
     {
         $this->retailEventName = $retailEventName;
         return $this;
@@ -986,7 +986,7 @@ class RetailEventType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode
      */
     public function getRetailEventStatusCode()
     {
@@ -1005,10 +1005,10 @@ class RetailEventType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode
      * @return self
      */
-    public function setRetailEventStatusCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode)
+    public function setRetailEventStatusCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetailEventStatusCode $retailEventStatusCode)
     {
         $this->retailEventStatusCode = $retailEventStatusCode;
         return $this;
@@ -1026,7 +1026,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID
      */
     public function getSellerEventID()
     {
@@ -1045,10 +1045,10 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID
      * @return self
      */
-    public function setSellerEventID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID = null)
+    public function setSellerEventID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SellerEventID $sellerEventID = null)
     {
         $this->sellerEventID = $sellerEventID;
         return $this;
@@ -1066,7 +1066,7 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID
      */
     public function getBuyerEventID()
     {
@@ -1085,10 +1085,10 @@ class RetailEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID
      * @return self
      */
-    public function setBuyerEventID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID = null)
+    public function setBuyerEventID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerEventID $buyerEventID = null)
     {
         $this->buyerEventID = $buyerEventID;
         return $this;
@@ -1107,9 +1107,9 @@ class RetailEventType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -1167,7 +1167,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -1186,7 +1186,7 @@ class RetailEventType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -1207,7 +1207,7 @@ class RetailEventType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -1226,10 +1226,10 @@ class RetailEventType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
+    public function setPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
     {
         $this->period = $period;
         return $this;
@@ -1249,9 +1249,9 @@ class RetailEventType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      */
-    public function addToOriginalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference)
+    public function addToOriginalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference)
     {
         $this->originalDocumentReference[] = $originalDocumentReference;
         return $this;
@@ -1312,7 +1312,7 @@ class RetailEventType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[]
      */
     public function getOriginalDocumentReference()
     {
@@ -1332,7 +1332,7 @@ class RetailEventType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference[] $originalDocumentReference
      * @return self
      */
     public function setOriginalDocumentReference(?array $originalDocumentReference = null)
@@ -1354,9 +1354,9 @@ class RetailEventType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1414,7 +1414,7 @@ class RetailEventType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1433,7 +1433,7 @@ class RetailEventType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1455,7 +1455,7 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1475,10 +1475,10 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
+    public function setSenderParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SenderParty $senderParty)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1497,7 +1497,7 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1517,10 +1517,10 @@ class RetailEventType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1539,7 +1539,7 @@ class RetailEventType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -1559,10 +1559,10 @@ class RetailEventType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
+    public function setBuyerCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -1581,7 +1581,7 @@ class RetailEventType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -1601,10 +1601,10 @@ class RetailEventType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -1623,9 +1623,9 @@ class RetailEventType
      *  Event Comment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment $eventComment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment $eventComment
      */
-    public function addToEventComment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment $eventComment)
+    public function addToEventComment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment $eventComment)
     {
         $this->eventComment[] = $eventComment;
         return $this;
@@ -1683,7 +1683,7 @@ class RetailEventType
      *  Event Comment
      *  Event Comment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[]
      */
     public function getEventComment()
     {
@@ -1702,7 +1702,7 @@ class RetailEventType
      *  Event Comment
      *  Event Comment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[] $eventComment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EventComment[] $eventComment
      * @return self
      */
     public function setEventComment(?array $eventComment = null)
@@ -1723,7 +1723,7 @@ class RetailEventType
      *  Promotional Event
      *  Promotional Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent
      */
     public function getPromotionalEvent()
     {
@@ -1742,10 +1742,10 @@ class RetailEventType
      *  Promotional Event
      *  Promotional Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent
      * @return self
      */
-    public function setPromotionalEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent = null)
+    public function setPromotionalEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PromotionalEvent $promotionalEvent = null)
     {
         $this->promotionalEvent = $promotionalEvent;
         return $this;
@@ -1763,7 +1763,7 @@ class RetailEventType
      *  Miscellaneous Event
      *  Miscellaneous Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent
      */
     public function getMiscellaneousEvent()
     {
@@ -1782,10 +1782,10 @@ class RetailEventType
      *  Miscellaneous Event
      *  Miscellaneous Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent
      * @return self
      */
-    public function setMiscellaneousEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent = null)
+    public function setMiscellaneousEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MiscellaneousEvent $miscellaneousEvent = null)
     {
         $this->miscellaneousEvent = $miscellaneousEvent;
         return $this;

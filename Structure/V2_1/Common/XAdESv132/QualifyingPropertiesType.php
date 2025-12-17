@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing QualifyingPropertiesType
@@ -21,12 +21,12 @@ class QualifyingPropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties
      */
     private $signedProperties = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties
      */
     private $unsignedProperties = null;
 
@@ -77,7 +77,7 @@ class QualifyingPropertiesType
     /**
      * Gets as signedProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType
      */
     public function getSignedProperties()
     {
@@ -87,10 +87,10 @@ class QualifyingPropertiesType
     /**
      * Sets a new signedProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties
      * @return self
      */
-    public function setSignedProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties = null)
+    public function setSignedProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedPropertiesType $signedProperties = null)
     {
         $this->signedProperties = $signedProperties;
         return $this;
@@ -99,7 +99,7 @@ class QualifyingPropertiesType
     /**
      * Gets as unsignedProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType
      */
     public function getUnsignedProperties()
     {
@@ -109,10 +109,10 @@ class QualifyingPropertiesType
     /**
      * Sets a new unsignedProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties
      * @return self
      */
-    public function setUnsignedProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties = null)
+    public function setUnsignedProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedPropertiesType $unsignedProperties = null)
     {
         $this->unsignedProperties = $unsignedProperties;
         return $this;

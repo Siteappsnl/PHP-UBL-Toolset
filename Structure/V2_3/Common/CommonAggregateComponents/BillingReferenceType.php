@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing BillingReferenceType
@@ -16,7 +16,7 @@ class BillingReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference
      */
     private $invoiceDocumentReference = null;
 
@@ -46,7 +46,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference
      */
     private $selfBilledInvoiceDocumentReference = null;
 
@@ -61,7 +61,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference
      */
     private $creditNoteDocumentReference = null;
 
@@ -76,7 +76,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference
      */
     private $selfBilledCreditNoteDocumentReference = null;
 
@@ -91,7 +91,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference
      */
     private $debitNoteDocumentReference = null;
 
@@ -106,7 +106,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference
      */
     private $reminderDocumentReference = null;
 
@@ -121,7 +121,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
     private $additionalDocumentReference = null;
 
@@ -135,7 +135,7 @@ class BillingReferenceType
      *  Billing Reference Line
      *  Billing Reference Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[] $billingReferenceLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[] $billingReferenceLine
      */
     private $billingReferenceLine = [
         
@@ -147,9 +147,9 @@ class BillingReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -186,7 +186,7 @@ class BillingReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -198,7 +198,7 @@ class BillingReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -220,7 +220,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference
      */
     public function getInvoiceDocumentReference()
     {
@@ -240,10 +240,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference
      * @return self
      */
-    public function setInvoiceDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference = null)
+    public function setInvoiceDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceDocumentReference $invoiceDocumentReference = null)
     {
         $this->invoiceDocumentReference = $invoiceDocumentReference;
         return $this;
@@ -262,7 +262,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference
      */
     public function getSelfBilledInvoiceDocumentReference()
     {
@@ -282,10 +282,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference
      * @return self
      */
-    public function setSelfBilledInvoiceDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference = null)
+    public function setSelfBilledInvoiceDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledInvoiceDocumentReference $selfBilledInvoiceDocumentReference = null)
     {
         $this->selfBilledInvoiceDocumentReference = $selfBilledInvoiceDocumentReference;
         return $this;
@@ -304,7 +304,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference
      */
     public function getCreditNoteDocumentReference()
     {
@@ -324,10 +324,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference
      * @return self
      */
-    public function setCreditNoteDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference = null)
+    public function setCreditNoteDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteDocumentReference $creditNoteDocumentReference = null)
     {
         $this->creditNoteDocumentReference = $creditNoteDocumentReference;
         return $this;
@@ -346,7 +346,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference
      */
     public function getSelfBilledCreditNoteDocumentReference()
     {
@@ -366,10 +366,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference
      * @return self
      */
-    public function setSelfBilledCreditNoteDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference = null)
+    public function setSelfBilledCreditNoteDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SelfBilledCreditNoteDocumentReference $selfBilledCreditNoteDocumentReference = null)
     {
         $this->selfBilledCreditNoteDocumentReference = $selfBilledCreditNoteDocumentReference;
         return $this;
@@ -388,7 +388,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference
      */
     public function getDebitNoteDocumentReference()
     {
@@ -408,10 +408,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference
      * @return self
      */
-    public function setDebitNoteDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference = null)
+    public function setDebitNoteDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DebitNoteDocumentReference $debitNoteDocumentReference = null)
     {
         $this->debitNoteDocumentReference = $debitNoteDocumentReference;
         return $this;
@@ -430,7 +430,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference
      */
     public function getReminderDocumentReference()
     {
@@ -450,10 +450,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference
      * @return self
      */
-    public function setReminderDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference = null)
+    public function setReminderDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReminderDocumentReference $reminderDocumentReference = null)
     {
         $this->reminderDocumentReference = $reminderDocumentReference;
         return $this;
@@ -472,7 +472,7 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference
      */
     public function getAdditionalDocumentReference()
     {
@@ -492,10 +492,10 @@ class BillingReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      * @return self
      */
-    public function setAdditionalDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference = null)
+    public function setAdditionalDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference = null)
     {
         $this->additionalDocumentReference = $additionalDocumentReference;
         return $this;
@@ -514,9 +514,9 @@ class BillingReferenceType
      *  Billing Reference Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine $billingReferenceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine $billingReferenceLine
      */
-    public function addToBillingReferenceLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine $billingReferenceLine)
+    public function addToBillingReferenceLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine $billingReferenceLine)
     {
         $this->billingReferenceLine[] = $billingReferenceLine;
         return $this;
@@ -574,7 +574,7 @@ class BillingReferenceType
      *  Billing Reference Line
      *  Billing Reference Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[]
      */
     public function getBillingReferenceLine()
     {
@@ -593,7 +593,7 @@ class BillingReferenceType
      *  Billing Reference Line
      *  Billing Reference Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[] $billingReferenceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReferenceLine[] $billingReferenceLine
      * @return self
      */
     public function setBillingReferenceLine(?array $billingReferenceLine = null)

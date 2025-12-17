@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportScheduleType
@@ -23,7 +23,7 @@ class TransportScheduleType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      */
     private $sequenceNumeric = null;
 
@@ -65,7 +65,7 @@ class TransportScheduleType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
      */
     private $reliabilityPercent = null;
 
@@ -79,7 +79,7 @@ class TransportScheduleType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
      */
     private $remarks = [
         
@@ -96,7 +96,7 @@ class TransportScheduleType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation
      */
     private $statusLocation = null;
 
@@ -111,7 +111,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
      */
     private $actualArrivalTransportEvent = null;
 
@@ -126,7 +126,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
      */
     private $actualDepartureTransportEvent = null;
 
@@ -141,7 +141,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
      */
     private $estimatedDepartureTransportEvent = null;
 
@@ -156,7 +156,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
      */
     private $estimatedArrivalTransportEvent = null;
 
@@ -171,7 +171,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
      */
     private $plannedDepartureTransportEvent = null;
 
@@ -186,7 +186,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
      */
     private $plannedArrivalTransportEvent = null;
 
@@ -202,7 +202,7 @@ class TransportScheduleType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
      */
     public function getSequenceNumeric()
     {
@@ -221,10 +221,10 @@ class TransportScheduleType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      * @return self
      */
-    public function setSequenceNumeric(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
+    public function setSequenceNumeric(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
     {
         $this->sequenceNumeric = $sequenceNumeric;
         return $this;
@@ -322,7 +322,7 @@ class TransportScheduleType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent
      */
     public function getReliabilityPercent()
     {
@@ -341,10 +341,10 @@ class TransportScheduleType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
      * @return self
      */
-    public function setReliabilityPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent = null)
+    public function setReliabilityPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent = null)
     {
         $this->reliabilityPercent = $reliabilityPercent;
         return $this;
@@ -363,9 +363,9 @@ class TransportScheduleType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks
      */
-    public function addToRemarks(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks)
+    public function addToRemarks(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks)
     {
         $this->remarks[] = $remarks;
         return $this;
@@ -423,7 +423,7 @@ class TransportScheduleType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[]
      */
     public function getRemarks()
     {
@@ -442,7 +442,7 @@ class TransportScheduleType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
      * @return self
      */
     public function setRemarks(?array $remarks = null)
@@ -464,7 +464,7 @@ class TransportScheduleType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation
      */
     public function getStatusLocation()
     {
@@ -484,10 +484,10 @@ class TransportScheduleType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation
      * @return self
      */
-    public function setStatusLocation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation)
+    public function setStatusLocation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\StatusLocation $statusLocation)
     {
         $this->statusLocation = $statusLocation;
         return $this;
@@ -506,7 +506,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent
      */
     public function getActualArrivalTransportEvent()
     {
@@ -526,10 +526,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
      * @return self
      */
-    public function setActualArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent = null)
+    public function setActualArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent = null)
     {
         $this->actualArrivalTransportEvent = $actualArrivalTransportEvent;
         return $this;
@@ -548,7 +548,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent
      */
     public function getActualDepartureTransportEvent()
     {
@@ -568,10 +568,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
      * @return self
      */
-    public function setActualDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent = null)
+    public function setActualDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent = null)
     {
         $this->actualDepartureTransportEvent = $actualDepartureTransportEvent;
         return $this;
@@ -590,7 +590,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent
      */
     public function getEstimatedDepartureTransportEvent()
     {
@@ -610,10 +610,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
      * @return self
      */
-    public function setEstimatedDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent = null)
+    public function setEstimatedDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent = null)
     {
         $this->estimatedDepartureTransportEvent = $estimatedDepartureTransportEvent;
         return $this;
@@ -632,7 +632,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent
      */
     public function getEstimatedArrivalTransportEvent()
     {
@@ -652,10 +652,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
      * @return self
      */
-    public function setEstimatedArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent = null)
+    public function setEstimatedArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent = null)
     {
         $this->estimatedArrivalTransportEvent = $estimatedArrivalTransportEvent;
         return $this;
@@ -674,7 +674,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent
      */
     public function getPlannedDepartureTransportEvent()
     {
@@ -694,10 +694,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
      * @return self
      */
-    public function setPlannedDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent = null)
+    public function setPlannedDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent = null)
     {
         $this->plannedDepartureTransportEvent = $plannedDepartureTransportEvent;
         return $this;
@@ -716,7 +716,7 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent
      */
     public function getPlannedArrivalTransportEvent()
     {
@@ -736,10 +736,10 @@ class TransportScheduleType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
      * @return self
      */
-    public function setPlannedArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent = null)
+    public function setPlannedArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent = null)
     {
         $this->plannedArrivalTransportEvent = $plannedArrivalTransportEvent;
         return $this;

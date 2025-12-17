@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContractType
@@ -24,7 +24,7 @@ class ContractType
      *  Identifier. Type
      *  CC23
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -94,7 +94,7 @@ class ContractType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode
      */
     private $contractTypeCode = null;
 
@@ -108,7 +108,7 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType
      */
     private $contractType = null;
 
@@ -123,7 +123,7 @@ class ContractType
      *  Text. Type
      *  Remarks
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -139,7 +139,7 @@ class ContractType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -153,7 +153,7 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -170,7 +170,7 @@ class ContractType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -185,7 +185,7 @@ class ContractType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
      */
     private $contractDocumentReference = [
         
@@ -202,7 +202,7 @@ class ContractType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod
      */
     private $nominationPeriod = null;
 
@@ -217,7 +217,7 @@ class ContractType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery
      */
     private $contractualDelivery = null;
 
@@ -234,7 +234,7 @@ class ContractType
      *  Identifier. Type
      *  CC23
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -254,10 +254,10 @@ class ContractType
      *  Identifier. Type
      *  CC23
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -435,7 +435,7 @@ class ContractType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode
      */
     public function getContractTypeCode()
     {
@@ -454,10 +454,10 @@ class ContractType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode
      * @return self
      */
-    public function setContractTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode = null)
+    public function setContractTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractTypeCode $contractTypeCode = null)
     {
         $this->contractTypeCode = $contractTypeCode;
         return $this;
@@ -475,7 +475,7 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType
      */
     public function getContractType()
     {
@@ -494,10 +494,10 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType
      * @return self
      */
-    public function setContractType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType = null)
+    public function setContractType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractType $contractType = null)
     {
         $this->contractType = $contractType;
         return $this;
@@ -517,9 +517,9 @@ class ContractType
      *  Remarks
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -580,7 +580,7 @@ class ContractType
      *  Text. Type
      *  Remarks
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -600,7 +600,7 @@ class ContractType
      *  Text. Type
      *  Remarks
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -621,7 +621,7 @@ class ContractType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -640,10 +640,10 @@ class ContractType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -662,9 +662,9 @@ class ContractType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -722,7 +722,7 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -741,7 +741,7 @@ class ContractType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -763,7 +763,7 @@ class ContractType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -783,10 +783,10 @@ class ContractType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -806,9 +806,9 @@ class ContractType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
      */
-    public function addToContractDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference)
+    public function addToContractDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference)
     {
         $this->contractDocumentReference[] = $contractDocumentReference;
         return $this;
@@ -869,7 +869,7 @@ class ContractType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[]
      */
     public function getContractDocumentReference()
     {
@@ -889,7 +889,7 @@ class ContractType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
      * @return self
      */
     public function setContractDocumentReference(?array $contractDocumentReference = null)
@@ -911,7 +911,7 @@ class ContractType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod
      */
     public function getNominationPeriod()
     {
@@ -931,10 +931,10 @@ class ContractType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod
      * @return self
      */
-    public function setNominationPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod = null)
+    public function setNominationPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NominationPeriod $nominationPeriod = null)
     {
         $this->nominationPeriod = $nominationPeriod;
         return $this;
@@ -953,7 +953,7 @@ class ContractType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery
      */
     public function getContractualDelivery()
     {
@@ -973,10 +973,10 @@ class ContractType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery
      * @return self
      */
-    public function setContractualDelivery(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery = null)
+    public function setContractualDelivery(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractualDelivery $contractualDelivery = null)
     {
         $this->contractualDelivery = $contractualDelivery;
         return $this;

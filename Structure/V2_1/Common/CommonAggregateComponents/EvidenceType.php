@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EvidenceType
@@ -23,7 +23,7 @@ class EvidenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class EvidenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode
      */
     private $evidenceTypeCode = null;
 
@@ -51,7 +51,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -68,7 +68,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[] $candidateStatement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[] $candidateStatement
      */
     private $candidateStatement = [
         
@@ -85,7 +85,7 @@ class EvidenceType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty
      */
     private $evidenceIssuingParty = null;
 
@@ -99,7 +99,7 @@ class EvidenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
     private $documentReference = null;
 
@@ -113,7 +113,7 @@ class EvidenceType
      *  Language
      *  Language
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
      */
     private $language = null;
 
@@ -129,7 +129,7 @@ class EvidenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -148,10 +148,10 @@ class EvidenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -169,7 +169,7 @@ class EvidenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode
      */
     public function getEvidenceTypeCode()
     {
@@ -188,10 +188,10 @@ class EvidenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode
      * @return self
      */
-    public function setEvidenceTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode = null)
+    public function setEvidenceTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvidenceTypeCode $evidenceTypeCode = null)
     {
         $this->evidenceTypeCode = $evidenceTypeCode;
         return $this;
@@ -210,9 +210,9 @@ class EvidenceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -270,7 +270,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -289,7 +289,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -312,9 +312,9 @@ class EvidenceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement $candidateStatement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement $candidateStatement
      */
-    public function addToCandidateStatement(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement $candidateStatement)
+    public function addToCandidateStatement(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement $candidateStatement)
     {
         $this->candidateStatement[] = $candidateStatement;
         return $this;
@@ -375,7 +375,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[]
      */
     public function getCandidateStatement()
     {
@@ -395,7 +395,7 @@ class EvidenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[] $candidateStatement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CandidateStatement[] $candidateStatement
      * @return self
      */
     public function setCandidateStatement(?array $candidateStatement = null)
@@ -417,7 +417,7 @@ class EvidenceType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty
      */
     public function getEvidenceIssuingParty()
     {
@@ -437,10 +437,10 @@ class EvidenceType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty
      * @return self
      */
-    public function setEvidenceIssuingParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty = null)
+    public function setEvidenceIssuingParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceIssuingParty $evidenceIssuingParty = null)
     {
         $this->evidenceIssuingParty = $evidenceIssuingParty;
         return $this;
@@ -458,7 +458,7 @@ class EvidenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference
      */
     public function getDocumentReference()
     {
@@ -477,10 +477,10 @@ class EvidenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      * @return self
      */
-    public function setDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
+    public function setDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
     {
         $this->documentReference = $documentReference;
         return $this;
@@ -498,7 +498,7 @@ class EvidenceType
      *  Language
      *  Language
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language
      */
     public function getLanguage()
     {
@@ -517,10 +517,10 @@ class EvidenceType
      *  Language
      *  Language
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
      * @return self
      */
-    public function setLanguage(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language = null)
+    public function setLanguage(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language = null)
     {
         $this->language = $language;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ExpressionOfInterestRequest;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ExpressionOfInterestRequest;
 
 /**
  * Class representing ExpressionOfInterestRequest

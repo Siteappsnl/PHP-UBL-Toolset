@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 
 /**
  * Class representing KeyValueType
@@ -11,19 +11,19 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 class KeyValueType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue
      */
     private $dSAKeyValue = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue
      */
     private $rSAKeyValue = null;
 
     /**
      * Gets as dSAKeyValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue
      */
     public function getDSAKeyValue()
     {
@@ -33,10 +33,10 @@ class KeyValueType
     /**
      * Sets a new dSAKeyValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue
      * @return self
      */
-    public function setDSAKeyValue(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue = null)
+    public function setDSAKeyValue(?\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\DSAKeyValue $dSAKeyValue = null)
     {
         $this->dSAKeyValue = $dSAKeyValue;
         return $this;
@@ -45,7 +45,7 @@ class KeyValueType
     /**
      * Gets as rSAKeyValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue
      */
     public function getRSAKeyValue()
     {
@@ -55,10 +55,10 @@ class KeyValueType
     /**
      * Sets a new rSAKeyValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue
      * @return self
      */
-    public function setRSAKeyValue(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue = null)
+    public function setRSAKeyValue(?\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\RSAKeyValue $rSAKeyValue = null)
     {
         $this->rSAKeyValue = $rSAKeyValue;
         return $this;

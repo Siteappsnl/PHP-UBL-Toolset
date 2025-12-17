@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing MaritimeHealthDeclarationType
@@ -16,7 +16,7 @@ class MaritimeHealthDeclarationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class MaritimeHealthDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -180,7 +180,7 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity
      */
     private $totalDeadPersonQuantity = null;
 
@@ -195,7 +195,7 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity
      */
     private $totalIllPersonQuantity = null;
 
@@ -210,7 +210,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[] $sickAnimalDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[] $sickAnimalDescription
      */
     private $sickAnimalDescription = [
         
@@ -226,7 +226,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[] $stowawayDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[] $stowawayDescription
      */
     private $stowawayDescription = [
         
@@ -257,7 +257,7 @@ class MaritimeHealthDeclarationType
      *  WHO Affected Area Visit
      *  WHO Affected Area Visit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[] $wHOAffectedAreaVisit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[] $wHOAffectedAreaVisit
      */
     private $wHOAffectedAreaVisit = [
         
@@ -273,7 +273,7 @@ class MaritimeHealthDeclarationType
      *  Personnel Health Incident
      *  Personnel Health Incident
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[] $personnelHealthIncident
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[] $personnelHealthIncident
      */
     private $personnelHealthIncident = [
         
@@ -289,7 +289,7 @@ class MaritimeHealthDeclarationType
      *  Sanitary Measure
      *  Sanitary Measure
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[] $sanitaryMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[] $sanitaryMeasure
      */
     private $sanitaryMeasure = [
         
@@ -306,7 +306,7 @@ class MaritimeHealthDeclarationType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation
      */
     private $placeOfReportLocation = null;
 
@@ -321,7 +321,7 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate
      */
     private $medicalCertificate = null;
 
@@ -336,7 +336,7 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate
      */
     private $shipSanitationControlCertificate = null;
 
@@ -351,7 +351,7 @@ class MaritimeHealthDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[] $shipSanitationControlExemptionDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[] $shipSanitationControlExemptionDocumentReference
      */
     private $shipSanitationControlExemptionDocumentReference = [
         
@@ -363,9 +363,9 @@ class MaritimeHealthDeclarationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -402,7 +402,7 @@ class MaritimeHealthDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -414,7 +414,7 @@ class MaritimeHealthDeclarationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -435,7 +435,7 @@ class MaritimeHealthDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -454,10 +454,10 @@ class MaritimeHealthDeclarationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -854,7 +854,7 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity
      */
     public function getTotalDeadPersonQuantity()
     {
@@ -874,10 +874,10 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity
      * @return self
      */
-    public function setTotalDeadPersonQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity = null)
+    public function setTotalDeadPersonQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDeadPersonQuantity $totalDeadPersonQuantity = null)
     {
         $this->totalDeadPersonQuantity = $totalDeadPersonQuantity;
         return $this;
@@ -896,7 +896,7 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity
      */
     public function getTotalIllPersonQuantity()
     {
@@ -916,10 +916,10 @@ class MaritimeHealthDeclarationType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity
      * @return self
      */
-    public function setTotalIllPersonQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity = null)
+    public function setTotalIllPersonQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalIllPersonQuantity $totalIllPersonQuantity = null)
     {
         $this->totalIllPersonQuantity = $totalIllPersonQuantity;
         return $this;
@@ -939,9 +939,9 @@ class MaritimeHealthDeclarationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription $sickAnimalDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription $sickAnimalDescription
      */
-    public function addToSickAnimalDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription $sickAnimalDescription)
+    public function addToSickAnimalDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription $sickAnimalDescription)
     {
         $this->sickAnimalDescription[] = $sickAnimalDescription;
         return $this;
@@ -1002,7 +1002,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[]
      */
     public function getSickAnimalDescription()
     {
@@ -1022,7 +1022,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[] $sickAnimalDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SickAnimalDescription[] $sickAnimalDescription
      * @return self
      */
     public function setSickAnimalDescription(?array $sickAnimalDescription = null)
@@ -1044,9 +1044,9 @@ class MaritimeHealthDeclarationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription $stowawayDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription $stowawayDescription
      */
-    public function addToStowawayDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription $stowawayDescription)
+    public function addToStowawayDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription $stowawayDescription)
     {
         $this->stowawayDescription[] = $stowawayDescription;
         return $this;
@@ -1104,7 +1104,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[]
      */
     public function getStowawayDescription()
     {
@@ -1123,7 +1123,7 @@ class MaritimeHealthDeclarationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[] $stowawayDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StowawayDescription[] $stowawayDescription
      * @return self
      */
     public function setStowawayDescription(?array $stowawayDescription = null)
@@ -1187,9 +1187,9 @@ class MaritimeHealthDeclarationType
      *  WHO Affected Area Visit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit $wHOAffectedAreaVisit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit $wHOAffectedAreaVisit
      */
-    public function addToWHOAffectedAreaVisit(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit $wHOAffectedAreaVisit)
+    public function addToWHOAffectedAreaVisit(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit $wHOAffectedAreaVisit)
     {
         $this->wHOAffectedAreaVisit[] = $wHOAffectedAreaVisit;
         return $this;
@@ -1247,7 +1247,7 @@ class MaritimeHealthDeclarationType
      *  WHO Affected Area Visit
      *  WHO Affected Area Visit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[]
      */
     public function getWHOAffectedAreaVisit()
     {
@@ -1266,7 +1266,7 @@ class MaritimeHealthDeclarationType
      *  WHO Affected Area Visit
      *  WHO Affected Area Visit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[] $wHOAffectedAreaVisit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaVisit[] $wHOAffectedAreaVisit
      * @return self
      */
     public function setWHOAffectedAreaVisit(?array $wHOAffectedAreaVisit = null)
@@ -1288,9 +1288,9 @@ class MaritimeHealthDeclarationType
      *  Personnel Health Incident
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident $personnelHealthIncident
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident $personnelHealthIncident
      */
-    public function addToPersonnelHealthIncident(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident $personnelHealthIncident)
+    public function addToPersonnelHealthIncident(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident $personnelHealthIncident)
     {
         $this->personnelHealthIncident[] = $personnelHealthIncident;
         return $this;
@@ -1348,7 +1348,7 @@ class MaritimeHealthDeclarationType
      *  Personnel Health Incident
      *  Personnel Health Incident
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[]
      */
     public function getPersonnelHealthIncident()
     {
@@ -1367,7 +1367,7 @@ class MaritimeHealthDeclarationType
      *  Personnel Health Incident
      *  Personnel Health Incident
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[] $personnelHealthIncident
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PersonnelHealthIncident[] $personnelHealthIncident
      * @return self
      */
     public function setPersonnelHealthIncident(?array $personnelHealthIncident = null)
@@ -1389,9 +1389,9 @@ class MaritimeHealthDeclarationType
      *  Sanitary Measure
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure $sanitaryMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure $sanitaryMeasure
      */
-    public function addToSanitaryMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure $sanitaryMeasure)
+    public function addToSanitaryMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure $sanitaryMeasure)
     {
         $this->sanitaryMeasure[] = $sanitaryMeasure;
         return $this;
@@ -1449,7 +1449,7 @@ class MaritimeHealthDeclarationType
      *  Sanitary Measure
      *  Sanitary Measure
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[]
      */
     public function getSanitaryMeasure()
     {
@@ -1468,7 +1468,7 @@ class MaritimeHealthDeclarationType
      *  Sanitary Measure
      *  Sanitary Measure
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[] $sanitaryMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SanitaryMeasure[] $sanitaryMeasure
      * @return self
      */
     public function setSanitaryMeasure(?array $sanitaryMeasure = null)
@@ -1490,7 +1490,7 @@ class MaritimeHealthDeclarationType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation
      */
     public function getPlaceOfReportLocation()
     {
@@ -1510,10 +1510,10 @@ class MaritimeHealthDeclarationType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation
      * @return self
      */
-    public function setPlaceOfReportLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation = null)
+    public function setPlaceOfReportLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlaceOfReportLocation $placeOfReportLocation = null)
     {
         $this->placeOfReportLocation = $placeOfReportLocation;
         return $this;
@@ -1532,7 +1532,7 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate
      */
     public function getMedicalCertificate()
     {
@@ -1552,10 +1552,10 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate
      * @return self
      */
-    public function setMedicalCertificate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate = null)
+    public function setMedicalCertificate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MedicalCertificate $medicalCertificate = null)
     {
         $this->medicalCertificate = $medicalCertificate;
         return $this;
@@ -1574,7 +1574,7 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate
      */
     public function getShipSanitationControlCertificate()
     {
@@ -1594,10 +1594,10 @@ class MaritimeHealthDeclarationType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate
      * @return self
      */
-    public function setShipSanitationControlCertificate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate = null)
+    public function setShipSanitationControlCertificate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlCertificate $shipSanitationControlCertificate = null)
     {
         $this->shipSanitationControlCertificate = $shipSanitationControlCertificate;
         return $this;
@@ -1617,9 +1617,9 @@ class MaritimeHealthDeclarationType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference $shipSanitationControlExemptionDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference $shipSanitationControlExemptionDocumentReference
      */
-    public function addToShipSanitationControlExemptionDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference $shipSanitationControlExemptionDocumentReference)
+    public function addToShipSanitationControlExemptionDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference $shipSanitationControlExemptionDocumentReference)
     {
         $this->shipSanitationControlExemptionDocumentReference[] = $shipSanitationControlExemptionDocumentReference;
         return $this;
@@ -1680,7 +1680,7 @@ class MaritimeHealthDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[]
      */
     public function getShipSanitationControlExemptionDocumentReference()
     {
@@ -1700,7 +1700,7 @@ class MaritimeHealthDeclarationType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[] $shipSanitationControlExemptionDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipSanitationControlExemptionDocumentReference[] $shipSanitationControlExemptionDocumentReference
      * @return self
      */
     public function setShipSanitationControlExemptionDocumentReference(?array $shipSanitationControlExemptionDocumentReference = null)

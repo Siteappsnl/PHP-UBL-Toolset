@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemPropertyRangeType
@@ -16,7 +16,7 @@ class ItemPropertyRangeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue
      */
     private $minimumValue = null;
 
@@ -46,7 +46,7 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue
      */
     private $maximumValue = null;
 
@@ -56,9 +56,9 @@ class ItemPropertyRangeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -95,7 +95,7 @@ class ItemPropertyRangeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -107,7 +107,7 @@ class ItemPropertyRangeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -129,7 +129,7 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue
      */
     public function getMinimumValue()
     {
@@ -149,10 +149,10 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue
      * @return self
      */
-    public function setMinimumValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue = null)
+    public function setMinimumValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValue $minimumValue = null)
     {
         $this->minimumValue = $minimumValue;
         return $this;
@@ -171,7 +171,7 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue
      */
     public function getMaximumValue()
     {
@@ -191,10 +191,10 @@ class ItemPropertyRangeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue
      * @return self
      */
-    public function setMaximumValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue = null)
+    public function setMaximumValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValue $maximumValue = null)
     {
         $this->maximumValue = $maximumValue;
         return $this;

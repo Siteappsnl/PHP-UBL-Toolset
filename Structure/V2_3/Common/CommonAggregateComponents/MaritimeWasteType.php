@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing MaritimeWasteType
@@ -16,7 +16,7 @@ class MaritimeWasteType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class MaritimeWasteType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class MaritimeWasteType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -60,7 +60,7 @@ class MaritimeWasteType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode
      */
     private $wasteTypeCode = null;
 
@@ -74,7 +74,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure
      */
     private $toBeDeliveredMeasure = null;
 
@@ -88,7 +88,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure
      */
     private $retainedOnBoardMeasure = null;
 
@@ -102,7 +102,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure
      */
     private $maxDedicatedStorageCapacityMeasure = null;
 
@@ -116,7 +116,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure
      */
     private $estimatedGeneratedUntilNextPortMeasure = null;
 
@@ -131,7 +131,7 @@ class MaritimeWasteType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[] $remainingWasteDeliveryPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[] $remainingWasteDeliveryPortLocation
      */
     private $remainingWasteDeliveryPortLocation = [
         
@@ -143,9 +143,9 @@ class MaritimeWasteType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -182,7 +182,7 @@ class MaritimeWasteType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -194,7 +194,7 @@ class MaritimeWasteType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -215,7 +215,7 @@ class MaritimeWasteType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -234,10 +234,10 @@ class MaritimeWasteType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -256,9 +256,9 @@ class MaritimeWasteType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -316,7 +316,7 @@ class MaritimeWasteType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -335,7 +335,7 @@ class MaritimeWasteType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -356,7 +356,7 @@ class MaritimeWasteType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode
      */
     public function getWasteTypeCode()
     {
@@ -375,10 +375,10 @@ class MaritimeWasteType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode
      * @return self
      */
-    public function setWasteTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode = null)
+    public function setWasteTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WasteTypeCode $wasteTypeCode = null)
     {
         $this->wasteTypeCode = $wasteTypeCode;
         return $this;
@@ -396,7 +396,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure
      */
     public function getToBeDeliveredMeasure()
     {
@@ -415,10 +415,10 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure
      * @return self
      */
-    public function setToBeDeliveredMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure = null)
+    public function setToBeDeliveredMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ToBeDeliveredMeasure $toBeDeliveredMeasure = null)
     {
         $this->toBeDeliveredMeasure = $toBeDeliveredMeasure;
         return $this;
@@ -436,7 +436,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure
      */
     public function getRetainedOnBoardMeasure()
     {
@@ -455,10 +455,10 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure
      * @return self
      */
-    public function setRetainedOnBoardMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure = null)
+    public function setRetainedOnBoardMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RetainedOnBoardMeasure $retainedOnBoardMeasure = null)
     {
         $this->retainedOnBoardMeasure = $retainedOnBoardMeasure;
         return $this;
@@ -476,7 +476,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure
      */
     public function getMaxDedicatedStorageCapacityMeasure()
     {
@@ -495,10 +495,10 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure
      * @return self
      */
-    public function setMaxDedicatedStorageCapacityMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure = null)
+    public function setMaxDedicatedStorageCapacityMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaxDedicatedStorageCapacityMeasure $maxDedicatedStorageCapacityMeasure = null)
     {
         $this->maxDedicatedStorageCapacityMeasure = $maxDedicatedStorageCapacityMeasure;
         return $this;
@@ -516,7 +516,7 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure
      */
     public function getEstimatedGeneratedUntilNextPortMeasure()
     {
@@ -535,10 +535,10 @@ class MaritimeWasteType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure
      * @return self
      */
-    public function setEstimatedGeneratedUntilNextPortMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure = null)
+    public function setEstimatedGeneratedUntilNextPortMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedGeneratedUntilNextPortMeasure $estimatedGeneratedUntilNextPortMeasure = null)
     {
         $this->estimatedGeneratedUntilNextPortMeasure = $estimatedGeneratedUntilNextPortMeasure;
         return $this;
@@ -558,9 +558,9 @@ class MaritimeWasteType
      *  Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation $remainingWasteDeliveryPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation $remainingWasteDeliveryPortLocation
      */
-    public function addToRemainingWasteDeliveryPortLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation $remainingWasteDeliveryPortLocation)
+    public function addToRemainingWasteDeliveryPortLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation $remainingWasteDeliveryPortLocation)
     {
         $this->remainingWasteDeliveryPortLocation[] = $remainingWasteDeliveryPortLocation;
         return $this;
@@ -621,7 +621,7 @@ class MaritimeWasteType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[]
      */
     public function getRemainingWasteDeliveryPortLocation()
     {
@@ -641,7 +641,7 @@ class MaritimeWasteType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[] $remainingWasteDeliveryPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemainingWasteDeliveryPortLocation[] $remainingWasteDeliveryPortLocation
      * @return self
      */
     public function setRemainingWasteDeliveryPortLocation(?array $remainingWasteDeliveryPortLocation = null)

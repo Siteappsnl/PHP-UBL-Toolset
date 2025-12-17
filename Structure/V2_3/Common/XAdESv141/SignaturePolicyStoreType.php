@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141;
 
 /**
  * Class representing SignaturePolicyStoreType
@@ -16,7 +16,7 @@ class SignaturePolicyStoreType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification
      */
     private $sPDocSpecification = null;
 
@@ -55,7 +55,7 @@ class SignaturePolicyStoreType
     /**
      * Gets as sPDocSpecification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification
      */
     public function getSPDocSpecification()
     {
@@ -65,10 +65,10 @@ class SignaturePolicyStoreType
     /**
      * Sets a new sPDocSpecification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification
      * @return self
      */
-    public function setSPDocSpecification(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification)
+    public function setSPDocSpecification(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\SPDocSpecification $sPDocSpecification)
     {
         $this->sPDocSpecification = $sPDocSpecification;
         return $this;

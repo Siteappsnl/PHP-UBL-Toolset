@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing CounterSignatureType
@@ -11,14 +11,14 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class CounterSignatureType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature
      */
     private $signature = null;
 
     /**
      * Gets as signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature
      */
     public function getSignature()
     {
@@ -28,10 +28,10 @@ class CounterSignatureType
     /**
      * Sets a new signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature
      * @return self
      */
-    public function setSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature)
+    public function setSignature(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Signature $signature)
     {
         $this->signature = $signature;
         return $this;

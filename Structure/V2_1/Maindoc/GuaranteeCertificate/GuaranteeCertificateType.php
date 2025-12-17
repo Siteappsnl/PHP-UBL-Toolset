@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\GuaranteeCertificate;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\GuaranteeCertificate;
 
 /**
  * Class representing GuaranteeCertificateType
@@ -16,7 +16,7 @@ class GuaranteeCertificateType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -119,7 +119,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -133,7 +133,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      */
     private $contractFolderID = null;
 
@@ -175,7 +175,7 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
      */
     private $guaranteeTypeCode = null;
 
@@ -189,7 +189,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[] $purpose
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[] $purpose
      */
     private $purpose = [
         
@@ -205,7 +205,7 @@ class GuaranteeCertificateType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
      */
     private $liabilityAmount = null;
 
@@ -219,7 +219,7 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode
      */
     private $constitutionCode = null;
 
@@ -233,7 +233,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -250,7 +250,7 @@ class GuaranteeCertificateType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
      */
     private $applicablePeriod = null;
 
@@ -265,7 +265,7 @@ class GuaranteeCertificateType
      *  Regulation
      *  Regulation
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[] $applicableRegulation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[] $applicableRegulation
      */
     private $applicableRegulation = [
         
@@ -282,7 +282,7 @@ class GuaranteeCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[] $guaranteeDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[] $guaranteeDocumentReference
      */
     private $guaranteeDocumentReference = [
         
@@ -298,7 +298,7 @@ class GuaranteeCertificateType
      *  Immobilized Security
      *  Immobilized Security
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[] $immobilizedSecurity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[] $immobilizedSecurity
      */
     private $immobilizedSecurity = [
         
@@ -314,7 +314,7 @@ class GuaranteeCertificateType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -331,7 +331,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty
      */
     private $guarantorParty = null;
 
@@ -346,7 +346,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty
      */
     private $interestedParty = null;
 
@@ -361,7 +361,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty
      */
     private $beneficiaryParty = null;
 
@@ -371,9 +371,9 @@ class GuaranteeCertificateType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -410,7 +410,7 @@ class GuaranteeCertificateType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -422,7 +422,7 @@ class GuaranteeCertificateType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -444,7 +444,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -464,10 +464,10 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -486,7 +486,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -506,10 +506,10 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -528,7 +528,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -548,10 +548,10 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -570,7 +570,7 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -590,10 +590,10 @@ class GuaranteeCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -611,7 +611,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -630,10 +630,10 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -693,7 +693,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -712,10 +712,10 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -733,7 +733,7 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID
      */
     public function getContractFolderID()
     {
@@ -752,10 +752,10 @@ class GuaranteeCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      * @return self
      */
-    public function setContractFolderID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID)
+    public function setContractFolderID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID)
     {
         $this->contractFolderID = $contractFolderID;
         return $this;
@@ -853,7 +853,7 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode
      */
     public function getGuaranteeTypeCode()
     {
@@ -872,10 +872,10 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
      * @return self
      */
-    public function setGuaranteeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode = null)
+    public function setGuaranteeTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode = null)
     {
         $this->guaranteeTypeCode = $guaranteeTypeCode;
         return $this;
@@ -894,9 +894,9 @@ class GuaranteeCertificateType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose $purpose
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose $purpose
      */
-    public function addToPurpose(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose $purpose)
+    public function addToPurpose(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose $purpose)
     {
         $this->purpose[] = $purpose;
         return $this;
@@ -954,7 +954,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[]
      */
     public function getPurpose()
     {
@@ -973,7 +973,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[] $purpose
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Purpose[] $purpose
      * @return self
      */
     public function setPurpose(?array $purpose = null)
@@ -994,7 +994,7 @@ class GuaranteeCertificateType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount
      */
     public function getLiabilityAmount()
     {
@@ -1013,10 +1013,10 @@ class GuaranteeCertificateType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
      * @return self
      */
-    public function setLiabilityAmount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount)
+    public function setLiabilityAmount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount)
     {
         $this->liabilityAmount = $liabilityAmount;
         return $this;
@@ -1034,7 +1034,7 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode
      */
     public function getConstitutionCode()
     {
@@ -1053,10 +1053,10 @@ class GuaranteeCertificateType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode
      * @return self
      */
-    public function setConstitutionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode = null)
+    public function setConstitutionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConstitutionCode $constitutionCode = null)
     {
         $this->constitutionCode = $constitutionCode;
         return $this;
@@ -1075,9 +1075,9 @@ class GuaranteeCertificateType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1135,7 +1135,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1154,7 +1154,7 @@ class GuaranteeCertificateType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1176,7 +1176,7 @@ class GuaranteeCertificateType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod
      */
     public function getApplicablePeriod()
     {
@@ -1196,10 +1196,10 @@ class GuaranteeCertificateType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
      * @return self
      */
-    public function setApplicablePeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod = null)
+    public function setApplicablePeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod = null)
     {
         $this->applicablePeriod = $applicablePeriod;
         return $this;
@@ -1219,9 +1219,9 @@ class GuaranteeCertificateType
      *  Regulation
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation $applicableRegulation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation $applicableRegulation
      */
-    public function addToApplicableRegulation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation $applicableRegulation)
+    public function addToApplicableRegulation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation $applicableRegulation)
     {
         $this->applicableRegulation[] = $applicableRegulation;
         return $this;
@@ -1282,7 +1282,7 @@ class GuaranteeCertificateType
      *  Regulation
      *  Regulation
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[]
      */
     public function getApplicableRegulation()
     {
@@ -1302,7 +1302,7 @@ class GuaranteeCertificateType
      *  Regulation
      *  Regulation
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[] $applicableRegulation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableRegulation[] $applicableRegulation
      * @return self
      */
     public function setApplicableRegulation(?array $applicableRegulation = null)
@@ -1325,9 +1325,9 @@ class GuaranteeCertificateType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference $guaranteeDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference $guaranteeDocumentReference
      */
-    public function addToGuaranteeDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference $guaranteeDocumentReference)
+    public function addToGuaranteeDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference $guaranteeDocumentReference)
     {
         $this->guaranteeDocumentReference[] = $guaranteeDocumentReference;
         return $this;
@@ -1388,7 +1388,7 @@ class GuaranteeCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[]
      */
     public function getGuaranteeDocumentReference()
     {
@@ -1408,7 +1408,7 @@ class GuaranteeCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[] $guaranteeDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuaranteeDocumentReference[] $guaranteeDocumentReference
      * @return self
      */
     public function setGuaranteeDocumentReference(?array $guaranteeDocumentReference = null)
@@ -1430,9 +1430,9 @@ class GuaranteeCertificateType
      *  Immobilized Security
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity $immobilizedSecurity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity $immobilizedSecurity
      */
-    public function addToImmobilizedSecurity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity $immobilizedSecurity)
+    public function addToImmobilizedSecurity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity $immobilizedSecurity)
     {
         $this->immobilizedSecurity[] = $immobilizedSecurity;
         return $this;
@@ -1490,7 +1490,7 @@ class GuaranteeCertificateType
      *  Immobilized Security
      *  Immobilized Security
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[]
      */
     public function getImmobilizedSecurity()
     {
@@ -1509,7 +1509,7 @@ class GuaranteeCertificateType
      *  Immobilized Security
      *  Immobilized Security
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[] $immobilizedSecurity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImmobilizedSecurity[] $immobilizedSecurity
      * @return self
      */
     public function setImmobilizedSecurity(?array $immobilizedSecurity = null)
@@ -1531,9 +1531,9 @@ class GuaranteeCertificateType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1591,7 +1591,7 @@ class GuaranteeCertificateType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1610,7 +1610,7 @@ class GuaranteeCertificateType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(array $signature)
@@ -1632,7 +1632,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty
      */
     public function getGuarantorParty()
     {
@@ -1652,10 +1652,10 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty
      * @return self
      */
-    public function setGuarantorParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty)
+    public function setGuarantorParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuarantorParty $guarantorParty)
     {
         $this->guarantorParty = $guarantorParty;
         return $this;
@@ -1674,7 +1674,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty
      */
     public function getInterestedParty()
     {
@@ -1694,10 +1694,10 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty
      * @return self
      */
-    public function setInterestedParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty)
+    public function setInterestedParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InterestedParty $interestedParty)
     {
         $this->interestedParty = $interestedParty;
         return $this;
@@ -1716,7 +1716,7 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty
      */
     public function getBeneficiaryParty()
     {
@@ -1736,10 +1736,10 @@ class GuaranteeCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty
      * @return self
      */
-    public function setBeneficiaryParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty = null)
+    public function setBeneficiaryParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BeneficiaryParty $beneficiaryParty = null)
     {
         $this->beneficiaryParty = $beneficiaryParty;
         return $this;

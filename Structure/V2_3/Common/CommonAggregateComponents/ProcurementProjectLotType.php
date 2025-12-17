@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ProcurementProjectLotType
@@ -16,7 +16,7 @@ class ProcurementProjectLotType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[] $legalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[] $legalDocumentReference
      */
     private $legalDocumentReference = [
         
@@ -62,7 +62,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[] $technicalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[] $technicalDocumentReference
      */
     private $technicalDocumentReference = [
         
@@ -79,7 +79,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[] $requiredDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[] $requiredDocumentReference
      */
     private $requiredDocumentReference = [
         
@@ -96,7 +96,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[] $providedDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[] $providedDocumentReference
      */
     private $providedDocumentReference = [
         
@@ -113,7 +113,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -129,7 +129,7 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      */
     private $tenderingTerms = null;
 
@@ -143,7 +143,7 @@ class ProcurementProjectLotType
      *  Tendering Process
      *  Tendering Process
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
      */
     private $tenderingProcess = null;
 
@@ -157,7 +157,7 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      */
     private $procurementProject = null;
 
@@ -167,9 +167,9 @@ class ProcurementProjectLotType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -206,7 +206,7 @@ class ProcurementProjectLotType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -218,7 +218,7 @@ class ProcurementProjectLotType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -239,7 +239,7 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -258,10 +258,10 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -281,9 +281,9 @@ class ProcurementProjectLotType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference $legalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference $legalDocumentReference
      */
-    public function addToLegalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference $legalDocumentReference)
+    public function addToLegalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference $legalDocumentReference)
     {
         $this->legalDocumentReference[] = $legalDocumentReference;
         return $this;
@@ -344,7 +344,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[]
      */
     public function getLegalDocumentReference()
     {
@@ -364,7 +364,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[] $legalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalDocumentReference[] $legalDocumentReference
      * @return self
      */
     public function setLegalDocumentReference(?array $legalDocumentReference = null)
@@ -387,9 +387,9 @@ class ProcurementProjectLotType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference $technicalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference $technicalDocumentReference
      */
-    public function addToTechnicalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference $technicalDocumentReference)
+    public function addToTechnicalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference $technicalDocumentReference)
     {
         $this->technicalDocumentReference[] = $technicalDocumentReference;
         return $this;
@@ -450,7 +450,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[]
      */
     public function getTechnicalDocumentReference()
     {
@@ -470,7 +470,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[] $technicalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalDocumentReference[] $technicalDocumentReference
      * @return self
      */
     public function setTechnicalDocumentReference(?array $technicalDocumentReference = null)
@@ -493,9 +493,9 @@ class ProcurementProjectLotType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference $requiredDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference $requiredDocumentReference
      */
-    public function addToRequiredDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference $requiredDocumentReference)
+    public function addToRequiredDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference $requiredDocumentReference)
     {
         $this->requiredDocumentReference[] = $requiredDocumentReference;
         return $this;
@@ -556,7 +556,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[]
      */
     public function getRequiredDocumentReference()
     {
@@ -576,7 +576,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[] $requiredDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredDocumentReference[] $requiredDocumentReference
      * @return self
      */
     public function setRequiredDocumentReference(?array $requiredDocumentReference = null)
@@ -599,9 +599,9 @@ class ProcurementProjectLotType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference $providedDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference $providedDocumentReference
      */
-    public function addToProvidedDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference $providedDocumentReference)
+    public function addToProvidedDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference $providedDocumentReference)
     {
         $this->providedDocumentReference[] = $providedDocumentReference;
         return $this;
@@ -662,7 +662,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[]
      */
     public function getProvidedDocumentReference()
     {
@@ -682,7 +682,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[] $providedDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProvidedDocumentReference[] $providedDocumentReference
      * @return self
      */
     public function setProvidedDocumentReference(?array $providedDocumentReference = null)
@@ -705,9 +705,9 @@ class ProcurementProjectLotType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -768,7 +768,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -788,7 +788,7 @@ class ProcurementProjectLotType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -809,7 +809,7 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms
      */
     public function getTenderingTerms()
     {
@@ -828,10 +828,10 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      * @return self
      */
-    public function setTenderingTerms(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
+    public function setTenderingTerms(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
     {
         $this->tenderingTerms = $tenderingTerms;
         return $this;
@@ -849,7 +849,7 @@ class ProcurementProjectLotType
      *  Tendering Process
      *  Tendering Process
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess
      */
     public function getTenderingProcess()
     {
@@ -868,10 +868,10 @@ class ProcurementProjectLotType
      *  Tendering Process
      *  Tendering Process
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
      * @return self
      */
-    public function setTenderingProcess(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess = null)
+    public function setTenderingProcess(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess = null)
     {
         $this->tenderingProcess = $tenderingProcess;
         return $this;
@@ -889,7 +889,7 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject
      */
     public function getProcurementProject()
     {
@@ -908,10 +908,10 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      * @return self
      */
-    public function setProcurementProject(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
+    public function setProcurementProject(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
     {
         $this->procurementProject = $procurementProject;
         return $this;

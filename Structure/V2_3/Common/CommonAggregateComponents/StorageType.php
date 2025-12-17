@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing StorageType
@@ -16,7 +16,7 @@ class StorageType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class StorageType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID
      */
     private $gateID = null;
 
@@ -72,7 +72,7 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent
      */
     private $airFlowPercent = null;
 
@@ -86,7 +86,7 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent
      */
     private $humidityPercent = null;
 
@@ -175,7 +175,7 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      */
     private $minimumTemperature = null;
 
@@ -190,7 +190,7 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      */
     private $maximumTemperature = null;
 
@@ -204,7 +204,7 @@ class StorageType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      */
     private $certificate = [
         
@@ -216,9 +216,9 @@ class StorageType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -255,7 +255,7 @@ class StorageType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -267,7 +267,7 @@ class StorageType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -288,7 +288,7 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -307,10 +307,10 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -328,7 +328,7 @@ class StorageType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -347,10 +347,10 @@ class StorageType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -368,7 +368,7 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID
      */
     public function getGateID()
     {
@@ -387,10 +387,10 @@ class StorageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID
      * @return self
      */
-    public function setGateID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID = null)
+    public function setGateID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GateID $gateID = null)
     {
         $this->gateID = $gateID;
         return $this;
@@ -408,7 +408,7 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent
      */
     public function getAirFlowPercent()
     {
@@ -427,10 +427,10 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent
      * @return self
      */
-    public function setAirFlowPercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent = null)
+    public function setAirFlowPercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AirFlowPercent $airFlowPercent = null)
     {
         $this->airFlowPercent = $airFlowPercent;
         return $this;
@@ -448,7 +448,7 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent
      */
     public function getHumidityPercent()
     {
@@ -467,10 +467,10 @@ class StorageType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent
      * @return self
      */
-    public function setHumidityPercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent = null)
+    public function setHumidityPercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HumidityPercent $humidityPercent = null)
     {
         $this->humidityPercent = $humidityPercent;
         return $this;
@@ -697,7 +697,7 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
      */
     public function getMinimumTemperature()
     {
@@ -717,10 +717,10 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      * @return self
      */
-    public function setMinimumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
+    public function setMinimumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
     {
         $this->minimumTemperature = $minimumTemperature;
         return $this;
@@ -739,7 +739,7 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
      */
     public function getMaximumTemperature()
     {
@@ -759,10 +759,10 @@ class StorageType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      * @return self
      */
-    public function setMaximumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
+    public function setMaximumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
     {
         $this->maximumTemperature = $maximumTemperature;
         return $this;
@@ -781,9 +781,9 @@ class StorageType
      *  Certificate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate
      */
-    public function addToCertificate(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
+    public function addToCertificate(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate $certificate)
     {
         $this->certificate[] = $certificate;
         return $this;
@@ -841,7 +841,7 @@ class StorageType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[]
      */
     public function getCertificate()
     {
@@ -860,7 +860,7 @@ class StorageType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Certificate[] $certificate
      * @return self
      */
     public function setCertificate(?array $certificate = null)

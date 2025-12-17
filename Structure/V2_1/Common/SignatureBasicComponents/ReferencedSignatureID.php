@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\SignatureBasicComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\SignatureBasicComponents;
 
 /**
  * Class representing ReferencedSignatureID

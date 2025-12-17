@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TendererPartyQualificationType
@@ -16,7 +16,7 @@ class TendererPartyQualificationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TendererPartyQualificationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[] $interestedProcurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[] $interestedProcurementProjectLot
      */
     private $interestedProcurementProjectLot = [
         
@@ -48,7 +48,7 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty
      */
     private $mainQualifyingParty = null;
 
@@ -63,7 +63,7 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[] $additionalQualifyingParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[] $additionalQualifyingParty
      */
     private $additionalQualifyingParty = [
         
@@ -75,9 +75,9 @@ class TendererPartyQualificationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -114,7 +114,7 @@ class TendererPartyQualificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -126,7 +126,7 @@ class TendererPartyQualificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -149,9 +149,9 @@ class TendererPartyQualificationType
      *  Procurement Project Lot
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot $interestedProcurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot $interestedProcurementProjectLot
      */
-    public function addToInterestedProcurementProjectLot(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot $interestedProcurementProjectLot)
+    public function addToInterestedProcurementProjectLot(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot $interestedProcurementProjectLot)
     {
         $this->interestedProcurementProjectLot[] = $interestedProcurementProjectLot;
         return $this;
@@ -212,7 +212,7 @@ class TendererPartyQualificationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[]
      */
     public function getInterestedProcurementProjectLot()
     {
@@ -232,7 +232,7 @@ class TendererPartyQualificationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[] $interestedProcurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InterestedProcurementProjectLot[] $interestedProcurementProjectLot
      * @return self
      */
     public function setInterestedProcurementProjectLot(?array $interestedProcurementProjectLot = null)
@@ -254,7 +254,7 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty
      */
     public function getMainQualifyingParty()
     {
@@ -274,10 +274,10 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty
      * @return self
      */
-    public function setMainQualifyingParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty)
+    public function setMainQualifyingParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainQualifyingParty $mainQualifyingParty)
     {
         $this->mainQualifyingParty = $mainQualifyingParty;
         return $this;
@@ -297,9 +297,9 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty $additionalQualifyingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty $additionalQualifyingParty
      */
-    public function addToAdditionalQualifyingParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty $additionalQualifyingParty)
+    public function addToAdditionalQualifyingParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty $additionalQualifyingParty)
     {
         $this->additionalQualifyingParty[] = $additionalQualifyingParty;
         return $this;
@@ -360,7 +360,7 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[]
      */
     public function getAdditionalQualifyingParty()
     {
@@ -380,7 +380,7 @@ class TendererPartyQualificationType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[] $additionalQualifyingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalQualifyingParty[] $additionalQualifyingParty
      * @return self
      */
     public function setAdditionalQualifyingParty(?array $additionalQualifyingParty = null)

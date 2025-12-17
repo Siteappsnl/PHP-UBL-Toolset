@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionType
@@ -16,7 +16,7 @@ class ConsumptionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ConsumptionType
      *  Code. Type
      *  Electricity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
      */
     private $utilityStatementTypeCode = null;
 
@@ -46,7 +46,7 @@ class ConsumptionType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod
      */
     private $mainPeriod = null;
 
@@ -60,7 +60,7 @@ class ConsumptionType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -76,7 +76,7 @@ class ConsumptionType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -92,7 +92,7 @@ class ConsumptionType
      *  Energy Water Supply
      *  Energy Water Supply
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply
      */
     private $energyWaterSupply = null;
 
@@ -106,7 +106,7 @@ class ConsumptionType
      *  Telecommunications Supply
      *  Telecommunications Supply
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply
      */
     private $telecommunicationsSupply = null;
 
@@ -121,7 +121,7 @@ class ConsumptionType
      *  Monetary Total
      *  Monetary Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      */
     private $legalMonetaryTotal = null;
 
@@ -131,9 +131,9 @@ class ConsumptionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -170,7 +170,7 @@ class ConsumptionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -182,7 +182,7 @@ class ConsumptionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -204,7 +204,7 @@ class ConsumptionType
      *  Code. Type
      *  Electricity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode
      */
     public function getUtilityStatementTypeCode()
     {
@@ -224,10 +224,10 @@ class ConsumptionType
      *  Code. Type
      *  Electricity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
      * @return self
      */
-    public function setUtilityStatementTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode = null)
+    public function setUtilityStatementTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode = null)
     {
         $this->utilityStatementTypeCode = $utilityStatementTypeCode;
         return $this;
@@ -246,7 +246,7 @@ class ConsumptionType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod
      */
     public function getMainPeriod()
     {
@@ -266,10 +266,10 @@ class ConsumptionType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod
      * @return self
      */
-    public function setMainPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod = null)
+    public function setMainPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainPeriod $mainPeriod = null)
     {
         $this->mainPeriod = $mainPeriod;
         return $this;
@@ -288,9 +288,9 @@ class ConsumptionType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -348,7 +348,7 @@ class ConsumptionType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -367,7 +367,7 @@ class ConsumptionType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -389,9 +389,9 @@ class ConsumptionType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -449,7 +449,7 @@ class ConsumptionType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -468,7 +468,7 @@ class ConsumptionType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -489,7 +489,7 @@ class ConsumptionType
      *  Energy Water Supply
      *  Energy Water Supply
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply
      */
     public function getEnergyWaterSupply()
     {
@@ -508,10 +508,10 @@ class ConsumptionType
      *  Energy Water Supply
      *  Energy Water Supply
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply
      * @return self
      */
-    public function setEnergyWaterSupply(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply = null)
+    public function setEnergyWaterSupply(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnergyWaterSupply $energyWaterSupply = null)
     {
         $this->energyWaterSupply = $energyWaterSupply;
         return $this;
@@ -529,7 +529,7 @@ class ConsumptionType
      *  Telecommunications Supply
      *  Telecommunications Supply
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply
      */
     public function getTelecommunicationsSupply()
     {
@@ -548,10 +548,10 @@ class ConsumptionType
      *  Telecommunications Supply
      *  Telecommunications Supply
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply
      * @return self
      */
-    public function setTelecommunicationsSupply(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply = null)
+    public function setTelecommunicationsSupply(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TelecommunicationsSupply $telecommunicationsSupply = null)
     {
         $this->telecommunicationsSupply = $telecommunicationsSupply;
         return $this;
@@ -570,7 +570,7 @@ class ConsumptionType
      *  Monetary Total
      *  Monetary Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
      */
     public function getLegalMonetaryTotal()
     {
@@ -590,10 +590,10 @@ class ConsumptionType
      *  Monetary Total
      *  Monetary Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      * @return self
      */
-    public function setLegalMonetaryTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal)
+    public function setLegalMonetaryTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal)
     {
         $this->legalMonetaryTotal = $legalMonetaryTotal;
         return $this;

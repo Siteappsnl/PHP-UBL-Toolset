@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ProcurementProjectLotType
@@ -23,7 +23,7 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      */
     private $tenderingTerms = null;
 
@@ -51,7 +51,7 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      */
     private $procurementProject = null;
 
@@ -67,7 +67,7 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -86,10 +86,10 @@ class ProcurementProjectLotType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -107,7 +107,7 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms
      */
     public function getTenderingTerms()
     {
@@ -126,10 +126,10 @@ class ProcurementProjectLotType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      * @return self
      */
-    public function setTenderingTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
+    public function setTenderingTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
     {
         $this->tenderingTerms = $tenderingTerms;
         return $this;
@@ -147,7 +147,7 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject
      */
     public function getProcurementProject()
     {
@@ -166,10 +166,10 @@ class ProcurementProjectLotType
      *  Procurement Project
      *  Procurement Project
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      * @return self
      */
-    public function setProcurementProject(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
+    public function setProcurementProject(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
     {
         $this->procurementProject = $procurementProject;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing UnsignedPropertiesType
@@ -16,12 +16,12 @@ class UnsignedPropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties
      */
     private $unsignedSignatureProperties = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties
      */
     private $unsignedDataObjectProperties = null;
 
@@ -50,7 +50,7 @@ class UnsignedPropertiesType
     /**
      * Gets as unsignedSignatureProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType
      */
     public function getUnsignedSignatureProperties()
     {
@@ -60,10 +60,10 @@ class UnsignedPropertiesType
     /**
      * Sets a new unsignedSignatureProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties
      * @return self
      */
-    public function setUnsignedSignatureProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties = null)
+    public function setUnsignedSignatureProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedSignaturePropertiesType $unsignedSignatureProperties = null)
     {
         $this->unsignedSignatureProperties = $unsignedSignatureProperties;
         return $this;
@@ -72,7 +72,7 @@ class UnsignedPropertiesType
     /**
      * Gets as unsignedDataObjectProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType
      */
     public function getUnsignedDataObjectProperties()
     {
@@ -82,10 +82,10 @@ class UnsignedPropertiesType
     /**
      * Sets a new unsignedDataObjectProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties
      * @return self
      */
-    public function setUnsignedDataObjectProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties = null)
+    public function setUnsignedDataObjectProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\UnsignedDataObjectPropertiesType $unsignedDataObjectProperties = null)
     {
         $this->unsignedDataObjectProperties = $unsignedDataObjectProperties;
         return $this;

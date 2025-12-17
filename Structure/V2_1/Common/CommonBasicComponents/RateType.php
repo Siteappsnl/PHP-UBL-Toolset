@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\RateType as RateTypeBase;
+use Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\RateType as RateTypeBase;
 
 /**
  * Class representing RateType

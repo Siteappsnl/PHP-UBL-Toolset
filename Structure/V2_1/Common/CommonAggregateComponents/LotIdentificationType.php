@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing LotIdentificationType
@@ -23,7 +23,7 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID
      */
     private $lotNumberID = null;
 
@@ -52,7 +52,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      */
     private $additionalItemProperty = [
         
@@ -70,7 +70,7 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID
      */
     public function getLotNumberID()
     {
@@ -89,10 +89,10 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID
      * @return self
      */
-    public function setLotNumberID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID = null)
+    public function setLotNumberID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LotNumberID $lotNumberID = null)
     {
         $this->lotNumberID = $lotNumberID;
         return $this;
@@ -152,9 +152,9 @@ class LotIdentificationType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
      */
-    public function addToAdditionalItemProperty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
+    public function addToAdditionalItemProperty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
     {
         $this->additionalItemProperty[] = $additionalItemProperty;
         return $this;
@@ -215,7 +215,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[]
      */
     public function getAdditionalItemProperty()
     {
@@ -235,7 +235,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      * @return self
      */
     public function setAdditionalItemProperty(?array $additionalItemProperty = null)

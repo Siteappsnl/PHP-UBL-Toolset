@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CountryType
@@ -24,7 +24,7 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode
      */
     private $identificationCode = null;
 
@@ -39,7 +39,7 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -56,7 +56,7 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode
      */
     public function getIdentificationCode()
     {
@@ -76,10 +76,10 @@ class CountryType
      *  Country Identification
      *  Country Identification_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode
      * @return self
      */
-    public function setIdentificationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode = null)
+    public function setIdentificationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationCode $identificationCode = null)
     {
         $this->identificationCode = $identificationCode;
         return $this;
@@ -98,7 +98,7 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -118,10 +118,10 @@ class CountryType
      *  Name. Type
      *  SOUTH AFRICA
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;

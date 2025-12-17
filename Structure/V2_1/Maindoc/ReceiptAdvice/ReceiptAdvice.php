@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\ReceiptAdvice;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\ReceiptAdvice;
 
 /**
  * Class representing ReceiptAdvice

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DutyType
@@ -16,7 +16,7 @@ class DutyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DutyType
      *  Amount. Type
      *  88.23
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -46,7 +46,7 @@ class DutyType
      *  Text. Type
      *  ConnectionFee
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty
      */
     private $duty = null;
 
@@ -61,7 +61,7 @@ class DutyType
      *  Code. Type
      *  ConnectionFee
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode
      */
     private $dutyCode = null;
 
@@ -75,7 +75,7 @@ class DutyType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
      */
     private $taxCategory = null;
 
@@ -85,9 +85,9 @@ class DutyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -124,7 +124,7 @@ class DutyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -136,7 +136,7 @@ class DutyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -158,7 +158,7 @@ class DutyType
      *  Amount. Type
      *  88.23
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -178,10 +178,10 @@ class DutyType
      *  Amount. Type
      *  88.23
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
+    public function setAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
     {
         $this->amount = $amount;
         return $this;
@@ -200,7 +200,7 @@ class DutyType
      *  Text. Type
      *  ConnectionFee
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty
      */
     public function getDuty()
     {
@@ -220,10 +220,10 @@ class DutyType
      *  Text. Type
      *  ConnectionFee
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty
      * @return self
      */
-    public function setDuty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty = null)
+    public function setDuty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Duty $duty = null)
     {
         $this->duty = $duty;
         return $this;
@@ -242,7 +242,7 @@ class DutyType
      *  Code. Type
      *  ConnectionFee
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode
      */
     public function getDutyCode()
     {
@@ -262,10 +262,10 @@ class DutyType
      *  Code. Type
      *  ConnectionFee
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode
      * @return self
      */
-    public function setDutyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode = null)
+    public function setDutyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DutyCode $dutyCode = null)
     {
         $this->dutyCode = $dutyCode;
         return $this;
@@ -283,7 +283,7 @@ class DutyType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory
      */
     public function getTaxCategory()
     {
@@ -302,10 +302,10 @@ class DutyType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
      * @return self
      */
-    public function setTaxCategory(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory = null)
+    public function setTaxCategory(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory = null)
     {
         $this->taxCategory = $taxCategory;
         return $this;

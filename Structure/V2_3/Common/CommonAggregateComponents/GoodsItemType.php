@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing GoodsItemType
@@ -16,7 +16,7 @@ class GoodsItemType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
      */
     private $sequenceNumberID = null;
 
@@ -59,7 +59,7 @@ class GoodsItemType
      *  Text. Type
      *  Description of goods (WCO ID 137)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -93,7 +93,7 @@ class GoodsItemType
      *  Amount. Type
      *  For Customs Value (WCO ID 108)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
      */
     private $declaredCustomsValueAmount = null;
 
@@ -109,7 +109,7 @@ class GoodsItemType
      *  Amount. Type
      *  Interest in delivery, declared value for carriage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
      */
     private $declaredForCarriageValueAmount = null;
 
@@ -125,7 +125,7 @@ class GoodsItemType
      *  Amount. Type
      *  Statistical Value (WCO ID 114)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
      */
     private $declaredStatisticsValueAmount = null;
 
@@ -141,7 +141,7 @@ class GoodsItemType
      *  Amount. Type
      *  FOB Value
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
      */
     private $freeOnBoardValueAmount = null;
 
@@ -157,7 +157,7 @@ class GoodsItemType
      *  Amount. Type
      *  Value Insured
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
      */
     private $insuranceValueAmount = null;
 
@@ -171,7 +171,7 @@ class GoodsItemType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
      */
     private $valueAmount = null;
 
@@ -187,7 +187,7 @@ class GoodsItemType
      *  Measure. Type
      *  Actual Gross Weight
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
      */
     private $grossWeightMeasure = null;
 
@@ -202,7 +202,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      */
     private $netWeightMeasure = null;
 
@@ -218,7 +218,7 @@ class GoodsItemType
      *  Measure. Type
      *  Customs Weight (WCO ID 128)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
      */
     private $netNetWeightMeasure = null;
 
@@ -233,7 +233,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
      */
     private $chargeableWeightMeasure = null;
 
@@ -249,7 +249,7 @@ class GoodsItemType
      *  Measure. Type
      *  Volume, Gross Measurement Cube (GMC), Cube (WCO ID 134)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
      */
     private $grossVolumeMeasure = null;
 
@@ -264,7 +264,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      */
     private $netVolumeMeasure = null;
 
@@ -278,7 +278,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -293,7 +293,7 @@ class GoodsItemType
      *  Code. Type
      *  Preference Criterion is used in the following manner in the paper CO of another country (e.g.): A - The good is wholly obtained or produced entirely in the territory of one or more of the NAFTA countries as reference in Article 415. Note: The purchase of a good in the territory does not necessarily render it wholly obtained or produced . If the good is an agricultural good, see also criterion F and Annex 703.2. (Reference: Article 401(a), 415). B - ... C - ... D - ... E - ... F - The good is an originating agricultural good under preference criterion A,B, or C above and is not subjected to quantitative restriction in the importing NAFTA country because.... Thus, the column Preference Criterion will indicate either A, B, C,...
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode
      */
     private $preferenceCriterionCode = null;
 
@@ -309,7 +309,7 @@ class GoodsItemType
      *  Identifier. Type
      *  Tariff code extensions (WCO ID 255)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID
      */
     private $requiredCustomsID = null;
 
@@ -324,7 +324,7 @@ class GoodsItemType
      *  Code. Type
      *  Customs status of goods (WCO ID 094)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode
      */
     private $customsStatusCode = null;
 
@@ -338,7 +338,7 @@ class GoodsItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode
      */
     private $customsProcedureCode = null;
 
@@ -352,7 +352,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity
      */
     private $customsTariffQuantity = null;
 
@@ -382,7 +382,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity
      */
     private $chargeableQuantity = null;
 
@@ -397,7 +397,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity
      */
     private $returnableQuantity = null;
 
@@ -412,7 +412,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      */
     private $traceID = null;
 
@@ -426,7 +426,7 @@ class GoodsItemType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
      */
     private $item = [
         
@@ -442,7 +442,7 @@ class GoodsItemType
      *  Goods Item Container
      *  Goods Item Container
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[] $goodsItemContainer
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[] $goodsItemContainer
      */
     private $goodsItemContainer = [
         
@@ -460,7 +460,7 @@ class GoodsItemType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      */
     private $freightAllowanceCharge = [
         
@@ -476,7 +476,7 @@ class GoodsItemType
      *  Invoice Line
      *  Invoice Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[] $invoiceLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[] $invoiceLine
      */
     private $invoiceLine = [
         
@@ -492,7 +492,7 @@ class GoodsItemType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      */
     private $orderLineReference = [
         
@@ -509,7 +509,7 @@ class GoodsItemType
      *  Temperature
      *  maximum, storage, minimum
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[] $temperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[] $temperature
      */
     private $temperature = [
         
@@ -526,7 +526,7 @@ class GoodsItemType
      *  Goods Item
      *  Goods Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[] $containedGoodsItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[] $containedGoodsItem
      */
     private $containedGoodsItem = [
         
@@ -544,7 +544,7 @@ class GoodsItemType
      *  Address
      *  Region of origin (WCO ID 066)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
      */
     private $originAddress = null;
 
@@ -558,7 +558,7 @@ class GoodsItemType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      */
     private $delivery = null;
 
@@ -572,7 +572,7 @@ class GoodsItemType
      *  Pickup
      *  Pickup
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
      */
     private $pickup = null;
 
@@ -586,7 +586,7 @@ class GoodsItemType
      *  Despatch
      *  Despatch
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      */
     private $despatch = null;
 
@@ -601,7 +601,7 @@ class GoodsItemType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -618,7 +618,7 @@ class GoodsItemType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[] $containingPackage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[] $containingPackage
      */
     private $containingPackage = [
         
@@ -635,7 +635,7 @@ class GoodsItemType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
      */
     private $shipmentDocumentReference = null;
 
@@ -650,7 +650,7 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      */
     private $minimumTemperature = null;
 
@@ -665,7 +665,7 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      */
     private $maximumTemperature = null;
 
@@ -675,9 +675,9 @@ class GoodsItemType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -714,7 +714,7 @@ class GoodsItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -726,7 +726,7 @@ class GoodsItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -747,7 +747,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -766,10 +766,10 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -787,7 +787,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID
      */
     public function getSequenceNumberID()
     {
@@ -806,10 +806,10 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID
      * @return self
      */
-    public function setSequenceNumberID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID = null)
+    public function setSequenceNumberID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumberID $sequenceNumberID = null)
     {
         $this->sequenceNumberID = $sequenceNumberID;
         return $this;
@@ -829,9 +829,9 @@ class GoodsItemType
      *  Description of goods (WCO ID 137)
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -892,7 +892,7 @@ class GoodsItemType
      *  Text. Type
      *  Description of goods (WCO ID 137)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -912,7 +912,7 @@ class GoodsItemType
      *  Text. Type
      *  Description of goods (WCO ID 137)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -979,7 +979,7 @@ class GoodsItemType
      *  Amount. Type
      *  For Customs Value (WCO ID 108)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount
      */
     public function getDeclaredCustomsValueAmount()
     {
@@ -1000,10 +1000,10 @@ class GoodsItemType
      *  Amount. Type
      *  For Customs Value (WCO ID 108)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
      * @return self
      */
-    public function setDeclaredCustomsValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount = null)
+    public function setDeclaredCustomsValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount = null)
     {
         $this->declaredCustomsValueAmount = $declaredCustomsValueAmount;
         return $this;
@@ -1023,7 +1023,7 @@ class GoodsItemType
      *  Amount. Type
      *  Interest in delivery, declared value for carriage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount
      */
     public function getDeclaredForCarriageValueAmount()
     {
@@ -1044,10 +1044,10 @@ class GoodsItemType
      *  Amount. Type
      *  Interest in delivery, declared value for carriage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
      * @return self
      */
-    public function setDeclaredForCarriageValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount = null)
+    public function setDeclaredForCarriageValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount = null)
     {
         $this->declaredForCarriageValueAmount = $declaredForCarriageValueAmount;
         return $this;
@@ -1067,7 +1067,7 @@ class GoodsItemType
      *  Amount. Type
      *  Statistical Value (WCO ID 114)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount
      */
     public function getDeclaredStatisticsValueAmount()
     {
@@ -1088,10 +1088,10 @@ class GoodsItemType
      *  Amount. Type
      *  Statistical Value (WCO ID 114)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
      * @return self
      */
-    public function setDeclaredStatisticsValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount = null)
+    public function setDeclaredStatisticsValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount = null)
     {
         $this->declaredStatisticsValueAmount = $declaredStatisticsValueAmount;
         return $this;
@@ -1111,7 +1111,7 @@ class GoodsItemType
      *  Amount. Type
      *  FOB Value
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount
      */
     public function getFreeOnBoardValueAmount()
     {
@@ -1132,10 +1132,10 @@ class GoodsItemType
      *  Amount. Type
      *  FOB Value
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
      * @return self
      */
-    public function setFreeOnBoardValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount = null)
+    public function setFreeOnBoardValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount = null)
     {
         $this->freeOnBoardValueAmount = $freeOnBoardValueAmount;
         return $this;
@@ -1155,7 +1155,7 @@ class GoodsItemType
      *  Amount. Type
      *  Value Insured
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount
      */
     public function getInsuranceValueAmount()
     {
@@ -1176,10 +1176,10 @@ class GoodsItemType
      *  Amount. Type
      *  Value Insured
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
      * @return self
      */
-    public function setInsuranceValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount = null)
+    public function setInsuranceValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount = null)
     {
         $this->insuranceValueAmount = $insuranceValueAmount;
         return $this;
@@ -1197,7 +1197,7 @@ class GoodsItemType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount
      */
     public function getValueAmount()
     {
@@ -1216,10 +1216,10 @@ class GoodsItemType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
      * @return self
      */
-    public function setValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
+    public function setValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
     {
         $this->valueAmount = $valueAmount;
         return $this;
@@ -1239,7 +1239,7 @@ class GoodsItemType
      *  Measure. Type
      *  Actual Gross Weight
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure
      */
     public function getGrossWeightMeasure()
     {
@@ -1260,10 +1260,10 @@ class GoodsItemType
      *  Measure. Type
      *  Actual Gross Weight
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
      * @return self
      */
-    public function setGrossWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure = null)
+    public function setGrossWeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure = null)
     {
         $this->grossWeightMeasure = $grossWeightMeasure;
         return $this;
@@ -1282,7 +1282,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure
      */
     public function getNetWeightMeasure()
     {
@@ -1302,10 +1302,10 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      * @return self
      */
-    public function setNetWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
+    public function setNetWeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
     {
         $this->netWeightMeasure = $netWeightMeasure;
         return $this;
@@ -1325,7 +1325,7 @@ class GoodsItemType
      *  Measure. Type
      *  Customs Weight (WCO ID 128)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure
      */
     public function getNetNetWeightMeasure()
     {
@@ -1346,10 +1346,10 @@ class GoodsItemType
      *  Measure. Type
      *  Customs Weight (WCO ID 128)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
      * @return self
      */
-    public function setNetNetWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure = null)
+    public function setNetNetWeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure = null)
     {
         $this->netNetWeightMeasure = $netNetWeightMeasure;
         return $this;
@@ -1368,7 +1368,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure
      */
     public function getChargeableWeightMeasure()
     {
@@ -1388,10 +1388,10 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
      * @return self
      */
-    public function setChargeableWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure = null)
+    public function setChargeableWeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure = null)
     {
         $this->chargeableWeightMeasure = $chargeableWeightMeasure;
         return $this;
@@ -1411,7 +1411,7 @@ class GoodsItemType
      *  Measure. Type
      *  Volume, Gross Measurement Cube (GMC), Cube (WCO ID 134)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure
      */
     public function getGrossVolumeMeasure()
     {
@@ -1432,10 +1432,10 @@ class GoodsItemType
      *  Measure. Type
      *  Volume, Gross Measurement Cube (GMC), Cube (WCO ID 134)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
      * @return self
      */
-    public function setGrossVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure = null)
+    public function setGrossVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure = null)
     {
         $this->grossVolumeMeasure = $grossVolumeMeasure;
         return $this;
@@ -1454,7 +1454,7 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure
      */
     public function getNetVolumeMeasure()
     {
@@ -1474,10 +1474,10 @@ class GoodsItemType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      * @return self
      */
-    public function setNetVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
+    public function setNetVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
     {
         $this->netVolumeMeasure = $netVolumeMeasure;
         return $this;
@@ -1495,7 +1495,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -1514,10 +1514,10 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -1536,7 +1536,7 @@ class GoodsItemType
      *  Code. Type
      *  Preference Criterion is used in the following manner in the paper CO of another country (e.g.): A - The good is wholly obtained or produced entirely in the territory of one or more of the NAFTA countries as reference in Article 415. Note: The purchase of a good in the territory does not necessarily render it wholly obtained or produced . If the good is an agricultural good, see also criterion F and Annex 703.2. (Reference: Article 401(a), 415). B - ... C - ... D - ... E - ... F - The good is an originating agricultural good under preference criterion A,B, or C above and is not subjected to quantitative restriction in the importing NAFTA country because.... Thus, the column Preference Criterion will indicate either A, B, C,...
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode
      */
     public function getPreferenceCriterionCode()
     {
@@ -1556,10 +1556,10 @@ class GoodsItemType
      *  Code. Type
      *  Preference Criterion is used in the following manner in the paper CO of another country (e.g.): A - The good is wholly obtained or produced entirely in the territory of one or more of the NAFTA countries as reference in Article 415. Note: The purchase of a good in the territory does not necessarily render it wholly obtained or produced . If the good is an agricultural good, see also criterion F and Annex 703.2. (Reference: Article 401(a), 415). B - ... C - ... D - ... E - ... F - The good is an originating agricultural good under preference criterion A,B, or C above and is not subjected to quantitative restriction in the importing NAFTA country because.... Thus, the column Preference Criterion will indicate either A, B, C,...
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode
      * @return self
      */
-    public function setPreferenceCriterionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode = null)
+    public function setPreferenceCriterionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreferenceCriterionCode $preferenceCriterionCode = null)
     {
         $this->preferenceCriterionCode = $preferenceCriterionCode;
         return $this;
@@ -1579,7 +1579,7 @@ class GoodsItemType
      *  Identifier. Type
      *  Tariff code extensions (WCO ID 255)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID
      */
     public function getRequiredCustomsID()
     {
@@ -1600,10 +1600,10 @@ class GoodsItemType
      *  Identifier. Type
      *  Tariff code extensions (WCO ID 255)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID
      * @return self
      */
-    public function setRequiredCustomsID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID = null)
+    public function setRequiredCustomsID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCustomsID $requiredCustomsID = null)
     {
         $this->requiredCustomsID = $requiredCustomsID;
         return $this;
@@ -1622,7 +1622,7 @@ class GoodsItemType
      *  Code. Type
      *  Customs status of goods (WCO ID 094)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode
      */
     public function getCustomsStatusCode()
     {
@@ -1642,10 +1642,10 @@ class GoodsItemType
      *  Code. Type
      *  Customs status of goods (WCO ID 094)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode
      * @return self
      */
-    public function setCustomsStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode = null)
+    public function setCustomsStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsStatusCode $customsStatusCode = null)
     {
         $this->customsStatusCode = $customsStatusCode;
         return $this;
@@ -1663,7 +1663,7 @@ class GoodsItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode
      */
     public function getCustomsProcedureCode()
     {
@@ -1682,10 +1682,10 @@ class GoodsItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode
      * @return self
      */
-    public function setCustomsProcedureCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode = null)
+    public function setCustomsProcedureCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsProcedureCode $customsProcedureCode = null)
     {
         $this->customsProcedureCode = $customsProcedureCode;
         return $this;
@@ -1703,7 +1703,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity
      */
     public function getCustomsTariffQuantity()
     {
@@ -1722,10 +1722,10 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity
      * @return self
      */
-    public function setCustomsTariffQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity = null)
+    public function setCustomsTariffQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomsTariffQuantity $customsTariffQuantity = null)
     {
         $this->customsTariffQuantity = $customsTariffQuantity;
         return $this;
@@ -1786,7 +1786,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity
      */
     public function getChargeableQuantity()
     {
@@ -1806,10 +1806,10 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity
      * @return self
      */
-    public function setChargeableQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity = null)
+    public function setChargeableQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeableQuantity $chargeableQuantity = null)
     {
         $this->chargeableQuantity = $chargeableQuantity;
         return $this;
@@ -1828,7 +1828,7 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity
      */
     public function getReturnableQuantity()
     {
@@ -1848,10 +1848,10 @@ class GoodsItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity
      * @return self
      */
-    public function setReturnableQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity = null)
+    public function setReturnableQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReturnableQuantity $returnableQuantity = null)
     {
         $this->returnableQuantity = $returnableQuantity;
         return $this;
@@ -1870,7 +1870,7 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
      */
     public function getTraceID()
     {
@@ -1890,10 +1890,10 @@ class GoodsItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      * @return self
      */
-    public function setTraceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
+    public function setTraceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
     {
         $this->traceID = $traceID;
         return $this;
@@ -1912,9 +1912,9 @@ class GoodsItemType
      *  Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
-    public function addToItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function addToItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item[] = $item;
         return $this;
@@ -1972,7 +1972,7 @@ class GoodsItemType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[]
      */
     public function getItem()
     {
@@ -1991,7 +1991,7 @@ class GoodsItemType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
      * @return self
      */
     public function setItem(?array $item = null)
@@ -2013,9 +2013,9 @@ class GoodsItemType
      *  Goods Item Container
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer $goodsItemContainer
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer $goodsItemContainer
      */
-    public function addToGoodsItemContainer(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer $goodsItemContainer)
+    public function addToGoodsItemContainer(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer $goodsItemContainer)
     {
         $this->goodsItemContainer[] = $goodsItemContainer;
         return $this;
@@ -2073,7 +2073,7 @@ class GoodsItemType
      *  Goods Item Container
      *  Goods Item Container
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[]
      */
     public function getGoodsItemContainer()
     {
@@ -2092,7 +2092,7 @@ class GoodsItemType
      *  Goods Item Container
      *  Goods Item Container
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[] $goodsItemContainer
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItemContainer[] $goodsItemContainer
      * @return self
      */
     public function setGoodsItemContainer(?array $goodsItemContainer = null)
@@ -2116,9 +2116,9 @@ class GoodsItemType
      *  Freight Costs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
      */
-    public function addToFreightAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
+    public function addToFreightAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
     {
         $this->freightAllowanceCharge[] = $freightAllowanceCharge;
         return $this;
@@ -2182,7 +2182,7 @@ class GoodsItemType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[]
      */
     public function getFreightAllowanceCharge()
     {
@@ -2203,7 +2203,7 @@ class GoodsItemType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      * @return self
      */
     public function setFreightAllowanceCharge(?array $freightAllowanceCharge = null)
@@ -2225,9 +2225,9 @@ class GoodsItemType
      *  Invoice Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine $invoiceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine $invoiceLine
      */
-    public function addToInvoiceLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine $invoiceLine)
+    public function addToInvoiceLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine $invoiceLine)
     {
         $this->invoiceLine[] = $invoiceLine;
         return $this;
@@ -2285,7 +2285,7 @@ class GoodsItemType
      *  Invoice Line
      *  Invoice Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[]
      */
     public function getInvoiceLine()
     {
@@ -2304,7 +2304,7 @@ class GoodsItemType
      *  Invoice Line
      *  Invoice Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[] $invoiceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoiceLine[] $invoiceLine
      * @return self
      */
     public function setInvoiceLine(?array $invoiceLine = null)
@@ -2326,9 +2326,9 @@ class GoodsItemType
      *  Order Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
      */
-    public function addToOrderLineReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
+    public function addToOrderLineReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
     {
         $this->orderLineReference[] = $orderLineReference;
         return $this;
@@ -2386,7 +2386,7 @@ class GoodsItemType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[]
      */
     public function getOrderLineReference()
     {
@@ -2405,7 +2405,7 @@ class GoodsItemType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      * @return self
      */
     public function setOrderLineReference(?array $orderLineReference = null)
@@ -2428,9 +2428,9 @@ class GoodsItemType
      *  maximum, storage, minimum
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature $temperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature $temperature
      */
-    public function addToTemperature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature $temperature)
+    public function addToTemperature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature $temperature)
     {
         $this->temperature[] = $temperature;
         return $this;
@@ -2491,7 +2491,7 @@ class GoodsItemType
      *  Temperature
      *  maximum, storage, minimum
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[]
      */
     public function getTemperature()
     {
@@ -2511,7 +2511,7 @@ class GoodsItemType
      *  Temperature
      *  maximum, storage, minimum
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[] $temperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Temperature[] $temperature
      * @return self
      */
     public function setTemperature(?array $temperature = null)
@@ -2534,9 +2534,9 @@ class GoodsItemType
      *  Goods Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem $containedGoodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem $containedGoodsItem
      */
-    public function addToContainedGoodsItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem $containedGoodsItem)
+    public function addToContainedGoodsItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem $containedGoodsItem)
     {
         $this->containedGoodsItem[] = $containedGoodsItem;
         return $this;
@@ -2597,7 +2597,7 @@ class GoodsItemType
      *  Goods Item
      *  Goods Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[]
      */
     public function getContainedGoodsItem()
     {
@@ -2617,7 +2617,7 @@ class GoodsItemType
      *  Goods Item
      *  Goods Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[] $containedGoodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainedGoodsItem[] $containedGoodsItem
      * @return self
      */
     public function setContainedGoodsItem(?array $containedGoodsItem = null)
@@ -2640,7 +2640,7 @@ class GoodsItemType
      *  Address
      *  Region of origin (WCO ID 066)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress
      */
     public function getOriginAddress()
     {
@@ -2661,10 +2661,10 @@ class GoodsItemType
      *  Address
      *  Region of origin (WCO ID 066)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress
      * @return self
      */
-    public function setOriginAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress = null)
+    public function setOriginAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginAddress $originAddress = null)
     {
         $this->originAddress = $originAddress;
         return $this;
@@ -2682,7 +2682,7 @@ class GoodsItemType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery
      */
     public function getDelivery()
     {
@@ -2701,10 +2701,10 @@ class GoodsItemType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      * @return self
      */
-    public function setDelivery(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery = null)
+    public function setDelivery(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery = null)
     {
         $this->delivery = $delivery;
         return $this;
@@ -2722,7 +2722,7 @@ class GoodsItemType
      *  Pickup
      *  Pickup
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup
      */
     public function getPickup()
     {
@@ -2741,10 +2741,10 @@ class GoodsItemType
      *  Pickup
      *  Pickup
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup
      * @return self
      */
-    public function setPickup(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup = null)
+    public function setPickup(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Pickup $pickup = null)
     {
         $this->pickup = $pickup;
         return $this;
@@ -2762,7 +2762,7 @@ class GoodsItemType
      *  Despatch
      *  Despatch
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch
      */
     public function getDespatch()
     {
@@ -2781,10 +2781,10 @@ class GoodsItemType
      *  Despatch
      *  Despatch
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch
      * @return self
      */
-    public function setDespatch(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
+    public function setDespatch(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Despatch $despatch = null)
     {
         $this->despatch = $despatch;
         return $this;
@@ -2804,9 +2804,9 @@ class GoodsItemType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -2867,7 +2867,7 @@ class GoodsItemType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -2887,7 +2887,7 @@ class GoodsItemType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)
@@ -2910,9 +2910,9 @@ class GoodsItemType
      *  Package
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage $containingPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage $containingPackage
      */
-    public function addToContainingPackage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage $containingPackage)
+    public function addToContainingPackage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage $containingPackage)
     {
         $this->containingPackage[] = $containingPackage;
         return $this;
@@ -2973,7 +2973,7 @@ class GoodsItemType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[]
      */
     public function getContainingPackage()
     {
@@ -2993,7 +2993,7 @@ class GoodsItemType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[] $containingPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContainingPackage[] $containingPackage
      * @return self
      */
     public function setContainingPackage(?array $containingPackage = null)
@@ -3015,7 +3015,7 @@ class GoodsItemType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference
      */
     public function getShipmentDocumentReference()
     {
@@ -3035,10 +3035,10 @@ class GoodsItemType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
      * @return self
      */
-    public function setShipmentDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference = null)
+    public function setShipmentDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference = null)
     {
         $this->shipmentDocumentReference = $shipmentDocumentReference;
         return $this;
@@ -3057,7 +3057,7 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
      */
     public function getMinimumTemperature()
     {
@@ -3077,10 +3077,10 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      * @return self
      */
-    public function setMinimumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
+    public function setMinimumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
     {
         $this->minimumTemperature = $minimumTemperature;
         return $this;
@@ -3099,7 +3099,7 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
      */
     public function getMaximumTemperature()
     {
@@ -3119,10 +3119,10 @@ class GoodsItemType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      * @return self
      */
-    public function setMaximumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
+    public function setMaximumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
     {
         $this->maximumTemperature = $maximumTemperature;
         return $this;

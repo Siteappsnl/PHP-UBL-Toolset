@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OtherCertStatusValuesType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class OtherCertStatusValuesType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValue
      */
     private $otherValue = [
         
@@ -21,9 +21,9 @@ class OtherCertStatusValuesType
      * Adds as otherValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue
      */
-    public function addToOtherValue(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue)
+    public function addToOtherValue(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $otherValue)
     {
         $this->otherValue[] = $otherValue;
         return $this;
@@ -54,7 +54,7 @@ class OtherCertStatusValuesType
     /**
      * Gets as otherValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getOtherValue()
     {
@@ -64,7 +64,7 @@ class OtherCertStatusValuesType
     /**
      * Sets a new otherValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $otherValue
      * @return self
      */
     public function setOtherValue(array $otherValue)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing MeterType
@@ -24,7 +24,7 @@ class MeterType
      *  Text. Type
      *  61722x
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
      */
     private $meterNumber = null;
 
@@ -38,7 +38,7 @@ class MeterType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName
      */
     private $meterName = null;
 
@@ -53,7 +53,7 @@ class MeterType
      *  Text. Type
      *  1.000
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant
      */
     private $meterConstant = null;
 
@@ -68,7 +68,7 @@ class MeterType
      *  Code. Type
      *  Factor
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode
      */
     private $meterConstantCode = null;
 
@@ -84,7 +84,7 @@ class MeterType
      *  Quantity. Type
      *  5761.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
      */
     private $totalDeliveredQuantity = null;
 
@@ -98,7 +98,7 @@ class MeterType
      *  Meter Reading
      *  Meter Reading
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[] $meterReading
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[] $meterReading
      */
     private $meterReading = [
         
@@ -114,7 +114,7 @@ class MeterType
      *  Meter Property
      *  Meter Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[] $meterProperty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[] $meterProperty
      */
     private $meterProperty = [
         
@@ -133,7 +133,7 @@ class MeterType
      *  Text. Type
      *  61722x
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber
      */
     public function getMeterNumber()
     {
@@ -153,10 +153,10 @@ class MeterType
      *  Text. Type
      *  61722x
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber
      * @return self
      */
-    public function setMeterNumber(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
+    public function setMeterNumber(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
     {
         $this->meterNumber = $meterNumber;
         return $this;
@@ -174,7 +174,7 @@ class MeterType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName
      */
     public function getMeterName()
     {
@@ -193,10 +193,10 @@ class MeterType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName
      * @return self
      */
-    public function setMeterName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName = null)
+    public function setMeterName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterName $meterName = null)
     {
         $this->meterName = $meterName;
         return $this;
@@ -215,7 +215,7 @@ class MeterType
      *  Text. Type
      *  1.000
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant
      */
     public function getMeterConstant()
     {
@@ -235,10 +235,10 @@ class MeterType
      *  Text. Type
      *  1.000
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant
      * @return self
      */
-    public function setMeterConstant(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant = null)
+    public function setMeterConstant(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstant $meterConstant = null)
     {
         $this->meterConstant = $meterConstant;
         return $this;
@@ -257,7 +257,7 @@ class MeterType
      *  Code. Type
      *  Factor
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode
      */
     public function getMeterConstantCode()
     {
@@ -277,10 +277,10 @@ class MeterType
      *  Code. Type
      *  Factor
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode
      * @return self
      */
-    public function setMeterConstantCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode = null)
+    public function setMeterConstantCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MeterConstantCode $meterConstantCode = null)
     {
         $this->meterConstantCode = $meterConstantCode;
         return $this;
@@ -300,7 +300,7 @@ class MeterType
      *  Quantity. Type
      *  5761.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity
      */
     public function getTotalDeliveredQuantity()
     {
@@ -321,10 +321,10 @@ class MeterType
      *  Quantity. Type
      *  5761.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity
      * @return self
      */
-    public function setTotalDeliveredQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity = null)
+    public function setTotalDeliveredQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalDeliveredQuantity $totalDeliveredQuantity = null)
     {
         $this->totalDeliveredQuantity = $totalDeliveredQuantity;
         return $this;
@@ -343,9 +343,9 @@ class MeterType
      *  Meter Reading
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading $meterReading
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading $meterReading
      */
-    public function addToMeterReading(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading $meterReading)
+    public function addToMeterReading(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading $meterReading)
     {
         $this->meterReading[] = $meterReading;
         return $this;
@@ -403,7 +403,7 @@ class MeterType
      *  Meter Reading
      *  Meter Reading
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[]
      */
     public function getMeterReading()
     {
@@ -422,7 +422,7 @@ class MeterType
      *  Meter Reading
      *  Meter Reading
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[] $meterReading
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterReading[] $meterReading
      * @return self
      */
     public function setMeterReading(?array $meterReading = null)
@@ -444,9 +444,9 @@ class MeterType
      *  Meter Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty $meterProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty $meterProperty
      */
-    public function addToMeterProperty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty $meterProperty)
+    public function addToMeterProperty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty $meterProperty)
     {
         $this->meterProperty[] = $meterProperty;
         return $this;
@@ -504,7 +504,7 @@ class MeterType
      *  Meter Property
      *  Meter Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[]
      */
     public function getMeterProperty()
     {
@@ -523,7 +523,7 @@ class MeterType
      *  Meter Property
      *  Meter Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[] $meterProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeterProperty[] $meterProperty
      * @return self
      */
     public function setMeterProperty(?array $meterProperty = null)

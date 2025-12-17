@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing WHOAffectedAreaVisitType
@@ -16,7 +16,7 @@ class WHOAffectedAreaVisitType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -45,7 +45,7 @@ class WHOAffectedAreaVisitType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation
      */
     private $wHOAffectedAreaPortLocation = null;
 
@@ -55,9 +55,9 @@ class WHOAffectedAreaVisitType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -94,7 +94,7 @@ class WHOAffectedAreaVisitType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -106,7 +106,7 @@ class WHOAffectedAreaVisitType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -168,7 +168,7 @@ class WHOAffectedAreaVisitType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation
      */
     public function getWHOAffectedAreaPortLocation()
     {
@@ -188,10 +188,10 @@ class WHOAffectedAreaVisitType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation
      * @return self
      */
-    public function setWHOAffectedAreaPortLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation)
+    public function setWHOAffectedAreaPortLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WHOAffectedAreaPortLocation $wHOAffectedAreaPortLocation)
     {
         $this->wHOAffectedAreaPortLocation = $wHOAffectedAreaPortLocation;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EmissionCalculationMethodType
@@ -23,7 +23,7 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode
      */
     private $calculationMethodCode = null;
 
@@ -37,7 +37,7 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode
      */
     private $fullnessIndicationCode = null;
 
@@ -52,7 +52,7 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation
      */
     private $measurementFromLocation = null;
 
@@ -67,7 +67,7 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation
      */
     private $measurementToLocation = null;
 
@@ -83,7 +83,7 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode
      */
     public function getCalculationMethodCode()
     {
@@ -102,10 +102,10 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode
      * @return self
      */
-    public function setCalculationMethodCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode = null)
+    public function setCalculationMethodCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationMethodCode $calculationMethodCode = null)
     {
         $this->calculationMethodCode = $calculationMethodCode;
         return $this;
@@ -123,7 +123,7 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode
      */
     public function getFullnessIndicationCode()
     {
@@ -142,10 +142,10 @@ class EmissionCalculationMethodType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode
      * @return self
      */
-    public function setFullnessIndicationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode = null)
+    public function setFullnessIndicationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FullnessIndicationCode $fullnessIndicationCode = null)
     {
         $this->fullnessIndicationCode = $fullnessIndicationCode;
         return $this;
@@ -164,7 +164,7 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation
      */
     public function getMeasurementFromLocation()
     {
@@ -184,10 +184,10 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation
      * @return self
      */
-    public function setMeasurementFromLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation = null)
+    public function setMeasurementFromLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementFromLocation $measurementFromLocation = null)
     {
         $this->measurementFromLocation = $measurementFromLocation;
         return $this;
@@ -206,7 +206,7 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation
      */
     public function getMeasurementToLocation()
     {
@@ -226,10 +226,10 @@ class EmissionCalculationMethodType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation
      * @return self
      */
-    public function setMeasurementToLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation = null)
+    public function setMeasurementToLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MeasurementToLocation $measurementToLocation = null)
     {
         $this->measurementToLocation = $measurementToLocation;
         return $this;

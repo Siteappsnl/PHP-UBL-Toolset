@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AirTransportType
@@ -16,7 +16,7 @@ class AirTransportType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID
      */
     private $aircraftID = null;
 
@@ -40,9 +40,9 @@ class AirTransportType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -79,7 +79,7 @@ class AirTransportType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -91,7 +91,7 @@ class AirTransportType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -112,7 +112,7 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID
      */
     public function getAircraftID()
     {
@@ -131,10 +131,10 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID
      * @return self
      */
-    public function setAircraftID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID)
+    public function setAircraftID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AircraftID $aircraftID)
     {
         $this->aircraftID = $aircraftID;
         return $this;

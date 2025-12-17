@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PricingReferenceType
@@ -16,7 +16,7 @@ class PricingReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class PricingReferenceType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity
      */
     private $originalItemLocationQuantity = null;
 
@@ -46,7 +46,7 @@ class PricingReferenceType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[] $alternativeConditionPrice
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[] $alternativeConditionPrice
      */
     private $alternativeConditionPrice = [
         
@@ -58,9 +58,9 @@ class PricingReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -97,7 +97,7 @@ class PricingReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -109,7 +109,7 @@ class PricingReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -131,7 +131,7 @@ class PricingReferenceType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity
      */
     public function getOriginalItemLocationQuantity()
     {
@@ -151,10 +151,10 @@ class PricingReferenceType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity
      * @return self
      */
-    public function setOriginalItemLocationQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity = null)
+    public function setOriginalItemLocationQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalItemLocationQuantity $originalItemLocationQuantity = null)
     {
         $this->originalItemLocationQuantity = $originalItemLocationQuantity;
         return $this;
@@ -174,9 +174,9 @@ class PricingReferenceType
      *  Price
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice $alternativeConditionPrice
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice $alternativeConditionPrice
      */
-    public function addToAlternativeConditionPrice(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice $alternativeConditionPrice)
+    public function addToAlternativeConditionPrice(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice $alternativeConditionPrice)
     {
         $this->alternativeConditionPrice[] = $alternativeConditionPrice;
         return $this;
@@ -237,7 +237,7 @@ class PricingReferenceType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[]
      */
     public function getAlternativeConditionPrice()
     {
@@ -257,7 +257,7 @@ class PricingReferenceType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[] $alternativeConditionPrice
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AlternativeConditionPrice[] $alternativeConditionPrice
      * @return self
      */
     public function setAlternativeConditionPrice(?array $alternativeConditionPrice = null)

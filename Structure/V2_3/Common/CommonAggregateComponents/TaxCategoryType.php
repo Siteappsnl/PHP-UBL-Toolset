@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TaxCategoryType
@@ -16,7 +16,7 @@ class TaxCategoryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TaxCategoryType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyorTaxorFeeCategoryCode_D09B.xsd
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class TaxCategoryType
      *  Name. Type
      *  Luxury Goods , Wine Equalization , Exempt
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -60,7 +60,7 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent
      */
     private $percent = null;
 
@@ -74,7 +74,7 @@ class TaxCategoryType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
      */
     private $baseUnitMeasure = null;
 
@@ -89,7 +89,7 @@ class TaxCategoryType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      */
     private $perUnitAmount = null;
 
@@ -104,7 +104,7 @@ class TaxCategoryType
      *  Code. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyTaxFeeTypeCode_D09B.xsd
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode
      */
     private $taxExemptionReasonCode = null;
 
@@ -118,7 +118,7 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[] $taxExemptionReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[] $taxExemptionReason
      */
     private $taxExemptionReason = [
         
@@ -134,7 +134,7 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange
      */
     private $tierRange = null;
 
@@ -148,7 +148,7 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
      */
     private $tierRatePercent = null;
 
@@ -162,7 +162,7 @@ class TaxCategoryType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme
      */
     private $taxScheme = null;
 
@@ -172,9 +172,9 @@ class TaxCategoryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -211,7 +211,7 @@ class TaxCategoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -223,7 +223,7 @@ class TaxCategoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -245,7 +245,7 @@ class TaxCategoryType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyorTaxorFeeCategoryCode_D09B.xsd
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -265,10 +265,10 @@ class TaxCategoryType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyorTaxorFeeCategoryCode_D09B.xsd
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -287,7 +287,7 @@ class TaxCategoryType
      *  Name. Type
      *  Luxury Goods , Wine Equalization , Exempt
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -307,10 +307,10 @@ class TaxCategoryType
      *  Name. Type
      *  Luxury Goods , Wine Equalization , Exempt
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -328,7 +328,7 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent
      */
     public function getPercent()
     {
@@ -347,10 +347,10 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent
      * @return self
      */
-    public function setPercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent = null)
+    public function setPercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Percent $percent = null)
     {
         $this->percent = $percent;
         return $this;
@@ -368,7 +368,7 @@ class TaxCategoryType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure
      */
     public function getBaseUnitMeasure()
     {
@@ -387,10 +387,10 @@ class TaxCategoryType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
      * @return self
      */
-    public function setBaseUnitMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure = null)
+    public function setBaseUnitMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure = null)
     {
         $this->baseUnitMeasure = $baseUnitMeasure;
         return $this;
@@ -409,7 +409,7 @@ class TaxCategoryType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount
      */
     public function getPerUnitAmount()
     {
@@ -429,10 +429,10 @@ class TaxCategoryType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      * @return self
      */
-    public function setPerUnitAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
+    public function setPerUnitAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
     {
         $this->perUnitAmount = $perUnitAmount;
         return $this;
@@ -451,7 +451,7 @@ class TaxCategoryType
      *  Code. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyTaxFeeTypeCode_D09B.xsd
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode
      */
     public function getTaxExemptionReasonCode()
     {
@@ -471,10 +471,10 @@ class TaxCategoryType
      *  Code. Type
      *  http://www.unece.org/uncefact/codelist/standard/UNECE_DutyTaxFeeTypeCode_D09B.xsd
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode
      * @return self
      */
-    public function setTaxExemptionReasonCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode = null)
+    public function setTaxExemptionReasonCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReasonCode $taxExemptionReasonCode = null)
     {
         $this->taxExemptionReasonCode = $taxExemptionReasonCode;
         return $this;
@@ -493,9 +493,9 @@ class TaxCategoryType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason $taxExemptionReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason $taxExemptionReason
      */
-    public function addToTaxExemptionReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason $taxExemptionReason)
+    public function addToTaxExemptionReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason $taxExemptionReason)
     {
         $this->taxExemptionReason[] = $taxExemptionReason;
         return $this;
@@ -553,7 +553,7 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[]
      */
     public function getTaxExemptionReason()
     {
@@ -572,7 +572,7 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[] $taxExemptionReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExemptionReason[] $taxExemptionReason
      * @return self
      */
     public function setTaxExemptionReason(?array $taxExemptionReason = null)
@@ -593,7 +593,7 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange
      */
     public function getTierRange()
     {
@@ -612,10 +612,10 @@ class TaxCategoryType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange
      * @return self
      */
-    public function setTierRange(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange = null)
+    public function setTierRange(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRange $tierRange = null)
     {
         $this->tierRange = $tierRange;
         return $this;
@@ -633,7 +633,7 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent
      */
     public function getTierRatePercent()
     {
@@ -652,10 +652,10 @@ class TaxCategoryType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
      * @return self
      */
-    public function setTierRatePercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent = null)
+    public function setTierRatePercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TierRatePercent $tierRatePercent = null)
     {
         $this->tierRatePercent = $tierRatePercent;
         return $this;
@@ -673,7 +673,7 @@ class TaxCategoryType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme
      */
     public function getTaxScheme()
     {
@@ -692,10 +692,10 @@ class TaxCategoryType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme
      * @return self
      */
-    public function setTaxScheme(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme)
+    public function setTaxScheme(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxScheme $taxScheme)
     {
         $this->taxScheme = $taxScheme;
         return $this;

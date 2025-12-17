@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AwardingCriterionType
@@ -23,7 +23,7 @@ class AwardingCriterionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode
      */
     private $awardingCriterionTypeCode = null;
 
@@ -51,7 +51,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -67,7 +67,7 @@ class AwardingCriterionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric
      */
     private $weightNumeric = null;
 
@@ -81,7 +81,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[] $weight
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[] $weight
      */
     private $weight = [
         
@@ -97,7 +97,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[] $calculationExpression
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[] $calculationExpression
      */
     private $calculationExpression = [
         
@@ -113,7 +113,7 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode
      */
     private $calculationExpressionCode = null;
 
@@ -128,7 +128,7 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -143,7 +143,7 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -158,7 +158,7 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      */
     private $minimumAmount = null;
 
@@ -173,7 +173,7 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      */
     private $maximumAmount = null;
 
@@ -187,7 +187,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[] $minimumImprovementBid
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[] $minimumImprovementBid
      */
     private $minimumImprovementBid = [
         
@@ -204,7 +204,7 @@ class AwardingCriterionType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[] $subordinateAwardingCriterion
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[] $subordinateAwardingCriterion
      */
     private $subordinateAwardingCriterion = [
         
@@ -222,7 +222,7 @@ class AwardingCriterionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -241,10 +241,10 @@ class AwardingCriterionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -262,7 +262,7 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode
      */
     public function getAwardingCriterionTypeCode()
     {
@@ -281,10 +281,10 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode
      * @return self
      */
-    public function setAwardingCriterionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode = null)
+    public function setAwardingCriterionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionTypeCode $awardingCriterionTypeCode = null)
     {
         $this->awardingCriterionTypeCode = $awardingCriterionTypeCode;
         return $this;
@@ -303,9 +303,9 @@ class AwardingCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -363,7 +363,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -382,7 +382,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -403,7 +403,7 @@ class AwardingCriterionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric
      */
     public function getWeightNumeric()
     {
@@ -422,10 +422,10 @@ class AwardingCriterionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric
      * @return self
      */
-    public function setWeightNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric = null)
+    public function setWeightNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightNumeric $weightNumeric = null)
     {
         $this->weightNumeric = $weightNumeric;
         return $this;
@@ -444,9 +444,9 @@ class AwardingCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight $weight
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight $weight
      */
-    public function addToWeight(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight $weight)
+    public function addToWeight(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight $weight)
     {
         $this->weight[] = $weight;
         return $this;
@@ -504,7 +504,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[]
      */
     public function getWeight()
     {
@@ -523,7 +523,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[] $weight
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Weight[] $weight
      * @return self
      */
     public function setWeight(?array $weight = null)
@@ -545,9 +545,9 @@ class AwardingCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression $calculationExpression
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression $calculationExpression
      */
-    public function addToCalculationExpression(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression $calculationExpression)
+    public function addToCalculationExpression(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression $calculationExpression)
     {
         $this->calculationExpression[] = $calculationExpression;
         return $this;
@@ -605,7 +605,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[]
      */
     public function getCalculationExpression()
     {
@@ -624,7 +624,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[] $calculationExpression
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpression[] $calculationExpression
      * @return self
      */
     public function setCalculationExpression(?array $calculationExpression = null)
@@ -645,7 +645,7 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode
      */
     public function getCalculationExpressionCode()
     {
@@ -664,10 +664,10 @@ class AwardingCriterionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode
      * @return self
      */
-    public function setCalculationExpressionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode = null)
+    public function setCalculationExpressionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationExpressionCode $calculationExpressionCode = null)
     {
         $this->calculationExpressionCode = $calculationExpressionCode;
         return $this;
@@ -686,7 +686,7 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -706,10 +706,10 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -728,7 +728,7 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -748,10 +748,10 @@ class AwardingCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -770,7 +770,7 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount
      */
     public function getMinimumAmount()
     {
@@ -790,10 +790,10 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      * @return self
      */
-    public function setMinimumAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
+    public function setMinimumAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
     {
         $this->minimumAmount = $minimumAmount;
         return $this;
@@ -812,7 +812,7 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount
      */
     public function getMaximumAmount()
     {
@@ -832,10 +832,10 @@ class AwardingCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      * @return self
      */
-    public function setMaximumAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
+    public function setMaximumAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
     {
         $this->maximumAmount = $maximumAmount;
         return $this;
@@ -854,9 +854,9 @@ class AwardingCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid $minimumImprovementBid
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid $minimumImprovementBid
      */
-    public function addToMinimumImprovementBid(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid $minimumImprovementBid)
+    public function addToMinimumImprovementBid(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid $minimumImprovementBid)
     {
         $this->minimumImprovementBid[] = $minimumImprovementBid;
         return $this;
@@ -914,7 +914,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[]
      */
     public function getMinimumImprovementBid()
     {
@@ -933,7 +933,7 @@ class AwardingCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[] $minimumImprovementBid
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumImprovementBid[] $minimumImprovementBid
      * @return self
      */
     public function setMinimumImprovementBid(?array $minimumImprovementBid = null)
@@ -956,9 +956,9 @@ class AwardingCriterionType
      *  Awarding Criterion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion $subordinateAwardingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion $subordinateAwardingCriterion
      */
-    public function addToSubordinateAwardingCriterion(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion $subordinateAwardingCriterion)
+    public function addToSubordinateAwardingCriterion(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion $subordinateAwardingCriterion)
     {
         $this->subordinateAwardingCriterion[] = $subordinateAwardingCriterion;
         return $this;
@@ -1019,7 +1019,7 @@ class AwardingCriterionType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[]
      */
     public function getSubordinateAwardingCriterion()
     {
@@ -1039,7 +1039,7 @@ class AwardingCriterionType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[] $subordinateAwardingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterion[] $subordinateAwardingCriterion
      * @return self
      */
     public function setSubordinateAwardingCriterion(?array $subordinateAwardingCriterion = null)

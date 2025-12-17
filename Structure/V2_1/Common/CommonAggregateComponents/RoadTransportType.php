@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing RoadTransportType
@@ -24,7 +24,7 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID
      */
     private $licensePlateID = null;
 
@@ -41,7 +41,7 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID
      */
     public function getLicensePlateID()
     {
@@ -61,10 +61,10 @@ class RoadTransportType
      *  Identifier. Type
      *  Vehicle registration number (WCO ID 167)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID
      * @return self
      */
-    public function setLicensePlateID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID)
+    public function setLicensePlateID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LicensePlateID $licensePlateID)
     {
         $this->licensePlateID = $licensePlateID;
         return $this;

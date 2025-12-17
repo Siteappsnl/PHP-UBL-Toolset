@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\UnqualifiedDataTypes;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\UnqualifiedDataTypes;
 
-use ECSSolutions\UblToolset\Structure\V2_3\Common\CoreComponentTypeSchemaModule\BinaryObjectType;
+use Siteapps\UblToolset\Structure\V2_3\Common\CoreComponentTypeSchemaModule\BinaryObjectType;
 
 /**
  * Class representing VideoType

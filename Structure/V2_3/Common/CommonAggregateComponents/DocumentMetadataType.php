@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DocumentMetadataType
@@ -16,7 +16,7 @@ class DocumentMetadataType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DocumentMetadataType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  UBL, ISO20022, EDIFACT
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID
      */
     private $formatID = null;
 
@@ -60,7 +60,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  2.2
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -75,7 +75,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  urn:oasis:names:specification:ubl:schema:xsd:Invoice-2, INVOIC
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI
      */
     private $schemaURI = null;
 
@@ -89,7 +89,7 @@ class DocumentMetadataType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      */
     private $documentTypeCode = null;
 
@@ -99,9 +99,9 @@ class DocumentMetadataType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -138,7 +138,7 @@ class DocumentMetadataType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -150,7 +150,7 @@ class DocumentMetadataType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -171,7 +171,7 @@ class DocumentMetadataType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -190,10 +190,10 @@ class DocumentMetadataType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -212,7 +212,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  UBL, ISO20022, EDIFACT
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID
      */
     public function getFormatID()
     {
@@ -232,10 +232,10 @@ class DocumentMetadataType
      *  Identifier. Type
      *  UBL, ISO20022, EDIFACT
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID
      * @return self
      */
-    public function setFormatID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID)
+    public function setFormatID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FormatID $formatID)
     {
         $this->formatID = $formatID;
         return $this;
@@ -254,7 +254,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  2.2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -274,10 +274,10 @@ class DocumentMetadataType
      *  Identifier. Type
      *  2.2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID)
+    public function setVersionID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID)
     {
         $this->versionID = $versionID;
         return $this;
@@ -296,7 +296,7 @@ class DocumentMetadataType
      *  Identifier. Type
      *  urn:oasis:names:specification:ubl:schema:xsd:Invoice-2, INVOIC
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI
      */
     public function getSchemaURI()
     {
@@ -316,10 +316,10 @@ class DocumentMetadataType
      *  Identifier. Type
      *  urn:oasis:names:specification:ubl:schema:xsd:Invoice-2, INVOIC
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI
      * @return self
      */
-    public function setSchemaURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI = null)
+    public function setSchemaURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SchemaURI $schemaURI = null)
     {
         $this->schemaURI = $schemaURI;
         return $this;
@@ -337,7 +337,7 @@ class DocumentMetadataType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
      */
     public function getDocumentTypeCode()
     {
@@ -356,10 +356,10 @@ class DocumentMetadataType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      * @return self
      */
-    public function setDocumentTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
+    public function setDocumentTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
     {
         $this->documentTypeCode = $documentTypeCode;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 
 /**
  * Class representing TransformsType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 class TransformsType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[] $transform
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[] $transform
      */
     private $transform = [
         
@@ -21,9 +21,9 @@ class TransformsType
      * Adds as transform
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform $transform
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform $transform
      */
-    public function addToTransform(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform $transform)
+    public function addToTransform(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform $transform)
     {
         $this->transform[] = $transform;
         return $this;
@@ -54,7 +54,7 @@ class TransformsType
     /**
      * Gets as transform
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[]
      */
     public function getTransform()
     {
@@ -64,7 +64,7 @@ class TransformsType
     /**
      * Sets a new transform
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[] $transform
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Transform[] $transform
      * @return self
      */
     public function setTransform(array $transform)

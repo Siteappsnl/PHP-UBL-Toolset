@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PrizeType
@@ -16,7 +16,7 @@ class PrizeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class PrizeType
      *  Code. Type
      *  e.g. "1, 2, 3 +
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode
      */
     private $rankCode = null;
 
@@ -45,7 +45,7 @@ class PrizeType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
      */
     private $valueAmount = null;
 
@@ -59,7 +59,7 @@ class PrizeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -71,9 +71,9 @@ class PrizeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -110,7 +110,7 @@ class PrizeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -122,7 +122,7 @@ class PrizeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -144,7 +144,7 @@ class PrizeType
      *  Code. Type
      *  e.g. "1, 2, 3 +
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode
      */
     public function getRankCode()
     {
@@ -164,10 +164,10 @@ class PrizeType
      *  Code. Type
      *  e.g. "1, 2, 3 +
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode
      * @return self
      */
-    public function setRankCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode)
+    public function setRankCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RankCode $rankCode)
     {
         $this->rankCode = $rankCode;
         return $this;
@@ -185,7 +185,7 @@ class PrizeType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount
      */
     public function getValueAmount()
     {
@@ -204,10 +204,10 @@ class PrizeType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount
      * @return self
      */
-    public function setValueAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
+    public function setValueAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueAmount $valueAmount = null)
     {
         $this->valueAmount = $valueAmount;
         return $this;
@@ -226,9 +226,9 @@ class PrizeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -286,7 +286,7 @@ class PrizeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -305,7 +305,7 @@ class PrizeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

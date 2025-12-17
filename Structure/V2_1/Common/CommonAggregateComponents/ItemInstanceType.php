@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemInstanceType
@@ -24,7 +24,7 @@ class ItemInstanceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID
      */
     private $productTraceID = null;
 
@@ -81,7 +81,7 @@ class ItemInstanceType
      *  Identifier. Type
      *  car registration or licensing number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID
      */
     private $registrationID = null;
 
@@ -96,7 +96,7 @@ class ItemInstanceType
      *  Identifier. Type
      *  chassis number of a car
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID
      */
     private $serialID = null;
 
@@ -111,7 +111,7 @@ class ItemInstanceType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      */
     private $additionalItemProperty = [
         
@@ -127,7 +127,7 @@ class ItemInstanceType
      *  Lot Identification
      *  Lot Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification
      */
     private $lotIdentification = null;
 
@@ -144,7 +144,7 @@ class ItemInstanceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID
      */
     public function getProductTraceID()
     {
@@ -164,10 +164,10 @@ class ItemInstanceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID
      * @return self
      */
-    public function setProductTraceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID = null)
+    public function setProductTraceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProductTraceID $productTraceID = null)
     {
         $this->productTraceID = $productTraceID;
         return $this;
@@ -306,7 +306,7 @@ class ItemInstanceType
      *  Identifier. Type
      *  car registration or licensing number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID
      */
     public function getRegistrationID()
     {
@@ -326,10 +326,10 @@ class ItemInstanceType
      *  Identifier. Type
      *  car registration or licensing number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID
      * @return self
      */
-    public function setRegistrationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID = null)
+    public function setRegistrationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationID $registrationID = null)
     {
         $this->registrationID = $registrationID;
         return $this;
@@ -348,7 +348,7 @@ class ItemInstanceType
      *  Identifier. Type
      *  chassis number of a car
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID
      */
     public function getSerialID()
     {
@@ -368,10 +368,10 @@ class ItemInstanceType
      *  Identifier. Type
      *  chassis number of a car
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID
      * @return self
      */
-    public function setSerialID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID = null)
+    public function setSerialID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SerialID $serialID = null)
     {
         $this->serialID = $serialID;
         return $this;
@@ -391,9 +391,9 @@ class ItemInstanceType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
      */
-    public function addToAdditionalItemProperty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
+    public function addToAdditionalItemProperty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
     {
         $this->additionalItemProperty[] = $additionalItemProperty;
         return $this;
@@ -454,7 +454,7 @@ class ItemInstanceType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[]
      */
     public function getAdditionalItemProperty()
     {
@@ -474,7 +474,7 @@ class ItemInstanceType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      * @return self
      */
     public function setAdditionalItemProperty(?array $additionalItemProperty = null)
@@ -495,7 +495,7 @@ class ItemInstanceType
      *  Lot Identification
      *  Lot Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification
      */
     public function getLotIdentification()
     {
@@ -514,10 +514,10 @@ class ItemInstanceType
      *  Lot Identification
      *  Lot Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification
      * @return self
      */
-    public function setLotIdentification(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification = null)
+    public function setLotIdentification(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LotIdentification $lotIdentification = null)
     {
         $this->lotIdentification = $lotIdentification;
         return $this;

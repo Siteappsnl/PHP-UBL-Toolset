@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RequestForQuotationLineType
@@ -16,7 +16,7 @@ class RequestForQuotationLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -58,7 +58,7 @@ class RequestForQuotationLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -89,7 +89,7 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
      */
     private $privacyCode = null;
 
@@ -103,7 +103,7 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode
      */
     private $securityClassificationCode = null;
 
@@ -117,7 +117,7 @@ class RequestForQuotationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -133,7 +133,7 @@ class RequestForQuotationLineType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem
      */
     private $lineItem = null;
 
@@ -143,9 +143,9 @@ class RequestForQuotationLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -182,7 +182,7 @@ class RequestForQuotationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -194,7 +194,7 @@ class RequestForQuotationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -215,7 +215,7 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -234,10 +234,10 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -255,7 +255,7 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -274,10 +274,10 @@ class RequestForQuotationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -296,9 +296,9 @@ class RequestForQuotationLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -356,7 +356,7 @@ class RequestForQuotationLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -375,7 +375,7 @@ class RequestForQuotationLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -438,7 +438,7 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode
      */
     public function getPrivacyCode()
     {
@@ -457,10 +457,10 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode
      * @return self
      */
-    public function setPrivacyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode = null)
+    public function setPrivacyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrivacyCode $privacyCode = null)
     {
         $this->privacyCode = $privacyCode;
         return $this;
@@ -478,7 +478,7 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode
      */
     public function getSecurityClassificationCode()
     {
@@ -497,10 +497,10 @@ class RequestForQuotationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode
      * @return self
      */
-    public function setSecurityClassificationCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode = null)
+    public function setSecurityClassificationCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityClassificationCode $securityClassificationCode = null)
     {
         $this->securityClassificationCode = $securityClassificationCode;
         return $this;
@@ -519,9 +519,9 @@ class RequestForQuotationLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -579,7 +579,7 @@ class RequestForQuotationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -598,7 +598,7 @@ class RequestForQuotationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -619,7 +619,7 @@ class RequestForQuotationLineType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem
      */
     public function getLineItem()
     {
@@ -638,10 +638,10 @@ class RequestForQuotationLineType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem
      * @return self
      */
-    public function setLineItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem)
+    public function setLineItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LineItem $lineItem)
     {
         $this->lineItem = $lineItem;
         return $this;

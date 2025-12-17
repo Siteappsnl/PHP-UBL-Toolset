@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141;
 
 /**
  * Class representing ValidationDataType
@@ -21,12 +21,12 @@ class ValidationDataType
     private $uRI = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
      */
     private $certificateValues = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
      */
     private $revocationValues = null;
 
@@ -77,7 +77,7 @@ class ValidationDataType
     /**
      * Gets as certificateValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues
      */
     public function getCertificateValues()
     {
@@ -87,10 +87,10 @@ class ValidationDataType
     /**
      * Sets a new certificateValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
      * @return self
      */
-    public function setCertificateValues(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues = null)
+    public function setCertificateValues(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues = null)
     {
         $this->certificateValues = $certificateValues;
         return $this;
@@ -99,7 +99,7 @@ class ValidationDataType
     /**
      * Gets as revocationValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues
      */
     public function getRevocationValues()
     {
@@ -109,10 +109,10 @@ class ValidationDataType
     /**
      * Sets a new revocationValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
      * @return self
      */
-    public function setRevocationValues(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues = null)
+    public function setRevocationValues(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues = null)
     {
         $this->revocationValues = $revocationValues;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CompleteRevocationRefsType
@@ -16,17 +16,17 @@ class CompleteRevocationRefsType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRefs
      */
     private $cRLRefs = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[] $oCSPRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[] $oCSPRefs
      */
     private $oCSPRefs = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherRefs
      */
     private $otherRefs = null;
 
@@ -56,9 +56,9 @@ class CompleteRevocationRefsType
      * Adds as cRLRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef
      */
-    public function addToCRLRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef)
+    public function addToCRLRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef)
     {
         $this->cRLRefs[] = $cRLRef;
         return $this;
@@ -89,7 +89,7 @@ class CompleteRevocationRefsType
     /**
      * Gets as cRLRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[]
      */
     public function getCRLRefs()
     {
@@ -99,7 +99,7 @@ class CompleteRevocationRefsType
     /**
      * Sets a new cRLRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRefs
      * @return self
      */
     public function setCRLRefs(?array $cRLRefs = null)
@@ -112,9 +112,9 @@ class CompleteRevocationRefsType
      * Adds as oCSPRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType $oCSPRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType $oCSPRef
      */
-    public function addToOCSPRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType $oCSPRef)
+    public function addToOCSPRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType $oCSPRef)
     {
         $this->oCSPRefs[] = $oCSPRef;
         return $this;
@@ -145,7 +145,7 @@ class CompleteRevocationRefsType
     /**
      * Gets as oCSPRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[]
      */
     public function getOCSPRefs()
     {
@@ -155,7 +155,7 @@ class CompleteRevocationRefsType
     /**
      * Sets a new oCSPRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[] $oCSPRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OCSPRefType[] $oCSPRefs
      * @return self
      */
     public function setOCSPRefs(?array $oCSPRefs = null)
@@ -168,9 +168,9 @@ class CompleteRevocationRefsType
      * Adds as otherRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherRef
      */
-    public function addToOtherRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherRef)
+    public function addToOtherRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $otherRef)
     {
         $this->otherRefs[] = $otherRef;
         return $this;
@@ -201,7 +201,7 @@ class CompleteRevocationRefsType
     /**
      * Gets as otherRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getOtherRefs()
     {
@@ -211,7 +211,7 @@ class CompleteRevocationRefsType
     /**
      * Sets a new otherRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $otherRefs
      * @return self
      */
     public function setOtherRefs(?array $otherRefs = null)

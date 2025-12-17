@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EconomicOperatorPartyType
@@ -16,7 +16,7 @@ class EconomicOperatorPartyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class EconomicOperatorPartyType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[] $qualifyingParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[] $qualifyingParty
      */
     private $qualifyingParty = [
         
@@ -46,7 +46,7 @@ class EconomicOperatorPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
      */
     private $economicOperatorRole = null;
 
@@ -60,7 +60,7 @@ class EconomicOperatorPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -70,9 +70,9 @@ class EconomicOperatorPartyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -109,7 +109,7 @@ class EconomicOperatorPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -121,7 +121,7 @@ class EconomicOperatorPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -143,9 +143,9 @@ class EconomicOperatorPartyType
      *  Qualifying Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty $qualifyingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty $qualifyingParty
      */
-    public function addToQualifyingParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty $qualifyingParty)
+    public function addToQualifyingParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty $qualifyingParty)
     {
         $this->qualifyingParty[] = $qualifyingParty;
         return $this;
@@ -203,7 +203,7 @@ class EconomicOperatorPartyType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[]
      */
     public function getQualifyingParty()
     {
@@ -222,7 +222,7 @@ class EconomicOperatorPartyType
      *  Qualifying Party
      *  Qualifying Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[] $qualifyingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualifyingParty[] $qualifyingParty
      * @return self
      */
     public function setQualifyingParty(?array $qualifyingParty = null)
@@ -243,7 +243,7 @@ class EconomicOperatorPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole
      */
     public function getEconomicOperatorRole()
     {
@@ -262,10 +262,10 @@ class EconomicOperatorPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
      * @return self
      */
-    public function setEconomicOperatorRole(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole = null)
+    public function setEconomicOperatorRole(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole = null)
     {
         $this->economicOperatorRole = $economicOperatorRole;
         return $this;
@@ -283,7 +283,7 @@ class EconomicOperatorPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -302,10 +302,10 @@ class EconomicOperatorPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;

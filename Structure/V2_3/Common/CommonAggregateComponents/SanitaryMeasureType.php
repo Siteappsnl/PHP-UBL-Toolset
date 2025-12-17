@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing SanitaryMeasureType
@@ -16,7 +16,7 @@ class SanitaryMeasureType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class SanitaryMeasureType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode
      */
     private $sanitaryMeasureTypeCode = null;
 
@@ -54,9 +54,9 @@ class SanitaryMeasureType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -93,7 +93,7 @@ class SanitaryMeasureType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -105,7 +105,7 @@ class SanitaryMeasureType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -126,7 +126,7 @@ class SanitaryMeasureType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode
      */
     public function getSanitaryMeasureTypeCode()
     {
@@ -145,10 +145,10 @@ class SanitaryMeasureType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode
      * @return self
      */
-    public function setSanitaryMeasureTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode)
+    public function setSanitaryMeasureTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SanitaryMeasureTypeCode $sanitaryMeasureTypeCode)
     {
         $this->sanitaryMeasureTypeCode = $sanitaryMeasureTypeCode;
         return $this;

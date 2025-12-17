@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing FinancialAccountType
@@ -16,7 +16,7 @@ class FinancialAccountType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class FinancialAccountType
      *  Identifier. Type
      *  SWIFT(BIC) and IBAN are defined in ISO 9362 and ISO 13616.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -60,7 +60,7 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName
      */
     private $aliasName = null;
 
@@ -74,7 +74,7 @@ class FinancialAccountType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode
      */
     private $accountTypeCode = null;
 
@@ -89,7 +89,7 @@ class FinancialAccountType
      *  Code. Type
      *  ISO20022 Clearing System Identification Code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode
      */
     private $accountFormatCode = null;
 
@@ -104,7 +104,7 @@ class FinancialAccountType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode
      */
     private $currencyCode = null;
 
@@ -119,7 +119,7 @@ class FinancialAccountType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[] $paymentNote
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[] $paymentNote
      */
     private $paymentNote = [
         
@@ -136,7 +136,7 @@ class FinancialAccountType
      *  Branch
      *  Branch
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch
      */
     private $financialInstitutionBranch = null;
 
@@ -150,7 +150,7 @@ class FinancialAccountType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
      */
     private $country = null;
 
@@ -160,9 +160,9 @@ class FinancialAccountType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -199,7 +199,7 @@ class FinancialAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -211,7 +211,7 @@ class FinancialAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -233,7 +233,7 @@ class FinancialAccountType
      *  Identifier. Type
      *  SWIFT(BIC) and IBAN are defined in ISO 9362 and ISO 13616.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -253,10 +253,10 @@ class FinancialAccountType
      *  Identifier. Type
      *  SWIFT(BIC) and IBAN are defined in ISO 9362 and ISO 13616.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -274,7 +274,7 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -293,10 +293,10 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -315,7 +315,7 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName
      */
     public function getAliasName()
     {
@@ -335,10 +335,10 @@ class FinancialAccountType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName
      * @return self
      */
-    public function setAliasName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName = null)
+    public function setAliasName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AliasName $aliasName = null)
     {
         $this->aliasName = $aliasName;
         return $this;
@@ -356,7 +356,7 @@ class FinancialAccountType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode
      */
     public function getAccountTypeCode()
     {
@@ -375,10 +375,10 @@ class FinancialAccountType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode
      * @return self
      */
-    public function setAccountTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode = null)
+    public function setAccountTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountTypeCode $accountTypeCode = null)
     {
         $this->accountTypeCode = $accountTypeCode;
         return $this;
@@ -397,7 +397,7 @@ class FinancialAccountType
      *  Code. Type
      *  ISO20022 Clearing System Identification Code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode
      */
     public function getAccountFormatCode()
     {
@@ -417,10 +417,10 @@ class FinancialAccountType
      *  Code. Type
      *  ISO20022 Clearing System Identification Code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode
      * @return self
      */
-    public function setAccountFormatCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode = null)
+    public function setAccountFormatCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountFormatCode $accountFormatCode = null)
     {
         $this->accountFormatCode = $accountFormatCode;
         return $this;
@@ -439,7 +439,7 @@ class FinancialAccountType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode
      */
     public function getCurrencyCode()
     {
@@ -459,10 +459,10 @@ class FinancialAccountType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode
      * @return self
      */
-    public function setCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode = null)
+    public function setCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrencyCode $currencyCode = null)
     {
         $this->currencyCode = $currencyCode;
         return $this;
@@ -482,9 +482,9 @@ class FinancialAccountType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote $paymentNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote $paymentNote
      */
-    public function addToPaymentNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote $paymentNote)
+    public function addToPaymentNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote $paymentNote)
     {
         $this->paymentNote[] = $paymentNote;
         return $this;
@@ -545,7 +545,7 @@ class FinancialAccountType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[]
      */
     public function getPaymentNote()
     {
@@ -565,7 +565,7 @@ class FinancialAccountType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[] $paymentNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentNote[] $paymentNote
      * @return self
      */
     public function setPaymentNote(?array $paymentNote = null)
@@ -587,7 +587,7 @@ class FinancialAccountType
      *  Branch
      *  Branch
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch
      */
     public function getFinancialInstitutionBranch()
     {
@@ -607,10 +607,10 @@ class FinancialAccountType
      *  Branch
      *  Branch
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch
      * @return self
      */
-    public function setFinancialInstitutionBranch(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch = null)
+    public function setFinancialInstitutionBranch(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FinancialInstitutionBranch $financialInstitutionBranch = null)
     {
         $this->financialInstitutionBranch = $financialInstitutionBranch;
         return $this;
@@ -628,7 +628,7 @@ class FinancialAccountType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country
      */
     public function getCountry()
     {
@@ -647,10 +647,10 @@ class FinancialAccountType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
      * @return self
      */
-    public function setCountry(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country = null)
+    public function setCountry(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country = null)
     {
         $this->country = $country;
         return $this;

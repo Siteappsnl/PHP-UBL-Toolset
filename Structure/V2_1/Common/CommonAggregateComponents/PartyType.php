@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PartyType
@@ -54,7 +54,7 @@ class PartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI
      */
     private $websiteURI = null;
 
@@ -69,7 +69,7 @@ class PartyType
      *  Identifier. Type
      *  http://www2.coca-cola.com/images/logo.gif
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID
      */
     private $logoReferenceID = null;
 
@@ -84,7 +84,7 @@ class PartyType
      *  Identifier. Type
      *  5790002221134
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID
      */
     private $endpointID = null;
 
@@ -99,7 +99,7 @@ class PartyType
      *  Code. Type
      *  Public authority , NAIC codes
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode
      */
     private $industryClassificationCode = null;
 
@@ -113,7 +113,7 @@ class PartyType
      *  Party Identification
      *  Party Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[] $partyIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[] $partyIdentification
      */
     private $partyIdentification = [
         
@@ -129,7 +129,7 @@ class PartyType
      *  Party Name
      *  Party Name
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[] $partyName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[] $partyName
      */
     private $partyName = [
         
@@ -145,7 +145,7 @@ class PartyType
      *  Language
      *  Language
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
      */
     private $language = null;
 
@@ -160,7 +160,7 @@ class PartyType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress
      */
     private $postalAddress = null;
 
@@ -175,7 +175,7 @@ class PartyType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation
      */
     private $physicalLocation = null;
 
@@ -189,7 +189,7 @@ class PartyType
      *  Party Tax Scheme
      *  Party Tax Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[] $partyTaxScheme
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[] $partyTaxScheme
      */
     private $partyTaxScheme = [
         
@@ -205,7 +205,7 @@ class PartyType
      *  Party Legal Entity
      *  Party Legal Entity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[] $partyLegalEntity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[] $partyLegalEntity
      */
     private $partyLegalEntity = [
         
@@ -221,7 +221,7 @@ class PartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      */
     private $contact = null;
 
@@ -235,7 +235,7 @@ class PartyType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[] $person
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[] $person
      */
     private $person = [
         
@@ -253,7 +253,7 @@ class PartyType
      *  Party
      *  Customs Broker
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty
      */
     private $agentParty = null;
 
@@ -267,7 +267,7 @@ class PartyType
      *  Service Provider Party
      *  Service Provider Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[] $serviceProviderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[] $serviceProviderParty
      */
     private $serviceProviderParty = [
         
@@ -283,7 +283,7 @@ class PartyType
      *  Power Of Attorney
      *  Power Of Attorney
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[] $powerOfAttorney
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[] $powerOfAttorney
      */
     private $powerOfAttorney = [
         
@@ -299,7 +299,7 @@ class PartyType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
      */
     private $financialAccount = null;
 
@@ -400,7 +400,7 @@ class PartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI
      */
     public function getWebsiteURI()
     {
@@ -420,10 +420,10 @@ class PartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI
      * @return self
      */
-    public function setWebsiteURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI = null)
+    public function setWebsiteURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WebsiteURI $websiteURI = null)
     {
         $this->websiteURI = $websiteURI;
         return $this;
@@ -442,7 +442,7 @@ class PartyType
      *  Identifier. Type
      *  http://www2.coca-cola.com/images/logo.gif
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID
      */
     public function getLogoReferenceID()
     {
@@ -462,10 +462,10 @@ class PartyType
      *  Identifier. Type
      *  http://www2.coca-cola.com/images/logo.gif
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID
      * @return self
      */
-    public function setLogoReferenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID = null)
+    public function setLogoReferenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LogoReferenceID $logoReferenceID = null)
     {
         $this->logoReferenceID = $logoReferenceID;
         return $this;
@@ -484,7 +484,7 @@ class PartyType
      *  Identifier. Type
      *  5790002221134
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID
      */
     public function getEndpointID()
     {
@@ -504,10 +504,10 @@ class PartyType
      *  Identifier. Type
      *  5790002221134
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID
      * @return self
      */
-    public function setEndpointID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID = null)
+    public function setEndpointID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EndpointID $endpointID = null)
     {
         $this->endpointID = $endpointID;
         return $this;
@@ -526,7 +526,7 @@ class PartyType
      *  Code. Type
      *  Public authority , NAIC codes
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode
      */
     public function getIndustryClassificationCode()
     {
@@ -546,10 +546,10 @@ class PartyType
      *  Code. Type
      *  Public authority , NAIC codes
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode
      * @return self
      */
-    public function setIndustryClassificationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode = null)
+    public function setIndustryClassificationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IndustryClassificationCode $industryClassificationCode = null)
     {
         $this->industryClassificationCode = $industryClassificationCode;
         return $this;
@@ -568,9 +568,9 @@ class PartyType
      *  Party Identification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification $partyIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification $partyIdentification
      */
-    public function addToPartyIdentification(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification $partyIdentification)
+    public function addToPartyIdentification(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification $partyIdentification)
     {
         $this->partyIdentification[] = $partyIdentification;
         return $this;
@@ -628,7 +628,7 @@ class PartyType
      *  Party Identification
      *  Party Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[]
      */
     public function getPartyIdentification()
     {
@@ -647,7 +647,7 @@ class PartyType
      *  Party Identification
      *  Party Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[] $partyIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyIdentification[] $partyIdentification
      * @return self
      */
     public function setPartyIdentification(?array $partyIdentification = null)
@@ -669,9 +669,9 @@ class PartyType
      *  Party Name
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName $partyName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName $partyName
      */
-    public function addToPartyName(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName $partyName)
+    public function addToPartyName(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName $partyName)
     {
         $this->partyName[] = $partyName;
         return $this;
@@ -729,7 +729,7 @@ class PartyType
      *  Party Name
      *  Party Name
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[]
      */
     public function getPartyName()
     {
@@ -748,7 +748,7 @@ class PartyType
      *  Party Name
      *  Party Name
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[] $partyName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyName[] $partyName
      * @return self
      */
     public function setPartyName(?array $partyName = null)
@@ -769,7 +769,7 @@ class PartyType
      *  Language
      *  Language
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language
      */
     public function getLanguage()
     {
@@ -788,10 +788,10 @@ class PartyType
      *  Language
      *  Language
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language
      * @return self
      */
-    public function setLanguage(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language = null)
+    public function setLanguage(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Language $language = null)
     {
         $this->language = $language;
         return $this;
@@ -810,7 +810,7 @@ class PartyType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress
      */
     public function getPostalAddress()
     {
@@ -830,10 +830,10 @@ class PartyType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress
      * @return self
      */
-    public function setPostalAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress = null)
+    public function setPostalAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PostalAddress $postalAddress = null)
     {
         $this->postalAddress = $postalAddress;
         return $this;
@@ -852,7 +852,7 @@ class PartyType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation
      */
     public function getPhysicalLocation()
     {
@@ -872,10 +872,10 @@ class PartyType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation
      * @return self
      */
-    public function setPhysicalLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation = null)
+    public function setPhysicalLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PhysicalLocation $physicalLocation = null)
     {
         $this->physicalLocation = $physicalLocation;
         return $this;
@@ -894,9 +894,9 @@ class PartyType
      *  Party Tax Scheme
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme $partyTaxScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme $partyTaxScheme
      */
-    public function addToPartyTaxScheme(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme $partyTaxScheme)
+    public function addToPartyTaxScheme(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme $partyTaxScheme)
     {
         $this->partyTaxScheme[] = $partyTaxScheme;
         return $this;
@@ -954,7 +954,7 @@ class PartyType
      *  Party Tax Scheme
      *  Party Tax Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[]
      */
     public function getPartyTaxScheme()
     {
@@ -973,7 +973,7 @@ class PartyType
      *  Party Tax Scheme
      *  Party Tax Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[] $partyTaxScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyTaxScheme[] $partyTaxScheme
      * @return self
      */
     public function setPartyTaxScheme(?array $partyTaxScheme = null)
@@ -995,9 +995,9 @@ class PartyType
      *  Party Legal Entity
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity $partyLegalEntity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity $partyLegalEntity
      */
-    public function addToPartyLegalEntity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity $partyLegalEntity)
+    public function addToPartyLegalEntity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity $partyLegalEntity)
     {
         $this->partyLegalEntity[] = $partyLegalEntity;
         return $this;
@@ -1055,7 +1055,7 @@ class PartyType
      *  Party Legal Entity
      *  Party Legal Entity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[]
      */
     public function getPartyLegalEntity()
     {
@@ -1074,7 +1074,7 @@ class PartyType
      *  Party Legal Entity
      *  Party Legal Entity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[] $partyLegalEntity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PartyLegalEntity[] $partyLegalEntity
      * @return self
      */
     public function setPartyLegalEntity(?array $partyLegalEntity = null)
@@ -1095,7 +1095,7 @@ class PartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
      */
     public function getContact()
     {
@@ -1114,10 +1114,10 @@ class PartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      * @return self
      */
-    public function setContact(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
+    public function setContact(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
     {
         $this->contact = $contact;
         return $this;
@@ -1136,9 +1136,9 @@ class PartyType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person $person
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person $person
      */
-    public function addToPerson(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person $person)
+    public function addToPerson(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person $person)
     {
         $this->person[] = $person;
         return $this;
@@ -1196,7 +1196,7 @@ class PartyType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[]
      */
     public function getPerson()
     {
@@ -1215,7 +1215,7 @@ class PartyType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[] $person
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Person[] $person
      * @return self
      */
     public function setPerson(?array $person = null)
@@ -1238,7 +1238,7 @@ class PartyType
      *  Party
      *  Customs Broker
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty
      */
     public function getAgentParty()
     {
@@ -1259,10 +1259,10 @@ class PartyType
      *  Party
      *  Customs Broker
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty
      * @return self
      */
-    public function setAgentParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty = null)
+    public function setAgentParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AgentParty $agentParty = null)
     {
         $this->agentParty = $agentParty;
         return $this;
@@ -1281,9 +1281,9 @@ class PartyType
      *  Service Provider Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty $serviceProviderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty $serviceProviderParty
      */
-    public function addToServiceProviderParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty $serviceProviderParty)
+    public function addToServiceProviderParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty $serviceProviderParty)
     {
         $this->serviceProviderParty[] = $serviceProviderParty;
         return $this;
@@ -1341,7 +1341,7 @@ class PartyType
      *  Service Provider Party
      *  Service Provider Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[]
      */
     public function getServiceProviderParty()
     {
@@ -1360,7 +1360,7 @@ class PartyType
      *  Service Provider Party
      *  Service Provider Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[] $serviceProviderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceProviderParty[] $serviceProviderParty
      * @return self
      */
     public function setServiceProviderParty(?array $serviceProviderParty = null)
@@ -1382,9 +1382,9 @@ class PartyType
      *  Power Of Attorney
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney $powerOfAttorney
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney $powerOfAttorney
      */
-    public function addToPowerOfAttorney(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney $powerOfAttorney)
+    public function addToPowerOfAttorney(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney $powerOfAttorney)
     {
         $this->powerOfAttorney[] = $powerOfAttorney;
         return $this;
@@ -1442,7 +1442,7 @@ class PartyType
      *  Power Of Attorney
      *  Power Of Attorney
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[]
      */
     public function getPowerOfAttorney()
     {
@@ -1461,7 +1461,7 @@ class PartyType
      *  Power Of Attorney
      *  Power Of Attorney
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[] $powerOfAttorney
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PowerOfAttorney[] $powerOfAttorney
      * @return self
      */
     public function setPowerOfAttorney(?array $powerOfAttorney = null)
@@ -1482,7 +1482,7 @@ class PartyType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount
      */
     public function getFinancialAccount()
     {
@@ -1501,10 +1501,10 @@ class PartyType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
      * @return self
      */
-    public function setFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount = null)
+    public function setFinancialAccount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount = null)
     {
         $this->financialAccount = $financialAccount;
         return $this;

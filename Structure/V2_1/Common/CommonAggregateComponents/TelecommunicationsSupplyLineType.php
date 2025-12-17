@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TelecommunicationsSupplyLineType
@@ -24,7 +24,7 @@ class TelecommunicationsSupplyLineType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  12345678
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber
      */
     private $phoneNumber = null;
 
@@ -54,7 +54,7 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  Additional informations
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -70,7 +70,7 @@ class TelecommunicationsSupplyLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      */
     private $lineExtensionAmount = null;
 
@@ -84,7 +84,7 @@ class TelecommunicationsSupplyLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      */
     private $exchangeRate = [
         
@@ -100,7 +100,7 @@ class TelecommunicationsSupplyLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -116,7 +116,7 @@ class TelecommunicationsSupplyLineType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -132,7 +132,7 @@ class TelecommunicationsSupplyLineType
      *  Telecommunications Service
      *  Telecommunications Service
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[] $telecommunicationsService
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[] $telecommunicationsService
      */
     private $telecommunicationsService = [
         
@@ -151,7 +151,7 @@ class TelecommunicationsSupplyLineType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -171,10 +171,10 @@ class TelecommunicationsSupplyLineType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -193,7 +193,7 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  12345678
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber
      */
     public function getPhoneNumber()
     {
@@ -213,10 +213,10 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  12345678
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber
      * @return self
      */
-    public function setPhoneNumber(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber)
+    public function setPhoneNumber(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PhoneNumber $phoneNumber)
     {
         $this->phoneNumber = $phoneNumber;
         return $this;
@@ -236,9 +236,9 @@ class TelecommunicationsSupplyLineType
      *  Additional informations
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -299,7 +299,7 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  Additional informations
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -319,7 +319,7 @@ class TelecommunicationsSupplyLineType
      *  Text. Type
      *  Additional informations
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -340,7 +340,7 @@ class TelecommunicationsSupplyLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
      */
     public function getLineExtensionAmount()
     {
@@ -359,10 +359,10 @@ class TelecommunicationsSupplyLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      * @return self
      */
-    public function setLineExtensionAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
+    public function setLineExtensionAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
     {
         $this->lineExtensionAmount = $lineExtensionAmount;
         return $this;
@@ -381,9 +381,9 @@ class TelecommunicationsSupplyLineType
      *  Exchange Rate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      */
-    public function addToExchangeRate(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
+    public function addToExchangeRate(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
     {
         $this->exchangeRate[] = $exchangeRate;
         return $this;
@@ -441,7 +441,7 @@ class TelecommunicationsSupplyLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[]
      */
     public function getExchangeRate()
     {
@@ -460,7 +460,7 @@ class TelecommunicationsSupplyLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      * @return self
      */
     public function setExchangeRate(?array $exchangeRate = null)
@@ -482,9 +482,9 @@ class TelecommunicationsSupplyLineType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -542,7 +542,7 @@ class TelecommunicationsSupplyLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -561,7 +561,7 @@ class TelecommunicationsSupplyLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -583,9 +583,9 @@ class TelecommunicationsSupplyLineType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -643,7 +643,7 @@ class TelecommunicationsSupplyLineType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -662,7 +662,7 @@ class TelecommunicationsSupplyLineType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -684,9 +684,9 @@ class TelecommunicationsSupplyLineType
      *  Telecommunications Service
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService $telecommunicationsService
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService $telecommunicationsService
      */
-    public function addToTelecommunicationsService(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService $telecommunicationsService)
+    public function addToTelecommunicationsService(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService $telecommunicationsService)
     {
         $this->telecommunicationsService[] = $telecommunicationsService;
         return $this;
@@ -744,7 +744,7 @@ class TelecommunicationsSupplyLineType
      *  Telecommunications Service
      *  Telecommunications Service
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[]
      */
     public function getTelecommunicationsService()
     {
@@ -763,7 +763,7 @@ class TelecommunicationsSupplyLineType
      *  Telecommunications Service
      *  Telecommunications Service
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[] $telecommunicationsService
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TelecommunicationsService[] $telecommunicationsService
      * @return self
      */
     public function setTelecommunicationsService(array $telecommunicationsService)

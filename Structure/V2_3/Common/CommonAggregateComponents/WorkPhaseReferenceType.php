@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing WorkPhaseReferenceType
@@ -16,7 +16,7 @@ class WorkPhaseReferenceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class WorkPhaseReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class WorkPhaseReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode
      */
     private $workPhaseCode = null;
 
@@ -58,7 +58,7 @@ class WorkPhaseReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[] $workPhase
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[] $workPhase
      */
     private $workPhase = [
         
@@ -74,7 +74,7 @@ class WorkPhaseReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent
      */
     private $progressPercent = null;
 
@@ -117,7 +117,7 @@ class WorkPhaseReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[] $workOrderDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[] $workOrderDocumentReference
      */
     private $workOrderDocumentReference = [
         
@@ -129,9 +129,9 @@ class WorkPhaseReferenceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -168,7 +168,7 @@ class WorkPhaseReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -180,7 +180,7 @@ class WorkPhaseReferenceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -201,7 +201,7 @@ class WorkPhaseReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -220,10 +220,10 @@ class WorkPhaseReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -241,7 +241,7 @@ class WorkPhaseReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode
      */
     public function getWorkPhaseCode()
     {
@@ -260,10 +260,10 @@ class WorkPhaseReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode
      * @return self
      */
-    public function setWorkPhaseCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode = null)
+    public function setWorkPhaseCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhaseCode $workPhaseCode = null)
     {
         $this->workPhaseCode = $workPhaseCode;
         return $this;
@@ -282,9 +282,9 @@ class WorkPhaseReferenceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase $workPhase
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase $workPhase
      */
-    public function addToWorkPhase(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase $workPhase)
+    public function addToWorkPhase(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase $workPhase)
     {
         $this->workPhase[] = $workPhase;
         return $this;
@@ -342,7 +342,7 @@ class WorkPhaseReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[]
      */
     public function getWorkPhase()
     {
@@ -361,7 +361,7 @@ class WorkPhaseReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[] $workPhase
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WorkPhase[] $workPhase
      * @return self
      */
     public function setWorkPhase(?array $workPhase = null)
@@ -382,7 +382,7 @@ class WorkPhaseReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent
      */
     public function getProgressPercent()
     {
@@ -401,10 +401,10 @@ class WorkPhaseReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent
      * @return self
      */
-    public function setProgressPercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent = null)
+    public function setProgressPercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProgressPercent $progressPercent = null)
     {
         $this->progressPercent = $progressPercent;
         return $this;
@@ -504,9 +504,9 @@ class WorkPhaseReferenceType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference $workOrderDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference $workOrderDocumentReference
      */
-    public function addToWorkOrderDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference $workOrderDocumentReference)
+    public function addToWorkOrderDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference $workOrderDocumentReference)
     {
         $this->workOrderDocumentReference[] = $workOrderDocumentReference;
         return $this;
@@ -567,7 +567,7 @@ class WorkPhaseReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[]
      */
     public function getWorkOrderDocumentReference()
     {
@@ -587,7 +587,7 @@ class WorkPhaseReferenceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[] $workOrderDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WorkOrderDocumentReference[] $workOrderDocumentReference
      * @return self
      */
     public function setWorkOrderDocumentReference(?array $workOrderDocumentReference = null)

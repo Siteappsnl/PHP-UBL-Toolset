@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing SignatureType
@@ -23,7 +23,7 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -81,7 +81,7 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID
      */
     private $validatorID = null;
 
@@ -95,7 +95,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod
      */
     private $canonicalizationMethod = null;
 
@@ -109,7 +109,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod
      */
     private $signatureMethod = null;
 
@@ -124,7 +124,7 @@ class SignatureType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
      */
     private $signatoryParty = null;
 
@@ -139,7 +139,7 @@ class SignatureType
      *  Attachment
      *  Attachment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment
      */
     private $digitalSignatureAttachment = null;
 
@@ -154,7 +154,7 @@ class SignatureType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      */
     private $originalDocumentReference = null;
 
@@ -170,7 +170,7 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -189,10 +189,10 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -211,9 +211,9 @@ class SignatureType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -271,7 +271,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -290,7 +290,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -391,7 +391,7 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID
      */
     public function getValidatorID()
     {
@@ -410,10 +410,10 @@ class SignatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID
      * @return self
      */
-    public function setValidatorID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID = null)
+    public function setValidatorID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValidatorID $validatorID = null)
     {
         $this->validatorID = $validatorID;
         return $this;
@@ -431,7 +431,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod
      */
     public function getCanonicalizationMethod()
     {
@@ -450,10 +450,10 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod
      * @return self
      */
-    public function setCanonicalizationMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod = null)
+    public function setCanonicalizationMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CanonicalizationMethod $canonicalizationMethod = null)
     {
         $this->canonicalizationMethod = $canonicalizationMethod;
         return $this;
@@ -471,7 +471,7 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod
      */
     public function getSignatureMethod()
     {
@@ -490,10 +490,10 @@ class SignatureType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod
      * @return self
      */
-    public function setSignatureMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod = null)
+    public function setSignatureMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SignatureMethod $signatureMethod = null)
     {
         $this->signatureMethod = $signatureMethod;
         return $this;
@@ -512,7 +512,7 @@ class SignatureType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty
      */
     public function getSignatoryParty()
     {
@@ -532,10 +532,10 @@ class SignatureType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
      * @return self
      */
-    public function setSignatoryParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty = null)
+    public function setSignatoryParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryParty $signatoryParty = null)
     {
         $this->signatoryParty = $signatoryParty;
         return $this;
@@ -554,7 +554,7 @@ class SignatureType
      *  Attachment
      *  Attachment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment
      */
     public function getDigitalSignatureAttachment()
     {
@@ -574,10 +574,10 @@ class SignatureType
      *  Attachment
      *  Attachment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment
      * @return self
      */
-    public function setDigitalSignatureAttachment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment = null)
+    public function setDigitalSignatureAttachment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DigitalSignatureAttachment $digitalSignatureAttachment = null)
     {
         $this->digitalSignatureAttachment = $digitalSignatureAttachment;
         return $this;
@@ -596,7 +596,7 @@ class SignatureType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference
      */
     public function getOriginalDocumentReference()
     {
@@ -616,10 +616,10 @@ class SignatureType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      * @return self
      */
-    public function setOriginalDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference = null)
+    public function setOriginalDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference = null)
     {
         $this->originalDocumentReference = $originalDocumentReference;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing SignedPropertiesType
@@ -16,12 +16,12 @@ class SignedPropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties
      */
     private $signedSignatureProperties = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties
      */
     private $signedDataObjectProperties = null;
 
@@ -50,7 +50,7 @@ class SignedPropertiesType
     /**
      * Gets as signedSignatureProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType
      */
     public function getSignedSignatureProperties()
     {
@@ -60,10 +60,10 @@ class SignedPropertiesType
     /**
      * Sets a new signedSignatureProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties
      * @return self
      */
-    public function setSignedSignatureProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties = null)
+    public function setSignedSignatureProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedSignaturePropertiesType $signedSignatureProperties = null)
     {
         $this->signedSignatureProperties = $signedSignatureProperties;
         return $this;
@@ -72,7 +72,7 @@ class SignedPropertiesType
     /**
      * Gets as signedDataObjectProperties
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType
      */
     public function getSignedDataObjectProperties()
     {
@@ -82,10 +82,10 @@ class SignedPropertiesType
     /**
      * Sets a new signedDataObjectProperties
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties
      * @return self
      */
-    public function setSignedDataObjectProperties(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties = null)
+    public function setSignedDataObjectProperties(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignedDataObjectPropertiesType $signedDataObjectProperties = null)
     {
         $this->signedDataObjectProperties = $signedDataObjectProperties;
         return $this;

@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents;
 
-use ECSSolutions\UblToolset\Structure\V2_3\Common\QualifiedDataTypes\PackagingTypeCodeType as PackagingTypeCodeTypeBase;
+use Siteapps\UblToolset\Structure\V2_3\Common\QualifiedDataTypes\PackagingTypeCodeType as PackagingTypeCodeTypeBase;
 
 /**
  * Class representing PackagingTypeCodeType

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PriceListType
@@ -16,7 +16,7 @@ class PriceListType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PriceListType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class PriceListType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode
      */
     private $statusCode = null;
 
@@ -60,7 +60,7 @@ class PriceListType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      */
     private $validityPeriod = [
         
@@ -77,7 +77,7 @@ class PriceListType
      *  Price List
      *  Price List
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList
      */
     private $previousPriceList = null;
 
@@ -87,9 +87,9 @@ class PriceListType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -126,7 +126,7 @@ class PriceListType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -138,7 +138,7 @@ class PriceListType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -159,7 +159,7 @@ class PriceListType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -178,10 +178,10 @@ class PriceListType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -200,7 +200,7 @@ class PriceListType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode
      */
     public function getStatusCode()
     {
@@ -220,10 +220,10 @@ class PriceListType
      *  Code. Type
      *  new - announcement only , new and available , deleted - announcement only
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode
      * @return self
      */
-    public function setStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode = null)
+    public function setStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\StatusCode $statusCode = null)
     {
         $this->statusCode = $statusCode;
         return $this;
@@ -243,9 +243,9 @@ class PriceListType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
-    public function addToValidityPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
+    public function addToValidityPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
     {
         $this->validityPeriod[] = $validityPeriod;
         return $this;
@@ -306,7 +306,7 @@ class PriceListType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
      */
     public function getValidityPeriod()
     {
@@ -326,7 +326,7 @@ class PriceListType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      * @return self
      */
     public function setValidityPeriod(?array $validityPeriod = null)
@@ -348,7 +348,7 @@ class PriceListType
      *  Price List
      *  Price List
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList
      */
     public function getPreviousPriceList()
     {
@@ -368,10 +368,10 @@ class PriceListType
      *  Price List
      *  Price List
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList
      * @return self
      */
-    public function setPreviousPriceList(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList = null)
+    public function setPreviousPriceList(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousPriceList $previousPriceList = null)
     {
         $this->previousPriceList = $previousPriceList;
         return $this;

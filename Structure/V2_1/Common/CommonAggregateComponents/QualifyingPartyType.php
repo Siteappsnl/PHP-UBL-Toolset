@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing QualifyingPartyType
@@ -23,7 +23,7 @@ class QualifyingPartyType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent
      */
     private $participationPercent = null;
 
@@ -37,7 +37,7 @@ class QualifyingPartyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
      */
     private $personalSituation = [
         
@@ -53,7 +53,7 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
      */
     private $operatingYearsQuantity = null;
 
@@ -67,7 +67,7 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
      */
     private $employeeQuantity = null;
 
@@ -81,7 +81,7 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID
      */
     private $businessClassificationEvidenceID = null;
 
@@ -95,7 +95,7 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID
      */
     private $businessIdentityEvidenceID = null;
 
@@ -109,7 +109,7 @@ class QualifyingPartyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode
      */
     private $tendererRoleCode = null;
 
@@ -124,7 +124,7 @@ class QualifyingPartyType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme
      */
     private $businessClassificationScheme = null;
 
@@ -139,7 +139,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[] $technicalCapability
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[] $technicalCapability
      */
     private $technicalCapability = [
         
@@ -156,7 +156,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[] $financialCapability
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[] $financialCapability
      */
     private $financialCapability = [
         
@@ -172,7 +172,7 @@ class QualifyingPartyType
      *  Completed Task
      *  Completed Task
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[] $completedTask
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[] $completedTask
      */
     private $completedTask = [
         
@@ -188,7 +188,7 @@ class QualifyingPartyType
      *  Declaration
      *  Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[] $declaration
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[] $declaration
      */
     private $declaration = [
         
@@ -204,7 +204,7 @@ class QualifyingPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -218,7 +218,7 @@ class QualifyingPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
      */
     private $economicOperatorRole = null;
 
@@ -234,7 +234,7 @@ class QualifyingPartyType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent
      */
     public function getParticipationPercent()
     {
@@ -253,10 +253,10 @@ class QualifyingPartyType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent
      * @return self
      */
-    public function setParticipationPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent = null)
+    public function setParticipationPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParticipationPercent $participationPercent = null)
     {
         $this->participationPercent = $participationPercent;
         return $this;
@@ -275,9 +275,9 @@ class QualifyingPartyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation
      */
-    public function addToPersonalSituation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation)
+    public function addToPersonalSituation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation)
     {
         $this->personalSituation[] = $personalSituation;
         return $this;
@@ -335,7 +335,7 @@ class QualifyingPartyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[]
      */
     public function getPersonalSituation()
     {
@@ -354,7 +354,7 @@ class QualifyingPartyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
      * @return self
      */
     public function setPersonalSituation(?array $personalSituation = null)
@@ -375,7 +375,7 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity
      */
     public function getOperatingYearsQuantity()
     {
@@ -394,10 +394,10 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
      * @return self
      */
-    public function setOperatingYearsQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity = null)
+    public function setOperatingYearsQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity = null)
     {
         $this->operatingYearsQuantity = $operatingYearsQuantity;
         return $this;
@@ -415,7 +415,7 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity
      */
     public function getEmployeeQuantity()
     {
@@ -434,10 +434,10 @@ class QualifyingPartyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
      * @return self
      */
-    public function setEmployeeQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity = null)
+    public function setEmployeeQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity = null)
     {
         $this->employeeQuantity = $employeeQuantity;
         return $this;
@@ -455,7 +455,7 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID
      */
     public function getBusinessClassificationEvidenceID()
     {
@@ -474,10 +474,10 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID
      * @return self
      */
-    public function setBusinessClassificationEvidenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID = null)
+    public function setBusinessClassificationEvidenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessClassificationEvidenceID $businessClassificationEvidenceID = null)
     {
         $this->businessClassificationEvidenceID = $businessClassificationEvidenceID;
         return $this;
@@ -495,7 +495,7 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID
      */
     public function getBusinessIdentityEvidenceID()
     {
@@ -514,10 +514,10 @@ class QualifyingPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID
      * @return self
      */
-    public function setBusinessIdentityEvidenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID = null)
+    public function setBusinessIdentityEvidenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BusinessIdentityEvidenceID $businessIdentityEvidenceID = null)
     {
         $this->businessIdentityEvidenceID = $businessIdentityEvidenceID;
         return $this;
@@ -535,7 +535,7 @@ class QualifyingPartyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode
      */
     public function getTendererRoleCode()
     {
@@ -554,10 +554,10 @@ class QualifyingPartyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode
      * @return self
      */
-    public function setTendererRoleCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode = null)
+    public function setTendererRoleCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRoleCode $tendererRoleCode = null)
     {
         $this->tendererRoleCode = $tendererRoleCode;
         return $this;
@@ -576,7 +576,7 @@ class QualifyingPartyType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme
      */
     public function getBusinessClassificationScheme()
     {
@@ -596,10 +596,10 @@ class QualifyingPartyType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme
      * @return self
      */
-    public function setBusinessClassificationScheme(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme = null)
+    public function setBusinessClassificationScheme(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BusinessClassificationScheme $businessClassificationScheme = null)
     {
         $this->businessClassificationScheme = $businessClassificationScheme;
         return $this;
@@ -619,9 +619,9 @@ class QualifyingPartyType
      *  Capability
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability $technicalCapability
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability $technicalCapability
      */
-    public function addToTechnicalCapability(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability $technicalCapability)
+    public function addToTechnicalCapability(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability $technicalCapability)
     {
         $this->technicalCapability[] = $technicalCapability;
         return $this;
@@ -682,7 +682,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[]
      */
     public function getTechnicalCapability()
     {
@@ -702,7 +702,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[] $technicalCapability
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCapability[] $technicalCapability
      * @return self
      */
     public function setTechnicalCapability(?array $technicalCapability = null)
@@ -725,9 +725,9 @@ class QualifyingPartyType
      *  Capability
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability $financialCapability
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability $financialCapability
      */
-    public function addToFinancialCapability(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability $financialCapability)
+    public function addToFinancialCapability(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability $financialCapability)
     {
         $this->financialCapability[] = $financialCapability;
         return $this;
@@ -788,7 +788,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[]
      */
     public function getFinancialCapability()
     {
@@ -808,7 +808,7 @@ class QualifyingPartyType
      *  Capability
      *  Capability
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[] $financialCapability
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialCapability[] $financialCapability
      * @return self
      */
     public function setFinancialCapability(?array $financialCapability = null)
@@ -830,9 +830,9 @@ class QualifyingPartyType
      *  Completed Task
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask $completedTask
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask $completedTask
      */
-    public function addToCompletedTask(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask $completedTask)
+    public function addToCompletedTask(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask $completedTask)
     {
         $this->completedTask[] = $completedTask;
         return $this;
@@ -890,7 +890,7 @@ class QualifyingPartyType
      *  Completed Task
      *  Completed Task
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[]
      */
     public function getCompletedTask()
     {
@@ -909,7 +909,7 @@ class QualifyingPartyType
      *  Completed Task
      *  Completed Task
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[] $completedTask
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CompletedTask[] $completedTask
      * @return self
      */
     public function setCompletedTask(?array $completedTask = null)
@@ -931,9 +931,9 @@ class QualifyingPartyType
      *  Declaration
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration $declaration
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration $declaration
      */
-    public function addToDeclaration(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration $declaration)
+    public function addToDeclaration(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration $declaration)
     {
         $this->declaration[] = $declaration;
         return $this;
@@ -991,7 +991,7 @@ class QualifyingPartyType
      *  Declaration
      *  Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[]
      */
     public function getDeclaration()
     {
@@ -1010,7 +1010,7 @@ class QualifyingPartyType
      *  Declaration
      *  Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[] $declaration
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Declaration[] $declaration
      * @return self
      */
     public function setDeclaration(?array $declaration = null)
@@ -1031,7 +1031,7 @@ class QualifyingPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -1050,10 +1050,10 @@ class QualifyingPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party = null)
+    public function setParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party = null)
     {
         $this->party = $party;
         return $this;
@@ -1071,7 +1071,7 @@ class QualifyingPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole
      */
     public function getEconomicOperatorRole()
     {
@@ -1090,10 +1090,10 @@ class QualifyingPartyType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
      * @return self
      */
-    public function setEconomicOperatorRole(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole = null)
+    public function setEconomicOperatorRole(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole = null)
     {
         $this->economicOperatorRole = $economicOperatorRole;
         return $this;

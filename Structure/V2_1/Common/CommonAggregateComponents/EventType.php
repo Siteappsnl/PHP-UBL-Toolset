@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EventType
@@ -23,7 +23,7 @@ class EventType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID
      */
     private $identificationID = null;
 
@@ -65,7 +65,7 @@ class EventType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -79,7 +79,7 @@ class EventType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -111,7 +111,7 @@ class EventType
      *  Status
      *  Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
      */
     private $currentStatus = [
         
@@ -127,7 +127,7 @@ class EventType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[] $contact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[] $contact
      */
     private $contact = [
         
@@ -144,7 +144,7 @@ class EventType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation
      */
     private $occurenceLocation = null;
 
@@ -160,7 +160,7 @@ class EventType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID
      */
     public function getIdentificationID()
     {
@@ -179,10 +179,10 @@ class EventType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID
      * @return self
      */
-    public function setIdentificationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID = null)
+    public function setIdentificationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IdentificationID $identificationID = null)
     {
         $this->identificationID = $identificationID;
         return $this;
@@ -280,7 +280,7 @@ class EventType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -299,10 +299,10 @@ class EventType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -321,9 +321,9 @@ class EventType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -381,7 +381,7 @@ class EventType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -400,7 +400,7 @@ class EventType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -465,9 +465,9 @@ class EventType
      *  Status
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus $currentStatus
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus $currentStatus
      */
-    public function addToCurrentStatus(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus $currentStatus)
+    public function addToCurrentStatus(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus $currentStatus)
     {
         $this->currentStatus[] = $currentStatus;
         return $this;
@@ -528,7 +528,7 @@ class EventType
      *  Status
      *  Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[]
      */
     public function getCurrentStatus()
     {
@@ -548,7 +548,7 @@ class EventType
      *  Status
      *  Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
      * @return self
      */
     public function setCurrentStatus(?array $currentStatus = null)
@@ -570,9 +570,9 @@ class EventType
      *  Contact
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      */
-    public function addToContact(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact)
+    public function addToContact(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact)
     {
         $this->contact[] = $contact;
         return $this;
@@ -630,7 +630,7 @@ class EventType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[]
      */
     public function getContact()
     {
@@ -649,7 +649,7 @@ class EventType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[] $contact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact[] $contact
      * @return self
      */
     public function setContact(?array $contact = null)
@@ -671,7 +671,7 @@ class EventType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation
      */
     public function getOccurenceLocation()
     {
@@ -691,10 +691,10 @@ class EventType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation
      * @return self
      */
-    public function setOccurenceLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation = null)
+    public function setOccurenceLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OccurenceLocation $occurenceLocation = null)
     {
         $this->occurenceLocation = $occurenceLocation;
         return $this;

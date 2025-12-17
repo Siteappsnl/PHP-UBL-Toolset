@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ShareholderPartyType
@@ -23,7 +23,7 @@ class ShareholderPartyType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent
      */
     private $partecipationPercent = null;
 
@@ -37,7 +37,7 @@ class ShareholderPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -53,7 +53,7 @@ class ShareholderPartyType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent
      */
     public function getPartecipationPercent()
     {
@@ -72,10 +72,10 @@ class ShareholderPartyType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent
      * @return self
      */
-    public function setPartecipationPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent = null)
+    public function setPartecipationPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartecipationPercent $partecipationPercent = null)
     {
         $this->partecipationPercent = $partecipationPercent;
         return $this;
@@ -93,7 +93,7 @@ class ShareholderPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -112,10 +112,10 @@ class ShareholderPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party = null)
+    public function setParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party = null)
     {
         $this->party = $party;
         return $this;

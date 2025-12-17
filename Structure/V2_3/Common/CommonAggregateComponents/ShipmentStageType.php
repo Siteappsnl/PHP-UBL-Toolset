@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ShipmentStageType
@@ -16,7 +16,7 @@ class ShipmentStageType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ShipmentStageType
      *  Identifier. Type
      *  1 , 2 , etc..
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode
      */
     private $shipmentStageTypeCode = null;
 
@@ -60,7 +60,7 @@ class ShipmentStageType
      *  Text. Type
      *  Intra European, entering Europe, exiting Europe
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[] $shipmentStageType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[] $shipmentStageType
      */
     private $shipmentStageType = [
         
@@ -77,7 +77,7 @@ class ShipmentStageType
      *  Transport Mode
      *  Transport Mode_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode
      */
     private $transportModeCode = null;
 
@@ -91,7 +91,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
      */
     private $transportMeansTypeCode = null;
 
@@ -106,7 +106,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode
      */
     private $transitDirectionCode = null;
 
@@ -244,7 +244,7 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
      */
     private $loadingSequenceID = null;
 
@@ -259,7 +259,7 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID
      */
     private $successiveSequenceID = null;
 
@@ -273,7 +273,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[] $instructions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[] $instructions
      */
     private $instructions = [
         
@@ -290,7 +290,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[] $demurrageInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[] $demurrageInstructions
      */
     private $demurrageInstructions = [
         
@@ -306,7 +306,7 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity
      */
     private $crewQuantity = null;
 
@@ -320,7 +320,7 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity
      */
     private $passengerQuantity = null;
 
@@ -335,7 +335,7 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod
      */
     private $transitPeriod = null;
 
@@ -350,7 +350,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[] $carrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[] $carrierParty
      */
     private $carrierParty = [
         
@@ -366,7 +366,7 @@ class ShipmentStageType
      *  Transport Means
      *  Transport Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
      */
     private $transportMeans = null;
 
@@ -381,7 +381,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation
      */
     private $loadingPortLocation = null;
 
@@ -396,7 +396,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation
      */
     private $unloadingPortLocation = null;
 
@@ -411,7 +411,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation
      */
     private $transshipPortLocation = null;
 
@@ -426,7 +426,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent
      */
     private $loadingTransportEvent = null;
 
@@ -441,7 +441,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent
      */
     private $examinationTransportEvent = null;
 
@@ -456,7 +456,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent
      */
     private $availabilityTransportEvent = null;
 
@@ -471,7 +471,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent
      */
     private $exportationTransportEvent = null;
 
@@ -486,7 +486,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent
      */
     private $dischargeTransportEvent = null;
 
@@ -501,7 +501,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent
      */
     private $warehousingTransportEvent = null;
 
@@ -516,7 +516,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent
      */
     private $takeoverTransportEvent = null;
 
@@ -531,7 +531,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent
      */
     private $optionalTakeoverTransportEvent = null;
 
@@ -546,7 +546,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent
      */
     private $dropoffTransportEvent = null;
 
@@ -561,7 +561,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent
      */
     private $actualPickupTransportEvent = null;
 
@@ -576,7 +576,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent
      */
     private $deliveryTransportEvent = null;
 
@@ -591,7 +591,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent
      */
     private $receiptTransportEvent = null;
 
@@ -606,7 +606,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent
      */
     private $storageTransportEvent = null;
 
@@ -621,7 +621,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent
      */
     private $acceptanceTransportEvent = null;
 
@@ -636,7 +636,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty
      */
     private $terminalOperatorParty = null;
 
@@ -651,7 +651,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty
      */
     private $customsAgentParty = null;
 
@@ -666,7 +666,7 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod
      */
     private $estimatedTransitPeriod = null;
 
@@ -681,7 +681,7 @@ class ShipmentStageType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      */
     private $freightAllowanceCharge = [
         
@@ -698,7 +698,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation
      */
     private $freightChargeLocation = null;
 
@@ -713,7 +713,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[] $detentionTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[] $detentionTransportEvent
      */
     private $detentionTransportEvent = [
         
@@ -730,7 +730,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent
      */
     private $requestedDepartureTransportEvent = null;
 
@@ -745,7 +745,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent
      */
     private $requestedArrivalTransportEvent = null;
 
@@ -760,7 +760,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[] $requestedWaypointTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[] $requestedWaypointTransportEvent
      */
     private $requestedWaypointTransportEvent = [
         
@@ -777,7 +777,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
      */
     private $plannedDepartureTransportEvent = null;
 
@@ -792,7 +792,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
      */
     private $plannedArrivalTransportEvent = null;
 
@@ -807,7 +807,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[] $plannedWaypointTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[] $plannedWaypointTransportEvent
      */
     private $plannedWaypointTransportEvent = [
         
@@ -824,7 +824,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
      */
     private $actualDepartureTransportEvent = null;
 
@@ -839,7 +839,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent
      */
     private $actualWaypointTransportEvent = null;
 
@@ -854,7 +854,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
      */
     private $actualArrivalTransportEvent = null;
 
@@ -868,7 +868,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
      */
     private $transportEvent = [
         
@@ -885,7 +885,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
      */
     private $estimatedDepartureTransportEvent = null;
 
@@ -900,7 +900,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
      */
     private $estimatedArrivalTransportEvent = null;
 
@@ -915,7 +915,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
      */
     private $passengerPerson = [
         
@@ -932,7 +932,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[] $driverPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[] $driverPerson
      */
     private $driverPerson = [
         
@@ -949,7 +949,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson
      */
     private $reportingPerson = null;
 
@@ -964,7 +964,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[] $crewMemberPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[] $crewMemberPerson
      */
     private $crewMemberPerson = [
         
@@ -981,7 +981,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
      */
     private $securityOfficerPerson = null;
 
@@ -996,7 +996,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson
      */
     private $masterPerson = null;
 
@@ -1011,7 +1011,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson
      */
     private $shipsSurgeonPerson = null;
 
@@ -1026,7 +1026,7 @@ class ShipmentStageType
      *  Port Call
      *  Port Call
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall
      */
     private $destinationPortCall = null;
 
@@ -1040,7 +1040,7 @@ class ShipmentStageType
      *  Ship Store Article
      *  Ship Store Article
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[] $shipStoreArticle
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[] $shipStoreArticle
      */
     private $shipStoreArticle = [
         
@@ -1056,7 +1056,7 @@ class ShipmentStageType
      *  Crew Person Effect
      *  Crew Person Effect
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[] $crewPersonEffect
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[] $crewPersonEffect
      */
     private $crewPersonEffect = [
         
@@ -1072,7 +1072,7 @@ class ShipmentStageType
      *  Maritime Waste
      *  Maritime Waste
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[] $maritimeWaste
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[] $maritimeWaste
      */
     private $maritimeWaste = [
         
@@ -1088,7 +1088,7 @@ class ShipmentStageType
      *  Ballast Water Summary
      *  Ballast Water Summary
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary
      */
     private $ballastWaterSummary = null;
 
@@ -1102,7 +1102,7 @@ class ShipmentStageType
      *  ISPS Requirements
      *  ISPS Requirements
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements
      */
     private $iSPSRequirements = null;
 
@@ -1116,7 +1116,7 @@ class ShipmentStageType
      *  Maritime Health Declaration
      *  Maritime Health Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration
      */
     private $maritimeHealthDeclaration = null;
 
@@ -1126,9 +1126,9 @@ class ShipmentStageType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -1165,7 +1165,7 @@ class ShipmentStageType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -1177,7 +1177,7 @@ class ShipmentStageType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -1199,7 +1199,7 @@ class ShipmentStageType
      *  Identifier. Type
      *  1 , 2 , etc..
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -1219,10 +1219,10 @@ class ShipmentStageType
      *  Identifier. Type
      *  1 , 2 , etc..
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -1240,7 +1240,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode
      */
     public function getShipmentStageTypeCode()
     {
@@ -1259,10 +1259,10 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode
      * @return self
      */
-    public function setShipmentStageTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode = null)
+    public function setShipmentStageTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageTypeCode $shipmentStageTypeCode = null)
     {
         $this->shipmentStageTypeCode = $shipmentStageTypeCode;
         return $this;
@@ -1282,9 +1282,9 @@ class ShipmentStageType
      *  Intra European, entering Europe, exiting Europe
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType $shipmentStageType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType $shipmentStageType
      */
-    public function addToShipmentStageType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType $shipmentStageType)
+    public function addToShipmentStageType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType $shipmentStageType)
     {
         $this->shipmentStageType[] = $shipmentStageType;
         return $this;
@@ -1345,7 +1345,7 @@ class ShipmentStageType
      *  Text. Type
      *  Intra European, entering Europe, exiting Europe
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[]
      */
     public function getShipmentStageType()
     {
@@ -1365,7 +1365,7 @@ class ShipmentStageType
      *  Text. Type
      *  Intra European, entering Europe, exiting Europe
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[] $shipmentStageType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShipmentStageType[] $shipmentStageType
      * @return self
      */
     public function setShipmentStageType(?array $shipmentStageType = null)
@@ -1387,7 +1387,7 @@ class ShipmentStageType
      *  Transport Mode
      *  Transport Mode_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode
      */
     public function getTransportModeCode()
     {
@@ -1407,10 +1407,10 @@ class ShipmentStageType
      *  Transport Mode
      *  Transport Mode_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode
      * @return self
      */
-    public function setTransportModeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode = null)
+    public function setTransportModeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportModeCode $transportModeCode = null)
     {
         $this->transportModeCode = $transportModeCode;
         return $this;
@@ -1428,7 +1428,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode
      */
     public function getTransportMeansTypeCode()
     {
@@ -1447,10 +1447,10 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode
      * @return self
      */
-    public function setTransportMeansTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode = null)
+    public function setTransportMeansTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportMeansTypeCode $transportMeansTypeCode = null)
     {
         $this->transportMeansTypeCode = $transportMeansTypeCode;
         return $this;
@@ -1469,7 +1469,7 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode
      */
     public function getTransitDirectionCode()
     {
@@ -1489,10 +1489,10 @@ class ShipmentStageType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode
      * @return self
      */
-    public function setTransitDirectionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode = null)
+    public function setTransitDirectionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransitDirectionCode $transitDirectionCode = null)
     {
         $this->transitDirectionCode = $transitDirectionCode;
         return $this;
@@ -1853,7 +1853,7 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID
      */
     public function getLoadingSequenceID()
     {
@@ -1873,10 +1873,10 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
      * @return self
      */
-    public function setLoadingSequenceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID = null)
+    public function setLoadingSequenceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID = null)
     {
         $this->loadingSequenceID = $loadingSequenceID;
         return $this;
@@ -1895,7 +1895,7 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID
      */
     public function getSuccessiveSequenceID()
     {
@@ -1915,10 +1915,10 @@ class ShipmentStageType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID
      * @return self
      */
-    public function setSuccessiveSequenceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID = null)
+    public function setSuccessiveSequenceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SuccessiveSequenceID $successiveSequenceID = null)
     {
         $this->successiveSequenceID = $successiveSequenceID;
         return $this;
@@ -1937,9 +1937,9 @@ class ShipmentStageType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions $instructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions $instructions
      */
-    public function addToInstructions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions $instructions)
+    public function addToInstructions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions $instructions)
     {
         $this->instructions[] = $instructions;
         return $this;
@@ -1997,7 +1997,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[]
      */
     public function getInstructions()
     {
@@ -2016,7 +2016,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[] $instructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Instructions[] $instructions
      * @return self
      */
     public function setInstructions(?array $instructions = null)
@@ -2039,9 +2039,9 @@ class ShipmentStageType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions $demurrageInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions $demurrageInstructions
      */
-    public function addToDemurrageInstructions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions $demurrageInstructions)
+    public function addToDemurrageInstructions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions $demurrageInstructions)
     {
         $this->demurrageInstructions[] = $demurrageInstructions;
         return $this;
@@ -2102,7 +2102,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[]
      */
     public function getDemurrageInstructions()
     {
@@ -2122,7 +2122,7 @@ class ShipmentStageType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[] $demurrageInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DemurrageInstructions[] $demurrageInstructions
      * @return self
      */
     public function setDemurrageInstructions(?array $demurrageInstructions = null)
@@ -2143,7 +2143,7 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity
      */
     public function getCrewQuantity()
     {
@@ -2162,10 +2162,10 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity
      * @return self
      */
-    public function setCrewQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity = null)
+    public function setCrewQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CrewQuantity $crewQuantity = null)
     {
         $this->crewQuantity = $crewQuantity;
         return $this;
@@ -2183,7 +2183,7 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity
      */
     public function getPassengerQuantity()
     {
@@ -2202,10 +2202,10 @@ class ShipmentStageType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity
      * @return self
      */
-    public function setPassengerQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity = null)
+    public function setPassengerQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PassengerQuantity $passengerQuantity = null)
     {
         $this->passengerQuantity = $passengerQuantity;
         return $this;
@@ -2224,7 +2224,7 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod
      */
     public function getTransitPeriod()
     {
@@ -2244,10 +2244,10 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod
      * @return self
      */
-    public function setTransitPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod = null)
+    public function setTransitPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransitPeriod $transitPeriod = null)
     {
         $this->transitPeriod = $transitPeriod;
         return $this;
@@ -2267,9 +2267,9 @@ class ShipmentStageType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty
      */
-    public function addToCarrierParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty)
+    public function addToCarrierParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty $carrierParty)
     {
         $this->carrierParty[] = $carrierParty;
         return $this;
@@ -2330,7 +2330,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[]
      */
     public function getCarrierParty()
     {
@@ -2350,7 +2350,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[] $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CarrierParty[] $carrierParty
      * @return self
      */
     public function setCarrierParty(?array $carrierParty = null)
@@ -2371,7 +2371,7 @@ class ShipmentStageType
      *  Transport Means
      *  Transport Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans
      */
     public function getTransportMeans()
     {
@@ -2390,10 +2390,10 @@ class ShipmentStageType
      *  Transport Means
      *  Transport Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
      * @return self
      */
-    public function setTransportMeans(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans = null)
+    public function setTransportMeans(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans = null)
     {
         $this->transportMeans = $transportMeans;
         return $this;
@@ -2412,7 +2412,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation
      */
     public function getLoadingPortLocation()
     {
@@ -2432,10 +2432,10 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation
      * @return self
      */
-    public function setLoadingPortLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation = null)
+    public function setLoadingPortLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingPortLocation $loadingPortLocation = null)
     {
         $this->loadingPortLocation = $loadingPortLocation;
         return $this;
@@ -2454,7 +2454,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation
      */
     public function getUnloadingPortLocation()
     {
@@ -2474,10 +2474,10 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation
      * @return self
      */
-    public function setUnloadingPortLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation = null)
+    public function setUnloadingPortLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UnloadingPortLocation $unloadingPortLocation = null)
     {
         $this->unloadingPortLocation = $unloadingPortLocation;
         return $this;
@@ -2496,7 +2496,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation
      */
     public function getTransshipPortLocation()
     {
@@ -2516,10 +2516,10 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation
      * @return self
      */
-    public function setTransshipPortLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation = null)
+    public function setTransshipPortLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransshipPortLocation $transshipPortLocation = null)
     {
         $this->transshipPortLocation = $transshipPortLocation;
         return $this;
@@ -2538,7 +2538,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent
      */
     public function getLoadingTransportEvent()
     {
@@ -2558,10 +2558,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent
      * @return self
      */
-    public function setLoadingTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent = null)
+    public function setLoadingTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LoadingTransportEvent $loadingTransportEvent = null)
     {
         $this->loadingTransportEvent = $loadingTransportEvent;
         return $this;
@@ -2580,7 +2580,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent
      */
     public function getExaminationTransportEvent()
     {
@@ -2600,10 +2600,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent
      * @return self
      */
-    public function setExaminationTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent = null)
+    public function setExaminationTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExaminationTransportEvent $examinationTransportEvent = null)
     {
         $this->examinationTransportEvent = $examinationTransportEvent;
         return $this;
@@ -2622,7 +2622,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent
      */
     public function getAvailabilityTransportEvent()
     {
@@ -2642,10 +2642,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent
      * @return self
      */
-    public function setAvailabilityTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent = null)
+    public function setAvailabilityTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AvailabilityTransportEvent $availabilityTransportEvent = null)
     {
         $this->availabilityTransportEvent = $availabilityTransportEvent;
         return $this;
@@ -2664,7 +2664,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent
      */
     public function getExportationTransportEvent()
     {
@@ -2684,10 +2684,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent
      * @return self
      */
-    public function setExportationTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent = null)
+    public function setExportationTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationTransportEvent $exportationTransportEvent = null)
     {
         $this->exportationTransportEvent = $exportationTransportEvent;
         return $this;
@@ -2706,7 +2706,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent
      */
     public function getDischargeTransportEvent()
     {
@@ -2726,10 +2726,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent
      * @return self
      */
-    public function setDischargeTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent = null)
+    public function setDischargeTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DischargeTransportEvent $dischargeTransportEvent = null)
     {
         $this->dischargeTransportEvent = $dischargeTransportEvent;
         return $this;
@@ -2748,7 +2748,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent
      */
     public function getWarehousingTransportEvent()
     {
@@ -2768,10 +2768,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent
      * @return self
      */
-    public function setWarehousingTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent = null)
+    public function setWarehousingTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehousingTransportEvent $warehousingTransportEvent = null)
     {
         $this->warehousingTransportEvent = $warehousingTransportEvent;
         return $this;
@@ -2790,7 +2790,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent
      */
     public function getTakeoverTransportEvent()
     {
@@ -2810,10 +2810,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent
      * @return self
      */
-    public function setTakeoverTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent = null)
+    public function setTakeoverTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TakeoverTransportEvent $takeoverTransportEvent = null)
     {
         $this->takeoverTransportEvent = $takeoverTransportEvent;
         return $this;
@@ -2832,7 +2832,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent
      */
     public function getOptionalTakeoverTransportEvent()
     {
@@ -2852,10 +2852,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent
      * @return self
      */
-    public function setOptionalTakeoverTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent = null)
+    public function setOptionalTakeoverTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OptionalTakeoverTransportEvent $optionalTakeoverTransportEvent = null)
     {
         $this->optionalTakeoverTransportEvent = $optionalTakeoverTransportEvent;
         return $this;
@@ -2874,7 +2874,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent
      */
     public function getDropoffTransportEvent()
     {
@@ -2894,10 +2894,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent
      * @return self
      */
-    public function setDropoffTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent = null)
+    public function setDropoffTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DropoffTransportEvent $dropoffTransportEvent = null)
     {
         $this->dropoffTransportEvent = $dropoffTransportEvent;
         return $this;
@@ -2916,7 +2916,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent
      */
     public function getActualPickupTransportEvent()
     {
@@ -2936,10 +2936,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent
      * @return self
      */
-    public function setActualPickupTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent = null)
+    public function setActualPickupTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPickupTransportEvent $actualPickupTransportEvent = null)
     {
         $this->actualPickupTransportEvent = $actualPickupTransportEvent;
         return $this;
@@ -2958,7 +2958,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent
      */
     public function getDeliveryTransportEvent()
     {
@@ -2978,10 +2978,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent
      * @return self
      */
-    public function setDeliveryTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent = null)
+    public function setDeliveryTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTransportEvent $deliveryTransportEvent = null)
     {
         $this->deliveryTransportEvent = $deliveryTransportEvent;
         return $this;
@@ -3000,7 +3000,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent
      */
     public function getReceiptTransportEvent()
     {
@@ -3020,10 +3020,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent
      * @return self
      */
-    public function setReceiptTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent = null)
+    public function setReceiptTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptTransportEvent $receiptTransportEvent = null)
     {
         $this->receiptTransportEvent = $receiptTransportEvent;
         return $this;
@@ -3042,7 +3042,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent
      */
     public function getStorageTransportEvent()
     {
@@ -3062,10 +3062,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent
      * @return self
      */
-    public function setStorageTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent = null)
+    public function setStorageTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StorageTransportEvent $storageTransportEvent = null)
     {
         $this->storageTransportEvent = $storageTransportEvent;
         return $this;
@@ -3084,7 +3084,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent
      */
     public function getAcceptanceTransportEvent()
     {
@@ -3104,10 +3104,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent
      * @return self
      */
-    public function setAcceptanceTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent = null)
+    public function setAcceptanceTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AcceptanceTransportEvent $acceptanceTransportEvent = null)
     {
         $this->acceptanceTransportEvent = $acceptanceTransportEvent;
         return $this;
@@ -3126,7 +3126,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty
      */
     public function getTerminalOperatorParty()
     {
@@ -3146,10 +3146,10 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty
      * @return self
      */
-    public function setTerminalOperatorParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty = null)
+    public function setTerminalOperatorParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TerminalOperatorParty $terminalOperatorParty = null)
     {
         $this->terminalOperatorParty = $terminalOperatorParty;
         return $this;
@@ -3168,7 +3168,7 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty
      */
     public function getCustomsAgentParty()
     {
@@ -3188,10 +3188,10 @@ class ShipmentStageType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty
      * @return self
      */
-    public function setCustomsAgentParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty = null)
+    public function setCustomsAgentParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsAgentParty $customsAgentParty = null)
     {
         $this->customsAgentParty = $customsAgentParty;
         return $this;
@@ -3210,7 +3210,7 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod
      */
     public function getEstimatedTransitPeriod()
     {
@@ -3230,10 +3230,10 @@ class ShipmentStageType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod
      * @return self
      */
-    public function setEstimatedTransitPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod = null)
+    public function setEstimatedTransitPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedTransitPeriod $estimatedTransitPeriod = null)
     {
         $this->estimatedTransitPeriod = $estimatedTransitPeriod;
         return $this;
@@ -3253,9 +3253,9 @@ class ShipmentStageType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
      */
-    public function addToFreightAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
+    public function addToFreightAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
     {
         $this->freightAllowanceCharge[] = $freightAllowanceCharge;
         return $this;
@@ -3316,7 +3316,7 @@ class ShipmentStageType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[]
      */
     public function getFreightAllowanceCharge()
     {
@@ -3336,7 +3336,7 @@ class ShipmentStageType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      * @return self
      */
     public function setFreightAllowanceCharge(?array $freightAllowanceCharge = null)
@@ -3358,7 +3358,7 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation
      */
     public function getFreightChargeLocation()
     {
@@ -3378,10 +3378,10 @@ class ShipmentStageType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation
      * @return self
      */
-    public function setFreightChargeLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation = null)
+    public function setFreightChargeLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightChargeLocation $freightChargeLocation = null)
     {
         $this->freightChargeLocation = $freightChargeLocation;
         return $this;
@@ -3401,9 +3401,9 @@ class ShipmentStageType
      *  Transport Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent $detentionTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent $detentionTransportEvent
      */
-    public function addToDetentionTransportEvent(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent $detentionTransportEvent)
+    public function addToDetentionTransportEvent(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent $detentionTransportEvent)
     {
         $this->detentionTransportEvent[] = $detentionTransportEvent;
         return $this;
@@ -3464,7 +3464,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[]
      */
     public function getDetentionTransportEvent()
     {
@@ -3484,7 +3484,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[] $detentionTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DetentionTransportEvent[] $detentionTransportEvent
      * @return self
      */
     public function setDetentionTransportEvent(?array $detentionTransportEvent = null)
@@ -3506,7 +3506,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent
      */
     public function getRequestedDepartureTransportEvent()
     {
@@ -3526,10 +3526,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent
      * @return self
      */
-    public function setRequestedDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent = null)
+    public function setRequestedDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedDepartureTransportEvent $requestedDepartureTransportEvent = null)
     {
         $this->requestedDepartureTransportEvent = $requestedDepartureTransportEvent;
         return $this;
@@ -3548,7 +3548,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent
      */
     public function getRequestedArrivalTransportEvent()
     {
@@ -3568,10 +3568,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent
      * @return self
      */
-    public function setRequestedArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent = null)
+    public function setRequestedArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalTransportEvent $requestedArrivalTransportEvent = null)
     {
         $this->requestedArrivalTransportEvent = $requestedArrivalTransportEvent;
         return $this;
@@ -3591,9 +3591,9 @@ class ShipmentStageType
      *  Transport Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent $requestedWaypointTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent $requestedWaypointTransportEvent
      */
-    public function addToRequestedWaypointTransportEvent(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent $requestedWaypointTransportEvent)
+    public function addToRequestedWaypointTransportEvent(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent $requestedWaypointTransportEvent)
     {
         $this->requestedWaypointTransportEvent[] = $requestedWaypointTransportEvent;
         return $this;
@@ -3654,7 +3654,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[]
      */
     public function getRequestedWaypointTransportEvent()
     {
@@ -3674,7 +3674,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[] $requestedWaypointTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedWaypointTransportEvent[] $requestedWaypointTransportEvent
      * @return self
      */
     public function setRequestedWaypointTransportEvent(?array $requestedWaypointTransportEvent = null)
@@ -3696,7 +3696,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent
      */
     public function getPlannedDepartureTransportEvent()
     {
@@ -3716,10 +3716,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent
      * @return self
      */
-    public function setPlannedDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent = null)
+    public function setPlannedDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedDepartureTransportEvent $plannedDepartureTransportEvent = null)
     {
         $this->plannedDepartureTransportEvent = $plannedDepartureTransportEvent;
         return $this;
@@ -3738,7 +3738,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent
      */
     public function getPlannedArrivalTransportEvent()
     {
@@ -3758,10 +3758,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent
      * @return self
      */
-    public function setPlannedArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent = null)
+    public function setPlannedArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedArrivalTransportEvent $plannedArrivalTransportEvent = null)
     {
         $this->plannedArrivalTransportEvent = $plannedArrivalTransportEvent;
         return $this;
@@ -3781,9 +3781,9 @@ class ShipmentStageType
      *  Transport Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent $plannedWaypointTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent $plannedWaypointTransportEvent
      */
-    public function addToPlannedWaypointTransportEvent(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent $plannedWaypointTransportEvent)
+    public function addToPlannedWaypointTransportEvent(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent $plannedWaypointTransportEvent)
     {
         $this->plannedWaypointTransportEvent[] = $plannedWaypointTransportEvent;
         return $this;
@@ -3844,7 +3844,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[]
      */
     public function getPlannedWaypointTransportEvent()
     {
@@ -3864,7 +3864,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[] $plannedWaypointTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedWaypointTransportEvent[] $plannedWaypointTransportEvent
      * @return self
      */
     public function setPlannedWaypointTransportEvent(?array $plannedWaypointTransportEvent = null)
@@ -3886,7 +3886,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent
      */
     public function getActualDepartureTransportEvent()
     {
@@ -3906,10 +3906,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent
      * @return self
      */
-    public function setActualDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent = null)
+    public function setActualDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualDepartureTransportEvent $actualDepartureTransportEvent = null)
     {
         $this->actualDepartureTransportEvent = $actualDepartureTransportEvent;
         return $this;
@@ -3928,7 +3928,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent
      */
     public function getActualWaypointTransportEvent()
     {
@@ -3948,10 +3948,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent
      * @return self
      */
-    public function setActualWaypointTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent = null)
+    public function setActualWaypointTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualWaypointTransportEvent $actualWaypointTransportEvent = null)
     {
         $this->actualWaypointTransportEvent = $actualWaypointTransportEvent;
         return $this;
@@ -3970,7 +3970,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent
      */
     public function getActualArrivalTransportEvent()
     {
@@ -3990,10 +3990,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent
      * @return self
      */
-    public function setActualArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent = null)
+    public function setActualArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualArrivalTransportEvent $actualArrivalTransportEvent = null)
     {
         $this->actualArrivalTransportEvent = $actualArrivalTransportEvent;
         return $this;
@@ -4012,9 +4012,9 @@ class ShipmentStageType
      *  Transport Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent $transportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent $transportEvent
      */
-    public function addToTransportEvent(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent $transportEvent)
+    public function addToTransportEvent(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent $transportEvent)
     {
         $this->transportEvent[] = $transportEvent;
         return $this;
@@ -4072,7 +4072,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[]
      */
     public function getTransportEvent()
     {
@@ -4091,7 +4091,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
      * @return self
      */
     public function setTransportEvent(?array $transportEvent = null)
@@ -4113,7 +4113,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent
      */
     public function getEstimatedDepartureTransportEvent()
     {
@@ -4133,10 +4133,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent
      * @return self
      */
-    public function setEstimatedDepartureTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent = null)
+    public function setEstimatedDepartureTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedDepartureTransportEvent $estimatedDepartureTransportEvent = null)
     {
         $this->estimatedDepartureTransportEvent = $estimatedDepartureTransportEvent;
         return $this;
@@ -4155,7 +4155,7 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent
      */
     public function getEstimatedArrivalTransportEvent()
     {
@@ -4175,10 +4175,10 @@ class ShipmentStageType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent
      * @return self
      */
-    public function setEstimatedArrivalTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent = null)
+    public function setEstimatedArrivalTransportEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EstimatedArrivalTransportEvent $estimatedArrivalTransportEvent = null)
     {
         $this->estimatedArrivalTransportEvent = $estimatedArrivalTransportEvent;
         return $this;
@@ -4198,9 +4198,9 @@ class ShipmentStageType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson
      */
-    public function addToPassengerPerson(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson)
+    public function addToPassengerPerson(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson $passengerPerson)
     {
         $this->passengerPerson[] = $passengerPerson;
         return $this;
@@ -4261,7 +4261,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[]
      */
     public function getPassengerPerson()
     {
@@ -4281,7 +4281,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PassengerPerson[] $passengerPerson
      * @return self
      */
     public function setPassengerPerson(?array $passengerPerson = null)
@@ -4304,9 +4304,9 @@ class ShipmentStageType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson $driverPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson $driverPerson
      */
-    public function addToDriverPerson(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson $driverPerson)
+    public function addToDriverPerson(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson $driverPerson)
     {
         $this->driverPerson[] = $driverPerson;
         return $this;
@@ -4367,7 +4367,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[]
      */
     public function getDriverPerson()
     {
@@ -4387,7 +4387,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[] $driverPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DriverPerson[] $driverPerson
      * @return self
      */
     public function setDriverPerson(?array $driverPerson = null)
@@ -4409,7 +4409,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson
      */
     public function getReportingPerson()
     {
@@ -4429,10 +4429,10 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson
      * @return self
      */
-    public function setReportingPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson = null)
+    public function setReportingPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportingPerson $reportingPerson = null)
     {
         $this->reportingPerson = $reportingPerson;
         return $this;
@@ -4452,9 +4452,9 @@ class ShipmentStageType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson $crewMemberPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson $crewMemberPerson
      */
-    public function addToCrewMemberPerson(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson $crewMemberPerson)
+    public function addToCrewMemberPerson(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson $crewMemberPerson)
     {
         $this->crewMemberPerson[] = $crewMemberPerson;
         return $this;
@@ -4515,7 +4515,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[]
      */
     public function getCrewMemberPerson()
     {
@@ -4535,7 +4535,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[] $crewMemberPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewMemberPerson[] $crewMemberPerson
      * @return self
      */
     public function setCrewMemberPerson(?array $crewMemberPerson = null)
@@ -4557,7 +4557,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson
      */
     public function getSecurityOfficerPerson()
     {
@@ -4577,10 +4577,10 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
      * @return self
      */
-    public function setSecurityOfficerPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson = null)
+    public function setSecurityOfficerPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson = null)
     {
         $this->securityOfficerPerson = $securityOfficerPerson;
         return $this;
@@ -4599,7 +4599,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson
      */
     public function getMasterPerson()
     {
@@ -4619,10 +4619,10 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson
      * @return self
      */
-    public function setMasterPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson = null)
+    public function setMasterPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MasterPerson $masterPerson = null)
     {
         $this->masterPerson = $masterPerson;
         return $this;
@@ -4641,7 +4641,7 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson
      */
     public function getShipsSurgeonPerson()
     {
@@ -4661,10 +4661,10 @@ class ShipmentStageType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson
      * @return self
      */
-    public function setShipsSurgeonPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson = null)
+    public function setShipsSurgeonPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipsSurgeonPerson $shipsSurgeonPerson = null)
     {
         $this->shipsSurgeonPerson = $shipsSurgeonPerson;
         return $this;
@@ -4683,7 +4683,7 @@ class ShipmentStageType
      *  Port Call
      *  Port Call
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall
      */
     public function getDestinationPortCall()
     {
@@ -4703,10 +4703,10 @@ class ShipmentStageType
      *  Port Call
      *  Port Call
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall
      * @return self
      */
-    public function setDestinationPortCall(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall = null)
+    public function setDestinationPortCall(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DestinationPortCall $destinationPortCall = null)
     {
         $this->destinationPortCall = $destinationPortCall;
         return $this;
@@ -4725,9 +4725,9 @@ class ShipmentStageType
      *  Ship Store Article
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle $shipStoreArticle
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle $shipStoreArticle
      */
-    public function addToShipStoreArticle(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle $shipStoreArticle)
+    public function addToShipStoreArticle(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle $shipStoreArticle)
     {
         $this->shipStoreArticle[] = $shipStoreArticle;
         return $this;
@@ -4785,7 +4785,7 @@ class ShipmentStageType
      *  Ship Store Article
      *  Ship Store Article
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[]
      */
     public function getShipStoreArticle()
     {
@@ -4804,7 +4804,7 @@ class ShipmentStageType
      *  Ship Store Article
      *  Ship Store Article
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[] $shipStoreArticle
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipStoreArticle[] $shipStoreArticle
      * @return self
      */
     public function setShipStoreArticle(?array $shipStoreArticle = null)
@@ -4826,9 +4826,9 @@ class ShipmentStageType
      *  Crew Person Effect
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect $crewPersonEffect
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect $crewPersonEffect
      */
-    public function addToCrewPersonEffect(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect $crewPersonEffect)
+    public function addToCrewPersonEffect(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect $crewPersonEffect)
     {
         $this->crewPersonEffect[] = $crewPersonEffect;
         return $this;
@@ -4886,7 +4886,7 @@ class ShipmentStageType
      *  Crew Person Effect
      *  Crew Person Effect
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[]
      */
     public function getCrewPersonEffect()
     {
@@ -4905,7 +4905,7 @@ class ShipmentStageType
      *  Crew Person Effect
      *  Crew Person Effect
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[] $crewPersonEffect
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPersonEffect[] $crewPersonEffect
      * @return self
      */
     public function setCrewPersonEffect(?array $crewPersonEffect = null)
@@ -4927,9 +4927,9 @@ class ShipmentStageType
      *  Maritime Waste
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste $maritimeWaste
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste $maritimeWaste
      */
-    public function addToMaritimeWaste(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste $maritimeWaste)
+    public function addToMaritimeWaste(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste $maritimeWaste)
     {
         $this->maritimeWaste[] = $maritimeWaste;
         return $this;
@@ -4987,7 +4987,7 @@ class ShipmentStageType
      *  Maritime Waste
      *  Maritime Waste
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[]
      */
     public function getMaritimeWaste()
     {
@@ -5006,7 +5006,7 @@ class ShipmentStageType
      *  Maritime Waste
      *  Maritime Waste
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[] $maritimeWaste
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeWaste[] $maritimeWaste
      * @return self
      */
     public function setMaritimeWaste(?array $maritimeWaste = null)
@@ -5027,7 +5027,7 @@ class ShipmentStageType
      *  Ballast Water Summary
      *  Ballast Water Summary
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary
      */
     public function getBallastWaterSummary()
     {
@@ -5046,10 +5046,10 @@ class ShipmentStageType
      *  Ballast Water Summary
      *  Ballast Water Summary
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary
      * @return self
      */
-    public function setBallastWaterSummary(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary = null)
+    public function setBallastWaterSummary(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterSummary $ballastWaterSummary = null)
     {
         $this->ballastWaterSummary = $ballastWaterSummary;
         return $this;
@@ -5067,7 +5067,7 @@ class ShipmentStageType
      *  ISPS Requirements
      *  ISPS Requirements
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements
      */
     public function getISPSRequirements()
     {
@@ -5086,10 +5086,10 @@ class ShipmentStageType
      *  ISPS Requirements
      *  ISPS Requirements
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements
      * @return self
      */
-    public function setISPSRequirements(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements = null)
+    public function setISPSRequirements(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISPSRequirements $iSPSRequirements = null)
     {
         $this->iSPSRequirements = $iSPSRequirements;
         return $this;
@@ -5107,7 +5107,7 @@ class ShipmentStageType
      *  Maritime Health Declaration
      *  Maritime Health Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration
      */
     public function getMaritimeHealthDeclaration()
     {
@@ -5126,10 +5126,10 @@ class ShipmentStageType
      *  Maritime Health Declaration
      *  Maritime Health Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration
      * @return self
      */
-    public function setMaritimeHealthDeclaration(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration = null)
+    public function setMaritimeHealthDeclaration(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaritimeHealthDeclaration $maritimeHealthDeclaration = null)
     {
         $this->maritimeHealthDeclaration = $maritimeHealthDeclaration;
         return $this;

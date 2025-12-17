@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing MeterPropertyType
@@ -24,7 +24,7 @@ class MeterPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -38,7 +38,7 @@ class MeterPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode
      */
     private $nameCode = null;
 
@@ -53,7 +53,7 @@ class MeterPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value
      */
     private $value = null;
 
@@ -68,7 +68,7 @@ class MeterPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      */
     private $valueQuantity = null;
 
@@ -82,7 +82,7 @@ class MeterPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
      */
     private $valueQualifier = [
         
@@ -101,7 +101,7 @@ class MeterPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -121,10 +121,10 @@ class MeterPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -142,7 +142,7 @@ class MeterPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode
      */
     public function getNameCode()
     {
@@ -161,10 +161,10 @@ class MeterPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode
      * @return self
      */
-    public function setNameCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode = null)
+    public function setNameCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameCode $nameCode = null)
     {
         $this->nameCode = $nameCode;
         return $this;
@@ -183,7 +183,7 @@ class MeterPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value
      */
     public function getValue()
     {
@@ -203,10 +203,10 @@ class MeterPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value
      * @return self
      */
-    public function setValue(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value = null)
+    public function setValue(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Value $value = null)
     {
         $this->value = $value;
         return $this;
@@ -225,7 +225,7 @@ class MeterPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity
      */
     public function getValueQuantity()
     {
@@ -245,10 +245,10 @@ class MeterPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      * @return self
      */
-    public function setValueQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
+    public function setValueQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
     {
         $this->valueQuantity = $valueQuantity;
         return $this;
@@ -267,9 +267,9 @@ class MeterPropertyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier $valueQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier $valueQualifier
      */
-    public function addToValueQualifier(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier $valueQualifier)
+    public function addToValueQualifier(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier $valueQualifier)
     {
         $this->valueQualifier[] = $valueQualifier;
         return $this;
@@ -327,7 +327,7 @@ class MeterPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[]
      */
     public function getValueQualifier()
     {
@@ -346,7 +346,7 @@ class MeterPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
      * @return self
      */
     public function setValueQualifier(?array $valueQualifier = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConditionType
@@ -23,7 +23,7 @@ class ConditionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
      */
     private $attributeID = null;
 
@@ -37,7 +37,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
      */
     private $measure = null;
 
@@ -51,7 +51,7 @@ class ConditionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -68,7 +68,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
      */
     private $minimumMeasure = null;
 
@@ -83,7 +83,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
      */
     private $maximumMeasure = null;
 
@@ -99,7 +99,7 @@ class ConditionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID
      */
     public function getAttributeID()
     {
@@ -118,10 +118,10 @@ class ConditionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
      * @return self
      */
-    public function setAttributeID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID)
+    public function setAttributeID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID)
     {
         $this->attributeID = $attributeID;
         return $this;
@@ -139,7 +139,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure
      */
     public function getMeasure()
     {
@@ -158,10 +158,10 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
      * @return self
      */
-    public function setMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure = null)
+    public function setMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure = null)
     {
         $this->measure = $measure;
         return $this;
@@ -180,9 +180,9 @@ class ConditionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -240,7 +240,7 @@ class ConditionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -259,7 +259,7 @@ class ConditionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -281,7 +281,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure
      */
     public function getMinimumMeasure()
     {
@@ -301,10 +301,10 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
      * @return self
      */
-    public function setMinimumMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure = null)
+    public function setMinimumMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure = null)
     {
         $this->minimumMeasure = $minimumMeasure;
         return $this;
@@ -323,7 +323,7 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure
      */
     public function getMaximumMeasure()
     {
@@ -343,10 +343,10 @@ class ConditionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
      * @return self
      */
-    public function setMaximumMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure = null)
+    public function setMaximumMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure = null)
     {
         $this->maximumMeasure = $maximumMeasure;
         return $this;

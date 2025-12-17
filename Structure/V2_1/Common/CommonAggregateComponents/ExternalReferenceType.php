@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ExternalReferenceType
@@ -23,7 +23,7 @@ class ExternalReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -37,7 +37,7 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash
      */
     private $documentHash = null;
 
@@ -51,7 +51,7 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod
      */
     private $hashAlgorithmMethod = null;
 
@@ -93,7 +93,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode
      */
     private $mimeCode = null;
 
@@ -107,7 +107,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode
      */
     private $formatCode = null;
 
@@ -121,7 +121,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode
      */
     private $encodingCode = null;
 
@@ -135,7 +135,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode
      */
     private $characterSetCode = null;
 
@@ -149,7 +149,7 @@ class ExternalReferenceType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName
      */
     private $fileName = null;
 
@@ -164,7 +164,7 @@ class ExternalReferenceType
      *  Text. Type
      *  computer accessories for laptops
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -182,7 +182,7 @@ class ExternalReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -201,10 +201,10 @@ class ExternalReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI = null)
+    public function setURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI = null)
     {
         $this->uRI = $uRI;
         return $this;
@@ -222,7 +222,7 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash
      */
     public function getDocumentHash()
     {
@@ -241,10 +241,10 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash
      * @return self
      */
-    public function setDocumentHash(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash = null)
+    public function setDocumentHash(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentHash $documentHash = null)
     {
         $this->documentHash = $documentHash;
         return $this;
@@ -262,7 +262,7 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod
      */
     public function getHashAlgorithmMethod()
     {
@@ -281,10 +281,10 @@ class ExternalReferenceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod
      * @return self
      */
-    public function setHashAlgorithmMethod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod = null)
+    public function setHashAlgorithmMethod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HashAlgorithmMethod $hashAlgorithmMethod = null)
     {
         $this->hashAlgorithmMethod = $hashAlgorithmMethod;
         return $this;
@@ -382,7 +382,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode
      */
     public function getMimeCode()
     {
@@ -401,10 +401,10 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode
      * @return self
      */
-    public function setMimeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode = null)
+    public function setMimeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MimeCode $mimeCode = null)
     {
         $this->mimeCode = $mimeCode;
         return $this;
@@ -422,7 +422,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode
      */
     public function getFormatCode()
     {
@@ -441,10 +441,10 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode
      * @return self
      */
-    public function setFormatCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode = null)
+    public function setFormatCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FormatCode $formatCode = null)
     {
         $this->formatCode = $formatCode;
         return $this;
@@ -462,7 +462,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode
      */
     public function getEncodingCode()
     {
@@ -481,10 +481,10 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode
      * @return self
      */
-    public function setEncodingCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode = null)
+    public function setEncodingCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EncodingCode $encodingCode = null)
     {
         $this->encodingCode = $encodingCode;
         return $this;
@@ -502,7 +502,7 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode
      */
     public function getCharacterSetCode()
     {
@@ -521,10 +521,10 @@ class ExternalReferenceType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode
      * @return self
      */
-    public function setCharacterSetCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode = null)
+    public function setCharacterSetCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CharacterSetCode $characterSetCode = null)
     {
         $this->characterSetCode = $characterSetCode;
         return $this;
@@ -542,7 +542,7 @@ class ExternalReferenceType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName
      */
     public function getFileName()
     {
@@ -561,10 +561,10 @@ class ExternalReferenceType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName
      * @return self
      */
-    public function setFileName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName = null)
+    public function setFileName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FileName $fileName = null)
     {
         $this->fileName = $fileName;
         return $this;
@@ -584,9 +584,9 @@ class ExternalReferenceType
      *  computer accessories for laptops
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -647,7 +647,7 @@ class ExternalReferenceType
      *  Text. Type
      *  computer accessories for laptops
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -667,7 +667,7 @@ class ExternalReferenceType
      *  Text. Type
      *  computer accessories for laptops
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

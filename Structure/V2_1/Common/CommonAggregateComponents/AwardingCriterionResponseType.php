@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AwardingCriterionResponseType
@@ -23,7 +23,7 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID
      */
     private $awardingCriterionID = null;
 
@@ -52,7 +52,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[] $awardingCriterionDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[] $awardingCriterionDescription
      */
     private $awardingCriterionDescription = [
         
@@ -68,7 +68,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -84,7 +84,7 @@ class AwardingCriterionResponseType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -98,7 +98,7 @@ class AwardingCriterionResponseType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -113,7 +113,7 @@ class AwardingCriterionResponseType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[] $subordinateAwardingCriterionResponse
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[] $subordinateAwardingCriterionResponse
      */
     private $subordinateAwardingCriterionResponse = [
         
@@ -131,7 +131,7 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -150,10 +150,10 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -171,7 +171,7 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID
      */
     public function getAwardingCriterionID()
     {
@@ -190,10 +190,10 @@ class AwardingCriterionResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID
      * @return self
      */
-    public function setAwardingCriterionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID = null)
+    public function setAwardingCriterionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionID $awardingCriterionID = null)
     {
         $this->awardingCriterionID = $awardingCriterionID;
         return $this;
@@ -213,9 +213,9 @@ class AwardingCriterionResponseType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription $awardingCriterionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription $awardingCriterionDescription
      */
-    public function addToAwardingCriterionDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription $awardingCriterionDescription)
+    public function addToAwardingCriterionDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription $awardingCriterionDescription)
     {
         $this->awardingCriterionDescription[] = $awardingCriterionDescription;
         return $this;
@@ -276,7 +276,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[]
      */
     public function getAwardingCriterionDescription()
     {
@@ -296,7 +296,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[] $awardingCriterionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AwardingCriterionDescription[] $awardingCriterionDescription
      * @return self
      */
     public function setAwardingCriterionDescription(?array $awardingCriterionDescription = null)
@@ -318,9 +318,9 @@ class AwardingCriterionResponseType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -378,7 +378,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -397,7 +397,7 @@ class AwardingCriterionResponseType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -418,7 +418,7 @@ class AwardingCriterionResponseType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -437,10 +437,10 @@ class AwardingCriterionResponseType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -458,7 +458,7 @@ class AwardingCriterionResponseType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -477,10 +477,10 @@ class AwardingCriterionResponseType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -500,9 +500,9 @@ class AwardingCriterionResponseType
      *  Awarding Criterion Response
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse $subordinateAwardingCriterionResponse
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse $subordinateAwardingCriterionResponse
      */
-    public function addToSubordinateAwardingCriterionResponse(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse $subordinateAwardingCriterionResponse)
+    public function addToSubordinateAwardingCriterionResponse(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse $subordinateAwardingCriterionResponse)
     {
         $this->subordinateAwardingCriterionResponse[] = $subordinateAwardingCriterionResponse;
         return $this;
@@ -563,7 +563,7 @@ class AwardingCriterionResponseType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[]
      */
     public function getSubordinateAwardingCriterionResponse()
     {
@@ -583,7 +583,7 @@ class AwardingCriterionResponseType
      *  Awarding Criterion Response
      *  Awarding Criterion Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[] $subordinateAwardingCriterionResponse
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubordinateAwardingCriterionResponse[] $subordinateAwardingCriterionResponse
      * @return self
      */
     public function setSubordinateAwardingCriterionResponse(?array $subordinateAwardingCriterionResponse = null)

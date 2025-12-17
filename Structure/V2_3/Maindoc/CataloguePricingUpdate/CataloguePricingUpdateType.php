@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\CataloguePricingUpdate;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\CataloguePricingUpdate;
 
 /**
  * Class representing CataloguePricingUpdateType
@@ -16,7 +16,7 @@ class CataloguePricingUpdateType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -75,7 +75,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -89,7 +89,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -103,7 +103,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -118,7 +118,7 @@ class CataloguePricingUpdateType
      *  Name. Type
      *  Seasonal Promotion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -188,7 +188,7 @@ class CataloguePricingUpdateType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -205,7 +205,7 @@ class CataloguePricingUpdateType
      *  Text. Type
      *  adjustment of prices for Christmas trading period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -222,7 +222,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  1.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -236,7 +236,7 @@ class CataloguePricingUpdateType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      */
     private $lineCountNumeric = null;
 
@@ -251,7 +251,7 @@ class CataloguePricingUpdateType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      */
     private $validityPeriod = [
         
@@ -268,7 +268,7 @@ class CataloguePricingUpdateType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference
      */
     private $relatedCatalogueReference = null;
 
@@ -283,7 +283,7 @@ class CataloguePricingUpdateType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[] $referencedContract
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[] $referencedContract
      */
     private $referencedContract = [
         
@@ -299,7 +299,7 @@ class CataloguePricingUpdateType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -316,7 +316,7 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty
      */
     private $providerParty = null;
 
@@ -331,7 +331,7 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -346,7 +346,7 @@ class CataloguePricingUpdateType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -361,7 +361,7 @@ class CataloguePricingUpdateType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      */
     private $contractorCustomerParty = null;
 
@@ -375,7 +375,7 @@ class CataloguePricingUpdateType
      *  Trading Terms
      *  Trading Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms
      */
     private $tradingTerms = null;
 
@@ -390,7 +390,7 @@ class CataloguePricingUpdateType
      *  Language
      *  Language
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage
      */
     private $defaultLanguage = null;
 
@@ -404,7 +404,7 @@ class CataloguePricingUpdateType
      *  Catalogue Pricing Update Line
      *  Catalogue Pricing Update Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[] $cataloguePricingUpdateLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[] $cataloguePricingUpdateLine
      */
     private $cataloguePricingUpdateLine = [
         
@@ -416,9 +416,9 @@ class CataloguePricingUpdateType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -455,7 +455,7 @@ class CataloguePricingUpdateType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -467,7 +467,7 @@ class CataloguePricingUpdateType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -489,7 +489,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -509,10 +509,10 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -531,7 +531,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -551,10 +551,10 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -573,7 +573,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -593,10 +593,10 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -614,7 +614,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -633,10 +633,10 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -654,7 +654,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -673,10 +673,10 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -694,7 +694,7 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -713,10 +713,10 @@ class CataloguePricingUpdateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -735,7 +735,7 @@ class CataloguePricingUpdateType
      *  Name. Type
      *  Seasonal Promotion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -755,10 +755,10 @@ class CataloguePricingUpdateType
      *  Name. Type
      *  Seasonal Promotion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -937,9 +937,9 @@ class CataloguePricingUpdateType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -997,7 +997,7 @@ class CataloguePricingUpdateType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1016,7 +1016,7 @@ class CataloguePricingUpdateType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1039,9 +1039,9 @@ class CataloguePricingUpdateType
      *  adjustment of prices for Christmas trading period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -1102,7 +1102,7 @@ class CataloguePricingUpdateType
      *  Text. Type
      *  adjustment of prices for Christmas trading period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -1122,7 +1122,7 @@ class CataloguePricingUpdateType
      *  Text. Type
      *  adjustment of prices for Christmas trading period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -1144,7 +1144,7 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  1.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -1164,10 +1164,10 @@ class CataloguePricingUpdateType
      *  Identifier. Type
      *  1.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -1185,7 +1185,7 @@ class CataloguePricingUpdateType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
      */
     public function getLineCountNumeric()
     {
@@ -1204,10 +1204,10 @@ class CataloguePricingUpdateType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      * @return self
      */
-    public function setLineCountNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
+    public function setLineCountNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
     {
         $this->lineCountNumeric = $lineCountNumeric;
         return $this;
@@ -1227,9 +1227,9 @@ class CataloguePricingUpdateType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
-    public function addToValidityPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
+    public function addToValidityPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
     {
         $this->validityPeriod[] = $validityPeriod;
         return $this;
@@ -1290,7 +1290,7 @@ class CataloguePricingUpdateType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
      */
     public function getValidityPeriod()
     {
@@ -1310,7 +1310,7 @@ class CataloguePricingUpdateType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      * @return self
      */
     public function setValidityPeriod(?array $validityPeriod = null)
@@ -1332,7 +1332,7 @@ class CataloguePricingUpdateType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference
      */
     public function getRelatedCatalogueReference()
     {
@@ -1352,10 +1352,10 @@ class CataloguePricingUpdateType
      *  Catalogue Reference
      *  Catalogue Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference
      * @return self
      */
-    public function setRelatedCatalogueReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference)
+    public function setRelatedCatalogueReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RelatedCatalogueReference $relatedCatalogueReference)
     {
         $this->relatedCatalogueReference = $relatedCatalogueReference;
         return $this;
@@ -1375,9 +1375,9 @@ class CataloguePricingUpdateType
      *  Contract
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract $referencedContract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract $referencedContract
      */
-    public function addToReferencedContract(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract $referencedContract)
+    public function addToReferencedContract(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract $referencedContract)
     {
         $this->referencedContract[] = $referencedContract;
         return $this;
@@ -1438,7 +1438,7 @@ class CataloguePricingUpdateType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[]
      */
     public function getReferencedContract()
     {
@@ -1458,7 +1458,7 @@ class CataloguePricingUpdateType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[] $referencedContract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedContract[] $referencedContract
      * @return self
      */
     public function setReferencedContract(?array $referencedContract = null)
@@ -1480,9 +1480,9 @@ class CataloguePricingUpdateType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1540,7 +1540,7 @@ class CataloguePricingUpdateType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1559,7 +1559,7 @@ class CataloguePricingUpdateType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1581,7 +1581,7 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty
      */
     public function getProviderParty()
     {
@@ -1601,10 +1601,10 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty
      * @return self
      */
-    public function setProviderParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty)
+    public function setProviderParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProviderParty $providerParty)
     {
         $this->providerParty = $providerParty;
         return $this;
@@ -1623,7 +1623,7 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1643,10 +1643,10 @@ class CataloguePricingUpdateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1665,7 +1665,7 @@ class CataloguePricingUpdateType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -1685,10 +1685,10 @@ class CataloguePricingUpdateType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -1707,7 +1707,7 @@ class CataloguePricingUpdateType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty
      */
     public function getContractorCustomerParty()
     {
@@ -1727,10 +1727,10 @@ class CataloguePricingUpdateType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty
      * @return self
      */
-    public function setContractorCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
+    public function setContractorCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractorCustomerParty $contractorCustomerParty = null)
     {
         $this->contractorCustomerParty = $contractorCustomerParty;
         return $this;
@@ -1748,7 +1748,7 @@ class CataloguePricingUpdateType
      *  Trading Terms
      *  Trading Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms
      */
     public function getTradingTerms()
     {
@@ -1767,10 +1767,10 @@ class CataloguePricingUpdateType
      *  Trading Terms
      *  Trading Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms
      * @return self
      */
-    public function setTradingTerms(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms = null)
+    public function setTradingTerms(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradingTerms $tradingTerms = null)
     {
         $this->tradingTerms = $tradingTerms;
         return $this;
@@ -1789,7 +1789,7 @@ class CataloguePricingUpdateType
      *  Language
      *  Language
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage
      */
     public function getDefaultLanguage()
     {
@@ -1809,10 +1809,10 @@ class CataloguePricingUpdateType
      *  Language
      *  Language
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage
      * @return self
      */
-    public function setDefaultLanguage(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage = null)
+    public function setDefaultLanguage(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DefaultLanguage $defaultLanguage = null)
     {
         $this->defaultLanguage = $defaultLanguage;
         return $this;
@@ -1831,9 +1831,9 @@ class CataloguePricingUpdateType
      *  Catalogue Pricing Update Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine $cataloguePricingUpdateLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine $cataloguePricingUpdateLine
      */
-    public function addToCataloguePricingUpdateLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine $cataloguePricingUpdateLine)
+    public function addToCataloguePricingUpdateLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine $cataloguePricingUpdateLine)
     {
         $this->cataloguePricingUpdateLine[] = $cataloguePricingUpdateLine;
         return $this;
@@ -1891,7 +1891,7 @@ class CataloguePricingUpdateType
      *  Catalogue Pricing Update Line
      *  Catalogue Pricing Update Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[]
      */
     public function getCataloguePricingUpdateLine()
     {
@@ -1910,7 +1910,7 @@ class CataloguePricingUpdateType
      *  Catalogue Pricing Update Line
      *  Catalogue Pricing Update Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[] $cataloguePricingUpdateLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CataloguePricingUpdateLine[] $cataloguePricingUpdateLine
      * @return self
      */
     public function setCataloguePricingUpdateLine(array $cataloguePricingUpdateLine)

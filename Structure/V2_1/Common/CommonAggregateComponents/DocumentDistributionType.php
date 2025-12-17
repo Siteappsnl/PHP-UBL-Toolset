@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing DocumentDistributionType
@@ -24,7 +24,7 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier
      */
     private $printQualifier = null;
 
@@ -39,7 +39,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
      */
     private $maximumCopiesNumeric = null;
 
@@ -53,7 +53,7 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -70,7 +70,7 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier
      */
     public function getPrintQualifier()
     {
@@ -90,10 +90,10 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier
      * @return self
      */
-    public function setPrintQualifier(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier)
+    public function setPrintQualifier(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrintQualifier $printQualifier)
     {
         $this->printQualifier = $printQualifier;
         return $this;
@@ -112,7 +112,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric
      */
     public function getMaximumCopiesNumeric()
     {
@@ -132,10 +132,10 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
      * @return self
      */
-    public function setMaximumCopiesNumeric(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric)
+    public function setMaximumCopiesNumeric(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric)
     {
         $this->maximumCopiesNumeric = $maximumCopiesNumeric;
         return $this;
@@ -153,7 +153,7 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -172,10 +172,10 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;

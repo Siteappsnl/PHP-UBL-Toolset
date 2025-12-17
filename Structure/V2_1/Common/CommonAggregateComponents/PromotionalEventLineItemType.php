@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PromotionalEventLineItemType
@@ -23,7 +23,7 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -37,7 +37,7 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem
      */
     private $eventLineItem = null;
 
@@ -53,7 +53,7 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -72,10 +72,10 @@ class PromotionalEventLineItemType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount)
+    public function setAmount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount)
     {
         $this->amount = $amount;
         return $this;
@@ -93,7 +93,7 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem
      */
     public function getEventLineItem()
     {
@@ -112,10 +112,10 @@ class PromotionalEventLineItemType
      *  Event Line Item
      *  Event Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem
      * @return self
      */
-    public function setEventLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem)
+    public function setEventLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventLineItem $eventLineItem)
     {
         $this->eventLineItem = $eventLineItem;
         return $this;

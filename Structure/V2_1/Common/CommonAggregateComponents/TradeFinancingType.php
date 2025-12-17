@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TradeFinancingType
@@ -23,7 +23,7 @@ class TradeFinancingType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class TradeFinancingType
      *  Code. Type
      *  Factoring , Invoice Financing , Pre-shipment Financing , Letter of Credit , Irrevocable Letter of Credit .
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode
      */
     private $financingInstrumentCode = null;
 
@@ -53,7 +53,7 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
      */
     private $contractDocumentReference = null;
 
@@ -67,7 +67,7 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -84,7 +84,7 @@ class TradeFinancingType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty
      */
     private $financingParty = null;
 
@@ -99,7 +99,7 @@ class TradeFinancingType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount
      */
     private $financingFinancialAccount = null;
 
@@ -113,7 +113,7 @@ class TradeFinancingType
      *  Clause
      *  Clause
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[] $clause
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[] $clause
      */
     private $clause = [
         
@@ -131,7 +131,7 @@ class TradeFinancingType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -150,10 +150,10 @@ class TradeFinancingType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -172,7 +172,7 @@ class TradeFinancingType
      *  Code. Type
      *  Factoring , Invoice Financing , Pre-shipment Financing , Letter of Credit , Irrevocable Letter of Credit .
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode
      */
     public function getFinancingInstrumentCode()
     {
@@ -192,10 +192,10 @@ class TradeFinancingType
      *  Code. Type
      *  Factoring , Invoice Financing , Pre-shipment Financing , Letter of Credit , Irrevocable Letter of Credit .
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode
      * @return self
      */
-    public function setFinancingInstrumentCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode = null)
+    public function setFinancingInstrumentCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FinancingInstrumentCode $financingInstrumentCode = null)
     {
         $this->financingInstrumentCode = $financingInstrumentCode;
         return $this;
@@ -214,7 +214,7 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference
      */
     public function getContractDocumentReference()
     {
@@ -234,10 +234,10 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
      * @return self
      */
-    public function setContractDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference = null)
+    public function setContractDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference = null)
     {
         $this->contractDocumentReference = $contractDocumentReference;
         return $this;
@@ -256,9 +256,9 @@ class TradeFinancingType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -316,7 +316,7 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -335,7 +335,7 @@ class TradeFinancingType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -357,7 +357,7 @@ class TradeFinancingType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty
      */
     public function getFinancingParty()
     {
@@ -377,10 +377,10 @@ class TradeFinancingType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty
      * @return self
      */
-    public function setFinancingParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty)
+    public function setFinancingParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingParty $financingParty)
     {
         $this->financingParty = $financingParty;
         return $this;
@@ -399,7 +399,7 @@ class TradeFinancingType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount
      */
     public function getFinancingFinancialAccount()
     {
@@ -419,10 +419,10 @@ class TradeFinancingType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount
      * @return self
      */
-    public function setFinancingFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount = null)
+    public function setFinancingFinancialAccount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancingFinancialAccount $financingFinancialAccount = null)
     {
         $this->financingFinancialAccount = $financingFinancialAccount;
         return $this;
@@ -441,9 +441,9 @@ class TradeFinancingType
      *  Clause
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause $clause
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause $clause
      */
-    public function addToClause(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause $clause)
+    public function addToClause(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause $clause)
     {
         $this->clause[] = $clause;
         return $this;
@@ -501,7 +501,7 @@ class TradeFinancingType
      *  Clause
      *  Clause
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[]
      */
     public function getClause()
     {
@@ -520,7 +520,7 @@ class TradeFinancingType
      *  Clause
      *  Clause
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[] $clause
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Clause[] $clause
      * @return self
      */
     public function setClause(?array $clause = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\DespatchAdvice;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\DespatchAdvice;
 
 /**
  * Class representing DespatchAdvice

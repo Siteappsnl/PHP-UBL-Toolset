@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ReceiptLineType
@@ -16,7 +16,7 @@ class ReceiptLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -58,7 +58,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -75,7 +75,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity
      */
     private $receivedQuantity = null;
 
@@ -90,7 +90,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity
      */
     private $shortQuantity = null;
 
@@ -104,7 +104,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode
      */
     private $shortageActionCode = null;
 
@@ -119,7 +119,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity
      */
     private $rejectedQuantity = null;
 
@@ -133,7 +133,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode
      */
     private $rejectReasonCode = null;
 
@@ -148,7 +148,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[] $rejectReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[] $rejectReason
      */
     private $rejectReason = [
         
@@ -164,7 +164,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode
      */
     private $rejectActionCode = null;
 
@@ -178,7 +178,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode
      */
     private $quantityDiscrepancyCode = null;
 
@@ -193,7 +193,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
      */
     private $oversupplyQuantity = null;
 
@@ -222,7 +222,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode
      */
     private $timingComplaintCode = null;
 
@@ -236,7 +236,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint
      */
     private $timingComplaint = null;
 
@@ -250,7 +250,7 @@ class ReceiptLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
      */
     private $orderLineReference = null;
 
@@ -265,7 +265,7 @@ class ReceiptLineType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[] $despatchLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[] $despatchLineReference
      */
     private $despatchLineReference = [
         
@@ -281,7 +281,7 @@ class ReceiptLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -297,7 +297,7 @@ class ReceiptLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
      */
     private $item = [
         
@@ -313,7 +313,7 @@ class ReceiptLineType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
      */
     private $shipment = [
         
@@ -325,9 +325,9 @@ class ReceiptLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -364,7 +364,7 @@ class ReceiptLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -376,7 +376,7 @@ class ReceiptLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -397,7 +397,7 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -416,10 +416,10 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -437,7 +437,7 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -456,10 +456,10 @@ class ReceiptLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -478,9 +478,9 @@ class ReceiptLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -538,7 +538,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -557,7 +557,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -579,7 +579,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity
      */
     public function getReceivedQuantity()
     {
@@ -599,10 +599,10 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity
      * @return self
      */
-    public function setReceivedQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity = null)
+    public function setReceivedQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedQuantity $receivedQuantity = null)
     {
         $this->receivedQuantity = $receivedQuantity;
         return $this;
@@ -621,7 +621,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity
      */
     public function getShortQuantity()
     {
@@ -641,10 +641,10 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity
      * @return self
      */
-    public function setShortQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity = null)
+    public function setShortQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortQuantity $shortQuantity = null)
     {
         $this->shortQuantity = $shortQuantity;
         return $this;
@@ -662,7 +662,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode
      */
     public function getShortageActionCode()
     {
@@ -681,10 +681,10 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode
      * @return self
      */
-    public function setShortageActionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode = null)
+    public function setShortageActionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShortageActionCode $shortageActionCode = null)
     {
         $this->shortageActionCode = $shortageActionCode;
         return $this;
@@ -703,7 +703,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity
      */
     public function getRejectedQuantity()
     {
@@ -723,10 +723,10 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity
      * @return self
      */
-    public function setRejectedQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity = null)
+    public function setRejectedQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectedQuantity $rejectedQuantity = null)
     {
         $this->rejectedQuantity = $rejectedQuantity;
         return $this;
@@ -744,7 +744,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode
      */
     public function getRejectReasonCode()
     {
@@ -763,10 +763,10 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode
      * @return self
      */
-    public function setRejectReasonCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode = null)
+    public function setRejectReasonCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReasonCode $rejectReasonCode = null)
     {
         $this->rejectReasonCode = $rejectReasonCode;
         return $this;
@@ -786,9 +786,9 @@ class ReceiptLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason $rejectReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason $rejectReason
      */
-    public function addToRejectReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason $rejectReason)
+    public function addToRejectReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason $rejectReason)
     {
         $this->rejectReason[] = $rejectReason;
         return $this;
@@ -849,7 +849,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[]
      */
     public function getRejectReason()
     {
@@ -869,7 +869,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[] $rejectReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectReason[] $rejectReason
      * @return self
      */
     public function setRejectReason(?array $rejectReason = null)
@@ -890,7 +890,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode
      */
     public function getRejectActionCode()
     {
@@ -909,10 +909,10 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode
      * @return self
      */
-    public function setRejectActionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode = null)
+    public function setRejectActionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RejectActionCode $rejectActionCode = null)
     {
         $this->rejectActionCode = $rejectActionCode;
         return $this;
@@ -930,7 +930,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode
      */
     public function getQuantityDiscrepancyCode()
     {
@@ -949,10 +949,10 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode
      * @return self
      */
-    public function setQuantityDiscrepancyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode = null)
+    public function setQuantityDiscrepancyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QuantityDiscrepancyCode $quantityDiscrepancyCode = null)
     {
         $this->quantityDiscrepancyCode = $quantityDiscrepancyCode;
         return $this;
@@ -971,7 +971,7 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity
      */
     public function getOversupplyQuantity()
     {
@@ -991,10 +991,10 @@ class ReceiptLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
      * @return self
      */
-    public function setOversupplyQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity = null)
+    public function setOversupplyQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity = null)
     {
         $this->oversupplyQuantity = $oversupplyQuantity;
         return $this;
@@ -1054,7 +1054,7 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode
      */
     public function getTimingComplaintCode()
     {
@@ -1073,10 +1073,10 @@ class ReceiptLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode
      * @return self
      */
-    public function setTimingComplaintCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode = null)
+    public function setTimingComplaintCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaintCode $timingComplaintCode = null)
     {
         $this->timingComplaintCode = $timingComplaintCode;
         return $this;
@@ -1094,7 +1094,7 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint
      */
     public function getTimingComplaint()
     {
@@ -1113,10 +1113,10 @@ class ReceiptLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint
      * @return self
      */
-    public function setTimingComplaint(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint = null)
+    public function setTimingComplaint(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TimingComplaint $timingComplaint = null)
     {
         $this->timingComplaint = $timingComplaint;
         return $this;
@@ -1134,7 +1134,7 @@ class ReceiptLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference
      */
     public function getOrderLineReference()
     {
@@ -1153,10 +1153,10 @@ class ReceiptLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
      * @return self
      */
-    public function setOrderLineReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference = null)
+    public function setOrderLineReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference = null)
     {
         $this->orderLineReference = $orderLineReference;
         return $this;
@@ -1176,9 +1176,9 @@ class ReceiptLineType
      *  Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference $despatchLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference $despatchLineReference
      */
-    public function addToDespatchLineReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference $despatchLineReference)
+    public function addToDespatchLineReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference $despatchLineReference)
     {
         $this->despatchLineReference[] = $despatchLineReference;
         return $this;
@@ -1239,7 +1239,7 @@ class ReceiptLineType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[]
      */
     public function getDespatchLineReference()
     {
@@ -1259,7 +1259,7 @@ class ReceiptLineType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[] $despatchLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchLineReference[] $despatchLineReference
      * @return self
      */
     public function setDespatchLineReference(?array $despatchLineReference = null)
@@ -1281,9 +1281,9 @@ class ReceiptLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1341,7 +1341,7 @@ class ReceiptLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1360,7 +1360,7 @@ class ReceiptLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1382,9 +1382,9 @@ class ReceiptLineType
      *  Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
-    public function addToItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function addToItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item[] = $item;
         return $this;
@@ -1442,7 +1442,7 @@ class ReceiptLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[]
      */
     public function getItem()
     {
@@ -1461,7 +1461,7 @@ class ReceiptLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item[] $item
      * @return self
      */
     public function setItem(?array $item = null)
@@ -1483,9 +1483,9 @@ class ReceiptLineType
      *  Shipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
-    public function addToShipment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
+    public function addToShipment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
     {
         $this->shipment[] = $shipment;
         return $this;
@@ -1543,7 +1543,7 @@ class ReceiptLineType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[]
      */
     public function getShipment()
     {
@@ -1562,7 +1562,7 @@ class ReceiptLineType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
      * @return self
      */
     public function setShipment(?array $shipment = null)

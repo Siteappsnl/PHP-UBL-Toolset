@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LocationType
@@ -16,7 +16,7 @@ class LocationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class LocationType
      *  Identifier. Type
      *  5790002221134
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -61,7 +61,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[] $conditions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[] $conditions
      */
     private $conditions = [
         
@@ -79,7 +79,7 @@ class LocationType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity
      */
     private $countrySubentity = null;
 
@@ -94,7 +94,7 @@ class LocationType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
      */
     private $countrySubentityCode = null;
 
@@ -108,7 +108,7 @@ class LocationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode
      */
     private $locationTypeCode = null;
 
@@ -123,7 +123,7 @@ class LocationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI
      */
     private $informationURI = null;
 
@@ -138,7 +138,7 @@ class LocationType
      *  Name. Type
      *  winter 2005 collection
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -153,7 +153,7 @@ class LocationType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      */
     private $validityPeriod = [
         
@@ -169,7 +169,7 @@ class LocationType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address
      */
     private $address = null;
 
@@ -183,7 +183,7 @@ class LocationType
      *  Storage
      *  Storage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage
      */
     private $storage = null;
 
@@ -198,7 +198,7 @@ class LocationType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[] $subsidiaryLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[] $subsidiaryLocation
      */
     private $subsidiaryLocation = [
         
@@ -214,7 +214,7 @@ class LocationType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
      */
     private $locationCoordinate = [
         
@@ -226,9 +226,9 @@ class LocationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -265,7 +265,7 @@ class LocationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -277,7 +277,7 @@ class LocationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -299,7 +299,7 @@ class LocationType
      *  Identifier. Type
      *  5790002221134
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -319,10 +319,10 @@ class LocationType
      *  Identifier. Type
      *  5790002221134
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -341,9 +341,9 @@ class LocationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -401,7 +401,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -420,7 +420,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -442,9 +442,9 @@ class LocationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions $conditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions $conditions
      */
-    public function addToConditions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions $conditions)
+    public function addToConditions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions $conditions)
     {
         $this->conditions[] = $conditions;
         return $this;
@@ -502,7 +502,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[]
      */
     public function getConditions()
     {
@@ -521,7 +521,7 @@ class LocationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[] $conditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Conditions[] $conditions
      * @return self
      */
     public function setConditions(?array $conditions = null)
@@ -544,7 +544,7 @@ class LocationType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity
      */
     public function getCountrySubentity()
     {
@@ -565,10 +565,10 @@ class LocationType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity
      * @return self
      */
-    public function setCountrySubentity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity = null)
+    public function setCountrySubentity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentity $countrySubentity = null)
     {
         $this->countrySubentity = $countrySubentity;
         return $this;
@@ -587,7 +587,7 @@ class LocationType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode
      */
     public function getCountrySubentityCode()
     {
@@ -607,10 +607,10 @@ class LocationType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
      * @return self
      */
-    public function setCountrySubentityCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode = null)
+    public function setCountrySubentityCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode = null)
     {
         $this->countrySubentityCode = $countrySubentityCode;
         return $this;
@@ -628,7 +628,7 @@ class LocationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode
      */
     public function getLocationTypeCode()
     {
@@ -647,10 +647,10 @@ class LocationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode
      * @return self
      */
-    public function setLocationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode = null)
+    public function setLocationTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationTypeCode $locationTypeCode = null)
     {
         $this->locationTypeCode = $locationTypeCode;
         return $this;
@@ -669,7 +669,7 @@ class LocationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI
      */
     public function getInformationURI()
     {
@@ -689,10 +689,10 @@ class LocationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI
      * @return self
      */
-    public function setInformationURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI = null)
+    public function setInformationURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InformationURI $informationURI = null)
     {
         $this->informationURI = $informationURI;
         return $this;
@@ -711,7 +711,7 @@ class LocationType
      *  Name. Type
      *  winter 2005 collection
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -731,10 +731,10 @@ class LocationType
      *  Name. Type
      *  winter 2005 collection
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -754,9 +754,9 @@ class LocationType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
-    public function addToValidityPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
+    public function addToValidityPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod)
     {
         $this->validityPeriod[] = $validityPeriod;
         return $this;
@@ -817,7 +817,7 @@ class LocationType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[]
      */
     public function getValidityPeriod()
     {
@@ -837,7 +837,7 @@ class LocationType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod[] $validityPeriod
      * @return self
      */
     public function setValidityPeriod(?array $validityPeriod = null)
@@ -858,7 +858,7 @@ class LocationType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address
      */
     public function getAddress()
     {
@@ -877,10 +877,10 @@ class LocationType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address
      * @return self
      */
-    public function setAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address = null)
+    public function setAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Address $address = null)
     {
         $this->address = $address;
         return $this;
@@ -898,7 +898,7 @@ class LocationType
      *  Storage
      *  Storage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage
      */
     public function getStorage()
     {
@@ -917,10 +917,10 @@ class LocationType
      *  Storage
      *  Storage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage
      * @return self
      */
-    public function setStorage(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage = null)
+    public function setStorage(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Storage $storage = null)
     {
         $this->storage = $storage;
         return $this;
@@ -940,9 +940,9 @@ class LocationType
      *  Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation $subsidiaryLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation $subsidiaryLocation
      */
-    public function addToSubsidiaryLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation $subsidiaryLocation)
+    public function addToSubsidiaryLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation $subsidiaryLocation)
     {
         $this->subsidiaryLocation[] = $subsidiaryLocation;
         return $this;
@@ -1003,7 +1003,7 @@ class LocationType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[]
      */
     public function getSubsidiaryLocation()
     {
@@ -1023,7 +1023,7 @@ class LocationType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[] $subsidiaryLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryLocation[] $subsidiaryLocation
      * @return self
      */
     public function setSubsidiaryLocation(?array $subsidiaryLocation = null)
@@ -1045,9 +1045,9 @@ class LocationType
      *  Location Coordinate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate
      */
-    public function addToLocationCoordinate(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate)
+    public function addToLocationCoordinate(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate)
     {
         $this->locationCoordinate[] = $locationCoordinate;
         return $this;
@@ -1105,7 +1105,7 @@ class LocationType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[]
      */
     public function getLocationCoordinate()
     {
@@ -1124,7 +1124,7 @@ class LocationType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
      * @return self
      */
     public function setLocationCoordinate(?array $locationCoordinate = null)

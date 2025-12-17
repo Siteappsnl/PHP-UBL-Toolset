@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TaxSubtotalType
@@ -24,7 +24,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount
      */
     private $taxableAmount = null;
 
@@ -38,7 +38,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount
      */
     private $taxAmount = null;
 
@@ -52,7 +52,7 @@ class TaxSubtotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
      */
     private $calculationSequenceNumeric = null;
 
@@ -67,7 +67,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount
      */
     private $transactionCurrencyTaxAmount = null;
 
@@ -81,7 +81,7 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      */
     private $percent = null;
 
@@ -95,7 +95,7 @@ class TaxSubtotalType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
      */
     private $baseUnitMeasure = null;
 
@@ -110,7 +110,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      */
     private $perUnitAmount = null;
 
@@ -124,7 +124,7 @@ class TaxSubtotalType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange
      */
     private $tierRange = null;
 
@@ -138,7 +138,7 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
      */
     private $tierRatePercent = null;
 
@@ -152,7 +152,7 @@ class TaxSubtotalType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
      */
     private $taxCategory = null;
 
@@ -169,7 +169,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount
      */
     public function getTaxableAmount()
     {
@@ -189,10 +189,10 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount
      * @return self
      */
-    public function setTaxableAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount = null)
+    public function setTaxableAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxableAmount $taxableAmount = null)
     {
         $this->taxableAmount = $taxableAmount;
         return $this;
@@ -210,7 +210,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount
      */
     public function getTaxAmount()
     {
@@ -229,10 +229,10 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount
      * @return self
      */
-    public function setTaxAmount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount)
+    public function setTaxAmount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxAmount $taxAmount)
     {
         $this->taxAmount = $taxAmount;
         return $this;
@@ -250,7 +250,7 @@ class TaxSubtotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric
      */
     public function getCalculationSequenceNumeric()
     {
@@ -269,10 +269,10 @@ class TaxSubtotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
      * @return self
      */
-    public function setCalculationSequenceNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric = null)
+    public function setCalculationSequenceNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric = null)
     {
         $this->calculationSequenceNumeric = $calculationSequenceNumeric;
         return $this;
@@ -291,7 +291,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount
      */
     public function getTransactionCurrencyTaxAmount()
     {
@@ -311,10 +311,10 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount
      * @return self
      */
-    public function setTransactionCurrencyTaxAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount = null)
+    public function setTransactionCurrencyTaxAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransactionCurrencyTaxAmount $transactionCurrencyTaxAmount = null)
     {
         $this->transactionCurrencyTaxAmount = $transactionCurrencyTaxAmount;
         return $this;
@@ -332,7 +332,7 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
      */
     public function getPercent()
     {
@@ -351,10 +351,10 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      * @return self
      */
-    public function setPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
+    public function setPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
     {
         $this->percent = $percent;
         return $this;
@@ -372,7 +372,7 @@ class TaxSubtotalType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure
      */
     public function getBaseUnitMeasure()
     {
@@ -391,10 +391,10 @@ class TaxSubtotalType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure
      * @return self
      */
-    public function setBaseUnitMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure = null)
+    public function setBaseUnitMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BaseUnitMeasure $baseUnitMeasure = null)
     {
         $this->baseUnitMeasure = $baseUnitMeasure;
         return $this;
@@ -413,7 +413,7 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount
      */
     public function getPerUnitAmount()
     {
@@ -433,10 +433,10 @@ class TaxSubtotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      * @return self
      */
-    public function setPerUnitAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
+    public function setPerUnitAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
     {
         $this->perUnitAmount = $perUnitAmount;
         return $this;
@@ -454,7 +454,7 @@ class TaxSubtotalType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange
      */
     public function getTierRange()
     {
@@ -473,10 +473,10 @@ class TaxSubtotalType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange
      * @return self
      */
-    public function setTierRange(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange = null)
+    public function setTierRange(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRange $tierRange = null)
     {
         $this->tierRange = $tierRange;
         return $this;
@@ -494,7 +494,7 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent
      */
     public function getTierRatePercent()
     {
@@ -513,10 +513,10 @@ class TaxSubtotalType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent
      * @return self
      */
-    public function setTierRatePercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent = null)
+    public function setTierRatePercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TierRatePercent $tierRatePercent = null)
     {
         $this->tierRatePercent = $tierRatePercent;
         return $this;
@@ -534,7 +534,7 @@ class TaxSubtotalType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory
      */
     public function getTaxCategory()
     {
@@ -553,10 +553,10 @@ class TaxSubtotalType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
      * @return self
      */
-    public function setTaxCategory(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory)
+    public function setTaxCategory(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory)
     {
         $this->taxCategory = $taxCategory;
         return $this;

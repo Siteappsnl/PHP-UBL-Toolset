@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing DigestAlgAndValueType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class DigestAlgAndValueType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      */
     private $digestMethod = null;
 
@@ -23,7 +23,7 @@ class DigestAlgAndValueType
     /**
      * Gets as digestMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
      */
     public function getDigestMethod()
     {
@@ -33,10 +33,10 @@ class DigestAlgAndValueType
     /**
      * Sets a new digestMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      * @return self
      */
-    public function setDigestMethod(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
+    public function setDigestMethod(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
     {
         $this->digestMethod = $digestMethod;
         return $this;

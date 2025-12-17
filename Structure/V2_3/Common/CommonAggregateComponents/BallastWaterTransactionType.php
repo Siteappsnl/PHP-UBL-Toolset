@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing BallastWaterTransactionType
@@ -16,7 +16,7 @@ class BallastWaterTransactionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class BallastWaterTransactionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID
      */
     private $tankID = null;
 
@@ -44,7 +44,7 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode
      */
     private $tankTypeCode = null;
 
@@ -59,7 +59,7 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode
      */
     private $exchangeMethodCode = null;
 
@@ -73,7 +73,7 @@ class BallastWaterTransactionType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent
      */
     private $exchangedPercent = null;
 
@@ -87,7 +87,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure
      */
     private $volumeMeasure = null;
 
@@ -101,7 +101,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure
      */
     private $seaHeightMeasure = null;
 
@@ -115,7 +115,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure
      */
     private $salinityMeasure = null;
 
@@ -143,7 +143,7 @@ class BallastWaterTransactionType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      */
     private $location = null;
 
@@ -158,7 +158,7 @@ class BallastWaterTransactionType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature
      */
     private $ballastWaterTemperature = null;
 
@@ -168,9 +168,9 @@ class BallastWaterTransactionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -207,7 +207,7 @@ class BallastWaterTransactionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -219,7 +219,7 @@ class BallastWaterTransactionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -240,7 +240,7 @@ class BallastWaterTransactionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID
      */
     public function getTankID()
     {
@@ -259,10 +259,10 @@ class BallastWaterTransactionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID
      * @return self
      */
-    public function setTankID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID = null)
+    public function setTankID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankID $tankID = null)
     {
         $this->tankID = $tankID;
         return $this;
@@ -280,7 +280,7 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode
      */
     public function getTankTypeCode()
     {
@@ -299,10 +299,10 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode
      * @return self
      */
-    public function setTankTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode = null)
+    public function setTankTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TankTypeCode $tankTypeCode = null)
     {
         $this->tankTypeCode = $tankTypeCode;
         return $this;
@@ -321,7 +321,7 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode
      */
     public function getExchangeMethodCode()
     {
@@ -341,10 +341,10 @@ class BallastWaterTransactionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode
      * @return self
      */
-    public function setExchangeMethodCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode = null)
+    public function setExchangeMethodCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMethodCode $exchangeMethodCode = null)
     {
         $this->exchangeMethodCode = $exchangeMethodCode;
         return $this;
@@ -362,7 +362,7 @@ class BallastWaterTransactionType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent
      */
     public function getExchangedPercent()
     {
@@ -381,10 +381,10 @@ class BallastWaterTransactionType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent
      * @return self
      */
-    public function setExchangedPercent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent = null)
+    public function setExchangedPercent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangedPercent $exchangedPercent = null)
     {
         $this->exchangedPercent = $exchangedPercent;
         return $this;
@@ -402,7 +402,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure
      */
     public function getVolumeMeasure()
     {
@@ -421,10 +421,10 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure
      * @return self
      */
-    public function setVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure = null)
+    public function setVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VolumeMeasure $volumeMeasure = null)
     {
         $this->volumeMeasure = $volumeMeasure;
         return $this;
@@ -442,7 +442,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure
      */
     public function getSeaHeightMeasure()
     {
@@ -461,10 +461,10 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure
      * @return self
      */
-    public function setSeaHeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure = null)
+    public function setSeaHeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SeaHeightMeasure $seaHeightMeasure = null)
     {
         $this->seaHeightMeasure = $seaHeightMeasure;
         return $this;
@@ -482,7 +482,7 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure
      */
     public function getSalinityMeasure()
     {
@@ -501,10 +501,10 @@ class BallastWaterTransactionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure
      * @return self
      */
-    public function setSalinityMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure = null)
+    public function setSalinityMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SalinityMeasure $salinityMeasure = null)
     {
         $this->salinityMeasure = $salinityMeasure;
         return $this;
@@ -562,7 +562,7 @@ class BallastWaterTransactionType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
      */
     public function getLocation()
     {
@@ -581,10 +581,10 @@ class BallastWaterTransactionType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      * @return self
      */
-    public function setLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
+    public function setLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
     {
         $this->location = $location;
         return $this;
@@ -603,7 +603,7 @@ class BallastWaterTransactionType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature
      */
     public function getBallastWaterTemperature()
     {
@@ -623,10 +623,10 @@ class BallastWaterTransactionType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature
      * @return self
      */
-    public function setBallastWaterTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature = null)
+    public function setBallastWaterTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BallastWaterTemperature $ballastWaterTemperature = null)
     {
         $this->ballastWaterTemperature = $ballastWaterTemperature;
         return $this;

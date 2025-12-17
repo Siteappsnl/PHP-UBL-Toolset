@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportHandlingUnitType
@@ -17,7 +17,7 @@ class TransportHandlingUnitType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class TransportHandlingUnitType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode
      */
     private $transportHandlingUnitTypeCode = null;
 
@@ -60,7 +60,7 @@ class TransportHandlingUnitType
      *  Code. Type
      *  Special Handling
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode
      */
     private $handlingCode = null;
 
@@ -75,7 +75,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
      */
     private $handlingInstructions = [
         
@@ -108,7 +108,7 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
      */
     private $totalGoodsItemQuantity = null;
 
@@ -123,7 +123,7 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity
      */
     private $totalPackageQuantity = null;
 
@@ -138,7 +138,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[] $damageRemarks
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[] $damageRemarks
      */
     private $damageRemarks = [
         
@@ -156,7 +156,7 @@ class TransportHandlingUnitType
      *  Text. Type
      *  Marks and Numbers, Shipping Marks
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[] $shippingMarks
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[] $shippingMarks
      */
     private $shippingMarks = [
         
@@ -173,7 +173,7 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      */
     private $traceID = null;
 
@@ -188,7 +188,7 @@ class TransportHandlingUnitType
      *  Despatch Line
      *  Despatch Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[] $handlingUnitDespatchLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[] $handlingUnitDespatchLine
      */
     private $handlingUnitDespatchLine = [
         
@@ -205,7 +205,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[] $actualPackage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[] $actualPackage
      */
     private $actualPackage = [
         
@@ -222,7 +222,7 @@ class TransportHandlingUnitType
      *  Receipt Line
      *  Receipt Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[] $receivedHandlingUnitReceiptLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[] $receivedHandlingUnitReceiptLine
      */
     private $receivedHandlingUnitReceiptLine = [
         
@@ -238,7 +238,7 @@ class TransportHandlingUnitType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
      */
     private $transportEquipment = [
         
@@ -254,7 +254,7 @@ class TransportHandlingUnitType
      *  Transport Means
      *  Transport Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[] $transportMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[] $transportMeans
      */
     private $transportMeans = [
         
@@ -270,7 +270,7 @@ class TransportHandlingUnitType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
      */
     private $hazardousGoodsTransit = [
         
@@ -287,7 +287,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -304,7 +304,7 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      */
     private $minimumTemperature = null;
 
@@ -319,7 +319,7 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      */
     private $maximumTemperature = null;
 
@@ -333,7 +333,7 @@ class TransportHandlingUnitType
      *  Goods Item
      *  Goods Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
      */
     private $goodsItem = [
         
@@ -350,7 +350,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension
      */
     private $floorSpaceMeasurementDimension = null;
 
@@ -365,7 +365,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension
      */
     private $palletSpaceMeasurementDimension = null;
 
@@ -380,7 +380,7 @@ class TransportHandlingUnitType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[] $shipmentDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[] $shipmentDocumentReference
      */
     private $shipmentDocumentReference = [
         
@@ -396,7 +396,7 @@ class TransportHandlingUnitType
      *  Status
      *  Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
      */
     private $status = [
         
@@ -412,7 +412,7 @@ class TransportHandlingUnitType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
      */
     private $customsDeclaration = [
         
@@ -429,7 +429,7 @@ class TransportHandlingUnitType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[] $referencedShipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[] $referencedShipment
      */
     private $referencedShipment = [
         
@@ -445,7 +445,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[] $package
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[] $package
      */
     private $package = [
         
@@ -457,9 +457,9 @@ class TransportHandlingUnitType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -496,7 +496,7 @@ class TransportHandlingUnitType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -508,7 +508,7 @@ class TransportHandlingUnitType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -529,7 +529,7 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -548,10 +548,10 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -569,7 +569,7 @@ class TransportHandlingUnitType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode
      */
     public function getTransportHandlingUnitTypeCode()
     {
@@ -588,10 +588,10 @@ class TransportHandlingUnitType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode
      * @return self
      */
-    public function setTransportHandlingUnitTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode = null)
+    public function setTransportHandlingUnitTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportHandlingUnitTypeCode $transportHandlingUnitTypeCode = null)
     {
         $this->transportHandlingUnitTypeCode = $transportHandlingUnitTypeCode;
         return $this;
@@ -610,7 +610,7 @@ class TransportHandlingUnitType
      *  Code. Type
      *  Special Handling
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode
      */
     public function getHandlingCode()
     {
@@ -630,10 +630,10 @@ class TransportHandlingUnitType
      *  Code. Type
      *  Special Handling
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode
      * @return self
      */
-    public function setHandlingCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode = null)
+    public function setHandlingCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingCode $handlingCode = null)
     {
         $this->handlingCode = $handlingCode;
         return $this;
@@ -653,9 +653,9 @@ class TransportHandlingUnitType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions
      */
-    public function addToHandlingInstructions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions)
+    public function addToHandlingInstructions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions)
     {
         $this->handlingInstructions[] = $handlingInstructions;
         return $this;
@@ -716,7 +716,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[]
      */
     public function getHandlingInstructions()
     {
@@ -736,7 +736,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
      * @return self
      */
     public function setHandlingInstructions(?array $handlingInstructions = null)
@@ -802,7 +802,7 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity
      */
     public function getTotalGoodsItemQuantity()
     {
@@ -822,10 +822,10 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
      * @return self
      */
-    public function setTotalGoodsItemQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity = null)
+    public function setTotalGoodsItemQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity = null)
     {
         $this->totalGoodsItemQuantity = $totalGoodsItemQuantity;
         return $this;
@@ -844,7 +844,7 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity
      */
     public function getTotalPackageQuantity()
     {
@@ -864,10 +864,10 @@ class TransportHandlingUnitType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity
      * @return self
      */
-    public function setTotalPackageQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity = null)
+    public function setTotalPackageQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPackageQuantity $totalPackageQuantity = null)
     {
         $this->totalPackageQuantity = $totalPackageQuantity;
         return $this;
@@ -887,9 +887,9 @@ class TransportHandlingUnitType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks $damageRemarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks $damageRemarks
      */
-    public function addToDamageRemarks(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks $damageRemarks)
+    public function addToDamageRemarks(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks $damageRemarks)
     {
         $this->damageRemarks[] = $damageRemarks;
         return $this;
@@ -950,7 +950,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[]
      */
     public function getDamageRemarks()
     {
@@ -970,7 +970,7 @@ class TransportHandlingUnitType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[] $damageRemarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DamageRemarks[] $damageRemarks
      * @return self
      */
     public function setDamageRemarks(?array $damageRemarks = null)
@@ -994,9 +994,9 @@ class TransportHandlingUnitType
      *  Marks and Numbers, Shipping Marks
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks $shippingMarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks $shippingMarks
      */
-    public function addToShippingMarks(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks $shippingMarks)
+    public function addToShippingMarks(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks $shippingMarks)
     {
         $this->shippingMarks[] = $shippingMarks;
         return $this;
@@ -1060,7 +1060,7 @@ class TransportHandlingUnitType
      *  Text. Type
      *  Marks and Numbers, Shipping Marks
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[]
      */
     public function getShippingMarks()
     {
@@ -1081,7 +1081,7 @@ class TransportHandlingUnitType
      *  Text. Type
      *  Marks and Numbers, Shipping Marks
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[] $shippingMarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ShippingMarks[] $shippingMarks
      * @return self
      */
     public function setShippingMarks(?array $shippingMarks = null)
@@ -1103,7 +1103,7 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID
      */
     public function getTraceID()
     {
@@ -1123,10 +1123,10 @@ class TransportHandlingUnitType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID
      * @return self
      */
-    public function setTraceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
+    public function setTraceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TraceID $traceID = null)
     {
         $this->traceID = $traceID;
         return $this;
@@ -1146,9 +1146,9 @@ class TransportHandlingUnitType
      *  Despatch Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine $handlingUnitDespatchLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine $handlingUnitDespatchLine
      */
-    public function addToHandlingUnitDespatchLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine $handlingUnitDespatchLine)
+    public function addToHandlingUnitDespatchLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine $handlingUnitDespatchLine)
     {
         $this->handlingUnitDespatchLine[] = $handlingUnitDespatchLine;
         return $this;
@@ -1209,7 +1209,7 @@ class TransportHandlingUnitType
      *  Despatch Line
      *  Despatch Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[]
      */
     public function getHandlingUnitDespatchLine()
     {
@@ -1229,7 +1229,7 @@ class TransportHandlingUnitType
      *  Despatch Line
      *  Despatch Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[] $handlingUnitDespatchLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HandlingUnitDespatchLine[] $handlingUnitDespatchLine
      * @return self
      */
     public function setHandlingUnitDespatchLine(?array $handlingUnitDespatchLine = null)
@@ -1252,9 +1252,9 @@ class TransportHandlingUnitType
      *  Package
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage $actualPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage $actualPackage
      */
-    public function addToActualPackage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage $actualPackage)
+    public function addToActualPackage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage $actualPackage)
     {
         $this->actualPackage[] = $actualPackage;
         return $this;
@@ -1315,7 +1315,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[]
      */
     public function getActualPackage()
     {
@@ -1335,7 +1335,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[] $actualPackage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ActualPackage[] $actualPackage
      * @return self
      */
     public function setActualPackage(?array $actualPackage = null)
@@ -1358,9 +1358,9 @@ class TransportHandlingUnitType
      *  Receipt Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine $receivedHandlingUnitReceiptLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine $receivedHandlingUnitReceiptLine
      */
-    public function addToReceivedHandlingUnitReceiptLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine $receivedHandlingUnitReceiptLine)
+    public function addToReceivedHandlingUnitReceiptLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine $receivedHandlingUnitReceiptLine)
     {
         $this->receivedHandlingUnitReceiptLine[] = $receivedHandlingUnitReceiptLine;
         return $this;
@@ -1421,7 +1421,7 @@ class TransportHandlingUnitType
      *  Receipt Line
      *  Receipt Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[]
      */
     public function getReceivedHandlingUnitReceiptLine()
     {
@@ -1441,7 +1441,7 @@ class TransportHandlingUnitType
      *  Receipt Line
      *  Receipt Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[] $receivedHandlingUnitReceiptLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivedHandlingUnitReceiptLine[] $receivedHandlingUnitReceiptLine
      * @return self
      */
     public function setReceivedHandlingUnitReceiptLine(?array $receivedHandlingUnitReceiptLine = null)
@@ -1463,9 +1463,9 @@ class TransportHandlingUnitType
      *  Transport Equipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment $transportEquipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment $transportEquipment
      */
-    public function addToTransportEquipment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment $transportEquipment)
+    public function addToTransportEquipment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment $transportEquipment)
     {
         $this->transportEquipment[] = $transportEquipment;
         return $this;
@@ -1523,7 +1523,7 @@ class TransportHandlingUnitType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[]
      */
     public function getTransportEquipment()
     {
@@ -1542,7 +1542,7 @@ class TransportHandlingUnitType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
      * @return self
      */
     public function setTransportEquipment(?array $transportEquipment = null)
@@ -1564,9 +1564,9 @@ class TransportHandlingUnitType
      *  Transport Means
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans
      */
-    public function addToTransportMeans(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans)
+    public function addToTransportMeans(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans $transportMeans)
     {
         $this->transportMeans[] = $transportMeans;
         return $this;
@@ -1624,7 +1624,7 @@ class TransportHandlingUnitType
      *  Transport Means
      *  Transport Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[]
      */
     public function getTransportMeans()
     {
@@ -1643,7 +1643,7 @@ class TransportHandlingUnitType
      *  Transport Means
      *  Transport Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[] $transportMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TransportMeans[] $transportMeans
      * @return self
      */
     public function setTransportMeans(?array $transportMeans = null)
@@ -1665,9 +1665,9 @@ class TransportHandlingUnitType
      *  Hazardous Goods Transit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit
      */
-    public function addToHazardousGoodsTransit(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit)
+    public function addToHazardousGoodsTransit(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit)
     {
         $this->hazardousGoodsTransit[] = $hazardousGoodsTransit;
         return $this;
@@ -1725,7 +1725,7 @@ class TransportHandlingUnitType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[]
      */
     public function getHazardousGoodsTransit()
     {
@@ -1744,7 +1744,7 @@ class TransportHandlingUnitType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
      * @return self
      */
     public function setHazardousGoodsTransit(?array $hazardousGoodsTransit = null)
@@ -1767,9 +1767,9 @@ class TransportHandlingUnitType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -1830,7 +1830,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -1850,7 +1850,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)
@@ -1872,7 +1872,7 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature
      */
     public function getMinimumTemperature()
     {
@@ -1892,10 +1892,10 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      * @return self
      */
-    public function setMinimumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
+    public function setMinimumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
     {
         $this->minimumTemperature = $minimumTemperature;
         return $this;
@@ -1914,7 +1914,7 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature
      */
     public function getMaximumTemperature()
     {
@@ -1934,10 +1934,10 @@ class TransportHandlingUnitType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      * @return self
      */
-    public function setMaximumTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
+    public function setMaximumTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
     {
         $this->maximumTemperature = $maximumTemperature;
         return $this;
@@ -1956,9 +1956,9 @@ class TransportHandlingUnitType
      *  Goods Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
      */
-    public function addToGoodsItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem)
+    public function addToGoodsItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem)
     {
         $this->goodsItem[] = $goodsItem;
         return $this;
@@ -2016,7 +2016,7 @@ class TransportHandlingUnitType
      *  Goods Item
      *  Goods Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[]
      */
     public function getGoodsItem()
     {
@@ -2035,7 +2035,7 @@ class TransportHandlingUnitType
      *  Goods Item
      *  Goods Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem[] $goodsItem
      * @return self
      */
     public function setGoodsItem(?array $goodsItem = null)
@@ -2057,7 +2057,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension
      */
     public function getFloorSpaceMeasurementDimension()
     {
@@ -2077,10 +2077,10 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension
      * @return self
      */
-    public function setFloorSpaceMeasurementDimension(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension = null)
+    public function setFloorSpaceMeasurementDimension(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FloorSpaceMeasurementDimension $floorSpaceMeasurementDimension = null)
     {
         $this->floorSpaceMeasurementDimension = $floorSpaceMeasurementDimension;
         return $this;
@@ -2099,7 +2099,7 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension
      */
     public function getPalletSpaceMeasurementDimension()
     {
@@ -2119,10 +2119,10 @@ class TransportHandlingUnitType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension
      * @return self
      */
-    public function setPalletSpaceMeasurementDimension(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension = null)
+    public function setPalletSpaceMeasurementDimension(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PalletSpaceMeasurementDimension $palletSpaceMeasurementDimension = null)
     {
         $this->palletSpaceMeasurementDimension = $palletSpaceMeasurementDimension;
         return $this;
@@ -2142,9 +2142,9 @@ class TransportHandlingUnitType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference
      */
-    public function addToShipmentDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference)
+    public function addToShipmentDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference $shipmentDocumentReference)
     {
         $this->shipmentDocumentReference[] = $shipmentDocumentReference;
         return $this;
@@ -2205,7 +2205,7 @@ class TransportHandlingUnitType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[]
      */
     public function getShipmentDocumentReference()
     {
@@ -2225,7 +2225,7 @@ class TransportHandlingUnitType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[] $shipmentDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipmentDocumentReference[] $shipmentDocumentReference
      * @return self
      */
     public function setShipmentDocumentReference(?array $shipmentDocumentReference = null)
@@ -2247,9 +2247,9 @@ class TransportHandlingUnitType
      *  Status
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status
      */
-    public function addToStatus(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status)
+    public function addToStatus(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status)
     {
         $this->status[] = $status;
         return $this;
@@ -2307,7 +2307,7 @@ class TransportHandlingUnitType
      *  Status
      *  Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[]
      */
     public function getStatus()
     {
@@ -2326,7 +2326,7 @@ class TransportHandlingUnitType
      *  Status
      *  Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
      * @return self
      */
     public function setStatus(?array $status = null)
@@ -2348,9 +2348,9 @@ class TransportHandlingUnitType
      *  Customs Declaration
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
      */
-    public function addToCustomsDeclaration(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
+    public function addToCustomsDeclaration(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
     {
         $this->customsDeclaration[] = $customsDeclaration;
         return $this;
@@ -2408,7 +2408,7 @@ class TransportHandlingUnitType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[]
      */
     public function getCustomsDeclaration()
     {
@@ -2427,7 +2427,7 @@ class TransportHandlingUnitType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
      * @return self
      */
     public function setCustomsDeclaration(?array $customsDeclaration = null)
@@ -2450,9 +2450,9 @@ class TransportHandlingUnitType
      *  Shipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment $referencedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment $referencedShipment
      */
-    public function addToReferencedShipment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment $referencedShipment)
+    public function addToReferencedShipment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment $referencedShipment)
     {
         $this->referencedShipment[] = $referencedShipment;
         return $this;
@@ -2513,7 +2513,7 @@ class TransportHandlingUnitType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[]
      */
     public function getReferencedShipment()
     {
@@ -2533,7 +2533,7 @@ class TransportHandlingUnitType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[] $referencedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReferencedShipment[] $referencedShipment
      * @return self
      */
     public function setReferencedShipment(?array $referencedShipment = null)
@@ -2555,9 +2555,9 @@ class TransportHandlingUnitType
      *  Package
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package $package
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package $package
      */
-    public function addToPackage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package $package)
+    public function addToPackage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package $package)
     {
         $this->package[] = $package;
         return $this;
@@ -2615,7 +2615,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[]
      */
     public function getPackage()
     {
@@ -2634,7 +2634,7 @@ class TransportHandlingUnitType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[] $package
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Package[] $package
      * @return self
      */
     public function setPackage(?array $package = null)

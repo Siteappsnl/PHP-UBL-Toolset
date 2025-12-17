@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\SelfBilledCreditNote;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\SelfBilledCreditNote;
 
 /**
  * Class representing SelfBilledCreditNoteType
@@ -16,7 +16,7 @@ class SelfBilledCreditNoteType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -119,7 +119,7 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -189,7 +189,7 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode
      */
     private $creditNoteTypeCode = null;
 
@@ -203,7 +203,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -221,7 +221,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      */
     private $documentCurrencyCode = null;
 
@@ -237,7 +237,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
      */
     private $taxCurrencyCode = null;
 
@@ -253,7 +253,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
      */
     private $pricingCurrencyCode = null;
 
@@ -269,7 +269,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode
      */
     private $paymentCurrencyCode = null;
 
@@ -285,7 +285,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode
      */
     private $paymentAlternativeCurrencyCode = null;
 
@@ -299,7 +299,7 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -313,7 +313,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -327,7 +327,7 @@ class SelfBilledCreditNoteType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      */
     private $lineCountNumeric = null;
 
@@ -342,7 +342,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference
      */
     private $buyerReference = null;
 
@@ -357,7 +357,7 @@ class SelfBilledCreditNoteType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
      */
     private $invoicePeriod = [
         
@@ -374,7 +374,7 @@ class SelfBilledCreditNoteType
      *  Response
      *  Response
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[] $discrepancyResponse
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[] $discrepancyResponse
      */
     private $discrepancyResponse = [
         
@@ -390,7 +390,7 @@ class SelfBilledCreditNoteType
      *  Order Reference
      *  Order Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference
      */
     private $orderReference = null;
 
@@ -404,7 +404,7 @@ class SelfBilledCreditNoteType
      *  Billing Reference
      *  Billing Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[] $billingReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[] $billingReference
      */
     private $billingReference = [
         
@@ -421,7 +421,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[] $despatchDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[] $despatchDocumentReference
      */
     private $despatchDocumentReference = [
         
@@ -438,7 +438,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[] $receiptDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[] $receiptDocumentReference
      */
     private $receiptDocumentReference = [
         
@@ -455,7 +455,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
      */
     private $contractDocumentReference = [
         
@@ -472,7 +472,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[] $statementDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[] $statementDocumentReference
      */
     private $statementDocumentReference = [
         
@@ -489,7 +489,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[] $originatorDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[] $originatorDocumentReference
      */
     private $originatorDocumentReference = [
         
@@ -506,7 +506,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -522,7 +522,7 @@ class SelfBilledCreditNoteType
      *  Project Reference
      *  Project Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
      */
     private $projectReference = [
         
@@ -538,7 +538,7 @@ class SelfBilledCreditNoteType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -555,7 +555,7 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      */
     private $accountingCustomerParty = null;
 
@@ -570,7 +570,7 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
      */
     private $accountingSupplierParty = null;
 
@@ -585,7 +585,7 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
      */
     private $payeeParty = null;
 
@@ -600,7 +600,7 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      */
     private $buyerCustomerParty = null;
 
@@ -615,7 +615,7 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      */
     private $sellerSupplierParty = null;
 
@@ -630,7 +630,7 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty
      */
     private $taxRepresentativeParty = null;
 
@@ -644,7 +644,7 @@ class SelfBilledCreditNoteType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
      */
     private $delivery = [
         
@@ -660,7 +660,7 @@ class SelfBilledCreditNoteType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      */
     private $deliveryTerms = [
         
@@ -676,7 +676,7 @@ class SelfBilledCreditNoteType
      *  Payment Means
      *  Payment Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      */
     private $paymentMeans = [
         
@@ -692,7 +692,7 @@ class SelfBilledCreditNoteType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -708,7 +708,7 @@ class SelfBilledCreditNoteType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -725,7 +725,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
      */
     private $taxExchangeRate = null;
 
@@ -740,7 +740,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      */
     private $pricingExchangeRate = null;
 
@@ -755,7 +755,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
      */
     private $paymentExchangeRate = null;
 
@@ -770,7 +770,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate
      */
     private $paymentAlternativeExchangeRate = null;
 
@@ -784,7 +784,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -801,7 +801,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[] $withholdingTaxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[] $withholdingTaxTotal
      */
     private $withholdingTaxTotal = [
         
@@ -818,7 +818,7 @@ class SelfBilledCreditNoteType
      *  Monetary Total
      *  Monetary Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      */
     private $legalMonetaryTotal = null;
 
@@ -832,7 +832,7 @@ class SelfBilledCreditNoteType
      *  Credit Note Line
      *  Credit Note Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[] $creditNoteLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[] $creditNoteLine
      */
     private $creditNoteLine = [
         
@@ -844,9 +844,9 @@ class SelfBilledCreditNoteType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -883,7 +883,7 @@ class SelfBilledCreditNoteType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -895,7 +895,7 @@ class SelfBilledCreditNoteType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -917,7 +917,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -937,10 +937,10 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -959,7 +959,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -979,10 +979,10 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -1001,7 +1001,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -1021,10 +1021,10 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -1043,7 +1043,7 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -1063,10 +1063,10 @@ class SelfBilledCreditNoteType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -1084,7 +1084,7 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -1103,10 +1103,10 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -1166,7 +1166,7 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -1185,10 +1185,10 @@ class SelfBilledCreditNoteType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -1366,7 +1366,7 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode
      */
     public function getCreditNoteTypeCode()
     {
@@ -1385,10 +1385,10 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode
      * @return self
      */
-    public function setCreditNoteTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode = null)
+    public function setCreditNoteTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CreditNoteTypeCode $creditNoteTypeCode = null)
     {
         $this->creditNoteTypeCode = $creditNoteTypeCode;
         return $this;
@@ -1407,9 +1407,9 @@ class SelfBilledCreditNoteType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1467,7 +1467,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1486,7 +1486,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1509,7 +1509,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
      */
     public function getDocumentCurrencyCode()
     {
@@ -1530,10 +1530,10 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      * @return self
      */
-    public function setDocumentCurrencyCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode)
+    public function setDocumentCurrencyCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode)
     {
         $this->documentCurrencyCode = $documentCurrencyCode;
         return $this;
@@ -1553,7 +1553,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode
      */
     public function getTaxCurrencyCode()
     {
@@ -1574,10 +1574,10 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode
      * @return self
      */
-    public function setTaxCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode = null)
+    public function setTaxCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxCurrencyCode $taxCurrencyCode = null)
     {
         $this->taxCurrencyCode = $taxCurrencyCode;
         return $this;
@@ -1597,7 +1597,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode
      */
     public function getPricingCurrencyCode()
     {
@@ -1618,10 +1618,10 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode
      * @return self
      */
-    public function setPricingCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode = null)
+    public function setPricingCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PricingCurrencyCode $pricingCurrencyCode = null)
     {
         $this->pricingCurrencyCode = $pricingCurrencyCode;
         return $this;
@@ -1641,7 +1641,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode
      */
     public function getPaymentCurrencyCode()
     {
@@ -1662,10 +1662,10 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode
      * @return self
      */
-    public function setPaymentCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode = null)
+    public function setPaymentCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentCurrencyCode $paymentCurrencyCode = null)
     {
         $this->paymentCurrencyCode = $paymentCurrencyCode;
         return $this;
@@ -1685,7 +1685,7 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode
      */
     public function getPaymentAlternativeCurrencyCode()
     {
@@ -1706,10 +1706,10 @@ class SelfBilledCreditNoteType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode
      * @return self
      */
-    public function setPaymentAlternativeCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode = null)
+    public function setPaymentAlternativeCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentAlternativeCurrencyCode $paymentAlternativeCurrencyCode = null)
     {
         $this->paymentAlternativeCurrencyCode = $paymentAlternativeCurrencyCode;
         return $this;
@@ -1727,7 +1727,7 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -1746,10 +1746,10 @@ class SelfBilledCreditNoteType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -1767,7 +1767,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -1786,10 +1786,10 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -1807,7 +1807,7 @@ class SelfBilledCreditNoteType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
      */
     public function getLineCountNumeric()
     {
@@ -1826,10 +1826,10 @@ class SelfBilledCreditNoteType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      * @return self
      */
-    public function setLineCountNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
+    public function setLineCountNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
     {
         $this->lineCountNumeric = $lineCountNumeric;
         return $this;
@@ -1848,7 +1848,7 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference
      */
     public function getBuyerReference()
     {
@@ -1868,10 +1868,10 @@ class SelfBilledCreditNoteType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference
      * @return self
      */
-    public function setBuyerReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference = null)
+    public function setBuyerReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BuyerReference $buyerReference = null)
     {
         $this->buyerReference = $buyerReference;
         return $this;
@@ -1891,9 +1891,9 @@ class SelfBilledCreditNoteType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod
      */
-    public function addToInvoicePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod)
+    public function addToInvoicePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod)
     {
         $this->invoicePeriod[] = $invoicePeriod;
         return $this;
@@ -1954,7 +1954,7 @@ class SelfBilledCreditNoteType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[]
      */
     public function getInvoicePeriod()
     {
@@ -1974,7 +1974,7 @@ class SelfBilledCreditNoteType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
      * @return self
      */
     public function setInvoicePeriod(?array $invoicePeriod = null)
@@ -1997,9 +1997,9 @@ class SelfBilledCreditNoteType
      *  Response
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse $discrepancyResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse $discrepancyResponse
      */
-    public function addToDiscrepancyResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse $discrepancyResponse)
+    public function addToDiscrepancyResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse $discrepancyResponse)
     {
         $this->discrepancyResponse[] = $discrepancyResponse;
         return $this;
@@ -2060,7 +2060,7 @@ class SelfBilledCreditNoteType
      *  Response
      *  Response
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[]
      */
     public function getDiscrepancyResponse()
     {
@@ -2080,7 +2080,7 @@ class SelfBilledCreditNoteType
      *  Response
      *  Response
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[] $discrepancyResponse
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DiscrepancyResponse[] $discrepancyResponse
      * @return self
      */
     public function setDiscrepancyResponse(?array $discrepancyResponse = null)
@@ -2101,7 +2101,7 @@ class SelfBilledCreditNoteType
      *  Order Reference
      *  Order Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference
      */
     public function getOrderReference()
     {
@@ -2120,10 +2120,10 @@ class SelfBilledCreditNoteType
      *  Order Reference
      *  Order Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference
      * @return self
      */
-    public function setOrderReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference = null)
+    public function setOrderReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderReference $orderReference = null)
     {
         $this->orderReference = $orderReference;
         return $this;
@@ -2142,9 +2142,9 @@ class SelfBilledCreditNoteType
      *  Billing Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
      */
-    public function addToBillingReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference)
+    public function addToBillingReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference)
     {
         $this->billingReference[] = $billingReference;
         return $this;
@@ -2202,7 +2202,7 @@ class SelfBilledCreditNoteType
      *  Billing Reference
      *  Billing Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[]
      */
     public function getBillingReference()
     {
@@ -2221,7 +2221,7 @@ class SelfBilledCreditNoteType
      *  Billing Reference
      *  Billing Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[] $billingReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference[] $billingReference
      * @return self
      */
     public function setBillingReference(?array $billingReference = null)
@@ -2244,9 +2244,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference $despatchDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference $despatchDocumentReference
      */
-    public function addToDespatchDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference $despatchDocumentReference)
+    public function addToDespatchDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference $despatchDocumentReference)
     {
         $this->despatchDocumentReference[] = $despatchDocumentReference;
         return $this;
@@ -2307,7 +2307,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[]
      */
     public function getDespatchDocumentReference()
     {
@@ -2327,7 +2327,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[] $despatchDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchDocumentReference[] $despatchDocumentReference
      * @return self
      */
     public function setDespatchDocumentReference(?array $despatchDocumentReference = null)
@@ -2350,9 +2350,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference $receiptDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference $receiptDocumentReference
      */
-    public function addToReceiptDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference $receiptDocumentReference)
+    public function addToReceiptDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference $receiptDocumentReference)
     {
         $this->receiptDocumentReference[] = $receiptDocumentReference;
         return $this;
@@ -2413,7 +2413,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[]
      */
     public function getReceiptDocumentReference()
     {
@@ -2433,7 +2433,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[] $receiptDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceiptDocumentReference[] $receiptDocumentReference
      * @return self
      */
     public function setReceiptDocumentReference(?array $receiptDocumentReference = null)
@@ -2456,9 +2456,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference
      */
-    public function addToContractDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference)
+    public function addToContractDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference $contractDocumentReference)
     {
         $this->contractDocumentReference[] = $contractDocumentReference;
         return $this;
@@ -2519,7 +2519,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[]
      */
     public function getContractDocumentReference()
     {
@@ -2539,7 +2539,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractDocumentReference[] $contractDocumentReference
      * @return self
      */
     public function setContractDocumentReference(?array $contractDocumentReference = null)
@@ -2562,9 +2562,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference $statementDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference $statementDocumentReference
      */
-    public function addToStatementDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference $statementDocumentReference)
+    public function addToStatementDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference $statementDocumentReference)
     {
         $this->statementDocumentReference[] = $statementDocumentReference;
         return $this;
@@ -2625,7 +2625,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[]
      */
     public function getStatementDocumentReference()
     {
@@ -2645,7 +2645,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[] $statementDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StatementDocumentReference[] $statementDocumentReference
      * @return self
      */
     public function setStatementDocumentReference(?array $statementDocumentReference = null)
@@ -2668,9 +2668,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference
      */
-    public function addToOriginatorDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference)
+    public function addToOriginatorDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference $originatorDocumentReference)
     {
         $this->originatorDocumentReference[] = $originatorDocumentReference;
         return $this;
@@ -2731,7 +2731,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[]
      */
     public function getOriginatorDocumentReference()
     {
@@ -2751,7 +2751,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[] $originatorDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginatorDocumentReference[] $originatorDocumentReference
      * @return self
      */
     public function setOriginatorDocumentReference(?array $originatorDocumentReference = null)
@@ -2774,9 +2774,9 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -2837,7 +2837,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -2857,7 +2857,7 @@ class SelfBilledCreditNoteType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -2879,9 +2879,9 @@ class SelfBilledCreditNoteType
      *  Project Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference
      */
-    public function addToProjectReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference)
+    public function addToProjectReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference $projectReference)
     {
         $this->projectReference[] = $projectReference;
         return $this;
@@ -2939,7 +2939,7 @@ class SelfBilledCreditNoteType
      *  Project Reference
      *  Project Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[]
      */
     public function getProjectReference()
     {
@@ -2958,7 +2958,7 @@ class SelfBilledCreditNoteType
      *  Project Reference
      *  Project Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProjectReference[] $projectReference
      * @return self
      */
     public function setProjectReference(?array $projectReference = null)
@@ -2980,9 +2980,9 @@ class SelfBilledCreditNoteType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -3040,7 +3040,7 @@ class SelfBilledCreditNoteType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -3059,7 +3059,7 @@ class SelfBilledCreditNoteType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -3081,7 +3081,7 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
      */
     public function getAccountingCustomerParty()
     {
@@ -3101,10 +3101,10 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      * @return self
      */
-    public function setAccountingCustomerParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty)
+    public function setAccountingCustomerParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty)
     {
         $this->accountingCustomerParty = $accountingCustomerParty;
         return $this;
@@ -3123,7 +3123,7 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty
      */
     public function getAccountingSupplierParty()
     {
@@ -3143,10 +3143,10 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
      * @return self
      */
-    public function setAccountingSupplierParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty)
+    public function setAccountingSupplierParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty)
     {
         $this->accountingSupplierParty = $accountingSupplierParty;
         return $this;
@@ -3165,7 +3165,7 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty
      */
     public function getPayeeParty()
     {
@@ -3185,10 +3185,10 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
      * @return self
      */
-    public function setPayeeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty = null)
+    public function setPayeeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty = null)
     {
         $this->payeeParty = $payeeParty;
         return $this;
@@ -3207,7 +3207,7 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty
      */
     public function getBuyerCustomerParty()
     {
@@ -3227,10 +3227,10 @@ class SelfBilledCreditNoteType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty
      * @return self
      */
-    public function setBuyerCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
+    public function setBuyerCustomerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BuyerCustomerParty $buyerCustomerParty = null)
     {
         $this->buyerCustomerParty = $buyerCustomerParty;
         return $this;
@@ -3249,7 +3249,7 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty
      */
     public function getSellerSupplierParty()
     {
@@ -3269,10 +3269,10 @@ class SelfBilledCreditNoteType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty
      * @return self
      */
-    public function setSellerSupplierParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
+    public function setSellerSupplierParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerSupplierParty $sellerSupplierParty = null)
     {
         $this->sellerSupplierParty = $sellerSupplierParty;
         return $this;
@@ -3291,7 +3291,7 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty
      */
     public function getTaxRepresentativeParty()
     {
@@ -3311,10 +3311,10 @@ class SelfBilledCreditNoteType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty
      * @return self
      */
-    public function setTaxRepresentativeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty = null)
+    public function setTaxRepresentativeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxRepresentativeParty $taxRepresentativeParty = null)
     {
         $this->taxRepresentativeParty = $taxRepresentativeParty;
         return $this;
@@ -3333,9 +3333,9 @@ class SelfBilledCreditNoteType
      *  Delivery
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery
      */
-    public function addToDelivery(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery)
+    public function addToDelivery(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery $delivery)
     {
         $this->delivery[] = $delivery;
         return $this;
@@ -3393,7 +3393,7 @@ class SelfBilledCreditNoteType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[]
      */
     public function getDelivery()
     {
@@ -3412,7 +3412,7 @@ class SelfBilledCreditNoteType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Delivery[] $delivery
      * @return self
      */
     public function setDelivery(?array $delivery = null)
@@ -3434,9 +3434,9 @@ class SelfBilledCreditNoteType
      *  Delivery Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
-    public function addToDeliveryTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
+    public function addToDeliveryTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
     {
         $this->deliveryTerms[] = $deliveryTerms;
         return $this;
@@ -3494,7 +3494,7 @@ class SelfBilledCreditNoteType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[]
      */
     public function getDeliveryTerms()
     {
@@ -3513,7 +3513,7 @@ class SelfBilledCreditNoteType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      * @return self
      */
     public function setDeliveryTerms(?array $deliveryTerms = null)
@@ -3535,9 +3535,9 @@ class SelfBilledCreditNoteType
      *  Payment Means
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
      */
-    public function addToPaymentMeans(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
+    public function addToPaymentMeans(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
     {
         $this->paymentMeans[] = $paymentMeans;
         return $this;
@@ -3595,7 +3595,7 @@ class SelfBilledCreditNoteType
      *  Payment Means
      *  Payment Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
      */
     public function getPaymentMeans()
     {
@@ -3614,7 +3614,7 @@ class SelfBilledCreditNoteType
      *  Payment Means
      *  Payment Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      * @return self
      */
     public function setPaymentMeans(?array $paymentMeans = null)
@@ -3636,9 +3636,9 @@ class SelfBilledCreditNoteType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -3696,7 +3696,7 @@ class SelfBilledCreditNoteType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -3715,7 +3715,7 @@ class SelfBilledCreditNoteType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(?array $paymentTerms = null)
@@ -3737,9 +3737,9 @@ class SelfBilledCreditNoteType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -3797,7 +3797,7 @@ class SelfBilledCreditNoteType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -3816,7 +3816,7 @@ class SelfBilledCreditNoteType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -3838,7 +3838,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate
      */
     public function getTaxExchangeRate()
     {
@@ -3858,10 +3858,10 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate
      * @return self
      */
-    public function setTaxExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate = null)
+    public function setTaxExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxExchangeRate $taxExchangeRate = null)
     {
         $this->taxExchangeRate = $taxExchangeRate;
         return $this;
@@ -3880,7 +3880,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate
      */
     public function getPricingExchangeRate()
     {
@@ -3900,10 +3900,10 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate
      * @return self
      */
-    public function setPricingExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
+    public function setPricingExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PricingExchangeRate $pricingExchangeRate = null)
     {
         $this->pricingExchangeRate = $pricingExchangeRate;
         return $this;
@@ -3922,7 +3922,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate
      */
     public function getPaymentExchangeRate()
     {
@@ -3942,10 +3942,10 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate
      * @return self
      */
-    public function setPaymentExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate = null)
+    public function setPaymentExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentExchangeRate $paymentExchangeRate = null)
     {
         $this->paymentExchangeRate = $paymentExchangeRate;
         return $this;
@@ -3964,7 +3964,7 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate
      */
     public function getPaymentAlternativeExchangeRate()
     {
@@ -3984,10 +3984,10 @@ class SelfBilledCreditNoteType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate
      * @return self
      */
-    public function setPaymentAlternativeExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate = null)
+    public function setPaymentAlternativeExchangeRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentAlternativeExchangeRate $paymentAlternativeExchangeRate = null)
     {
         $this->paymentAlternativeExchangeRate = $paymentAlternativeExchangeRate;
         return $this;
@@ -4006,9 +4006,9 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -4066,7 +4066,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -4085,7 +4085,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -4108,9 +4108,9 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal $withholdingTaxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal $withholdingTaxTotal
      */
-    public function addToWithholdingTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal $withholdingTaxTotal)
+    public function addToWithholdingTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal $withholdingTaxTotal)
     {
         $this->withholdingTaxTotal[] = $withholdingTaxTotal;
         return $this;
@@ -4171,7 +4171,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[]
      */
     public function getWithholdingTaxTotal()
     {
@@ -4191,7 +4191,7 @@ class SelfBilledCreditNoteType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[] $withholdingTaxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WithholdingTaxTotal[] $withholdingTaxTotal
      * @return self
      */
     public function setWithholdingTaxTotal(?array $withholdingTaxTotal = null)
@@ -4213,7 +4213,7 @@ class SelfBilledCreditNoteType
      *  Monetary Total
      *  Monetary Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal
      */
     public function getLegalMonetaryTotal()
     {
@@ -4233,10 +4233,10 @@ class SelfBilledCreditNoteType
      *  Monetary Total
      *  Monetary Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal
      * @return self
      */
-    public function setLegalMonetaryTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal)
+    public function setLegalMonetaryTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalMonetaryTotal $legalMonetaryTotal)
     {
         $this->legalMonetaryTotal = $legalMonetaryTotal;
         return $this;
@@ -4255,9 +4255,9 @@ class SelfBilledCreditNoteType
      *  Credit Note Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine $creditNoteLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine $creditNoteLine
      */
-    public function addToCreditNoteLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine $creditNoteLine)
+    public function addToCreditNoteLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine $creditNoteLine)
     {
         $this->creditNoteLine[] = $creditNoteLine;
         return $this;
@@ -4315,7 +4315,7 @@ class SelfBilledCreditNoteType
      *  Credit Note Line
      *  Credit Note Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[]
      */
     public function getCreditNoteLine()
     {
@@ -4334,7 +4334,7 @@ class SelfBilledCreditNoteType
      *  Credit Note Line
      *  Credit Note Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[] $creditNoteLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditNoteLine[] $creditNoteLine
      * @return self
      */
     public function setCreditNoteLine(array $creditNoteLine)

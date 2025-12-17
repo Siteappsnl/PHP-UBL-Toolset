@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EvaluationCriterionType
@@ -23,7 +23,7 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode
      */
     private $evaluationCriterionTypeCode = null;
 
@@ -37,7 +37,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -54,7 +54,7 @@ class EvaluationCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount
      */
     private $thresholdAmount = null;
 
@@ -69,7 +69,7 @@ class EvaluationCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
      */
     private $thresholdQuantity = null;
 
@@ -83,7 +83,7 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode
      */
     private $expressionCode = null;
 
@@ -97,7 +97,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[] $expression
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[] $expression
      */
     private $expression = [
         
@@ -114,7 +114,7 @@ class EvaluationCriterionType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
      */
     private $durationPeriod = null;
 
@@ -129,7 +129,7 @@ class EvaluationCriterionType
      *  Evidence
      *  Evidence
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
      */
     private $suggestedEvidence = [
         
@@ -147,7 +147,7 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode
      */
     public function getEvaluationCriterionTypeCode()
     {
@@ -166,10 +166,10 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode
      * @return self
      */
-    public function setEvaluationCriterionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode = null)
+    public function setEvaluationCriterionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EvaluationCriterionTypeCode $evaluationCriterionTypeCode = null)
     {
         $this->evaluationCriterionTypeCode = $evaluationCriterionTypeCode;
         return $this;
@@ -188,9 +188,9 @@ class EvaluationCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -248,7 +248,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -267,7 +267,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -289,7 +289,7 @@ class EvaluationCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount
      */
     public function getThresholdAmount()
     {
@@ -309,10 +309,10 @@ class EvaluationCriterionType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount
      * @return self
      */
-    public function setThresholdAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount = null)
+    public function setThresholdAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdAmount $thresholdAmount = null)
     {
         $this->thresholdAmount = $thresholdAmount;
         return $this;
@@ -331,7 +331,7 @@ class EvaluationCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity
      */
     public function getThresholdQuantity()
     {
@@ -351,10 +351,10 @@ class EvaluationCriterionType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
      * @return self
      */
-    public function setThresholdQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity = null)
+    public function setThresholdQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity = null)
     {
         $this->thresholdQuantity = $thresholdQuantity;
         return $this;
@@ -372,7 +372,7 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode
      */
     public function getExpressionCode()
     {
@@ -391,10 +391,10 @@ class EvaluationCriterionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode
      * @return self
      */
-    public function setExpressionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode = null)
+    public function setExpressionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpressionCode $expressionCode = null)
     {
         $this->expressionCode = $expressionCode;
         return $this;
@@ -413,9 +413,9 @@ class EvaluationCriterionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression $expression
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression $expression
      */
-    public function addToExpression(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression $expression)
+    public function addToExpression(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression $expression)
     {
         $this->expression[] = $expression;
         return $this;
@@ -473,7 +473,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[]
      */
     public function getExpression()
     {
@@ -492,7 +492,7 @@ class EvaluationCriterionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[] $expression
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Expression[] $expression
      * @return self
      */
     public function setExpression(?array $expression = null)
@@ -514,7 +514,7 @@ class EvaluationCriterionType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod
      */
     public function getDurationPeriod()
     {
@@ -534,10 +534,10 @@ class EvaluationCriterionType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
      * @return self
      */
-    public function setDurationPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod = null)
+    public function setDurationPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod = null)
     {
         $this->durationPeriod = $durationPeriod;
         return $this;
@@ -557,9 +557,9 @@ class EvaluationCriterionType
      *  Evidence
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence
      */
-    public function addToSuggestedEvidence(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence)
+    public function addToSuggestedEvidence(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence)
     {
         $this->suggestedEvidence[] = $suggestedEvidence;
         return $this;
@@ -620,7 +620,7 @@ class EvaluationCriterionType
      *  Evidence
      *  Evidence
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[]
      */
     public function getSuggestedEvidence()
     {
@@ -640,7 +640,7 @@ class EvaluationCriterionType
      *  Evidence
      *  Evidence
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
      * @return self
      */
     public function setSuggestedEvidence(?array $suggestedEvidence = null)

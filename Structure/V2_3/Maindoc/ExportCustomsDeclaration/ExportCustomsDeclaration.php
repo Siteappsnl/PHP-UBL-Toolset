@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\ExportCustomsDeclaration;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\ExportCustomsDeclaration;
 
 /**
  * Class representing ExportCustomsDeclaration

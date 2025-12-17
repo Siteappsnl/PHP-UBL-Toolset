@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141;
 
 /**
  * Class representing RenewedDigestsType
@@ -16,12 +16,12 @@ class RenewedDigestsType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      */
     private $digestMethod = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[] $recomputedDigestValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[] $recomputedDigestValue
      */
     private $recomputedDigestValue = [
         
@@ -52,7 +52,7 @@ class RenewedDigestsType
     /**
      * Gets as digestMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
      */
     public function getDigestMethod()
     {
@@ -62,10 +62,10 @@ class RenewedDigestsType
     /**
      * Sets a new digestMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      * @return self
      */
-    public function setDigestMethod(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
+    public function setDigestMethod(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
     {
         $this->digestMethod = $digestMethod;
         return $this;
@@ -75,9 +75,9 @@ class RenewedDigestsType
      * Adds as recomputedDigestValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue $recomputedDigestValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue $recomputedDigestValue
      */
-    public function addToRecomputedDigestValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue $recomputedDigestValue)
+    public function addToRecomputedDigestValue(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue $recomputedDigestValue)
     {
         $this->recomputedDigestValue[] = $recomputedDigestValue;
         return $this;
@@ -108,7 +108,7 @@ class RenewedDigestsType
     /**
      * Gets as recomputedDigestValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[]
      */
     public function getRecomputedDigestValue()
     {
@@ -118,7 +118,7 @@ class RenewedDigestsType
     /**
      * Sets a new recomputedDigestValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[] $recomputedDigestValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv141\RecomputedDigestValue[] $recomputedDigestValue
      * @return self
      */
     public function setRecomputedDigestValue(array $recomputedDigestValue)

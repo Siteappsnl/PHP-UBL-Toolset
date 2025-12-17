@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ProcessJustificationType
@@ -24,7 +24,7 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode
      */
     private $previousCancellationReasonCode = null;
 
@@ -39,7 +39,7 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode
      */
     private $processReasonCode = null;
 
@@ -54,7 +54,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[] $processReason
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[] $processReason
      */
     private $processReason = [
         
@@ -70,7 +70,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -89,7 +89,7 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode
      */
     public function getPreviousCancellationReasonCode()
     {
@@ -109,10 +109,10 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode
      * @return self
      */
-    public function setPreviousCancellationReasonCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode = null)
+    public function setPreviousCancellationReasonCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PreviousCancellationReasonCode $previousCancellationReasonCode = null)
     {
         $this->previousCancellationReasonCode = $previousCancellationReasonCode;
         return $this;
@@ -131,7 +131,7 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode
      */
     public function getProcessReasonCode()
     {
@@ -151,10 +151,10 @@ class ProcessJustificationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode
      * @return self
      */
-    public function setProcessReasonCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode = null)
+    public function setProcessReasonCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReasonCode $processReasonCode = null)
     {
         $this->processReasonCode = $processReasonCode;
         return $this;
@@ -174,9 +174,9 @@ class ProcessJustificationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason $processReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason $processReason
      */
-    public function addToProcessReason(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason $processReason)
+    public function addToProcessReason(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason $processReason)
     {
         $this->processReason[] = $processReason;
         return $this;
@@ -237,7 +237,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[]
      */
     public function getProcessReason()
     {
@@ -257,7 +257,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[] $processReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcessReason[] $processReason
      * @return self
      */
     public function setProcessReason(?array $processReason = null)
@@ -279,9 +279,9 @@ class ProcessJustificationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -339,7 +339,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -358,7 +358,7 @@ class ProcessJustificationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

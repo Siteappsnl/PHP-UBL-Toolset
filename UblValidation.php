@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset;
+namespace Siteapps\UblToolset;
 
 use RuntimeException;
 

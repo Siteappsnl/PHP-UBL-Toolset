@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing GoodsItemPassportCounterfoilType
@@ -17,7 +17,7 @@ class GoodsItemPassportCounterfoilType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class GoodsItemPassportCounterfoilType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class GoodsItemPassportCounterfoilType
      *  Identifier. Type
      *  ATA Carnet number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
      */
     private $goodsItemPassportID = null;
 
@@ -75,7 +75,7 @@ class GoodsItemPassportCounterfoilType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -92,7 +92,7 @@ class GoodsItemPassportCounterfoilType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation
      */
     private $customsOfficeLocation = null;
 
@@ -106,7 +106,7 @@ class GoodsItemPassportCounterfoilType
      *  Goods Item
      *  Goods Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
      */
     private $goodsItem = null;
 
@@ -121,7 +121,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[] $exportationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[] $exportationDocumentReference
      */
     private $exportationDocumentReference = [
         
@@ -138,7 +138,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[] $importationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[] $importationDocumentReference
      */
     private $importationDocumentReference = [
         
@@ -155,7 +155,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[] $reexportationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[] $reexportationDocumentReference
      */
     private $reexportationDocumentReference = [
         
@@ -172,7 +172,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[] $reimportationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[] $reimportationDocumentReference
      */
     private $reimportationDocumentReference = [
         
@@ -189,7 +189,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[] $voucherDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[] $voucherDocumentReference
      */
     private $voucherDocumentReference = [
         
@@ -201,9 +201,9 @@ class GoodsItemPassportCounterfoilType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -240,7 +240,7 @@ class GoodsItemPassportCounterfoilType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -252,7 +252,7 @@ class GoodsItemPassportCounterfoilType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -273,7 +273,7 @@ class GoodsItemPassportCounterfoilType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -292,10 +292,10 @@ class GoodsItemPassportCounterfoilType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -314,7 +314,7 @@ class GoodsItemPassportCounterfoilType
      *  Identifier. Type
      *  ATA Carnet number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID
      */
     public function getGoodsItemPassportID()
     {
@@ -334,10 +334,10 @@ class GoodsItemPassportCounterfoilType
      *  Identifier. Type
      *  ATA Carnet number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID
      * @return self
      */
-    public function setGoodsItemPassportID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID = null)
+    public function setGoodsItemPassportID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GoodsItemPassportID $goodsItemPassportID = null)
     {
         $this->goodsItemPassportID = $goodsItemPassportID;
         return $this;
@@ -398,9 +398,9 @@ class GoodsItemPassportCounterfoilType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -458,7 +458,7 @@ class GoodsItemPassportCounterfoilType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -477,7 +477,7 @@ class GoodsItemPassportCounterfoilType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -499,7 +499,7 @@ class GoodsItemPassportCounterfoilType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation
      */
     public function getCustomsOfficeLocation()
     {
@@ -519,10 +519,10 @@ class GoodsItemPassportCounterfoilType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation
      * @return self
      */
-    public function setCustomsOfficeLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation = null)
+    public function setCustomsOfficeLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CustomsOfficeLocation $customsOfficeLocation = null)
     {
         $this->customsOfficeLocation = $customsOfficeLocation;
         return $this;
@@ -540,7 +540,7 @@ class GoodsItemPassportCounterfoilType
      *  Goods Item
      *  Goods Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem
      */
     public function getGoodsItem()
     {
@@ -559,10 +559,10 @@ class GoodsItemPassportCounterfoilType
      *  Goods Item
      *  Goods Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem
      * @return self
      */
-    public function setGoodsItem(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem = null)
+    public function setGoodsItem(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsItem $goodsItem = null)
     {
         $this->goodsItem = $goodsItem;
         return $this;
@@ -582,9 +582,9 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference $exportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference $exportationDocumentReference
      */
-    public function addToExportationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference $exportationDocumentReference)
+    public function addToExportationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference $exportationDocumentReference)
     {
         $this->exportationDocumentReference[] = $exportationDocumentReference;
         return $this;
@@ -645,7 +645,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[]
      */
     public function getExportationDocumentReference()
     {
@@ -665,7 +665,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[] $exportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExportationDocumentReference[] $exportationDocumentReference
      * @return self
      */
     public function setExportationDocumentReference(?array $exportationDocumentReference = null)
@@ -688,9 +688,9 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference $importationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference $importationDocumentReference
      */
-    public function addToImportationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference $importationDocumentReference)
+    public function addToImportationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference $importationDocumentReference)
     {
         $this->importationDocumentReference[] = $importationDocumentReference;
         return $this;
@@ -751,7 +751,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[]
      */
     public function getImportationDocumentReference()
     {
@@ -771,7 +771,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[] $importationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImportationDocumentReference[] $importationDocumentReference
      * @return self
      */
     public function setImportationDocumentReference(?array $importationDocumentReference = null)
@@ -794,9 +794,9 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference $reexportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference $reexportationDocumentReference
      */
-    public function addToReexportationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference $reexportationDocumentReference)
+    public function addToReexportationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference $reexportationDocumentReference)
     {
         $this->reexportationDocumentReference[] = $reexportationDocumentReference;
         return $this;
@@ -857,7 +857,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[]
      */
     public function getReexportationDocumentReference()
     {
@@ -877,7 +877,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[] $reexportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReexportationDocumentReference[] $reexportationDocumentReference
      * @return self
      */
     public function setReexportationDocumentReference(?array $reexportationDocumentReference = null)
@@ -900,9 +900,9 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference $reimportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference $reimportationDocumentReference
      */
-    public function addToReimportationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference $reimportationDocumentReference)
+    public function addToReimportationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference $reimportationDocumentReference)
     {
         $this->reimportationDocumentReference[] = $reimportationDocumentReference;
         return $this;
@@ -963,7 +963,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[]
      */
     public function getReimportationDocumentReference()
     {
@@ -983,7 +983,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[] $reimportationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReimportationDocumentReference[] $reimportationDocumentReference
      * @return self
      */
     public function setReimportationDocumentReference(?array $reimportationDocumentReference = null)
@@ -1006,9 +1006,9 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference $voucherDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference $voucherDocumentReference
      */
-    public function addToVoucherDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference $voucherDocumentReference)
+    public function addToVoucherDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference $voucherDocumentReference)
     {
         $this->voucherDocumentReference[] = $voucherDocumentReference;
         return $this;
@@ -1069,7 +1069,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[]
      */
     public function getVoucherDocumentReference()
     {
@@ -1089,7 +1089,7 @@ class GoodsItemPassportCounterfoilType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[] $voucherDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\VoucherDocumentReference[] $voucherDocumentReference
      * @return self
      */
     public function setVoucherDocumentReference(?array $voucherDocumentReference = null)

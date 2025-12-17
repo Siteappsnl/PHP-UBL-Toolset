@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportExecutionTermsType
@@ -24,7 +24,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[] $transportUserSpecialTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[] $transportUserSpecialTerms
      */
     private $transportUserSpecialTerms = [
         
@@ -41,7 +41,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[] $transportServiceProviderSpecialTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[] $transportServiceProviderSpecialTerms
      */
     private $transportServiceProviderSpecialTerms = [
         
@@ -57,7 +57,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[] $changeConditions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[] $changeConditions
      */
     private $changeConditions = [
         
@@ -73,7 +73,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -89,7 +89,7 @@ class TransportExecutionTermsType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      */
     private $deliveryTerms = [
         
@@ -106,7 +106,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms
      */
     private $bonusPaymentTerms = null;
 
@@ -121,7 +121,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms
      */
     private $commissionPaymentTerms = null;
 
@@ -136,7 +136,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms
      */
     private $penaltyPaymentTerms = null;
 
@@ -150,7 +150,7 @@ class TransportExecutionTermsType
      *  Environmental Emission
      *  Environmental Emission
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[] $environmentalEmission
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[] $environmentalEmission
      */
     private $environmentalEmission = [
         
@@ -166,7 +166,7 @@ class TransportExecutionTermsType
      *  Notification Requirement
      *  Notification Requirement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[] $notificationRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[] $notificationRequirement
      */
     private $notificationRequirement = [
         
@@ -183,7 +183,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms
      */
     private $serviceChargePaymentTerms = null;
 
@@ -201,9 +201,9 @@ class TransportExecutionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms $transportUserSpecialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms $transportUserSpecialTerms
      */
-    public function addToTransportUserSpecialTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms $transportUserSpecialTerms)
+    public function addToTransportUserSpecialTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms $transportUserSpecialTerms)
     {
         $this->transportUserSpecialTerms[] = $transportUserSpecialTerms;
         return $this;
@@ -264,7 +264,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[]
      */
     public function getTransportUserSpecialTerms()
     {
@@ -284,7 +284,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[] $transportUserSpecialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportUserSpecialTerms[] $transportUserSpecialTerms
      * @return self
      */
     public function setTransportUserSpecialTerms(?array $transportUserSpecialTerms = null)
@@ -307,9 +307,9 @@ class TransportExecutionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms $transportServiceProviderSpecialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms $transportServiceProviderSpecialTerms
      */
-    public function addToTransportServiceProviderSpecialTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms $transportServiceProviderSpecialTerms)
+    public function addToTransportServiceProviderSpecialTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms $transportServiceProviderSpecialTerms)
     {
         $this->transportServiceProviderSpecialTerms[] = $transportServiceProviderSpecialTerms;
         return $this;
@@ -370,7 +370,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[]
      */
     public function getTransportServiceProviderSpecialTerms()
     {
@@ -390,7 +390,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[] $transportServiceProviderSpecialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportServiceProviderSpecialTerms[] $transportServiceProviderSpecialTerms
      * @return self
      */
     public function setTransportServiceProviderSpecialTerms(?array $transportServiceProviderSpecialTerms = null)
@@ -412,9 +412,9 @@ class TransportExecutionTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions $changeConditions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions $changeConditions
      */
-    public function addToChangeConditions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions $changeConditions)
+    public function addToChangeConditions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions $changeConditions)
     {
         $this->changeConditions[] = $changeConditions;
         return $this;
@@ -472,7 +472,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[]
      */
     public function getChangeConditions()
     {
@@ -491,7 +491,7 @@ class TransportExecutionTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[] $changeConditions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChangeConditions[] $changeConditions
      * @return self
      */
     public function setChangeConditions(?array $changeConditions = null)
@@ -513,9 +513,9 @@ class TransportExecutionTermsType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -573,7 +573,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -592,7 +592,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(?array $paymentTerms = null)
@@ -614,9 +614,9 @@ class TransportExecutionTermsType
      *  Delivery Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
-    public function addToDeliveryTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
+    public function addToDeliveryTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms)
     {
         $this->deliveryTerms[] = $deliveryTerms;
         return $this;
@@ -674,7 +674,7 @@ class TransportExecutionTermsType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[]
      */
     public function getDeliveryTerms()
     {
@@ -693,7 +693,7 @@ class TransportExecutionTermsType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms[] $deliveryTerms
      * @return self
      */
     public function setDeliveryTerms(?array $deliveryTerms = null)
@@ -715,7 +715,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms
      */
     public function getBonusPaymentTerms()
     {
@@ -735,10 +735,10 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms
      * @return self
      */
-    public function setBonusPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms = null)
+    public function setBonusPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BonusPaymentTerms $bonusPaymentTerms = null)
     {
         $this->bonusPaymentTerms = $bonusPaymentTerms;
         return $this;
@@ -757,7 +757,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms
      */
     public function getCommissionPaymentTerms()
     {
@@ -777,10 +777,10 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms
      * @return self
      */
-    public function setCommissionPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms = null)
+    public function setCommissionPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CommissionPaymentTerms $commissionPaymentTerms = null)
     {
         $this->commissionPaymentTerms = $commissionPaymentTerms;
         return $this;
@@ -799,7 +799,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms
      */
     public function getPenaltyPaymentTerms()
     {
@@ -819,10 +819,10 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms
      * @return self
      */
-    public function setPenaltyPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms = null)
+    public function setPenaltyPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPaymentTerms $penaltyPaymentTerms = null)
     {
         $this->penaltyPaymentTerms = $penaltyPaymentTerms;
         return $this;
@@ -841,9 +841,9 @@ class TransportExecutionTermsType
      *  Environmental Emission
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission $environmentalEmission
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission $environmentalEmission
      */
-    public function addToEnvironmentalEmission(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission $environmentalEmission)
+    public function addToEnvironmentalEmission(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission $environmentalEmission)
     {
         $this->environmentalEmission[] = $environmentalEmission;
         return $this;
@@ -901,7 +901,7 @@ class TransportExecutionTermsType
      *  Environmental Emission
      *  Environmental Emission
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[]
      */
     public function getEnvironmentalEmission()
     {
@@ -920,7 +920,7 @@ class TransportExecutionTermsType
      *  Environmental Emission
      *  Environmental Emission
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[] $environmentalEmission
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EnvironmentalEmission[] $environmentalEmission
      * @return self
      */
     public function setEnvironmentalEmission(?array $environmentalEmission = null)
@@ -942,9 +942,9 @@ class TransportExecutionTermsType
      *  Notification Requirement
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement $notificationRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement $notificationRequirement
      */
-    public function addToNotificationRequirement(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement $notificationRequirement)
+    public function addToNotificationRequirement(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement $notificationRequirement)
     {
         $this->notificationRequirement[] = $notificationRequirement;
         return $this;
@@ -1002,7 +1002,7 @@ class TransportExecutionTermsType
      *  Notification Requirement
      *  Notification Requirement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[]
      */
     public function getNotificationRequirement()
     {
@@ -1021,7 +1021,7 @@ class TransportExecutionTermsType
      *  Notification Requirement
      *  Notification Requirement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[] $notificationRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotificationRequirement[] $notificationRequirement
      * @return self
      */
     public function setNotificationRequirement(?array $notificationRequirement = null)
@@ -1043,7 +1043,7 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms
      */
     public function getServiceChargePaymentTerms()
     {
@@ -1063,10 +1063,10 @@ class TransportExecutionTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms
      * @return self
      */
-    public function setServiceChargePaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms = null)
+    public function setServiceChargePaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ServiceChargePaymentTerms $serviceChargePaymentTerms = null)
     {
         $this->serviceChargePaymentTerms = $serviceChargePaymentTerms;
         return $this;

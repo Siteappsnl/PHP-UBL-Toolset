@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing SignedSignaturePropertiesType
@@ -21,22 +21,22 @@ class SignedSignaturePropertiesType
     private $signingTime = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $signingCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $signingCertificate
      */
     private $signingCertificate = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier
      */
     private $signaturePolicyIdentifier = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace
      */
     private $signatureProductionPlace = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole
      */
     private $signerRole = null;
 
@@ -88,9 +88,9 @@ class SignedSignaturePropertiesType
      * Adds as cert
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert
      */
-    public function addToSigningCertificate(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert)
+    public function addToSigningCertificate(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert)
     {
         $this->signingCertificate[] = $cert;
         return $this;
@@ -121,7 +121,7 @@ class SignedSignaturePropertiesType
     /**
      * Gets as signingCertificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[]
      */
     public function getSigningCertificate()
     {
@@ -131,7 +131,7 @@ class SignedSignaturePropertiesType
     /**
      * Sets a new signingCertificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $signingCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $signingCertificate
      * @return self
      */
     public function setSigningCertificate(?array $signingCertificate = null)
@@ -143,7 +143,7 @@ class SignedSignaturePropertiesType
     /**
      * Gets as signaturePolicyIdentifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType
      */
     public function getSignaturePolicyIdentifier()
     {
@@ -153,10 +153,10 @@ class SignedSignaturePropertiesType
     /**
      * Sets a new signaturePolicyIdentifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier
      * @return self
      */
-    public function setSignaturePolicyIdentifier(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier = null)
+    public function setSignaturePolicyIdentifier(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdentifierType $signaturePolicyIdentifier = null)
     {
         $this->signaturePolicyIdentifier = $signaturePolicyIdentifier;
         return $this;
@@ -165,7 +165,7 @@ class SignedSignaturePropertiesType
     /**
      * Gets as signatureProductionPlace
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType
      */
     public function getSignatureProductionPlace()
     {
@@ -175,10 +175,10 @@ class SignedSignaturePropertiesType
     /**
      * Sets a new signatureProductionPlace
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace
      * @return self
      */
-    public function setSignatureProductionPlace(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace = null)
+    public function setSignatureProductionPlace(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignatureProductionPlaceType $signatureProductionPlace = null)
     {
         $this->signatureProductionPlace = $signatureProductionPlace;
         return $this;
@@ -187,7 +187,7 @@ class SignedSignaturePropertiesType
     /**
      * Gets as signerRole
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType
      */
     public function getSignerRole()
     {
@@ -197,10 +197,10 @@ class SignedSignaturePropertiesType
     /**
      * Sets a new signerRole
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole
      * @return self
      */
-    public function setSignerRole(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole = null)
+    public function setSignerRole(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignerRoleType $signerRole = null)
     {
         $this->signerRole = $signerRole;
         return $this;

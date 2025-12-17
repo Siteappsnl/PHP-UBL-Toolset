@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LotsGroupType
@@ -16,7 +16,7 @@ class LotsGroupType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LotsGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID
      */
     private $lotsGroupID = null;
 
@@ -44,7 +44,7 @@ class LotsGroupType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
      */
     private $procurementProjectLotReference = [
         
@@ -56,9 +56,9 @@ class LotsGroupType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -95,7 +95,7 @@ class LotsGroupType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -107,7 +107,7 @@ class LotsGroupType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -128,7 +128,7 @@ class LotsGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID
      */
     public function getLotsGroupID()
     {
@@ -147,10 +147,10 @@ class LotsGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID
      * @return self
      */
-    public function setLotsGroupID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID)
+    public function setLotsGroupID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotsGroupID $lotsGroupID)
     {
         $this->lotsGroupID = $lotsGroupID;
         return $this;
@@ -169,9 +169,9 @@ class LotsGroupType
      *  Procurement Project Lot Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference
      */
-    public function addToProcurementProjectLotReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference)
+    public function addToProcurementProjectLotReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference $procurementProjectLotReference)
     {
         $this->procurementProjectLotReference[] = $procurementProjectLotReference;
         return $this;
@@ -229,7 +229,7 @@ class LotsGroupType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[]
      */
     public function getProcurementProjectLotReference()
     {
@@ -248,7 +248,7 @@ class LotsGroupType
      *  Procurement Project Lot Reference
      *  Procurement Project Lot Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLotReference[] $procurementProjectLotReference
      * @return self
      */
     public function setProcurementProjectLotReference(array $procurementProjectLotReference)

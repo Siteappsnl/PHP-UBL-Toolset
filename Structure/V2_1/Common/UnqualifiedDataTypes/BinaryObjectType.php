@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\CoreComponentTypeSchemaModule\BinaryObjectType as BinaryObjectTypeBase;
+use Siteapps\UblToolset\Structure\V2_1\Common\CoreComponentTypeSchemaModule\BinaryObjectType as BinaryObjectTypeBase;
 
 /**
  * Class representing BinaryObjectType

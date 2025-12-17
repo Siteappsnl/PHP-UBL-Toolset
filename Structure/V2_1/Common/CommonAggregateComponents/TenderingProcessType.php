@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderingProcessType
@@ -23,7 +23,7 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID
      */
     private $originalContractingSystemID = null;
 
@@ -52,7 +52,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -69,7 +69,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[] $negotiationDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[] $negotiationDescription
      */
     private $negotiationDescription = [
         
@@ -86,7 +86,7 @@ class TenderingProcessType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode
      */
     private $procedureCode = null;
 
@@ -101,7 +101,7 @@ class TenderingProcessType
      *  Code. Type
      *  Urgent, Normal, Emergency
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode
      */
     private $urgencyCode = null;
 
@@ -116,7 +116,7 @@ class TenderingProcessType
      *  Code. Type
      *  Normal, Anticipated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode
      */
     private $expenseCode = null;
 
@@ -131,7 +131,7 @@ class TenderingProcessType
      *  Code. Type
      *  One Lot, Multiple Lots, All Lots
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode
      */
     private $partPresentationCode = null;
 
@@ -146,7 +146,7 @@ class TenderingProcessType
      *  Code. Type
      *  Framework Agreement, Dynamic Purchasing System
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode
      */
     private $contractingSystemCode = null;
 
@@ -161,7 +161,7 @@ class TenderingProcessType
      *  Code. Type
      *  Manual, Electronically, etc.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode
      */
     private $submissionMethodCode = null;
 
@@ -206,7 +206,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod
      */
     private $documentAvailabilityPeriod = null;
 
@@ -221,7 +221,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod
      */
     private $tenderSubmissionDeadlinePeriod = null;
 
@@ -236,7 +236,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod
      */
     private $invitationSubmissionPeriod = null;
 
@@ -251,7 +251,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod
      */
     private $participationRequestReceptionPeriod = null;
 
@@ -266,7 +266,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[] $noticeDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[] $noticeDocumentReference
      */
     private $noticeDocumentReference = [
         
@@ -283,7 +283,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -299,7 +299,7 @@ class TenderingProcessType
      *  Process Justification
      *  Process Justification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[] $processJustification
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[] $processJustification
      */
     private $processJustification = [
         
@@ -315,7 +315,7 @@ class TenderingProcessType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
      */
     private $economicOperatorShortList = null;
 
@@ -330,7 +330,7 @@ class TenderingProcessType
      *  Event
      *  Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[] $openTenderEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[] $openTenderEvent
      */
     private $openTenderEvent = [
         
@@ -346,7 +346,7 @@ class TenderingProcessType
      *  Auction Terms
      *  Auction Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms
      */
     private $auctionTerms = null;
 
@@ -360,7 +360,7 @@ class TenderingProcessType
      *  Framework Agreement
      *  Framework Agreement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement
      */
     private $frameworkAgreement = null;
 
@@ -376,7 +376,7 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -395,10 +395,10 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -417,7 +417,7 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID
      */
     public function getOriginalContractingSystemID()
     {
@@ -437,10 +437,10 @@ class TenderingProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID
      * @return self
      */
-    public function setOriginalContractingSystemID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID = null)
+    public function setOriginalContractingSystemID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OriginalContractingSystemID $originalContractingSystemID = null)
     {
         $this->originalContractingSystemID = $originalContractingSystemID;
         return $this;
@@ -459,9 +459,9 @@ class TenderingProcessType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -519,7 +519,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -538,7 +538,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -561,9 +561,9 @@ class TenderingProcessType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription $negotiationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription $negotiationDescription
      */
-    public function addToNegotiationDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription $negotiationDescription)
+    public function addToNegotiationDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription $negotiationDescription)
     {
         $this->negotiationDescription[] = $negotiationDescription;
         return $this;
@@ -624,7 +624,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[]
      */
     public function getNegotiationDescription()
     {
@@ -644,7 +644,7 @@ class TenderingProcessType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[] $negotiationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NegotiationDescription[] $negotiationDescription
      * @return self
      */
     public function setNegotiationDescription(?array $negotiationDescription = null)
@@ -666,7 +666,7 @@ class TenderingProcessType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode
      */
     public function getProcedureCode()
     {
@@ -686,10 +686,10 @@ class TenderingProcessType
      *  Code. Type
      *  Open, Restricted, Negotiated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode
      * @return self
      */
-    public function setProcedureCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode = null)
+    public function setProcedureCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProcedureCode $procedureCode = null)
     {
         $this->procedureCode = $procedureCode;
         return $this;
@@ -708,7 +708,7 @@ class TenderingProcessType
      *  Code. Type
      *  Urgent, Normal, Emergency
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode
      */
     public function getUrgencyCode()
     {
@@ -728,10 +728,10 @@ class TenderingProcessType
      *  Code. Type
      *  Urgent, Normal, Emergency
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode
      * @return self
      */
-    public function setUrgencyCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode = null)
+    public function setUrgencyCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UrgencyCode $urgencyCode = null)
     {
         $this->urgencyCode = $urgencyCode;
         return $this;
@@ -750,7 +750,7 @@ class TenderingProcessType
      *  Code. Type
      *  Normal, Anticipated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode
      */
     public function getExpenseCode()
     {
@@ -770,10 +770,10 @@ class TenderingProcessType
      *  Code. Type
      *  Normal, Anticipated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode
      * @return self
      */
-    public function setExpenseCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode = null)
+    public function setExpenseCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpenseCode $expenseCode = null)
     {
         $this->expenseCode = $expenseCode;
         return $this;
@@ -792,7 +792,7 @@ class TenderingProcessType
      *  Code. Type
      *  One Lot, Multiple Lots, All Lots
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode
      */
     public function getPartPresentationCode()
     {
@@ -812,10 +812,10 @@ class TenderingProcessType
      *  Code. Type
      *  One Lot, Multiple Lots, All Lots
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode
      * @return self
      */
-    public function setPartPresentationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode = null)
+    public function setPartPresentationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartPresentationCode $partPresentationCode = null)
     {
         $this->partPresentationCode = $partPresentationCode;
         return $this;
@@ -834,7 +834,7 @@ class TenderingProcessType
      *  Code. Type
      *  Framework Agreement, Dynamic Purchasing System
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode
      */
     public function getContractingSystemCode()
     {
@@ -854,10 +854,10 @@ class TenderingProcessType
      *  Code. Type
      *  Framework Agreement, Dynamic Purchasing System
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode
      * @return self
      */
-    public function setContractingSystemCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode = null)
+    public function setContractingSystemCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractingSystemCode $contractingSystemCode = null)
     {
         $this->contractingSystemCode = $contractingSystemCode;
         return $this;
@@ -876,7 +876,7 @@ class TenderingProcessType
      *  Code. Type
      *  Manual, Electronically, etc.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode
      */
     public function getSubmissionMethodCode()
     {
@@ -896,10 +896,10 @@ class TenderingProcessType
      *  Code. Type
      *  Manual, Electronically, etc.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode
      * @return self
      */
-    public function setSubmissionMethodCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode = null)
+    public function setSubmissionMethodCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubmissionMethodCode $submissionMethodCode = null)
     {
         $this->submissionMethodCode = $submissionMethodCode;
         return $this;
@@ -1002,7 +1002,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod
      */
     public function getDocumentAvailabilityPeriod()
     {
@@ -1022,10 +1022,10 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod
      * @return self
      */
-    public function setDocumentAvailabilityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod = null)
+    public function setDocumentAvailabilityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentAvailabilityPeriod $documentAvailabilityPeriod = null)
     {
         $this->documentAvailabilityPeriod = $documentAvailabilityPeriod;
         return $this;
@@ -1044,7 +1044,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod
      */
     public function getTenderSubmissionDeadlinePeriod()
     {
@@ -1064,10 +1064,10 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod
      * @return self
      */
-    public function setTenderSubmissionDeadlinePeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod = null)
+    public function setTenderSubmissionDeadlinePeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderSubmissionDeadlinePeriod $tenderSubmissionDeadlinePeriod = null)
     {
         $this->tenderSubmissionDeadlinePeriod = $tenderSubmissionDeadlinePeriod;
         return $this;
@@ -1086,7 +1086,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod
      */
     public function getInvitationSubmissionPeriod()
     {
@@ -1106,10 +1106,10 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod
      * @return self
      */
-    public function setInvitationSubmissionPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod = null)
+    public function setInvitationSubmissionPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InvitationSubmissionPeriod $invitationSubmissionPeriod = null)
     {
         $this->invitationSubmissionPeriod = $invitationSubmissionPeriod;
         return $this;
@@ -1128,7 +1128,7 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod
      */
     public function getParticipationRequestReceptionPeriod()
     {
@@ -1148,10 +1148,10 @@ class TenderingProcessType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod
      * @return self
      */
-    public function setParticipationRequestReceptionPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod = null)
+    public function setParticipationRequestReceptionPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipationRequestReceptionPeriod $participationRequestReceptionPeriod = null)
     {
         $this->participationRequestReceptionPeriod = $participationRequestReceptionPeriod;
         return $this;
@@ -1171,9 +1171,9 @@ class TenderingProcessType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference $noticeDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference $noticeDocumentReference
      */
-    public function addToNoticeDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference $noticeDocumentReference)
+    public function addToNoticeDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference $noticeDocumentReference)
     {
         $this->noticeDocumentReference[] = $noticeDocumentReference;
         return $this;
@@ -1234,7 +1234,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[]
      */
     public function getNoticeDocumentReference()
     {
@@ -1254,7 +1254,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[] $noticeDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NoticeDocumentReference[] $noticeDocumentReference
      * @return self
      */
     public function setNoticeDocumentReference(?array $noticeDocumentReference = null)
@@ -1277,9 +1277,9 @@ class TenderingProcessType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -1340,7 +1340,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -1360,7 +1360,7 @@ class TenderingProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -1382,9 +1382,9 @@ class TenderingProcessType
      *  Process Justification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification $processJustification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification $processJustification
      */
-    public function addToProcessJustification(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification $processJustification)
+    public function addToProcessJustification(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification $processJustification)
     {
         $this->processJustification[] = $processJustification;
         return $this;
@@ -1442,7 +1442,7 @@ class TenderingProcessType
      *  Process Justification
      *  Process Justification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[]
      */
     public function getProcessJustification()
     {
@@ -1461,7 +1461,7 @@ class TenderingProcessType
      *  Process Justification
      *  Process Justification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[] $processJustification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcessJustification[] $processJustification
      * @return self
      */
     public function setProcessJustification(?array $processJustification = null)
@@ -1482,7 +1482,7 @@ class TenderingProcessType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList
      */
     public function getEconomicOperatorShortList()
     {
@@ -1501,10 +1501,10 @@ class TenderingProcessType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
      * @return self
      */
-    public function setEconomicOperatorShortList(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList = null)
+    public function setEconomicOperatorShortList(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList = null)
     {
         $this->economicOperatorShortList = $economicOperatorShortList;
         return $this;
@@ -1524,9 +1524,9 @@ class TenderingProcessType
      *  Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent $openTenderEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent $openTenderEvent
      */
-    public function addToOpenTenderEvent(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent $openTenderEvent)
+    public function addToOpenTenderEvent(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent $openTenderEvent)
     {
         $this->openTenderEvent[] = $openTenderEvent;
         return $this;
@@ -1587,7 +1587,7 @@ class TenderingProcessType
      *  Event
      *  Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[]
      */
     public function getOpenTenderEvent()
     {
@@ -1607,7 +1607,7 @@ class TenderingProcessType
      *  Event
      *  Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[] $openTenderEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OpenTenderEvent[] $openTenderEvent
      * @return self
      */
     public function setOpenTenderEvent(?array $openTenderEvent = null)
@@ -1628,7 +1628,7 @@ class TenderingProcessType
      *  Auction Terms
      *  Auction Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms
      */
     public function getAuctionTerms()
     {
@@ -1647,10 +1647,10 @@ class TenderingProcessType
      *  Auction Terms
      *  Auction Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms
      * @return self
      */
-    public function setAuctionTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms = null)
+    public function setAuctionTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AuctionTerms $auctionTerms = null)
     {
         $this->auctionTerms = $auctionTerms;
         return $this;
@@ -1668,7 +1668,7 @@ class TenderingProcessType
      *  Framework Agreement
      *  Framework Agreement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement
      */
     public function getFrameworkAgreement()
     {
@@ -1687,10 +1687,10 @@ class TenderingProcessType
      *  Framework Agreement
      *  Framework Agreement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement
      * @return self
      */
-    public function setFrameworkAgreement(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement = null)
+    public function setFrameworkAgreement(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FrameworkAgreement $frameworkAgreement = null)
     {
         $this->frameworkAgreement = $frameworkAgreement;
         return $this;

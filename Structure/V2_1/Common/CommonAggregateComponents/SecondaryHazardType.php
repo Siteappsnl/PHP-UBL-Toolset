@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing SecondaryHazardType
@@ -23,7 +23,7 @@ class SecondaryHazardType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class SecondaryHazardType
      *  Text. Type
      *  5.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation
      */
     private $placardNotation = null;
 
@@ -53,7 +53,7 @@ class SecondaryHazardType
      *  Text. Type
      *  2
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
      */
     private $placardEndorsement = null;
 
@@ -68,7 +68,7 @@ class SecondaryHazardType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
      */
     private $emergencyProceduresCode = null;
 
@@ -83,7 +83,7 @@ class SecondaryHazardType
      *  Text. Type
      *  N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[] $extension
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[] $extension
      */
     private $extension = [
         
@@ -101,7 +101,7 @@ class SecondaryHazardType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -120,10 +120,10 @@ class SecondaryHazardType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -142,7 +142,7 @@ class SecondaryHazardType
      *  Text. Type
      *  5.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation
      */
     public function getPlacardNotation()
     {
@@ -162,10 +162,10 @@ class SecondaryHazardType
      *  Text. Type
      *  5.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation
      * @return self
      */
-    public function setPlacardNotation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation = null)
+    public function setPlacardNotation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardNotation $placardNotation = null)
     {
         $this->placardNotation = $placardNotation;
         return $this;
@@ -184,7 +184,7 @@ class SecondaryHazardType
      *  Text. Type
      *  2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement
      */
     public function getPlacardEndorsement()
     {
@@ -204,10 +204,10 @@ class SecondaryHazardType
      *  Text. Type
      *  2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
      * @return self
      */
-    public function setPlacardEndorsement(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement = null)
+    public function setPlacardEndorsement(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement = null)
     {
         $this->placardEndorsement = $placardEndorsement;
         return $this;
@@ -226,7 +226,7 @@ class SecondaryHazardType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode
      */
     public function getEmergencyProceduresCode()
     {
@@ -246,10 +246,10 @@ class SecondaryHazardType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
      * @return self
      */
-    public function setEmergencyProceduresCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode = null)
+    public function setEmergencyProceduresCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode = null)
     {
         $this->emergencyProceduresCode = $emergencyProceduresCode;
         return $this;
@@ -269,9 +269,9 @@ class SecondaryHazardType
      *  N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension $extension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension $extension
      */
-    public function addToExtension(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension $extension)
+    public function addToExtension(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension $extension)
     {
         $this->extension[] = $extension;
         return $this;
@@ -332,7 +332,7 @@ class SecondaryHazardType
      *  Text. Type
      *  N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[]
      */
     public function getExtension()
     {
@@ -352,7 +352,7 @@ class SecondaryHazardType
      *  Text. Type
      *  N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[] $extension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Extension[] $extension
      * @return self
      */
     public function setExtension(?array $extension = null)

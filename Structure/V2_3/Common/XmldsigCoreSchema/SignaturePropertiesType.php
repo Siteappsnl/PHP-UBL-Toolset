@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing SignaturePropertiesType
@@ -16,7 +16,7 @@ class SignaturePropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[] $signatureProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[] $signatureProperty
      */
     private $signatureProperty = [
         
@@ -48,9 +48,9 @@ class SignaturePropertiesType
      * Adds as signatureProperty
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty $signatureProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty $signatureProperty
      */
-    public function addToSignatureProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty $signatureProperty)
+    public function addToSignatureProperty(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty $signatureProperty)
     {
         $this->signatureProperty[] = $signatureProperty;
         return $this;
@@ -81,7 +81,7 @@ class SignaturePropertiesType
     /**
      * Gets as signatureProperty
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[]
      */
     public function getSignatureProperty()
     {
@@ -91,7 +91,7 @@ class SignaturePropertiesType
     /**
      * Sets a new signatureProperty
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[] $signatureProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureProperty[] $signatureProperty
      * @return self
      */
     public function setSignatureProperty(array $signatureProperty)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ProcurementAdditionalTypeType
@@ -16,7 +16,7 @@ class ProcurementAdditionalTypeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ProcurementAdditionalTypeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
      */
     private $procurementTypeCode = null;
 
@@ -46,7 +46,7 @@ class ProcurementAdditionalTypeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[] $procurementType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[] $procurementType
      */
     private $procurementType = [
         
@@ -58,9 +58,9 @@ class ProcurementAdditionalTypeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -97,7 +97,7 @@ class ProcurementAdditionalTypeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -109,7 +109,7 @@ class ProcurementAdditionalTypeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -131,7 +131,7 @@ class ProcurementAdditionalTypeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode
      */
     public function getProcurementTypeCode()
     {
@@ -151,10 +151,10 @@ class ProcurementAdditionalTypeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
      * @return self
      */
-    public function setProcurementTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode = null)
+    public function setProcurementTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode = null)
     {
         $this->procurementTypeCode = $procurementTypeCode;
         return $this;
@@ -174,9 +174,9 @@ class ProcurementAdditionalTypeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType $procurementType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType $procurementType
      */
-    public function addToProcurementType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType $procurementType)
+    public function addToProcurementType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType $procurementType)
     {
         $this->procurementType[] = $procurementType;
         return $this;
@@ -237,7 +237,7 @@ class ProcurementAdditionalTypeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[]
      */
     public function getProcurementType()
     {
@@ -257,7 +257,7 @@ class ProcurementAdditionalTypeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[] $procurementType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementType[] $procurementType
      * @return self
      */
     public function setProcurementType(?array $procurementType = null)

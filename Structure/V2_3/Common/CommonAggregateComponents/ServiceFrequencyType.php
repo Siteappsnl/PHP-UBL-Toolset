@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ServiceFrequencyType
@@ -16,7 +16,7 @@ class ServiceFrequencyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode
      */
     private $weekDayCode = null;
 
@@ -41,9 +41,9 @@ class ServiceFrequencyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -80,7 +80,7 @@ class ServiceFrequencyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -92,7 +92,7 @@ class ServiceFrequencyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -114,7 +114,7 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode
      */
     public function getWeekDayCode()
     {
@@ -134,10 +134,10 @@ class ServiceFrequencyType
      *  Week Day
      *  Week Day_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode
      * @return self
      */
-    public function setWeekDayCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode)
+    public function setWeekDayCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WeekDayCode $weekDayCode)
     {
         $this->weekDayCode = $weekDayCode;
         return $this;

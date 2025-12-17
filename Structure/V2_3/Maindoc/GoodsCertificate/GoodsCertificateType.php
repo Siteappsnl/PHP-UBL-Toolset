@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\GoodsCertificate;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\GoodsCertificate;
 
 /**
  * Class representing GoodsCertificateType
@@ -16,7 +16,7 @@ class GoodsCertificateType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class GoodsCertificateType
      *  Identifier. Type
      *  2.3
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -45,7 +45,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -59,7 +59,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -74,7 +74,7 @@ class GoodsCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -88,7 +88,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -102,7 +102,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -144,7 +144,7 @@ class GoodsCertificateType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -158,7 +158,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -174,7 +174,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -190,7 +190,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -205,7 +205,7 @@ class GoodsCertificateType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -220,7 +220,7 @@ class GoodsCertificateType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
      */
     private $applicableTerritoryAddress = null;
 
@@ -236,7 +236,7 @@ class GoodsCertificateType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      */
     private $exporterParty = null;
 
@@ -252,7 +252,7 @@ class GoodsCertificateType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
      */
     private $importerParty = null;
 
@@ -267,7 +267,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty
      */
     private $warehouseParty = null;
 
@@ -282,7 +282,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      */
     private $consignorParty = null;
 
@@ -297,7 +297,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      */
     private $consigneeParty = null;
 
@@ -312,7 +312,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      */
     private $freightForwarderParty = null;
 
@@ -327,7 +327,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -342,7 +342,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty
      */
     private $legalAuthorityParty = null;
 
@@ -357,7 +357,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty
      */
     private $applicantParty = null;
 
@@ -371,7 +371,7 @@ class GoodsCertificateType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -385,7 +385,7 @@ class GoodsCertificateType
      *  Attestation
      *  Attestation
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[] $attestation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[] $attestation
      */
     private $attestation = [
         
@@ -401,7 +401,7 @@ class GoodsCertificateType
      *  Goods Processing
      *  Goods Processing
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[] $goodsProcessing
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[] $goodsProcessing
      */
     private $goodsProcessing = [
         
@@ -418,7 +418,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      */
     private $originalDocumentReference = null;
 
@@ -433,7 +433,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference
      */
     private $previousDocumentReference = null;
 
@@ -448,7 +448,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -464,7 +464,7 @@ class GoodsCertificateType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -476,9 +476,9 @@ class GoodsCertificateType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -515,7 +515,7 @@ class GoodsCertificateType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -527,7 +527,7 @@ class GoodsCertificateType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -549,7 +549,7 @@ class GoodsCertificateType
      *  Identifier. Type
      *  2.3
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -569,10 +569,10 @@ class GoodsCertificateType
      *  Identifier. Type
      *  2.3
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -590,7 +590,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -609,10 +609,10 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -630,7 +630,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -649,10 +649,10 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -671,7 +671,7 @@ class GoodsCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -691,10 +691,10 @@ class GoodsCertificateType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -712,7 +712,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -731,10 +731,10 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -752,7 +752,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -771,10 +771,10 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -872,7 +872,7 @@ class GoodsCertificateType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -891,10 +891,10 @@ class GoodsCertificateType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -913,9 +913,9 @@ class GoodsCertificateType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -973,7 +973,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -992,7 +992,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -1014,9 +1014,9 @@ class GoodsCertificateType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1074,7 +1074,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1093,7 +1093,7 @@ class GoodsCertificateType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1114,7 +1114,7 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -1133,10 +1133,10 @@ class GoodsCertificateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -1155,7 +1155,7 @@ class GoodsCertificateType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -1175,10 +1175,10 @@ class GoodsCertificateType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -1197,7 +1197,7 @@ class GoodsCertificateType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress
      */
     public function getApplicableTerritoryAddress()
     {
@@ -1217,10 +1217,10 @@ class GoodsCertificateType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
      * @return self
      */
-    public function setApplicableTerritoryAddress(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress = null)
+    public function setApplicableTerritoryAddress(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress = null)
     {
         $this->applicableTerritoryAddress = $applicableTerritoryAddress;
         return $this;
@@ -1240,7 +1240,7 @@ class GoodsCertificateType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
      */
     public function getExporterParty()
     {
@@ -1261,10 +1261,10 @@ class GoodsCertificateType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      * @return self
      */
-    public function setExporterParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
+    public function setExporterParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
     {
         $this->exporterParty = $exporterParty;
         return $this;
@@ -1284,7 +1284,7 @@ class GoodsCertificateType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty
      */
     public function getImporterParty()
     {
@@ -1305,10 +1305,10 @@ class GoodsCertificateType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
      * @return self
      */
-    public function setImporterParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
+    public function setImporterParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
     {
         $this->importerParty = $importerParty;
         return $this;
@@ -1327,7 +1327,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty
      */
     public function getWarehouseParty()
     {
@@ -1347,10 +1347,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty
      * @return self
      */
-    public function setWarehouseParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty = null)
+    public function setWarehouseParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarehouseParty $warehouseParty = null)
     {
         $this->warehouseParty = $warehouseParty;
         return $this;
@@ -1369,7 +1369,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty
      */
     public function getConsignorParty()
     {
@@ -1389,10 +1389,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      * @return self
      */
-    public function setConsignorParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
+    public function setConsignorParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
     {
         $this->consignorParty = $consignorParty;
         return $this;
@@ -1411,7 +1411,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty
      */
     public function getConsigneeParty()
     {
@@ -1431,10 +1431,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      * @return self
      */
-    public function setConsigneeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
+    public function setConsigneeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
     {
         $this->consigneeParty = $consigneeParty;
         return $this;
@@ -1453,7 +1453,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty
      */
     public function getFreightForwarderParty()
     {
@@ -1473,10 +1473,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      * @return self
      */
-    public function setFreightForwarderParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
+    public function setFreightForwarderParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
     {
         $this->freightForwarderParty = $freightForwarderParty;
         return $this;
@@ -1495,7 +1495,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -1515,10 +1515,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty)
+    public function setIssuerParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty)
     {
         $this->issuerParty = $issuerParty;
         return $this;
@@ -1537,7 +1537,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty
      */
     public function getLegalAuthorityParty()
     {
@@ -1557,10 +1557,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty
      * @return self
      */
-    public function setLegalAuthorityParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty = null)
+    public function setLegalAuthorityParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalAuthorityParty $legalAuthorityParty = null)
     {
         $this->legalAuthorityParty = $legalAuthorityParty;
         return $this;
@@ -1579,7 +1579,7 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty
      */
     public function getApplicantParty()
     {
@@ -1599,10 +1599,10 @@ class GoodsCertificateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty
      * @return self
      */
-    public function setApplicantParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty = null)
+    public function setApplicantParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicantParty $applicantParty = null)
     {
         $this->applicantParty = $applicantParty;
         return $this;
@@ -1620,7 +1620,7 @@ class GoodsCertificateType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -1639,10 +1639,10 @@ class GoodsCertificateType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
+    public function setShipment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
     {
         $this->shipment = $shipment;
         return $this;
@@ -1661,9 +1661,9 @@ class GoodsCertificateType
      *  Attestation
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation $attestation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation $attestation
      */
-    public function addToAttestation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation $attestation)
+    public function addToAttestation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation $attestation)
     {
         $this->attestation[] = $attestation;
         return $this;
@@ -1721,7 +1721,7 @@ class GoodsCertificateType
      *  Attestation
      *  Attestation
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[]
      */
     public function getAttestation()
     {
@@ -1740,7 +1740,7 @@ class GoodsCertificateType
      *  Attestation
      *  Attestation
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[] $attestation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Attestation[] $attestation
      * @return self
      */
     public function setAttestation(?array $attestation = null)
@@ -1762,9 +1762,9 @@ class GoodsCertificateType
      *  Goods Processing
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing $goodsProcessing
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing $goodsProcessing
      */
-    public function addToGoodsProcessing(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing $goodsProcessing)
+    public function addToGoodsProcessing(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing $goodsProcessing)
     {
         $this->goodsProcessing[] = $goodsProcessing;
         return $this;
@@ -1822,7 +1822,7 @@ class GoodsCertificateType
      *  Goods Processing
      *  Goods Processing
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[]
      */
     public function getGoodsProcessing()
     {
@@ -1841,7 +1841,7 @@ class GoodsCertificateType
      *  Goods Processing
      *  Goods Processing
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[] $goodsProcessing
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GoodsProcessing[] $goodsProcessing
      * @return self
      */
     public function setGoodsProcessing(?array $goodsProcessing = null)
@@ -1863,7 +1863,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference
      */
     public function getOriginalDocumentReference()
     {
@@ -1883,10 +1883,10 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference
      * @return self
      */
-    public function setOriginalDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference = null)
+    public function setOriginalDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OriginalDocumentReference $originalDocumentReference = null)
     {
         $this->originalDocumentReference = $originalDocumentReference;
         return $this;
@@ -1905,7 +1905,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference
      */
     public function getPreviousDocumentReference()
     {
@@ -1925,10 +1925,10 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference
      * @return self
      */
-    public function setPreviousDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference = null)
+    public function setPreviousDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PreviousDocumentReference $previousDocumentReference = null)
     {
         $this->previousDocumentReference = $previousDocumentReference;
         return $this;
@@ -1948,9 +1948,9 @@ class GoodsCertificateType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -2011,7 +2011,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -2031,7 +2031,7 @@ class GoodsCertificateType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -2053,9 +2053,9 @@ class GoodsCertificateType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -2113,7 +2113,7 @@ class GoodsCertificateType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -2132,7 +2132,7 @@ class GoodsCertificateType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

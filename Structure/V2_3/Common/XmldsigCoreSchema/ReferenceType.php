@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing ReferenceType
@@ -26,12 +26,12 @@ class ReferenceType
     private $type = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      */
     private $transforms = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      */
     private $digestMethod = null;
 
@@ -110,9 +110,9 @@ class ReferenceType
      * Adds as transform
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
      */
-    public function addToTransforms(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
+    public function addToTransforms(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
     {
         $this->transforms[] = $transform;
         return $this;
@@ -143,7 +143,7 @@ class ReferenceType
     /**
      * Gets as transforms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
      */
     public function getTransforms()
     {
@@ -153,7 +153,7 @@ class ReferenceType
     /**
      * Sets a new transforms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      * @return self
      */
     public function setTransforms(?array $transforms = null)
@@ -165,7 +165,7 @@ class ReferenceType
     /**
      * Gets as digestMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod
      */
     public function getDigestMethod()
     {
@@ -175,10 +175,10 @@ class ReferenceType
     /**
      * Sets a new digestMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod
      * @return self
      */
-    public function setDigestMethod(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
+    public function setDigestMethod(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\DigestMethod $digestMethod)
     {
         $this->digestMethod = $digestMethod;
         return $this;

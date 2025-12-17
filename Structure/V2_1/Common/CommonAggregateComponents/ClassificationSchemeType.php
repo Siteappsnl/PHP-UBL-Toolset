@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ClassificationSchemeType
@@ -23,7 +23,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -81,7 +81,7 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -98,7 +98,7 @@ class ClassificationSchemeType
      *  Name. Type
      *  UNSPSC
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -113,7 +113,7 @@ class ClassificationSchemeType
      *  Text. Type
      *  an open, global multi-sector standard for classification of products and services
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -130,7 +130,7 @@ class ClassificationSchemeType
      *  Identifier. Type
      *  Defaults to the UN/EDIFACT data element 3055 code list.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID
      */
     private $agencyID = null;
 
@@ -144,7 +144,7 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName
      */
     private $agencyName = null;
 
@@ -158,7 +158,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -172,7 +172,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -187,7 +187,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI
      */
     private $schemeURI = null;
 
@@ -201,7 +201,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID
      */
     private $languageID = null;
 
@@ -215,7 +215,7 @@ class ClassificationSchemeType
      *  Classification Category
      *  Classification Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[] $classificationCategory
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[] $classificationCategory
      */
     private $classificationCategory = [
         
@@ -233,7 +233,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -252,10 +252,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -273,7 +273,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -292,10 +292,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -398,9 +398,9 @@ class ClassificationSchemeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -458,7 +458,7 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -477,7 +477,7 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -499,7 +499,7 @@ class ClassificationSchemeType
      *  Name. Type
      *  UNSPSC
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -519,10 +519,10 @@ class ClassificationSchemeType
      *  Name. Type
      *  UNSPSC
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -542,9 +542,9 @@ class ClassificationSchemeType
      *  an open, global multi-sector standard for classification of products and services
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -605,7 +605,7 @@ class ClassificationSchemeType
      *  Text. Type
      *  an open, global multi-sector standard for classification of products and services
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -625,7 +625,7 @@ class ClassificationSchemeType
      *  Text. Type
      *  an open, global multi-sector standard for classification of products and services
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -647,7 +647,7 @@ class ClassificationSchemeType
      *  Identifier. Type
      *  Defaults to the UN/EDIFACT data element 3055 code list.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID
      */
     public function getAgencyID()
     {
@@ -667,10 +667,10 @@ class ClassificationSchemeType
      *  Identifier. Type
      *  Defaults to the UN/EDIFACT data element 3055 code list.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID
      * @return self
      */
-    public function setAgencyID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID = null)
+    public function setAgencyID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyID $agencyID = null)
     {
         $this->agencyID = $agencyID;
         return $this;
@@ -688,7 +688,7 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName
      */
     public function getAgencyName()
     {
@@ -707,10 +707,10 @@ class ClassificationSchemeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName
      * @return self
      */
-    public function setAgencyName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName = null)
+    public function setAgencyName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AgencyName $agencyName = null)
     {
         $this->agencyName = $agencyName;
         return $this;
@@ -728,7 +728,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -747,10 +747,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -768,7 +768,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -787,10 +787,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI = null)
+    public function setURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\URI $uRI = null)
     {
         $this->uRI = $uRI;
         return $this;
@@ -809,7 +809,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI
      */
     public function getSchemeURI()
     {
@@ -829,10 +829,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI
      * @return self
      */
-    public function setSchemeURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI = null)
+    public function setSchemeURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SchemeURI $schemeURI = null)
     {
         $this->schemeURI = $schemeURI;
         return $this;
@@ -850,7 +850,7 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID
      */
     public function getLanguageID()
     {
@@ -869,10 +869,10 @@ class ClassificationSchemeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID
      * @return self
      */
-    public function setLanguageID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID = null)
+    public function setLanguageID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LanguageID $languageID = null)
     {
         $this->languageID = $languageID;
         return $this;
@@ -891,9 +891,9 @@ class ClassificationSchemeType
      *  Classification Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory $classificationCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory $classificationCategory
      */
-    public function addToClassificationCategory(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory $classificationCategory)
+    public function addToClassificationCategory(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory $classificationCategory)
     {
         $this->classificationCategory[] = $classificationCategory;
         return $this;
@@ -951,7 +951,7 @@ class ClassificationSchemeType
      *  Classification Category
      *  Classification Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[]
      */
     public function getClassificationCategory()
     {
@@ -970,7 +970,7 @@ class ClassificationSchemeType
      *  Classification Category
      *  Classification Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[] $classificationCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ClassificationCategory[] $classificationCategory
      * @return self
      */
     public function setClassificationCategory(array $classificationCategory)

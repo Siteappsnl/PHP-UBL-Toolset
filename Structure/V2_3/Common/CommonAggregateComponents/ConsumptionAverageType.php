@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionAverageType
@@ -16,7 +16,7 @@ class ConsumptionAverageType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount
      */
     private $averageAmount = null;
 
@@ -47,7 +47,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -59,9 +59,9 @@ class ConsumptionAverageType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -98,7 +98,7 @@ class ConsumptionAverageType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -110,7 +110,7 @@ class ConsumptionAverageType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -133,7 +133,7 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount
      */
     public function getAverageAmount()
     {
@@ -154,10 +154,10 @@ class ConsumptionAverageType
      *  Amount. Type
      *  1.65
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount
      * @return self
      */
-    public function setAverageAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount = null)
+    public function setAverageAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageAmount $averageAmount = null)
     {
         $this->averageAmount = $averageAmount;
         return $this;
@@ -177,9 +177,9 @@ class ConsumptionAverageType
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -240,7 +240,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -260,7 +260,7 @@ class ConsumptionAverageType
      *  Text. Type
      *  Average price incl. value added tax per kilowatt-hour in the billing period.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

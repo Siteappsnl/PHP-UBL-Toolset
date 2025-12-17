@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing UnsignedDataObjectPropertiesType
@@ -16,7 +16,7 @@ class UnsignedDataObjectPropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $unsignedDataObjectProperty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $unsignedDataObjectProperty
      */
     private $unsignedDataObjectProperty = [
         
@@ -48,9 +48,9 @@ class UnsignedDataObjectPropertiesType
      * Adds as unsignedDataObjectProperty
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $unsignedDataObjectProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $unsignedDataObjectProperty
      */
-    public function addToUnsignedDataObjectProperty(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $unsignedDataObjectProperty)
+    public function addToUnsignedDataObjectProperty(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $unsignedDataObjectProperty)
     {
         $this->unsignedDataObjectProperty[] = $unsignedDataObjectProperty;
         return $this;
@@ -81,7 +81,7 @@ class UnsignedDataObjectPropertiesType
     /**
      * Gets as unsignedDataObjectProperty
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getUnsignedDataObjectProperty()
     {
@@ -91,7 +91,7 @@ class UnsignedDataObjectPropertiesType
     /**
      * Sets a new unsignedDataObjectProperty
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $unsignedDataObjectProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $unsignedDataObjectProperty
      * @return self
      */
     public function setUnsignedDataObjectProperty(array $unsignedDataObjectProperty)

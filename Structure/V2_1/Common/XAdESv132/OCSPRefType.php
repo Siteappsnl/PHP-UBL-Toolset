@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OCSPRefType
@@ -11,19 +11,19 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class OCSPRefType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier
      */
     private $oCSPIdentifier = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
      */
     private $digestAlgAndValue = null;
 
     /**
      * Gets as oCSPIdentifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType
      */
     public function getOCSPIdentifier()
     {
@@ -33,10 +33,10 @@ class OCSPRefType
     /**
      * Sets a new oCSPIdentifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier
      * @return self
      */
-    public function setOCSPIdentifier(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier)
+    public function setOCSPIdentifier(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPIdentifierType $oCSPIdentifier)
     {
         $this->oCSPIdentifier = $oCSPIdentifier;
         return $this;
@@ -45,7 +45,7 @@ class OCSPRefType
     /**
      * Gets as digestAlgAndValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType
      */
     public function getDigestAlgAndValue()
     {
@@ -55,10 +55,10 @@ class OCSPRefType
     /**
      * Sets a new digestAlgAndValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
      * @return self
      */
-    public function setDigestAlgAndValue(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue = null)
+    public function setDigestAlgAndValue(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue = null)
     {
         $this->digestAlgAndValue = $digestAlgAndValue;
         return $this;

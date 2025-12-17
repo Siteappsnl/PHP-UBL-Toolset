@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing FinancialGuaranteeType
@@ -16,7 +16,7 @@ class FinancialGuaranteeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class FinancialGuaranteeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
      */
     private $guaranteeTypeCode = null;
 
@@ -44,7 +44,7 @@ class FinancialGuaranteeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -60,7 +60,7 @@ class FinancialGuaranteeType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
      */
     private $liabilityAmount = null;
 
@@ -74,7 +74,7 @@ class FinancialGuaranteeType
      *  Rate
      *  Rate. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate
      */
     private $amountRate = null;
 
@@ -89,7 +89,7 @@ class FinancialGuaranteeType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod
      */
     private $constitutionPeriod = null;
 
@@ -99,9 +99,9 @@ class FinancialGuaranteeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -138,7 +138,7 @@ class FinancialGuaranteeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -150,7 +150,7 @@ class FinancialGuaranteeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -171,7 +171,7 @@ class FinancialGuaranteeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode
      */
     public function getGuaranteeTypeCode()
     {
@@ -190,10 +190,10 @@ class FinancialGuaranteeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode
      * @return self
      */
-    public function setGuaranteeTypeCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode)
+    public function setGuaranteeTypeCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GuaranteeTypeCode $guaranteeTypeCode)
     {
         $this->guaranteeTypeCode = $guaranteeTypeCode;
         return $this;
@@ -212,9 +212,9 @@ class FinancialGuaranteeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -272,7 +272,7 @@ class FinancialGuaranteeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -291,7 +291,7 @@ class FinancialGuaranteeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -312,7 +312,7 @@ class FinancialGuaranteeType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount
      */
     public function getLiabilityAmount()
     {
@@ -331,10 +331,10 @@ class FinancialGuaranteeType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount
      * @return self
      */
-    public function setLiabilityAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount = null)
+    public function setLiabilityAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LiabilityAmount $liabilityAmount = null)
     {
         $this->liabilityAmount = $liabilityAmount;
         return $this;
@@ -352,7 +352,7 @@ class FinancialGuaranteeType
      *  Rate
      *  Rate. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate
      */
     public function getAmountRate()
     {
@@ -371,10 +371,10 @@ class FinancialGuaranteeType
      *  Rate
      *  Rate. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate
      * @return self
      */
-    public function setAmountRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate = null)
+    public function setAmountRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AmountRate $amountRate = null)
     {
         $this->amountRate = $amountRate;
         return $this;
@@ -393,7 +393,7 @@ class FinancialGuaranteeType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod
      */
     public function getConstitutionPeriod()
     {
@@ -413,10 +413,10 @@ class FinancialGuaranteeType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod
      * @return self
      */
-    public function setConstitutionPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod = null)
+    public function setConstitutionPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ConstitutionPeriod $constitutionPeriod = null)
     {
         $this->constitutionPeriod = $constitutionPeriod;
         return $this;

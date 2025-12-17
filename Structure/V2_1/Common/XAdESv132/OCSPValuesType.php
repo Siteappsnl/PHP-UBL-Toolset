@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OCSPValuesType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class OCSPValuesType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedOCSPValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedOCSPValue
      */
     private $encapsulatedOCSPValue = [
         
@@ -21,9 +21,9 @@ class OCSPValuesType
      * Adds as encapsulatedOCSPValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue
      */
-    public function addToEncapsulatedOCSPValue(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue)
+    public function addToEncapsulatedOCSPValue(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedOCSPValue)
     {
         $this->encapsulatedOCSPValue[] = $encapsulatedOCSPValue;
         return $this;
@@ -54,7 +54,7 @@ class OCSPValuesType
     /**
      * Gets as encapsulatedOCSPValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getEncapsulatedOCSPValue()
     {
@@ -64,7 +64,7 @@ class OCSPValuesType
     /**
      * Sets a new encapsulatedOCSPValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedOCSPValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedOCSPValue
      * @return self
      */
     public function setEncapsulatedOCSPValue(array $encapsulatedOCSPValue)

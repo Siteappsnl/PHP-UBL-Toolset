@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TemperatureType
@@ -23,7 +23,7 @@ class TemperatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
      */
     private $attributeID = null;
 
@@ -37,7 +37,7 @@ class TemperatureType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
      */
     private $measure = null;
 
@@ -52,7 +52,7 @@ class TemperatureType
      *  Text. Type
      *  at sea level
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -70,7 +70,7 @@ class TemperatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID
      */
     public function getAttributeID()
     {
@@ -89,10 +89,10 @@ class TemperatureType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID
      * @return self
      */
-    public function setAttributeID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID)
+    public function setAttributeID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AttributeID $attributeID)
     {
         $this->attributeID = $attributeID;
         return $this;
@@ -110,7 +110,7 @@ class TemperatureType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure
      */
     public function getMeasure()
     {
@@ -129,10 +129,10 @@ class TemperatureType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure
      * @return self
      */
-    public function setMeasure(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure)
+    public function setMeasure(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Measure $measure)
     {
         $this->measure = $measure;
         return $this;
@@ -152,9 +152,9 @@ class TemperatureType
      *  at sea level
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -215,7 +215,7 @@ class TemperatureType
      *  Text. Type
      *  at sea level
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -235,7 +235,7 @@ class TemperatureType
      *  Text. Type
      *  at sea level
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

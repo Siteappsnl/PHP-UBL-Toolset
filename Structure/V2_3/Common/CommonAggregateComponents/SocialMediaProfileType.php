@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing SocialMediaProfileType
@@ -16,7 +16,7 @@ class SocialMediaProfileType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  FB
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class SocialMediaProfileType
      *  Name. Type
      *  Facebook
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -61,7 +61,7 @@ class SocialMediaProfileType
      *  Code. Type
      *  BusinessNetwork, SocialNetwork, ...
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode
      */
     private $socialMediaTypeCode = null;
 
@@ -76,7 +76,7 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  https://www.facebook.com/oasis.open/
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -86,9 +86,9 @@ class SocialMediaProfileType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -125,7 +125,7 @@ class SocialMediaProfileType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -137,7 +137,7 @@ class SocialMediaProfileType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -159,7 +159,7 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  FB
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -179,10 +179,10 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  FB
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -201,7 +201,7 @@ class SocialMediaProfileType
      *  Name. Type
      *  Facebook
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -221,10 +221,10 @@ class SocialMediaProfileType
      *  Name. Type
      *  Facebook
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -243,7 +243,7 @@ class SocialMediaProfileType
      *  Code. Type
      *  BusinessNetwork, SocialNetwork, ...
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode
      */
     public function getSocialMediaTypeCode()
     {
@@ -263,10 +263,10 @@ class SocialMediaProfileType
      *  Code. Type
      *  BusinessNetwork, SocialNetwork, ...
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode
      * @return self
      */
-    public function setSocialMediaTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode = null)
+    public function setSocialMediaTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SocialMediaTypeCode $socialMediaTypeCode = null)
     {
         $this->socialMediaTypeCode = $socialMediaTypeCode;
         return $this;
@@ -285,7 +285,7 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  https://www.facebook.com/oasis.open/
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -305,10 +305,10 @@ class SocialMediaProfileType
      *  Identifier. Type
      *  https://www.facebook.com/oasis.open/
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
+    public function setURI(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
     {
         $this->uRI = $uRI;
         return $this;

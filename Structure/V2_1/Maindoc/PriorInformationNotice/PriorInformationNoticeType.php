@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\PriorInformationNotice;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\PriorInformationNotice;
 
 /**
  * Class representing PriorInformationNoticeType
@@ -16,7 +16,7 @@ class PriorInformationNoticeType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -44,7 +44,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -58,7 +58,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -72,7 +72,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -86,7 +86,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -115,7 +115,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -129,7 +129,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      */
     private $contractFolderID = null;
 
@@ -171,7 +171,7 @@ class PriorInformationNoticeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -201,7 +201,7 @@ class PriorInformationNoticeType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -217,7 +217,7 @@ class PriorInformationNoticeType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -233,7 +233,7 @@ class PriorInformationNoticeType
      *  Contracting Party
      *  Contracting Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty
      */
     private $contractingParty = null;
 
@@ -248,7 +248,7 @@ class PriorInformationNoticeType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[] $originatorCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[] $originatorCustomerParty
      */
     private $originatorCustomerParty = [
         
@@ -265,7 +265,7 @@ class PriorInformationNoticeType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -279,7 +279,7 @@ class PriorInformationNoticeType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      */
     private $tenderingTerms = null;
 
@@ -293,7 +293,7 @@ class PriorInformationNoticeType
      *  Tendering Process
      *  Tendering Process
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
      */
     private $tenderingProcess = null;
 
@@ -307,7 +307,7 @@ class PriorInformationNoticeType
      *  Procurement Project
      *  Procurement Project
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      */
     private $procurementProject = null;
 
@@ -321,7 +321,7 @@ class PriorInformationNoticeType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      */
     private $procurementProjectLot = [
         
@@ -333,9 +333,9 @@ class PriorInformationNoticeType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -372,7 +372,7 @@ class PriorInformationNoticeType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -384,7 +384,7 @@ class PriorInformationNoticeType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -405,7 +405,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -424,10 +424,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -445,7 +445,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -464,10 +464,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -485,7 +485,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -504,10 +504,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -525,7 +525,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -544,10 +544,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -565,7 +565,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -584,10 +584,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -647,7 +647,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -666,10 +666,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -687,7 +687,7 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID
      */
     public function getContractFolderID()
     {
@@ -706,10 +706,10 @@ class PriorInformationNoticeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID
      * @return self
      */
-    public function setContractFolderID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID = null)
+    public function setContractFolderID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractFolderID $contractFolderID = null)
     {
         $this->contractFolderID = $contractFolderID;
         return $this;
@@ -808,9 +808,9 @@ class PriorInformationNoticeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -868,7 +868,7 @@ class PriorInformationNoticeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -887,7 +887,7 @@ class PriorInformationNoticeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -949,9 +949,9 @@ class PriorInformationNoticeType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1009,7 +1009,7 @@ class PriorInformationNoticeType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1028,7 +1028,7 @@ class PriorInformationNoticeType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1050,9 +1050,9 @@ class PriorInformationNoticeType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1110,7 +1110,7 @@ class PriorInformationNoticeType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1129,7 +1129,7 @@ class PriorInformationNoticeType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1150,7 +1150,7 @@ class PriorInformationNoticeType
      *  Contracting Party
      *  Contracting Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty
      */
     public function getContractingParty()
     {
@@ -1169,10 +1169,10 @@ class PriorInformationNoticeType
      *  Contracting Party
      *  Contracting Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty
      * @return self
      */
-    public function setContractingParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty)
+    public function setContractingParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ContractingParty $contractingParty)
     {
         $this->contractingParty = $contractingParty;
         return $this;
@@ -1192,9 +1192,9 @@ class PriorInformationNoticeType
      *  Customer Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty
      */
-    public function addToOriginatorCustomerParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty)
+    public function addToOriginatorCustomerParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty $originatorCustomerParty)
     {
         $this->originatorCustomerParty[] = $originatorCustomerParty;
         return $this;
@@ -1255,7 +1255,7 @@ class PriorInformationNoticeType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[]
      */
     public function getOriginatorCustomerParty()
     {
@@ -1275,7 +1275,7 @@ class PriorInformationNoticeType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[] $originatorCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorCustomerParty[] $originatorCustomerParty
      * @return self
      */
     public function setOriginatorCustomerParty(?array $originatorCustomerParty = null)
@@ -1297,7 +1297,7 @@ class PriorInformationNoticeType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1317,10 +1317,10 @@ class PriorInformationNoticeType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty = null)
+    public function setReceiverParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty = null)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1338,7 +1338,7 @@ class PriorInformationNoticeType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms
      */
     public function getTenderingTerms()
     {
@@ -1357,10 +1357,10 @@ class PriorInformationNoticeType
      *  Tendering Terms
      *  Tendering Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms
      * @return self
      */
-    public function setTenderingTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
+    public function setTenderingTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingTerms $tenderingTerms = null)
     {
         $this->tenderingTerms = $tenderingTerms;
         return $this;
@@ -1378,7 +1378,7 @@ class PriorInformationNoticeType
      *  Tendering Process
      *  Tendering Process
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess
      */
     public function getTenderingProcess()
     {
@@ -1397,10 +1397,10 @@ class PriorInformationNoticeType
      *  Tendering Process
      *  Tendering Process
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess
      * @return self
      */
-    public function setTenderingProcess(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess = null)
+    public function setTenderingProcess(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TenderingProcess $tenderingProcess = null)
     {
         $this->tenderingProcess = $tenderingProcess;
         return $this;
@@ -1418,7 +1418,7 @@ class PriorInformationNoticeType
      *  Procurement Project
      *  Procurement Project
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject
      */
     public function getProcurementProject()
     {
@@ -1437,10 +1437,10 @@ class PriorInformationNoticeType
      *  Procurement Project
      *  Procurement Project
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject
      * @return self
      */
-    public function setProcurementProject(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
+    public function setProcurementProject(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProject $procurementProject = null)
     {
         $this->procurementProject = $procurementProject;
         return $this;
@@ -1459,9 +1459,9 @@ class PriorInformationNoticeType
      *  Procurement Project Lot
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      */
-    public function addToProcurementProjectLot(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
+    public function addToProcurementProjectLot(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
     {
         $this->procurementProjectLot[] = $procurementProjectLot;
         return $this;
@@ -1519,7 +1519,7 @@ class PriorInformationNoticeType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[]
      */
     public function getProcurementProjectLot()
     {
@@ -1538,7 +1538,7 @@ class PriorInformationNoticeType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      * @return self
      */
     public function setProcurementProjectLot(?array $procurementProjectLot = null)

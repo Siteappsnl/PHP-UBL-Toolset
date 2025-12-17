@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\TextType;
+use Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\TextType;
 
 /**
  * Class representing ExtensionAgencyNameType

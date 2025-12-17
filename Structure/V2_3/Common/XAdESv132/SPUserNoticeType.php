@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing SPUserNoticeType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class SPUserNoticeType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef
      */
     private $noticeRef = null;
 
@@ -23,7 +23,7 @@ class SPUserNoticeType
     /**
      * Gets as noticeRef
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType
      */
     public function getNoticeRef()
     {
@@ -33,10 +33,10 @@ class SPUserNoticeType
     /**
      * Sets a new noticeRef
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef
      * @return self
      */
-    public function setNoticeRef(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef = null)
+    public function setNoticeRef(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\NoticeReferenceType $noticeRef = null)
     {
         $this->noticeRef = $noticeRef;
         return $this;

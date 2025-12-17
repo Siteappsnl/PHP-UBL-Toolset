@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemComparisonType
@@ -23,7 +23,7 @@ class ItemComparisonType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      */
     private $priceAmount = null;
 
@@ -38,7 +38,7 @@ class ItemComparisonType
      *  Quantity. Type
      *  per unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -54,7 +54,7 @@ class ItemComparisonType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
      */
     public function getPriceAmount()
     {
@@ -73,10 +73,10 @@ class ItemComparisonType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      * @return self
      */
-    public function setPriceAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount = null)
+    public function setPriceAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount = null)
     {
         $this->priceAmount = $priceAmount;
         return $this;
@@ -95,7 +95,7 @@ class ItemComparisonType
      *  Quantity. Type
      *  per unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -115,10 +115,10 @@ class ItemComparisonType
      *  Quantity. Type
      *  per unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;

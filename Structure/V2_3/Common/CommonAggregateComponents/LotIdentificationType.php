@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LotIdentificationType
@@ -16,7 +16,7 @@ class LotIdentificationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID
      */
     private $lotNumberID = null;
 
@@ -59,7 +59,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      */
     private $additionalItemProperty = [
         
@@ -71,9 +71,9 @@ class LotIdentificationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -110,7 +110,7 @@ class LotIdentificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -122,7 +122,7 @@ class LotIdentificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -143,7 +143,7 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID
      */
     public function getLotNumberID()
     {
@@ -162,10 +162,10 @@ class LotIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID
      * @return self
      */
-    public function setLotNumberID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID = null)
+    public function setLotNumberID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LotNumberID $lotNumberID = null)
     {
         $this->lotNumberID = $lotNumberID;
         return $this;
@@ -225,9 +225,9 @@ class LotIdentificationType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty
      */
-    public function addToAdditionalItemProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
+    public function addToAdditionalItemProperty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty $additionalItemProperty)
     {
         $this->additionalItemProperty[] = $additionalItemProperty;
         return $this;
@@ -288,7 +288,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[]
      */
     public function getAdditionalItemProperty()
     {
@@ -308,7 +308,7 @@ class LotIdentificationType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalItemProperty[] $additionalItemProperty
      * @return self
      */
     public function setAdditionalItemProperty(?array $additionalItemProperty = null)

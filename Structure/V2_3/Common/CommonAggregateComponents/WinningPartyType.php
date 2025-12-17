@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing WinningPartyType
@@ -16,7 +16,7 @@ class WinningPartyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank
      */
     private $rank = null;
 
@@ -44,7 +44,7 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -54,9 +54,9 @@ class WinningPartyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -93,7 +93,7 @@ class WinningPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -105,7 +105,7 @@ class WinningPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -126,7 +126,7 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank
      */
     public function getRank()
     {
@@ -145,10 +145,10 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank
      * @return self
      */
-    public function setRank(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank = null)
+    public function setRank(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Rank $rank = null)
     {
         $this->rank = $rank;
         return $this;
@@ -166,7 +166,7 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -185,10 +185,10 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;

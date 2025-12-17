@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportationSegmentType
@@ -24,7 +24,7 @@ class TransportationSegmentType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      */
     private $sequenceNumeric = null;
 
@@ -38,7 +38,7 @@ class TransportationSegmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID
      */
     private $transportExecutionPlanReferenceID = null;
 
@@ -52,7 +52,7 @@ class TransportationSegmentType
      *  Transportation Service
      *  Transportation Service
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService
      */
     private $transportationService = null;
 
@@ -67,7 +67,7 @@ class TransportationSegmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty
      */
     private $transportServiceProviderParty = null;
 
@@ -82,7 +82,7 @@ class TransportationSegmentType
      *  Consignment
      *  Consignment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment
      */
     private $referencedConsignment = null;
 
@@ -96,7 +96,7 @@ class TransportationSegmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[] $shipmentStage
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[] $shipmentStage
      */
     private $shipmentStage = [
         
@@ -115,7 +115,7 @@ class TransportationSegmentType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
      */
     public function getSequenceNumeric()
     {
@@ -135,10 +135,10 @@ class TransportationSegmentType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      * @return self
      */
-    public function setSequenceNumeric(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
+    public function setSequenceNumeric(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
     {
         $this->sequenceNumeric = $sequenceNumeric;
         return $this;
@@ -156,7 +156,7 @@ class TransportationSegmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID
      */
     public function getTransportExecutionPlanReferenceID()
     {
@@ -175,10 +175,10 @@ class TransportationSegmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID
      * @return self
      */
-    public function setTransportExecutionPlanReferenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID = null)
+    public function setTransportExecutionPlanReferenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportExecutionPlanReferenceID $transportExecutionPlanReferenceID = null)
     {
         $this->transportExecutionPlanReferenceID = $transportExecutionPlanReferenceID;
         return $this;
@@ -196,7 +196,7 @@ class TransportationSegmentType
      *  Transportation Service
      *  Transportation Service
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService
      */
     public function getTransportationService()
     {
@@ -215,10 +215,10 @@ class TransportationSegmentType
      *  Transportation Service
      *  Transportation Service
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService
      * @return self
      */
-    public function setTransportationService(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService)
+    public function setTransportationService(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportationService $transportationService)
     {
         $this->transportationService = $transportationService;
         return $this;
@@ -237,7 +237,7 @@ class TransportationSegmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty
      */
     public function getTransportServiceProviderParty()
     {
@@ -257,10 +257,10 @@ class TransportationSegmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty
      * @return self
      */
-    public function setTransportServiceProviderParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty)
+    public function setTransportServiceProviderParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportServiceProviderParty $transportServiceProviderParty)
     {
         $this->transportServiceProviderParty = $transportServiceProviderParty;
         return $this;
@@ -279,7 +279,7 @@ class TransportationSegmentType
      *  Consignment
      *  Consignment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment
      */
     public function getReferencedConsignment()
     {
@@ -299,10 +299,10 @@ class TransportationSegmentType
      *  Consignment
      *  Consignment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment
      * @return self
      */
-    public function setReferencedConsignment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment = null)
+    public function setReferencedConsignment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReferencedConsignment $referencedConsignment = null)
     {
         $this->referencedConsignment = $referencedConsignment;
         return $this;
@@ -321,9 +321,9 @@ class TransportationSegmentType
      *  Shipment Stage
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage $shipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage $shipmentStage
      */
-    public function addToShipmentStage(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage $shipmentStage)
+    public function addToShipmentStage(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage $shipmentStage)
     {
         $this->shipmentStage[] = $shipmentStage;
         return $this;
@@ -381,7 +381,7 @@ class TransportationSegmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[]
      */
     public function getShipmentStage()
     {
@@ -400,7 +400,7 @@ class TransportationSegmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[] $shipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ShipmentStage[] $shipmentStage
      * @return self
      */
     public function setShipmentStage(?array $shipmentStage = null)

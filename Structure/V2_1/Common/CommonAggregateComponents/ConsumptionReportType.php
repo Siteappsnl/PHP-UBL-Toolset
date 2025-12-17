@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionReportType
@@ -24,7 +24,7 @@ class ConsumptionReportType
      *  Identifier. Type
      *  n/a
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class ConsumptionReportType
      *  Text. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      */
     private $consumptionType = null;
 
@@ -54,7 +54,7 @@ class ConsumptionReportType
      *  Code. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      */
     private $consumptionTypeCode = null;
 
@@ -69,7 +69,7 @@ class ConsumptionReportType
      *  Text. Type
      *  This report contain the latest year consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -87,7 +87,7 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20479.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
      */
     private $totalConsumedQuantity = null;
 
@@ -103,7 +103,7 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20000.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity
      */
     private $basicConsumedQuantity = null;
 
@@ -119,7 +119,7 @@ class ConsumptionReportType
      *  Numeric. Type
      *  4.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric
      */
     private $residentOccupantsNumeric = null;
 
@@ -135,7 +135,7 @@ class ConsumptionReportType
      *  Code. Type
      *  B
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode
      */
     private $consumersEnergyLevelCode = null;
 
@@ -151,7 +151,7 @@ class ConsumptionReportType
      *  Text. Type
      *  Middel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel
      */
     private $consumersEnergyLevel = null;
 
@@ -166,7 +166,7 @@ class ConsumptionReportType
      *  Text. Type
      *  House
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType
      */
     private $residenceType = null;
 
@@ -181,7 +181,7 @@ class ConsumptionReportType
      *  Code. Type
      *  House
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode
      */
     private $residenceTypeCode = null;
 
@@ -196,7 +196,7 @@ class ConsumptionReportType
      *  Text. Type
      *  District heating
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType
      */
     private $heatingType = null;
 
@@ -211,7 +211,7 @@ class ConsumptionReportType
      *  Code. Type
      *  DistrictHeating
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode
      */
     private $heatingTypeCode = null;
 
@@ -225,7 +225,7 @@ class ConsumptionReportType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -240,7 +240,7 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference
      */
     private $guidanceDocumentReference = null;
 
@@ -254,7 +254,7 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
     private $documentReference = null;
 
@@ -268,7 +268,7 @@ class ConsumptionReportType
      *  Consumption Report Reference
      *  Consumption Report Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[] $consumptionReportReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[] $consumptionReportReference
      */
     private $consumptionReportReference = [
         
@@ -284,7 +284,7 @@ class ConsumptionReportType
      *  Consumption History
      *  Consumption History
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[] $consumptionHistory
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[] $consumptionHistory
      */
     private $consumptionHistory = [
         
@@ -303,7 +303,7 @@ class ConsumptionReportType
      *  Identifier. Type
      *  n/a
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -323,10 +323,10 @@ class ConsumptionReportType
      *  Identifier. Type
      *  n/a
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -345,7 +345,7 @@ class ConsumptionReportType
      *  Text. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
      */
     public function getConsumptionType()
     {
@@ -365,10 +365,10 @@ class ConsumptionReportType
      *  Text. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      * @return self
      */
-    public function setConsumptionType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
+    public function setConsumptionType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
     {
         $this->consumptionType = $consumptionType;
         return $this;
@@ -387,7 +387,7 @@ class ConsumptionReportType
      *  Code. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
      */
     public function getConsumptionTypeCode()
     {
@@ -407,10 +407,10 @@ class ConsumptionReportType
      *  Code. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      * @return self
      */
-    public function setConsumptionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
+    public function setConsumptionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
     {
         $this->consumptionTypeCode = $consumptionTypeCode;
         return $this;
@@ -430,9 +430,9 @@ class ConsumptionReportType
      *  This report contain the latest year consumption
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -493,7 +493,7 @@ class ConsumptionReportType
      *  Text. Type
      *  This report contain the latest year consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -513,7 +513,7 @@ class ConsumptionReportType
      *  Text. Type
      *  This report contain the latest year consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -536,7 +536,7 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20479.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity
      */
     public function getTotalConsumedQuantity()
     {
@@ -557,10 +557,10 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20479.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
      * @return self
      */
-    public function setTotalConsumedQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity = null)
+    public function setTotalConsumedQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity = null)
     {
         $this->totalConsumedQuantity = $totalConsumedQuantity;
         return $this;
@@ -580,7 +580,7 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20000.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity
      */
     public function getBasicConsumedQuantity()
     {
@@ -601,10 +601,10 @@ class ConsumptionReportType
      *  Quantity. Type
      *  20000.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity
      * @return self
      */
-    public function setBasicConsumedQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity = null)
+    public function setBasicConsumedQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BasicConsumedQuantity $basicConsumedQuantity = null)
     {
         $this->basicConsumedQuantity = $basicConsumedQuantity;
         return $this;
@@ -624,7 +624,7 @@ class ConsumptionReportType
      *  Numeric. Type
      *  4.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric
      */
     public function getResidentOccupantsNumeric()
     {
@@ -645,10 +645,10 @@ class ConsumptionReportType
      *  Numeric. Type
      *  4.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric
      * @return self
      */
-    public function setResidentOccupantsNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric = null)
+    public function setResidentOccupantsNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidentOccupantsNumeric $residentOccupantsNumeric = null)
     {
         $this->residentOccupantsNumeric = $residentOccupantsNumeric;
         return $this;
@@ -668,7 +668,7 @@ class ConsumptionReportType
      *  Code. Type
      *  B
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode
      */
     public function getConsumersEnergyLevelCode()
     {
@@ -689,10 +689,10 @@ class ConsumptionReportType
      *  Code. Type
      *  B
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode
      * @return self
      */
-    public function setConsumersEnergyLevelCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode = null)
+    public function setConsumersEnergyLevelCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevelCode $consumersEnergyLevelCode = null)
     {
         $this->consumersEnergyLevelCode = $consumersEnergyLevelCode;
         return $this;
@@ -712,7 +712,7 @@ class ConsumptionReportType
      *  Text. Type
      *  Middel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel
      */
     public function getConsumersEnergyLevel()
     {
@@ -733,10 +733,10 @@ class ConsumptionReportType
      *  Text. Type
      *  Middel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel
      * @return self
      */
-    public function setConsumersEnergyLevel(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel = null)
+    public function setConsumersEnergyLevel(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumersEnergyLevel $consumersEnergyLevel = null)
     {
         $this->consumersEnergyLevel = $consumersEnergyLevel;
         return $this;
@@ -755,7 +755,7 @@ class ConsumptionReportType
      *  Text. Type
      *  House
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType
      */
     public function getResidenceType()
     {
@@ -775,10 +775,10 @@ class ConsumptionReportType
      *  Text. Type
      *  House
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType
      * @return self
      */
-    public function setResidenceType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType = null)
+    public function setResidenceType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceType $residenceType = null)
     {
         $this->residenceType = $residenceType;
         return $this;
@@ -797,7 +797,7 @@ class ConsumptionReportType
      *  Code. Type
      *  House
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode
      */
     public function getResidenceTypeCode()
     {
@@ -817,10 +817,10 @@ class ConsumptionReportType
      *  Code. Type
      *  House
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode
      * @return self
      */
-    public function setResidenceTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode = null)
+    public function setResidenceTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ResidenceTypeCode $residenceTypeCode = null)
     {
         $this->residenceTypeCode = $residenceTypeCode;
         return $this;
@@ -839,7 +839,7 @@ class ConsumptionReportType
      *  Text. Type
      *  District heating
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType
      */
     public function getHeatingType()
     {
@@ -859,10 +859,10 @@ class ConsumptionReportType
      *  Text. Type
      *  District heating
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType
      * @return self
      */
-    public function setHeatingType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType = null)
+    public function setHeatingType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingType $heatingType = null)
     {
         $this->heatingType = $heatingType;
         return $this;
@@ -881,7 +881,7 @@ class ConsumptionReportType
      *  Code. Type
      *  DistrictHeating
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode
      */
     public function getHeatingTypeCode()
     {
@@ -901,10 +901,10 @@ class ConsumptionReportType
      *  Code. Type
      *  DistrictHeating
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode
      * @return self
      */
-    public function setHeatingTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode = null)
+    public function setHeatingTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HeatingTypeCode $heatingTypeCode = null)
     {
         $this->heatingTypeCode = $heatingTypeCode;
         return $this;
@@ -922,7 +922,7 @@ class ConsumptionReportType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -941,10 +941,10 @@ class ConsumptionReportType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -963,7 +963,7 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference
      */
     public function getGuidanceDocumentReference()
     {
@@ -983,10 +983,10 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference
      * @return self
      */
-    public function setGuidanceDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference = null)
+    public function setGuidanceDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\GuidanceDocumentReference $guidanceDocumentReference = null)
     {
         $this->guidanceDocumentReference = $guidanceDocumentReference;
         return $this;
@@ -1004,7 +1004,7 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference
      */
     public function getDocumentReference()
     {
@@ -1023,10 +1023,10 @@ class ConsumptionReportType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      * @return self
      */
-    public function setDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
+    public function setDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference = null)
     {
         $this->documentReference = $documentReference;
         return $this;
@@ -1045,9 +1045,9 @@ class ConsumptionReportType
      *  Consumption Report Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference $consumptionReportReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference $consumptionReportReference
      */
-    public function addToConsumptionReportReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference $consumptionReportReference)
+    public function addToConsumptionReportReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference $consumptionReportReference)
     {
         $this->consumptionReportReference[] = $consumptionReportReference;
         return $this;
@@ -1105,7 +1105,7 @@ class ConsumptionReportType
      *  Consumption Report Reference
      *  Consumption Report Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[]
      */
     public function getConsumptionReportReference()
     {
@@ -1124,7 +1124,7 @@ class ConsumptionReportType
      *  Consumption Report Reference
      *  Consumption Report Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[] $consumptionReportReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionReportReference[] $consumptionReportReference
      * @return self
      */
     public function setConsumptionReportReference(?array $consumptionReportReference = null)
@@ -1146,9 +1146,9 @@ class ConsumptionReportType
      *  Consumption History
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory $consumptionHistory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory $consumptionHistory
      */
-    public function addToConsumptionHistory(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory $consumptionHistory)
+    public function addToConsumptionHistory(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory $consumptionHistory)
     {
         $this->consumptionHistory[] = $consumptionHistory;
         return $this;
@@ -1206,7 +1206,7 @@ class ConsumptionReportType
      *  Consumption History
      *  Consumption History
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[]
      */
     public function getConsumptionHistory()
     {
@@ -1225,7 +1225,7 @@ class ConsumptionReportType
      *  Consumption History
      *  Consumption History
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[] $consumptionHistory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionHistory[] $consumptionHistory
      * @return self
      */
     public function setConsumptionHistory(?array $consumptionHistory = null)

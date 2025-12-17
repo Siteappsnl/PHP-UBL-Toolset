@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DigitalProcessType
@@ -17,7 +17,7 @@ class DigitalProcessType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DigitalProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class DigitalProcessType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -62,7 +62,7 @@ class DigitalProcessType
      *  Identifier. Type
      *  urn:www.cenbii.eu:profile:bii05:ver2.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class DigitalProcessType
      *  Digital Collaboration
      *  Digital Collaboration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[] $digitalCollaboration
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[] $digitalCollaboration
      */
     private $digitalCollaboration = [
         
@@ -93,7 +93,7 @@ class DigitalProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
      */
     private $certificationDocumentReference = [
         
@@ -105,9 +105,9 @@ class DigitalProcessType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -144,7 +144,7 @@ class DigitalProcessType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -156,7 +156,7 @@ class DigitalProcessType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -177,7 +177,7 @@ class DigitalProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -196,10 +196,10 @@ class DigitalProcessType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -218,9 +218,9 @@ class DigitalProcessType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -278,7 +278,7 @@ class DigitalProcessType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -297,7 +297,7 @@ class DigitalProcessType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -319,7 +319,7 @@ class DigitalProcessType
      *  Identifier. Type
      *  urn:www.cenbii.eu:profile:bii05:ver2.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -339,10 +339,10 @@ class DigitalProcessType
      *  Identifier. Type
      *  urn:www.cenbii.eu:profile:bii05:ver2.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -361,9 +361,9 @@ class DigitalProcessType
      *  Digital Collaboration
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration $digitalCollaboration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration $digitalCollaboration
      */
-    public function addToDigitalCollaboration(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration $digitalCollaboration)
+    public function addToDigitalCollaboration(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration $digitalCollaboration)
     {
         $this->digitalCollaboration[] = $digitalCollaboration;
         return $this;
@@ -421,7 +421,7 @@ class DigitalProcessType
      *  Digital Collaboration
      *  Digital Collaboration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[]
      */
     public function getDigitalCollaboration()
     {
@@ -440,7 +440,7 @@ class DigitalProcessType
      *  Digital Collaboration
      *  Digital Collaboration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[] $digitalCollaboration
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCollaboration[] $digitalCollaboration
      * @return self
      */
     public function setDigitalCollaboration(?array $digitalCollaboration = null)
@@ -463,9 +463,9 @@ class DigitalProcessType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference
      */
-    public function addToCertificationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference)
+    public function addToCertificationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference)
     {
         $this->certificationDocumentReference[] = $certificationDocumentReference;
         return $this;
@@ -526,7 +526,7 @@ class DigitalProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[]
      */
     public function getCertificationDocumentReference()
     {
@@ -546,7 +546,7 @@ class DigitalProcessType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
      * @return self
      */
     public function setCertificationDocumentReference(?array $certificationDocumentReference = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\AttachedDocument;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\AttachedDocument;
 
 /**
  * Class representing AttachedDocumentType
@@ -16,7 +16,7 @@ class AttachedDocumentType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -75,7 +75,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -89,7 +89,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -103,7 +103,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -145,7 +145,7 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -161,7 +161,7 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      */
     private $documentTypeCode = null;
 
@@ -175,7 +175,7 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType
      */
     private $documentType = null;
 
@@ -190,7 +190,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID
      */
     private $parentDocumentID = null;
 
@@ -205,7 +205,7 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode
      */
     private $parentDocumentTypeCode = null;
 
@@ -221,7 +221,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  1.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID
      */
     private $parentDocumentVersionID = null;
 
@@ -235,7 +235,7 @@ class AttachedDocumentType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -252,7 +252,7 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -267,7 +267,7 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -281,7 +281,7 @@ class AttachedDocumentType
      *  Attachment
      *  Attachment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment
      */
     private $attachment = null;
 
@@ -296,7 +296,7 @@ class AttachedDocumentType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[] $parentDocumentLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[] $parentDocumentLineReference
      */
     private $parentDocumentLineReference = [
         
@@ -308,9 +308,9 @@ class AttachedDocumentType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -347,7 +347,7 @@ class AttachedDocumentType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -359,7 +359,7 @@ class AttachedDocumentType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -381,7 +381,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -401,10 +401,10 @@ class AttachedDocumentType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -423,7 +423,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -443,10 +443,10 @@ class AttachedDocumentType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -465,7 +465,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -485,10 +485,10 @@ class AttachedDocumentType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -506,7 +506,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -525,10 +525,10 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -546,7 +546,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -565,10 +565,10 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -586,7 +586,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -605,10 +605,10 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -707,9 +707,9 @@ class AttachedDocumentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -767,7 +767,7 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -786,7 +786,7 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -807,7 +807,7 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode
      */
     public function getDocumentTypeCode()
     {
@@ -826,10 +826,10 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      * @return self
      */
-    public function setDocumentTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
+    public function setDocumentTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
     {
         $this->documentTypeCode = $documentTypeCode;
         return $this;
@@ -847,7 +847,7 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType
      */
     public function getDocumentType()
     {
@@ -866,10 +866,10 @@ class AttachedDocumentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType
      * @return self
      */
-    public function setDocumentType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType = null)
+    public function setDocumentType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentType $documentType = null)
     {
         $this->documentType = $documentType;
         return $this;
@@ -888,7 +888,7 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID
      */
     public function getParentDocumentID()
     {
@@ -908,10 +908,10 @@ class AttachedDocumentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID
      * @return self
      */
-    public function setParentDocumentID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID)
+    public function setParentDocumentID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentID $parentDocumentID)
     {
         $this->parentDocumentID = $parentDocumentID;
         return $this;
@@ -930,7 +930,7 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode
      */
     public function getParentDocumentTypeCode()
     {
@@ -950,10 +950,10 @@ class AttachedDocumentType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode
      * @return self
      */
-    public function setParentDocumentTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode = null)
+    public function setParentDocumentTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentTypeCode $parentDocumentTypeCode = null)
     {
         $this->parentDocumentTypeCode = $parentDocumentTypeCode;
         return $this;
@@ -973,7 +973,7 @@ class AttachedDocumentType
      *  Identifier. Type
      *  1.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID
      */
     public function getParentDocumentVersionID()
     {
@@ -994,10 +994,10 @@ class AttachedDocumentType
      *  Identifier. Type
      *  1.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID
      * @return self
      */
-    public function setParentDocumentVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID = null)
+    public function setParentDocumentVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentVersionID $parentDocumentVersionID = null)
     {
         $this->parentDocumentVersionID = $parentDocumentVersionID;
         return $this;
@@ -1016,9 +1016,9 @@ class AttachedDocumentType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1076,7 +1076,7 @@ class AttachedDocumentType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1095,7 +1095,7 @@ class AttachedDocumentType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1117,7 +1117,7 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1137,10 +1137,10 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty)
+    public function setSenderParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1159,7 +1159,7 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1179,10 +1179,10 @@ class AttachedDocumentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1200,7 +1200,7 @@ class AttachedDocumentType
      *  Attachment
      *  Attachment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment
      */
     public function getAttachment()
     {
@@ -1219,10 +1219,10 @@ class AttachedDocumentType
      *  Attachment
      *  Attachment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment
      * @return self
      */
-    public function setAttachment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment)
+    public function setAttachment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Attachment $attachment)
     {
         $this->attachment = $attachment;
         return $this;
@@ -1242,9 +1242,9 @@ class AttachedDocumentType
      *  Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference $parentDocumentLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference $parentDocumentLineReference
      */
-    public function addToParentDocumentLineReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference $parentDocumentLineReference)
+    public function addToParentDocumentLineReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference $parentDocumentLineReference)
     {
         $this->parentDocumentLineReference[] = $parentDocumentLineReference;
         return $this;
@@ -1305,7 +1305,7 @@ class AttachedDocumentType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[]
      */
     public function getParentDocumentLineReference()
     {
@@ -1325,7 +1325,7 @@ class AttachedDocumentType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[] $parentDocumentLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentLineReference[] $parentDocumentLineReference
      * @return self
      */
     public function setParentDocumentLineReference(?array $parentDocumentLineReference = null)

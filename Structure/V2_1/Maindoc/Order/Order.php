@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\Order;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\Order;
 
 /**
  * Class representing Order

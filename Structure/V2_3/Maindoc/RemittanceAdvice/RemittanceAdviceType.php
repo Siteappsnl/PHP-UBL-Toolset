@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\RemittanceAdvice;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\RemittanceAdvice;
 
 /**
  * Class representing RemittanceAdviceType
@@ -16,7 +16,7 @@ class RemittanceAdviceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -119,7 +119,7 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -161,7 +161,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -179,7 +179,7 @@ class RemittanceAdviceType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      */
     private $documentCurrencyCode = null;
 
@@ -194,7 +194,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount
      */
     private $totalDebitAmount = null;
 
@@ -209,7 +209,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount
      */
     private $totalCreditAmount = null;
 
@@ -224,7 +224,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount
      */
     private $totalPaymentAmount = null;
 
@@ -238,7 +238,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference
      */
     private $paymentOrderReference = null;
 
@@ -253,7 +253,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference
      */
     private $payerReference = null;
 
@@ -268,7 +268,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
      */
     private $invoicingPartyReference = null;
 
@@ -282,7 +282,7 @@ class RemittanceAdviceType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      */
     private $lineCountNumeric = null;
 
@@ -297,7 +297,7 @@ class RemittanceAdviceType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
      */
     private $invoicePeriod = [
         
@@ -313,7 +313,7 @@ class RemittanceAdviceType
      *  Billing Reference
      *  Billing Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
      */
     private $billingReference = null;
 
@@ -328,7 +328,7 @@ class RemittanceAdviceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -344,7 +344,7 @@ class RemittanceAdviceType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -361,7 +361,7 @@ class RemittanceAdviceType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      */
     private $accountingCustomerParty = null;
 
@@ -376,7 +376,7 @@ class RemittanceAdviceType
      *  Supplier Party
      *  Supplier Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
      */
     private $accountingSupplierParty = null;
 
@@ -391,7 +391,7 @@ class RemittanceAdviceType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
      */
     private $payeeParty = null;
 
@@ -405,7 +405,7 @@ class RemittanceAdviceType
      *  Payment Means
      *  Payment Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
      */
     private $paymentMeans = null;
 
@@ -419,7 +419,7 @@ class RemittanceAdviceType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -435,7 +435,7 @@ class RemittanceAdviceType
      *  Remittance Advice Line
      *  Remittance Advice Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[] $remittanceAdviceLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[] $remittanceAdviceLine
      */
     private $remittanceAdviceLine = [
         
@@ -447,9 +447,9 @@ class RemittanceAdviceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -486,7 +486,7 @@ class RemittanceAdviceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -498,7 +498,7 @@ class RemittanceAdviceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -520,7 +520,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -540,10 +540,10 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -562,7 +562,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -582,10 +582,10 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -604,7 +604,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -624,10 +624,10 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -646,7 +646,7 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -666,10 +666,10 @@ class RemittanceAdviceType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -687,7 +687,7 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -706,10 +706,10 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -769,7 +769,7 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -788,10 +788,10 @@ class RemittanceAdviceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -890,9 +890,9 @@ class RemittanceAdviceType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -950,7 +950,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -969,7 +969,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -992,7 +992,7 @@ class RemittanceAdviceType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode
      */
     public function getDocumentCurrencyCode()
     {
@@ -1013,10 +1013,10 @@ class RemittanceAdviceType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      * @return self
      */
-    public function setDocumentCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode = null)
+    public function setDocumentCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode = null)
     {
         $this->documentCurrencyCode = $documentCurrencyCode;
         return $this;
@@ -1035,7 +1035,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount
      */
     public function getTotalDebitAmount()
     {
@@ -1055,10 +1055,10 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount
      * @return self
      */
-    public function setTotalDebitAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount = null)
+    public function setTotalDebitAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalDebitAmount $totalDebitAmount = null)
     {
         $this->totalDebitAmount = $totalDebitAmount;
         return $this;
@@ -1077,7 +1077,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount
      */
     public function getTotalCreditAmount()
     {
@@ -1097,10 +1097,10 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount
      * @return self
      */
-    public function setTotalCreditAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount = null)
+    public function setTotalCreditAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalCreditAmount $totalCreditAmount = null)
     {
         $this->totalCreditAmount = $totalCreditAmount;
         return $this;
@@ -1119,7 +1119,7 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount
      */
     public function getTotalPaymentAmount()
     {
@@ -1139,10 +1139,10 @@ class RemittanceAdviceType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount
      * @return self
      */
-    public function setTotalPaymentAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount = null)
+    public function setTotalPaymentAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalPaymentAmount $totalPaymentAmount = null)
     {
         $this->totalPaymentAmount = $totalPaymentAmount;
         return $this;
@@ -1160,7 +1160,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference
      */
     public function getPaymentOrderReference()
     {
@@ -1179,10 +1179,10 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference
      * @return self
      */
-    public function setPaymentOrderReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference = null)
+    public function setPaymentOrderReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentOrderReference $paymentOrderReference = null)
     {
         $this->paymentOrderReference = $paymentOrderReference;
         return $this;
@@ -1201,7 +1201,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference
      */
     public function getPayerReference()
     {
@@ -1221,10 +1221,10 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference
      * @return self
      */
-    public function setPayerReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference = null)
+    public function setPayerReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayerReference $payerReference = null)
     {
         $this->payerReference = $payerReference;
         return $this;
@@ -1243,7 +1243,7 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference
      */
     public function getInvoicingPartyReference()
     {
@@ -1263,10 +1263,10 @@ class RemittanceAdviceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
      * @return self
      */
-    public function setInvoicingPartyReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference = null)
+    public function setInvoicingPartyReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference = null)
     {
         $this->invoicingPartyReference = $invoicingPartyReference;
         return $this;
@@ -1284,7 +1284,7 @@ class RemittanceAdviceType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric
      */
     public function getLineCountNumeric()
     {
@@ -1303,10 +1303,10 @@ class RemittanceAdviceType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric
      * @return self
      */
-    public function setLineCountNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
+    public function setLineCountNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineCountNumeric $lineCountNumeric = null)
     {
         $this->lineCountNumeric = $lineCountNumeric;
         return $this;
@@ -1326,9 +1326,9 @@ class RemittanceAdviceType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod
      */
-    public function addToInvoicePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod)
+    public function addToInvoicePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod $invoicePeriod)
     {
         $this->invoicePeriod[] = $invoicePeriod;
         return $this;
@@ -1389,7 +1389,7 @@ class RemittanceAdviceType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[]
      */
     public function getInvoicePeriod()
     {
@@ -1409,7 +1409,7 @@ class RemittanceAdviceType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InvoicePeriod[] $invoicePeriod
      * @return self
      */
     public function setInvoicePeriod(?array $invoicePeriod = null)
@@ -1430,7 +1430,7 @@ class RemittanceAdviceType
      *  Billing Reference
      *  Billing Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference
      */
     public function getBillingReference()
     {
@@ -1449,10 +1449,10 @@ class RemittanceAdviceType
      *  Billing Reference
      *  Billing Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference
      * @return self
      */
-    public function setBillingReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference = null)
+    public function setBillingReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BillingReference $billingReference = null)
     {
         $this->billingReference = $billingReference;
         return $this;
@@ -1472,9 +1472,9 @@ class RemittanceAdviceType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -1535,7 +1535,7 @@ class RemittanceAdviceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -1555,7 +1555,7 @@ class RemittanceAdviceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -1577,9 +1577,9 @@ class RemittanceAdviceType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1637,7 +1637,7 @@ class RemittanceAdviceType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1656,7 +1656,7 @@ class RemittanceAdviceType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1678,7 +1678,7 @@ class RemittanceAdviceType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty
      */
     public function getAccountingCustomerParty()
     {
@@ -1698,10 +1698,10 @@ class RemittanceAdviceType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty
      * @return self
      */
-    public function setAccountingCustomerParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty)
+    public function setAccountingCustomerParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingCustomerParty $accountingCustomerParty)
     {
         $this->accountingCustomerParty = $accountingCustomerParty;
         return $this;
@@ -1720,7 +1720,7 @@ class RemittanceAdviceType
      *  Supplier Party
      *  Supplier Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty
      */
     public function getAccountingSupplierParty()
     {
@@ -1740,10 +1740,10 @@ class RemittanceAdviceType
      *  Supplier Party
      *  Supplier Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty
      * @return self
      */
-    public function setAccountingSupplierParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty)
+    public function setAccountingSupplierParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingSupplierParty $accountingSupplierParty)
     {
         $this->accountingSupplierParty = $accountingSupplierParty;
         return $this;
@@ -1762,7 +1762,7 @@ class RemittanceAdviceType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty
      */
     public function getPayeeParty()
     {
@@ -1782,10 +1782,10 @@ class RemittanceAdviceType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty
      * @return self
      */
-    public function setPayeeParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty = null)
+    public function setPayeeParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeParty $payeeParty = null)
     {
         $this->payeeParty = $payeeParty;
         return $this;
@@ -1803,7 +1803,7 @@ class RemittanceAdviceType
      *  Payment Means
      *  Payment Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans
      */
     public function getPaymentMeans()
     {
@@ -1822,10 +1822,10 @@ class RemittanceAdviceType
      *  Payment Means
      *  Payment Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
      * @return self
      */
-    public function setPaymentMeans(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans = null)
+    public function setPaymentMeans(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans = null)
     {
         $this->paymentMeans = $paymentMeans;
         return $this;
@@ -1844,9 +1844,9 @@ class RemittanceAdviceType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -1904,7 +1904,7 @@ class RemittanceAdviceType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -1923,7 +1923,7 @@ class RemittanceAdviceType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -1945,9 +1945,9 @@ class RemittanceAdviceType
      *  Remittance Advice Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine $remittanceAdviceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine $remittanceAdviceLine
      */
-    public function addToRemittanceAdviceLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine $remittanceAdviceLine)
+    public function addToRemittanceAdviceLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine $remittanceAdviceLine)
     {
         $this->remittanceAdviceLine[] = $remittanceAdviceLine;
         return $this;
@@ -2005,7 +2005,7 @@ class RemittanceAdviceType
      *  Remittance Advice Line
      *  Remittance Advice Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[]
      */
     public function getRemittanceAdviceLine()
     {
@@ -2024,7 +2024,7 @@ class RemittanceAdviceType
      *  Remittance Advice Line
      *  Remittance Advice Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[] $remittanceAdviceLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceAdviceLine[] $remittanceAdviceLine
      * @return self
      */
     public function setRemittanceAdviceLine(array $remittanceAdviceLine)

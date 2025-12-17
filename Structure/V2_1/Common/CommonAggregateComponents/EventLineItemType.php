@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EventLineItemType
@@ -23,7 +23,7 @@ class EventLineItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric
      */
     private $lineNumberNumeric = null;
 
@@ -38,7 +38,7 @@ class EventLineItemType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation
      */
     private $participatingLocationsLocation = null;
 
@@ -52,7 +52,7 @@ class EventLineItemType
      *  Retail Planned Impact
      *  Retail Planned Impact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[] $retailPlannedImpact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[] $retailPlannedImpact
      */
     private $retailPlannedImpact = [
         
@@ -69,7 +69,7 @@ class EventLineItemType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
      */
     private $supplyItem = null;
 
@@ -85,7 +85,7 @@ class EventLineItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric
      */
     public function getLineNumberNumeric()
     {
@@ -104,10 +104,10 @@ class EventLineItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric
      * @return self
      */
-    public function setLineNumberNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric = null)
+    public function setLineNumberNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineNumberNumeric $lineNumberNumeric = null)
     {
         $this->lineNumberNumeric = $lineNumberNumeric;
         return $this;
@@ -126,7 +126,7 @@ class EventLineItemType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation
      */
     public function getParticipatingLocationsLocation()
     {
@@ -146,10 +146,10 @@ class EventLineItemType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation
      * @return self
      */
-    public function setParticipatingLocationsLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation = null)
+    public function setParticipatingLocationsLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParticipatingLocationsLocation $participatingLocationsLocation = null)
     {
         $this->participatingLocationsLocation = $participatingLocationsLocation;
         return $this;
@@ -168,9 +168,9 @@ class EventLineItemType
      *  Retail Planned Impact
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact $retailPlannedImpact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact $retailPlannedImpact
      */
-    public function addToRetailPlannedImpact(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact $retailPlannedImpact)
+    public function addToRetailPlannedImpact(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact $retailPlannedImpact)
     {
         $this->retailPlannedImpact[] = $retailPlannedImpact;
         return $this;
@@ -228,7 +228,7 @@ class EventLineItemType
      *  Retail Planned Impact
      *  Retail Planned Impact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[]
      */
     public function getRetailPlannedImpact()
     {
@@ -247,7 +247,7 @@ class EventLineItemType
      *  Retail Planned Impact
      *  Retail Planned Impact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[] $retailPlannedImpact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RetailPlannedImpact[] $retailPlannedImpact
      * @return self
      */
     public function setRetailPlannedImpact(?array $retailPlannedImpact = null)
@@ -269,7 +269,7 @@ class EventLineItemType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem
      */
     public function getSupplyItem()
     {
@@ -289,10 +289,10 @@ class EventLineItemType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
      * @return self
      */
-    public function setSupplyItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem)
+    public function setSupplyItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem)
     {
         $this->supplyItem = $supplyItem;
         return $this;

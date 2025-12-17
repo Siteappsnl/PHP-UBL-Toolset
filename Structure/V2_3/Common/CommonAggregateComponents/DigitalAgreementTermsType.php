@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DigitalAgreementTermsType
@@ -17,7 +17,7 @@ class DigitalAgreementTermsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DigitalAgreementTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -48,7 +48,7 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -63,7 +63,7 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod
      */
     private $adoptionPeriod = null;
 
@@ -78,7 +78,7 @@ class DigitalAgreementTermsType
      *  Service Level Agreement
      *  SLA
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[] $serviceLevelAgreement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[] $serviceLevelAgreement
      */
     private $serviceLevelAgreement = [
         
@@ -90,9 +90,9 @@ class DigitalAgreementTermsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -129,7 +129,7 @@ class DigitalAgreementTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -141,7 +141,7 @@ class DigitalAgreementTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -163,9 +163,9 @@ class DigitalAgreementTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -223,7 +223,7 @@ class DigitalAgreementTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -242,7 +242,7 @@ class DigitalAgreementTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(array $description)
@@ -264,7 +264,7 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -284,10 +284,10 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -306,7 +306,7 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod
      */
     public function getAdoptionPeriod()
     {
@@ -326,10 +326,10 @@ class DigitalAgreementTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod
      * @return self
      */
-    public function setAdoptionPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod = null)
+    public function setAdoptionPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdoptionPeriod $adoptionPeriod = null)
     {
         $this->adoptionPeriod = $adoptionPeriod;
         return $this;
@@ -349,9 +349,9 @@ class DigitalAgreementTermsType
      *  SLA
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement $serviceLevelAgreement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement $serviceLevelAgreement
      */
-    public function addToServiceLevelAgreement(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement $serviceLevelAgreement)
+    public function addToServiceLevelAgreement(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement $serviceLevelAgreement)
     {
         $this->serviceLevelAgreement[] = $serviceLevelAgreement;
         return $this;
@@ -412,7 +412,7 @@ class DigitalAgreementTermsType
      *  Service Level Agreement
      *  SLA
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[]
      */
     public function getServiceLevelAgreement()
     {
@@ -432,7 +432,7 @@ class DigitalAgreementTermsType
      *  Service Level Agreement
      *  SLA
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[] $serviceLevelAgreement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ServiceLevelAgreement[] $serviceLevelAgreement
      * @return self
      */
     public function setServiceLevelAgreement(?array $serviceLevelAgreement = null)

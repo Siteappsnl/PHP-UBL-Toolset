@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing WebSiteAccessType
@@ -16,7 +16,7 @@ class WebSiteAccessType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class WebSiteAccessType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -45,7 +45,7 @@ class WebSiteAccessType
      *  Text. Type
      *  confidence
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password
      */
     private $password = null;
 
@@ -60,7 +60,7 @@ class WebSiteAccessType
      *  Text. Type
      *  Utsuser
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login
      */
     private $login = null;
 
@@ -70,9 +70,9 @@ class WebSiteAccessType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -109,7 +109,7 @@ class WebSiteAccessType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -121,7 +121,7 @@ class WebSiteAccessType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -142,7 +142,7 @@ class WebSiteAccessType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -161,10 +161,10 @@ class WebSiteAccessType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI = null)
+    public function setURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI = null)
     {
         $this->uRI = $uRI;
         return $this;
@@ -183,7 +183,7 @@ class WebSiteAccessType
      *  Text. Type
      *  confidence
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password
      */
     public function getPassword()
     {
@@ -203,10 +203,10 @@ class WebSiteAccessType
      *  Text. Type
      *  confidence
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password
      * @return self
      */
-    public function setPassword(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password)
+    public function setPassword(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Password $password)
     {
         $this->password = $password;
         return $this;
@@ -225,7 +225,7 @@ class WebSiteAccessType
      *  Text. Type
      *  Utsuser
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login
      */
     public function getLogin()
     {
@@ -245,10 +245,10 @@ class WebSiteAccessType
      *  Text. Type
      *  Utsuser
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login
      * @return self
      */
-    public function setLogin(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login)
+    public function setLogin(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Login $login)
     {
         $this->login = $login;
         return $this;

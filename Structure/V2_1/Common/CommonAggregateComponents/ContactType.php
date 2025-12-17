@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContactType
@@ -24,7 +24,7 @@ class ContactType
      *  Identifier. Type
      *  Receivals Clerk
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class ContactType
      *  Name. Type
      *  Delivery Dock
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -53,7 +53,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone
      */
     private $telephone = null;
 
@@ -67,7 +67,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax
      */
     private $telefax = null;
 
@@ -82,7 +82,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail
      */
     private $electronicMail = null;
 
@@ -96,7 +96,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -113,7 +113,7 @@ class ContactType
      *  Communication
      *  Communication
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[] $otherCommunication
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[] $otherCommunication
      */
     private $otherCommunication = [
         
@@ -132,7 +132,7 @@ class ContactType
      *  Identifier. Type
      *  Receivals Clerk
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -152,10 +152,10 @@ class ContactType
      *  Identifier. Type
      *  Receivals Clerk
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -174,7 +174,7 @@ class ContactType
      *  Name. Type
      *  Delivery Dock
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -194,10 +194,10 @@ class ContactType
      *  Name. Type
      *  Delivery Dock
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -215,7 +215,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone
      */
     public function getTelephone()
     {
@@ -234,10 +234,10 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone
      * @return self
      */
-    public function setTelephone(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone = null)
+    public function setTelephone(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telephone $telephone = null)
     {
         $this->telephone = $telephone;
         return $this;
@@ -255,7 +255,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax
      */
     public function getTelefax()
     {
@@ -274,10 +274,10 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax
      * @return self
      */
-    public function setTelefax(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax = null)
+    public function setTelefax(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Telefax $telefax = null)
     {
         $this->telefax = $telefax;
         return $this;
@@ -296,7 +296,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail
      */
     public function getElectronicMail()
     {
@@ -316,10 +316,10 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail
      * @return self
      */
-    public function setElectronicMail(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail = null)
+    public function setElectronicMail(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ElectronicMail $electronicMail = null)
     {
         $this->electronicMail = $electronicMail;
         return $this;
@@ -338,9 +338,9 @@ class ContactType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -398,7 +398,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -417,7 +417,7 @@ class ContactType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -440,9 +440,9 @@ class ContactType
      *  Communication
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication $otherCommunication
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication $otherCommunication
      */
-    public function addToOtherCommunication(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication $otherCommunication)
+    public function addToOtherCommunication(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication $otherCommunication)
     {
         $this->otherCommunication[] = $otherCommunication;
         return $this;
@@ -503,7 +503,7 @@ class ContactType
      *  Communication
      *  Communication
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[]
      */
     public function getOtherCommunication()
     {
@@ -523,7 +523,7 @@ class ContactType
      *  Communication
      *  Communication
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[] $otherCommunication
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OtherCommunication[] $otherCommunication
      * @return self
      */
     public function setOtherCommunication(?array $otherCommunication = null)

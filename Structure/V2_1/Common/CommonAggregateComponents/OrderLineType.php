@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing OrderLineType
@@ -24,7 +24,7 @@ class OrderLineType
      *  Substitution Status
      *  Substitution Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode
      */
     private $substitutionStatusCode = null;
 
@@ -38,7 +38,7 @@ class OrderLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -54,7 +54,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem
      */
     private $lineItem = null;
 
@@ -69,7 +69,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[] $sellerProposedSubstituteLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[] $sellerProposedSubstituteLineItem
      */
     private $sellerProposedSubstituteLineItem = [
         
@@ -86,7 +86,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[] $sellerSubstitutedLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[] $sellerSubstitutedLineItem
      */
     private $sellerSubstitutedLineItem = [
         
@@ -103,7 +103,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[] $buyerProposedSubstituteLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[] $buyerProposedSubstituteLineItem
      */
     private $buyerProposedSubstituteLineItem = [
         
@@ -120,7 +120,7 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference
      */
     private $catalogueLineReference = null;
 
@@ -135,7 +135,7 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference
      */
     private $quotationLineReference = null;
 
@@ -149,7 +149,7 @@ class OrderLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      */
     private $orderLineReference = [
         
@@ -165,7 +165,7 @@ class OrderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -184,7 +184,7 @@ class OrderLineType
      *  Substitution Status
      *  Substitution Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode
      */
     public function getSubstitutionStatusCode()
     {
@@ -204,10 +204,10 @@ class OrderLineType
      *  Substitution Status
      *  Substitution Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode
      * @return self
      */
-    public function setSubstitutionStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode = null)
+    public function setSubstitutionStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubstitutionStatusCode $substitutionStatusCode = null)
     {
         $this->substitutionStatusCode = $substitutionStatusCode;
         return $this;
@@ -226,9 +226,9 @@ class OrderLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -286,7 +286,7 @@ class OrderLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -305,7 +305,7 @@ class OrderLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -326,7 +326,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem
      */
     public function getLineItem()
     {
@@ -345,10 +345,10 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem
      * @return self
      */
-    public function setLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem)
+    public function setLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineItem $lineItem)
     {
         $this->lineItem = $lineItem;
         return $this;
@@ -368,9 +368,9 @@ class OrderLineType
      *  Line Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem $sellerProposedSubstituteLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem $sellerProposedSubstituteLineItem
      */
-    public function addToSellerProposedSubstituteLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem $sellerProposedSubstituteLineItem)
+    public function addToSellerProposedSubstituteLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem $sellerProposedSubstituteLineItem)
     {
         $this->sellerProposedSubstituteLineItem[] = $sellerProposedSubstituteLineItem;
         return $this;
@@ -431,7 +431,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[]
      */
     public function getSellerProposedSubstituteLineItem()
     {
@@ -451,7 +451,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[] $sellerProposedSubstituteLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerProposedSubstituteLineItem[] $sellerProposedSubstituteLineItem
      * @return self
      */
     public function setSellerProposedSubstituteLineItem(?array $sellerProposedSubstituteLineItem = null)
@@ -474,9 +474,9 @@ class OrderLineType
      *  Line Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem $sellerSubstitutedLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem $sellerSubstitutedLineItem
      */
-    public function addToSellerSubstitutedLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem $sellerSubstitutedLineItem)
+    public function addToSellerSubstitutedLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem $sellerSubstitutedLineItem)
     {
         $this->sellerSubstitutedLineItem[] = $sellerSubstitutedLineItem;
         return $this;
@@ -537,7 +537,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[]
      */
     public function getSellerSubstitutedLineItem()
     {
@@ -557,7 +557,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[] $sellerSubstitutedLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerSubstitutedLineItem[] $sellerSubstitutedLineItem
      * @return self
      */
     public function setSellerSubstitutedLineItem(?array $sellerSubstitutedLineItem = null)
@@ -580,9 +580,9 @@ class OrderLineType
      *  Line Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem $buyerProposedSubstituteLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem $buyerProposedSubstituteLineItem
      */
-    public function addToBuyerProposedSubstituteLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem $buyerProposedSubstituteLineItem)
+    public function addToBuyerProposedSubstituteLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem $buyerProposedSubstituteLineItem)
     {
         $this->buyerProposedSubstituteLineItem[] = $buyerProposedSubstituteLineItem;
         return $this;
@@ -643,7 +643,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[]
      */
     public function getBuyerProposedSubstituteLineItem()
     {
@@ -663,7 +663,7 @@ class OrderLineType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[] $buyerProposedSubstituteLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BuyerProposedSubstituteLineItem[] $buyerProposedSubstituteLineItem
      * @return self
      */
     public function setBuyerProposedSubstituteLineItem(?array $buyerProposedSubstituteLineItem = null)
@@ -685,7 +685,7 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference
      */
     public function getCatalogueLineReference()
     {
@@ -705,10 +705,10 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference
      * @return self
      */
-    public function setCatalogueLineReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference = null)
+    public function setCatalogueLineReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CatalogueLineReference $catalogueLineReference = null)
     {
         $this->catalogueLineReference = $catalogueLineReference;
         return $this;
@@ -727,7 +727,7 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference
      */
     public function getQuotationLineReference()
     {
@@ -747,10 +747,10 @@ class OrderLineType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference
      * @return self
      */
-    public function setQuotationLineReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference = null)
+    public function setQuotationLineReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\QuotationLineReference $quotationLineReference = null)
     {
         $this->quotationLineReference = $quotationLineReference;
         return $this;
@@ -769,9 +769,9 @@ class OrderLineType
      *  Order Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
      */
-    public function addToOrderLineReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
+    public function addToOrderLineReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
     {
         $this->orderLineReference[] = $orderLineReference;
         return $this;
@@ -829,7 +829,7 @@ class OrderLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[]
      */
     public function getOrderLineReference()
     {
@@ -848,7 +848,7 @@ class OrderLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      * @return self
      */
     public function setOrderLineReference(?array $orderLineReference = null)
@@ -870,9 +870,9 @@ class OrderLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -930,7 +930,7 @@ class OrderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -949,7 +949,7 @@ class OrderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)

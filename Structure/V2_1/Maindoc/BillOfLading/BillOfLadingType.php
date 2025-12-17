@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\BillOfLading;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\BillOfLading;
 
 /**
  * Class representing BillOfLadingType
@@ -17,7 +17,7 @@ class BillOfLadingType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -92,7 +92,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Bill of Lading Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -108,7 +108,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Booking Reference Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      */
     private $carrierAssignedID = null;
 
@@ -122,7 +122,7 @@ class BillOfLadingType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -166,7 +166,7 @@ class BillOfLadingType
      *  Name. Type
      *  House Bill , Consolidated Bill of Lading , Proforma , Sea Waybill
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -180,7 +180,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -196,7 +196,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -213,7 +213,7 @@ class BillOfLadingType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
      */
     private $documentStatusCode = null;
 
@@ -228,7 +228,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Freight forwarding instruction, Shippers letter of instruction
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
      */
     private $shippingOrderID = null;
 
@@ -274,7 +274,7 @@ class BillOfLadingType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
      */
     private $declaredCarriageValueAmount = null;
 
@@ -290,7 +290,7 @@ class BillOfLadingType
      *  Text. Type
      *  Bill of Lading Remark
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[] $otherInstruction
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[] $otherInstruction
      */
     private $otherInstruction = [
         
@@ -308,7 +308,7 @@ class BillOfLadingType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      */
     private $consignorParty = null;
 
@@ -324,7 +324,7 @@ class BillOfLadingType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      */
     private $carrierParty = null;
 
@@ -340,7 +340,7 @@ class BillOfLadingType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      */
     private $freightForwarderParty = null;
 
@@ -354,7 +354,7 @@ class BillOfLadingType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -368,7 +368,7 @@ class BillOfLadingType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -384,7 +384,7 @@ class BillOfLadingType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      */
     private $exchangeRate = [
         
@@ -400,7 +400,7 @@ class BillOfLadingType
      *  Document Distribution
      *  Document Distribution
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
      */
     private $documentDistribution = [
         
@@ -416,7 +416,7 @@ class BillOfLadingType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -428,9 +428,9 @@ class BillOfLadingType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -467,7 +467,7 @@ class BillOfLadingType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -479,7 +479,7 @@ class BillOfLadingType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -501,7 +501,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -521,10 +521,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -543,7 +543,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -563,10 +563,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -585,7 +585,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -605,10 +605,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -627,7 +627,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -647,10 +647,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -669,7 +669,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Bill of Lading Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -689,10 +689,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  Bill of Lading Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -712,7 +712,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Booking Reference Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
      */
     public function getCarrierAssignedID()
     {
@@ -733,10 +733,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  Booking Reference Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      * @return self
      */
-    public function setCarrierAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
+    public function setCarrierAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
     {
         $this->carrierAssignedID = $carrierAssignedID;
         return $this;
@@ -754,7 +754,7 @@ class BillOfLadingType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -773,10 +773,10 @@ class BillOfLadingType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -877,7 +877,7 @@ class BillOfLadingType
      *  Name. Type
      *  House Bill , Consolidated Bill of Lading , Proforma , Sea Waybill
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -897,10 +897,10 @@ class BillOfLadingType
      *  Name. Type
      *  House Bill , Consolidated Bill of Lading , Proforma , Sea Waybill
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -919,9 +919,9 @@ class BillOfLadingType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -979,7 +979,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -998,7 +998,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -1020,9 +1020,9 @@ class BillOfLadingType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1080,7 +1080,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1099,7 +1099,7 @@ class BillOfLadingType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1121,7 +1121,7 @@ class BillOfLadingType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode
      */
     public function getDocumentStatusCode()
     {
@@ -1141,10 +1141,10 @@ class BillOfLadingType
      *  Document Status
      *  Document Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode
      * @return self
      */
-    public function setDocumentStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode = null)
+    public function setDocumentStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentStatusCode $documentStatusCode = null)
     {
         $this->documentStatusCode = $documentStatusCode;
         return $this;
@@ -1163,7 +1163,7 @@ class BillOfLadingType
      *  Identifier. Type
      *  Freight forwarding instruction, Shippers letter of instruction
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID
      */
     public function getShippingOrderID()
     {
@@ -1183,10 +1183,10 @@ class BillOfLadingType
      *  Identifier. Type
      *  Freight forwarding instruction, Shippers letter of instruction
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
      * @return self
      */
-    public function setShippingOrderID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID = null)
+    public function setShippingOrderID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID = null)
     {
         $this->shippingOrderID = $shippingOrderID;
         return $this;
@@ -1290,7 +1290,7 @@ class BillOfLadingType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount
      */
     public function getDeclaredCarriageValueAmount()
     {
@@ -1311,10 +1311,10 @@ class BillOfLadingType
      *  Amount. Type
      *  Interest in Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount
      * @return self
      */
-    public function setDeclaredCarriageValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount = null)
+    public function setDeclaredCarriageValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCarriageValueAmount $declaredCarriageValueAmount = null)
     {
         $this->declaredCarriageValueAmount = $declaredCarriageValueAmount;
         return $this;
@@ -1335,9 +1335,9 @@ class BillOfLadingType
      *  Bill of Lading Remark
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
      */
-    public function addToOtherInstruction(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction)
+    public function addToOtherInstruction(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction)
     {
         $this->otherInstruction[] = $otherInstruction;
         return $this;
@@ -1401,7 +1401,7 @@ class BillOfLadingType
      *  Text. Type
      *  Bill of Lading Remark
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[]
      */
     public function getOtherInstruction()
     {
@@ -1422,7 +1422,7 @@ class BillOfLadingType
      *  Text. Type
      *  Bill of Lading Remark
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[] $otherInstruction
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction[] $otherInstruction
      * @return self
      */
     public function setOtherInstruction(?array $otherInstruction = null)
@@ -1445,7 +1445,7 @@ class BillOfLadingType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty
      */
     public function getConsignorParty()
     {
@@ -1466,10 +1466,10 @@ class BillOfLadingType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      * @return self
      */
-    public function setConsignorParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
+    public function setConsignorParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
     {
         $this->consignorParty = $consignorParty;
         return $this;
@@ -1489,7 +1489,7 @@ class BillOfLadingType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
      */
     public function getCarrierParty()
     {
@@ -1510,10 +1510,10 @@ class BillOfLadingType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      * @return self
      */
-    public function setCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
+    public function setCarrierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
     {
         $this->carrierParty = $carrierParty;
         return $this;
@@ -1533,7 +1533,7 @@ class BillOfLadingType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty
      */
     public function getFreightForwarderParty()
     {
@@ -1554,10 +1554,10 @@ class BillOfLadingType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      * @return self
      */
-    public function setFreightForwarderParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
+    public function setFreightForwarderParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
     {
         $this->freightForwarderParty = $freightForwarderParty;
         return $this;
@@ -1575,7 +1575,7 @@ class BillOfLadingType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -1594,10 +1594,10 @@ class BillOfLadingType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment = null)
+    public function setShipment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment = null)
     {
         $this->shipment = $shipment;
         return $this;
@@ -1616,9 +1616,9 @@ class BillOfLadingType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1676,7 +1676,7 @@ class BillOfLadingType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1695,7 +1695,7 @@ class BillOfLadingType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1717,9 +1717,9 @@ class BillOfLadingType
      *  Exchange Rate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      */
-    public function addToExchangeRate(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
+    public function addToExchangeRate(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
     {
         $this->exchangeRate[] = $exchangeRate;
         return $this;
@@ -1777,7 +1777,7 @@ class BillOfLadingType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[]
      */
     public function getExchangeRate()
     {
@@ -1796,7 +1796,7 @@ class BillOfLadingType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      * @return self
      */
     public function setExchangeRate(?array $exchangeRate = null)
@@ -1818,9 +1818,9 @@ class BillOfLadingType
      *  Document Distribution
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution
      */
-    public function addToDocumentDistribution(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution)
+    public function addToDocumentDistribution(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution $documentDistribution)
     {
         $this->documentDistribution[] = $documentDistribution;
         return $this;
@@ -1878,7 +1878,7 @@ class BillOfLadingType
      *  Document Distribution
      *  Document Distribution
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[]
      */
     public function getDocumentDistribution()
     {
@@ -1897,7 +1897,7 @@ class BillOfLadingType
      *  Document Distribution
      *  Document Distribution
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentDistribution[] $documentDistribution
      * @return self
      */
     public function setDocumentDistribution(?array $documentDistribution = null)
@@ -1919,9 +1919,9 @@ class BillOfLadingType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1979,7 +1979,7 @@ class BillOfLadingType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1998,7 +1998,7 @@ class BillOfLadingType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

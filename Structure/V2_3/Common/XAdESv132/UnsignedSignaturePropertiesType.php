@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing UnsignedSignaturePropertiesType
@@ -16,91 +16,91 @@ class UnsignedSignaturePropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[] $counterSignature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[] $counterSignature
      */
     private $counterSignature = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[] $signatureTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[] $signatureTimeStamp
      */
     private $signatureTimeStamp = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[] $completeCertificateRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[] $completeCertificateRefs
      */
     private $completeCertificateRefs = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[] $completeRevocationRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[] $completeRevocationRefs
      */
     private $completeRevocationRefs = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[] $attributeCertificateRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[] $attributeCertificateRefs
      */
     private $attributeCertificateRefs = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[] $attributeRevocationRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[] $attributeRevocationRefs
      */
     private $attributeRevocationRefs = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[] $sigAndRefsTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[] $sigAndRefsTimeStamp
      */
     private $sigAndRefsTimeStamp = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[] $refsOnlyTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[] $refsOnlyTimeStamp
      */
     private $refsOnlyTimeStamp = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[] $certificateValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[] $certificateValues
      */
     private $certificateValues = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[] $revocationValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[] $revocationValues
      */
     private $revocationValues = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[] $attrAuthoritiesCertValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[] $attrAuthoritiesCertValues
      */
     private $attrAuthoritiesCertValues = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[] $attributeRevocationValues
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[] $attributeRevocationValues
      */
     private $attributeRevocationValues = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[] $archiveTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[] $archiveTimeStamp
      */
     private $archiveTimeStamp = [
         
@@ -132,9 +132,9 @@ class UnsignedSignaturePropertiesType
      * Adds as counterSignature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature $counterSignature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature $counterSignature
      */
-    public function addToCounterSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature $counterSignature)
+    public function addToCounterSignature(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature $counterSignature)
     {
         $this->counterSignature[] = $counterSignature;
         return $this;
@@ -165,7 +165,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as counterSignature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[]
      */
     public function getCounterSignature()
     {
@@ -175,7 +175,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new counterSignature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[] $counterSignature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CounterSignature[] $counterSignature
      * @return self
      */
     public function setCounterSignature(?array $counterSignature = null)
@@ -188,9 +188,9 @@ class UnsignedSignaturePropertiesType
      * Adds as signatureTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp $signatureTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp $signatureTimeStamp
      */
-    public function addToSignatureTimeStamp(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp $signatureTimeStamp)
+    public function addToSignatureTimeStamp(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp $signatureTimeStamp)
     {
         $this->signatureTimeStamp[] = $signatureTimeStamp;
         return $this;
@@ -221,7 +221,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as signatureTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[]
      */
     public function getSignatureTimeStamp()
     {
@@ -231,7 +231,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new signatureTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[] $signatureTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignatureTimeStamp[] $signatureTimeStamp
      * @return self
      */
     public function setSignatureTimeStamp(?array $signatureTimeStamp = null)
@@ -244,9 +244,9 @@ class UnsignedSignaturePropertiesType
      * Adds as completeCertificateRefs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs $completeCertificateRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs $completeCertificateRefs
      */
-    public function addToCompleteCertificateRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs $completeCertificateRefs)
+    public function addToCompleteCertificateRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs $completeCertificateRefs)
     {
         $this->completeCertificateRefs[] = $completeCertificateRefs;
         return $this;
@@ -277,7 +277,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as completeCertificateRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[]
      */
     public function getCompleteCertificateRefs()
     {
@@ -287,7 +287,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new completeCertificateRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[] $completeCertificateRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteCertificateRefs[] $completeCertificateRefs
      * @return self
      */
     public function setCompleteCertificateRefs(?array $completeCertificateRefs = null)
@@ -300,9 +300,9 @@ class UnsignedSignaturePropertiesType
      * Adds as completeRevocationRefs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs $completeRevocationRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs $completeRevocationRefs
      */
-    public function addToCompleteRevocationRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs $completeRevocationRefs)
+    public function addToCompleteRevocationRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs $completeRevocationRefs)
     {
         $this->completeRevocationRefs[] = $completeRevocationRefs;
         return $this;
@@ -333,7 +333,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as completeRevocationRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[]
      */
     public function getCompleteRevocationRefs()
     {
@@ -343,7 +343,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new completeRevocationRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[] $completeRevocationRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CompleteRevocationRefs[] $completeRevocationRefs
      * @return self
      */
     public function setCompleteRevocationRefs(?array $completeRevocationRefs = null)
@@ -356,9 +356,9 @@ class UnsignedSignaturePropertiesType
      * Adds as attributeCertificateRefs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs $attributeCertificateRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs $attributeCertificateRefs
      */
-    public function addToAttributeCertificateRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs $attributeCertificateRefs)
+    public function addToAttributeCertificateRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs $attributeCertificateRefs)
     {
         $this->attributeCertificateRefs[] = $attributeCertificateRefs;
         return $this;
@@ -389,7 +389,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as attributeCertificateRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[]
      */
     public function getAttributeCertificateRefs()
     {
@@ -399,7 +399,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new attributeCertificateRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[] $attributeCertificateRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeCertificateRefs[] $attributeCertificateRefs
      * @return self
      */
     public function setAttributeCertificateRefs(?array $attributeCertificateRefs = null)
@@ -412,9 +412,9 @@ class UnsignedSignaturePropertiesType
      * Adds as attributeRevocationRefs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs $attributeRevocationRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs $attributeRevocationRefs
      */
-    public function addToAttributeRevocationRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs $attributeRevocationRefs)
+    public function addToAttributeRevocationRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs $attributeRevocationRefs)
     {
         $this->attributeRevocationRefs[] = $attributeRevocationRefs;
         return $this;
@@ -445,7 +445,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as attributeRevocationRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[]
      */
     public function getAttributeRevocationRefs()
     {
@@ -455,7 +455,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new attributeRevocationRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[] $attributeRevocationRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationRefs[] $attributeRevocationRefs
      * @return self
      */
     public function setAttributeRevocationRefs(?array $attributeRevocationRefs = null)
@@ -468,9 +468,9 @@ class UnsignedSignaturePropertiesType
      * Adds as sigAndRefsTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp $sigAndRefsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp $sigAndRefsTimeStamp
      */
-    public function addToSigAndRefsTimeStamp(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp $sigAndRefsTimeStamp)
+    public function addToSigAndRefsTimeStamp(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp $sigAndRefsTimeStamp)
     {
         $this->sigAndRefsTimeStamp[] = $sigAndRefsTimeStamp;
         return $this;
@@ -501,7 +501,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as sigAndRefsTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[]
      */
     public function getSigAndRefsTimeStamp()
     {
@@ -511,7 +511,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new sigAndRefsTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[] $sigAndRefsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SigAndRefsTimeStamp[] $sigAndRefsTimeStamp
      * @return self
      */
     public function setSigAndRefsTimeStamp(?array $sigAndRefsTimeStamp = null)
@@ -524,9 +524,9 @@ class UnsignedSignaturePropertiesType
      * Adds as refsOnlyTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp $refsOnlyTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp $refsOnlyTimeStamp
      */
-    public function addToRefsOnlyTimeStamp(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp $refsOnlyTimeStamp)
+    public function addToRefsOnlyTimeStamp(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp $refsOnlyTimeStamp)
     {
         $this->refsOnlyTimeStamp[] = $refsOnlyTimeStamp;
         return $this;
@@ -557,7 +557,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as refsOnlyTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[]
      */
     public function getRefsOnlyTimeStamp()
     {
@@ -567,7 +567,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new refsOnlyTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[] $refsOnlyTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RefsOnlyTimeStamp[] $refsOnlyTimeStamp
      * @return self
      */
     public function setRefsOnlyTimeStamp(?array $refsOnlyTimeStamp = null)
@@ -580,9 +580,9 @@ class UnsignedSignaturePropertiesType
      * Adds as certificateValues
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues
      */
-    public function addToCertificateValues(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues)
+    public function addToCertificateValues(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues $certificateValues)
     {
         $this->certificateValues[] = $certificateValues;
         return $this;
@@ -613,7 +613,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as certificateValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[]
      */
     public function getCertificateValues()
     {
@@ -623,7 +623,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new certificateValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[] $certificateValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertificateValues[] $certificateValues
      * @return self
      */
     public function setCertificateValues(?array $certificateValues = null)
@@ -636,9 +636,9 @@ class UnsignedSignaturePropertiesType
      * Adds as revocationValues
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues
      */
-    public function addToRevocationValues(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues)
+    public function addToRevocationValues(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues $revocationValues)
     {
         $this->revocationValues[] = $revocationValues;
         return $this;
@@ -669,7 +669,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as revocationValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[]
      */
     public function getRevocationValues()
     {
@@ -679,7 +679,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new revocationValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[] $revocationValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\RevocationValues[] $revocationValues
      * @return self
      */
     public function setRevocationValues(?array $revocationValues = null)
@@ -692,9 +692,9 @@ class UnsignedSignaturePropertiesType
      * Adds as attrAuthoritiesCertValues
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues $attrAuthoritiesCertValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues $attrAuthoritiesCertValues
      */
-    public function addToAttrAuthoritiesCertValues(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues $attrAuthoritiesCertValues)
+    public function addToAttrAuthoritiesCertValues(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues $attrAuthoritiesCertValues)
     {
         $this->attrAuthoritiesCertValues[] = $attrAuthoritiesCertValues;
         return $this;
@@ -725,7 +725,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as attrAuthoritiesCertValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[]
      */
     public function getAttrAuthoritiesCertValues()
     {
@@ -735,7 +735,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new attrAuthoritiesCertValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[] $attrAuthoritiesCertValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttrAuthoritiesCertValues[] $attrAuthoritiesCertValues
      * @return self
      */
     public function setAttrAuthoritiesCertValues(?array $attrAuthoritiesCertValues = null)
@@ -748,9 +748,9 @@ class UnsignedSignaturePropertiesType
      * Adds as attributeRevocationValues
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues $attributeRevocationValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues $attributeRevocationValues
      */
-    public function addToAttributeRevocationValues(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues $attributeRevocationValues)
+    public function addToAttributeRevocationValues(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues $attributeRevocationValues)
     {
         $this->attributeRevocationValues[] = $attributeRevocationValues;
         return $this;
@@ -781,7 +781,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as attributeRevocationValues
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[]
      */
     public function getAttributeRevocationValues()
     {
@@ -791,7 +791,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new attributeRevocationValues
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[] $attributeRevocationValues
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AttributeRevocationValues[] $attributeRevocationValues
      * @return self
      */
     public function setAttributeRevocationValues(?array $attributeRevocationValues = null)
@@ -804,9 +804,9 @@ class UnsignedSignaturePropertiesType
      * Adds as archiveTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp $archiveTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp $archiveTimeStamp
      */
-    public function addToArchiveTimeStamp(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp $archiveTimeStamp)
+    public function addToArchiveTimeStamp(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp $archiveTimeStamp)
     {
         $this->archiveTimeStamp[] = $archiveTimeStamp;
         return $this;
@@ -837,7 +837,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Gets as archiveTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[]
      */
     public function getArchiveTimeStamp()
     {
@@ -847,7 +847,7 @@ class UnsignedSignaturePropertiesType
     /**
      * Sets a new archiveTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[] $archiveTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ArchiveTimeStamp[] $archiveTimeStamp
      * @return self
      */
     public function setArchiveTimeStamp(?array $archiveTimeStamp = null)

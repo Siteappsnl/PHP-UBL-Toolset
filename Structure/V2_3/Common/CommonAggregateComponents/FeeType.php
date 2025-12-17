@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing FeeType
@@ -17,7 +17,7 @@ class FeeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class FeeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode
      */
     private $feeTypeCode = null;
 
@@ -46,7 +46,7 @@ class FeeType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
      */
     private $feeAmount = null;
 
@@ -60,7 +60,7 @@ class FeeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      */
     private $feeDescription = [
         
@@ -72,9 +72,9 @@ class FeeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -111,7 +111,7 @@ class FeeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -123,7 +123,7 @@ class FeeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -144,7 +144,7 @@ class FeeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode
      */
     public function getFeeTypeCode()
     {
@@ -163,10 +163,10 @@ class FeeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode
      * @return self
      */
-    public function setFeeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode = null)
+    public function setFeeTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeTypeCode $feeTypeCode = null)
     {
         $this->feeTypeCode = $feeTypeCode;
         return $this;
@@ -185,7 +185,7 @@ class FeeType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount
      */
     public function getFeeAmount()
     {
@@ -205,10 +205,10 @@ class FeeType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount
      * @return self
      */
-    public function setFeeAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount = null)
+    public function setFeeAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeAmount $feeAmount = null)
     {
         $this->feeAmount = $feeAmount;
         return $this;
@@ -227,9 +227,9 @@ class FeeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
      */
-    public function addToFeeDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
+    public function addToFeeDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
     {
         $this->feeDescription[] = $feeDescription;
         return $this;
@@ -287,7 +287,7 @@ class FeeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
      */
     public function getFeeDescription()
     {
@@ -306,7 +306,7 @@ class FeeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      * @return self
      */
     public function setFeeDescription(?array $feeDescription = null)

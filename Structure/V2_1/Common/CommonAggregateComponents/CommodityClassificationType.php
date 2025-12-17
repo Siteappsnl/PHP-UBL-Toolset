@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CommodityClassificationType
@@ -24,7 +24,7 @@ class CommodityClassificationType
      *  Code. Type
      *  wooden products
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode
      */
     private $natureCode = null;
 
@@ -39,7 +39,7 @@ class CommodityClassificationType
      *  Code. Type
      *  Refrigerated
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode
      */
     private $cargoTypeCode = null;
 
@@ -55,7 +55,7 @@ class CommodityClassificationType
      *  Harmonized Code
      *  1102222883
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode
      */
     private $commodityCode = null;
 
@@ -71,7 +71,7 @@ class CommodityClassificationType
      *  UN/SPSC Code
      *  3440234
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode
      */
     private $itemClassificationCode = null;
 
@@ -88,7 +88,7 @@ class CommodityClassificationType
      *  Code. Type
      *  wooden products
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode
      */
     public function getNatureCode()
     {
@@ -108,10 +108,10 @@ class CommodityClassificationType
      *  Code. Type
      *  wooden products
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode
      * @return self
      */
-    public function setNatureCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode = null)
+    public function setNatureCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NatureCode $natureCode = null)
     {
         $this->natureCode = $natureCode;
         return $this;
@@ -130,7 +130,7 @@ class CommodityClassificationType
      *  Code. Type
      *  Refrigerated
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode
      */
     public function getCargoTypeCode()
     {
@@ -150,10 +150,10 @@ class CommodityClassificationType
      *  Code. Type
      *  Refrigerated
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode
      * @return self
      */
-    public function setCargoTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode = null)
+    public function setCargoTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CargoTypeCode $cargoTypeCode = null)
     {
         $this->cargoTypeCode = $cargoTypeCode;
         return $this;
@@ -173,7 +173,7 @@ class CommodityClassificationType
      *  Harmonized Code
      *  1102222883
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode
      */
     public function getCommodityCode()
     {
@@ -194,10 +194,10 @@ class CommodityClassificationType
      *  Harmonized Code
      *  1102222883
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode
      * @return self
      */
-    public function setCommodityCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode = null)
+    public function setCommodityCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CommodityCode $commodityCode = null)
     {
         $this->commodityCode = $commodityCode;
         return $this;
@@ -217,7 +217,7 @@ class CommodityClassificationType
      *  UN/SPSC Code
      *  3440234
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode
      */
     public function getItemClassificationCode()
     {
@@ -238,10 +238,10 @@ class CommodityClassificationType
      *  UN/SPSC Code
      *  3440234
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode
      * @return self
      */
-    public function setItemClassificationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode = null)
+    public function setItemClassificationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ItemClassificationCode $itemClassificationCode = null)
     {
         $this->itemClassificationCode = $itemClassificationCode;
         return $this;

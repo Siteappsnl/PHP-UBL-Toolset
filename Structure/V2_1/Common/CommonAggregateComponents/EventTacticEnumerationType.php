@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EventTacticEnumerationType
@@ -23,7 +23,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode
      */
     private $consumerIncentiveTacticTypeCode = null;
 
@@ -37,7 +37,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode
      */
     private $displayTacticTypeCode = null;
 
@@ -51,7 +51,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode
      */
     private $featureTacticTypeCode = null;
 
@@ -65,7 +65,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode
      */
     private $tradeItemPackingLabelingTypeCode = null;
 
@@ -81,7 +81,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode
      */
     public function getConsumerIncentiveTacticTypeCode()
     {
@@ -100,10 +100,10 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode
      * @return self
      */
-    public function setConsumerIncentiveTacticTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode = null)
+    public function setConsumerIncentiveTacticTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumerIncentiveTacticTypeCode $consumerIncentiveTacticTypeCode = null)
     {
         $this->consumerIncentiveTacticTypeCode = $consumerIncentiveTacticTypeCode;
         return $this;
@@ -121,7 +121,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode
      */
     public function getDisplayTacticTypeCode()
     {
@@ -140,10 +140,10 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode
      * @return self
      */
-    public function setDisplayTacticTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode = null)
+    public function setDisplayTacticTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DisplayTacticTypeCode $displayTacticTypeCode = null)
     {
         $this->displayTacticTypeCode = $displayTacticTypeCode;
         return $this;
@@ -161,7 +161,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode
      */
     public function getFeatureTacticTypeCode()
     {
@@ -180,10 +180,10 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode
      * @return self
      */
-    public function setFeatureTacticTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode = null)
+    public function setFeatureTacticTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FeatureTacticTypeCode $featureTacticTypeCode = null)
     {
         $this->featureTacticTypeCode = $featureTacticTypeCode;
         return $this;
@@ -201,7 +201,7 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode
      */
     public function getTradeItemPackingLabelingTypeCode()
     {
@@ -220,10 +220,10 @@ class EventTacticEnumerationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode
      * @return self
      */
-    public function setTradeItemPackingLabelingTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode = null)
+    public function setTradeItemPackingLabelingTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradeItemPackingLabelingTypeCode $tradeItemPackingLabelingTypeCode = null)
     {
         $this->tradeItemPackingLabelingTypeCode = $tradeItemPackingLabelingTypeCode;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ClassificationCategoryType
@@ -16,7 +16,7 @@ class ClassificationCategoryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class ClassificationCategoryType
      *  Code List Name
      *  UNSPSC Class , UNSPSC Segment , UNSPSC Family
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -48,7 +48,7 @@ class ClassificationCategoryType
      *  Code Value
      *  3420001, 3273666, HSJJD-213
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue
      */
     private $codeValue = null;
 
@@ -64,7 +64,7 @@ class ClassificationCategoryType
      *  Code Name
      *  Electrical Goods , Wooden Toys
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -81,7 +81,7 @@ class ClassificationCategoryType
      *  Classification Category
      *  Classification Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[] $categorizesClassificationCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[] $categorizesClassificationCategory
      */
     private $categorizesClassificationCategory = [
         
@@ -93,9 +93,9 @@ class ClassificationCategoryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -132,7 +132,7 @@ class ClassificationCategoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -144,7 +144,7 @@ class ClassificationCategoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -167,7 +167,7 @@ class ClassificationCategoryType
      *  Code List Name
      *  UNSPSC Class , UNSPSC Segment , UNSPSC Family
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -188,10 +188,10 @@ class ClassificationCategoryType
      *  Code List Name
      *  UNSPSC Class , UNSPSC Segment , UNSPSC Family
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -211,7 +211,7 @@ class ClassificationCategoryType
      *  Code Value
      *  3420001, 3273666, HSJJD-213
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue
      */
     public function getCodeValue()
     {
@@ -232,10 +232,10 @@ class ClassificationCategoryType
      *  Code Value
      *  3420001, 3273666, HSJJD-213
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue
      * @return self
      */
-    public function setCodeValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue = null)
+    public function setCodeValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CodeValue $codeValue = null)
     {
         $this->codeValue = $codeValue;
         return $this;
@@ -256,9 +256,9 @@ class ClassificationCategoryType
      *  Electrical Goods , Wooden Toys
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -322,7 +322,7 @@ class ClassificationCategoryType
      *  Code Name
      *  Electrical Goods , Wooden Toys
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -343,7 +343,7 @@ class ClassificationCategoryType
      *  Code Name
      *  Electrical Goods , Wooden Toys
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -366,9 +366,9 @@ class ClassificationCategoryType
      *  Classification Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory $categorizesClassificationCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory $categorizesClassificationCategory
      */
-    public function addToCategorizesClassificationCategory(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory $categorizesClassificationCategory)
+    public function addToCategorizesClassificationCategory(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory $categorizesClassificationCategory)
     {
         $this->categorizesClassificationCategory[] = $categorizesClassificationCategory;
         return $this;
@@ -429,7 +429,7 @@ class ClassificationCategoryType
      *  Classification Category
      *  Classification Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[]
      */
     public function getCategorizesClassificationCategory()
     {
@@ -449,7 +449,7 @@ class ClassificationCategoryType
      *  Classification Category
      *  Classification Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[] $categorizesClassificationCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CategorizesClassificationCategory[] $categorizesClassificationCategory
      * @return self
      */
     public function setCategorizesClassificationCategory(?array $categorizesClassificationCategory = null)

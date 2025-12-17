@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EncryptionDataType
@@ -16,7 +16,7 @@ class EncryptionDataType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class EncryptionDataType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat
      */
     private $messageFormat = null;
 
@@ -45,7 +45,7 @@ class EncryptionDataType
      *  Attachment
      *  Attachment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment
      */
     private $encryptionCertificateAttachment = null;
 
@@ -59,7 +59,7 @@ class EncryptionDataType
      *  Encryption Certificate Path Chain
      *  Encryption Certificate Path Chain
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[] $encryptionCertificatePathChain
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[] $encryptionCertificatePathChain
      */
     private $encryptionCertificatePathChain = [
         
@@ -75,7 +75,7 @@ class EncryptionDataType
      *  Encryption Symmetric Algorithm
      *  Encryption Symmetric Algorithm
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[] $encryptionSymmetricAlgorithm
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[] $encryptionSymmetricAlgorithm
      */
     private $encryptionSymmetricAlgorithm = [
         
@@ -87,9 +87,9 @@ class EncryptionDataType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -126,7 +126,7 @@ class EncryptionDataType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -138,7 +138,7 @@ class EncryptionDataType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -159,7 +159,7 @@ class EncryptionDataType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat
      */
     public function getMessageFormat()
     {
@@ -178,10 +178,10 @@ class EncryptionDataType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat
      * @return self
      */
-    public function setMessageFormat(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat)
+    public function setMessageFormat(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MessageFormat $messageFormat)
     {
         $this->messageFormat = $messageFormat;
         return $this;
@@ -200,7 +200,7 @@ class EncryptionDataType
      *  Attachment
      *  Attachment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment
      */
     public function getEncryptionCertificateAttachment()
     {
@@ -220,10 +220,10 @@ class EncryptionDataType
      *  Attachment
      *  Attachment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment
      * @return self
      */
-    public function setEncryptionCertificateAttachment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment = null)
+    public function setEncryptionCertificateAttachment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificateAttachment $encryptionCertificateAttachment = null)
     {
         $this->encryptionCertificateAttachment = $encryptionCertificateAttachment;
         return $this;
@@ -242,9 +242,9 @@ class EncryptionDataType
      *  Encryption Certificate Path Chain
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain $encryptionCertificatePathChain
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain $encryptionCertificatePathChain
      */
-    public function addToEncryptionCertificatePathChain(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain $encryptionCertificatePathChain)
+    public function addToEncryptionCertificatePathChain(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain $encryptionCertificatePathChain)
     {
         $this->encryptionCertificatePathChain[] = $encryptionCertificatePathChain;
         return $this;
@@ -302,7 +302,7 @@ class EncryptionDataType
      *  Encryption Certificate Path Chain
      *  Encryption Certificate Path Chain
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[]
      */
     public function getEncryptionCertificatePathChain()
     {
@@ -321,7 +321,7 @@ class EncryptionDataType
      *  Encryption Certificate Path Chain
      *  Encryption Certificate Path Chain
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[] $encryptionCertificatePathChain
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionCertificatePathChain[] $encryptionCertificatePathChain
      * @return self
      */
     public function setEncryptionCertificatePathChain(?array $encryptionCertificatePathChain = null)
@@ -343,9 +343,9 @@ class EncryptionDataType
      *  Encryption Symmetric Algorithm
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm $encryptionSymmetricAlgorithm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm $encryptionSymmetricAlgorithm
      */
-    public function addToEncryptionSymmetricAlgorithm(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm $encryptionSymmetricAlgorithm)
+    public function addToEncryptionSymmetricAlgorithm(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm $encryptionSymmetricAlgorithm)
     {
         $this->encryptionSymmetricAlgorithm[] = $encryptionSymmetricAlgorithm;
         return $this;
@@ -403,7 +403,7 @@ class EncryptionDataType
      *  Encryption Symmetric Algorithm
      *  Encryption Symmetric Algorithm
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[]
      */
     public function getEncryptionSymmetricAlgorithm()
     {
@@ -422,7 +422,7 @@ class EncryptionDataType
      *  Encryption Symmetric Algorithm
      *  Encryption Symmetric Algorithm
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[] $encryptionSymmetricAlgorithm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EncryptionSymmetricAlgorithm[] $encryptionSymmetricAlgorithm
      * @return self
      */
     public function setEncryptionSymmetricAlgorithm(?array $encryptionSymmetricAlgorithm = null)

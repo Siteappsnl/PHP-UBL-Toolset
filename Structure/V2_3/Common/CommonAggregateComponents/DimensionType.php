@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DimensionType
@@ -16,7 +16,7 @@ class DimensionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DimensionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
      */
     private $attributeID = null;
 
@@ -44,7 +44,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure
      */
     private $measure = null;
 
@@ -58,7 +58,7 @@ class DimensionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -75,7 +75,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
      */
     private $minimumMeasure = null;
 
@@ -90,7 +90,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
      */
     private $maximumMeasure = null;
 
@@ -100,9 +100,9 @@ class DimensionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -139,7 +139,7 @@ class DimensionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -151,7 +151,7 @@ class DimensionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -172,7 +172,7 @@ class DimensionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID
      */
     public function getAttributeID()
     {
@@ -191,10 +191,10 @@ class DimensionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID
      * @return self
      */
-    public function setAttributeID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID)
+    public function setAttributeID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AttributeID $attributeID)
     {
         $this->attributeID = $attributeID;
         return $this;
@@ -212,7 +212,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure
      */
     public function getMeasure()
     {
@@ -231,10 +231,10 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure
      * @return self
      */
-    public function setMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure = null)
+    public function setMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Measure $measure = null)
     {
         $this->measure = $measure;
         return $this;
@@ -253,9 +253,9 @@ class DimensionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -313,7 +313,7 @@ class DimensionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -332,7 +332,7 @@ class DimensionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -354,7 +354,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure
      */
     public function getMinimumMeasure()
     {
@@ -374,10 +374,10 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure
      * @return self
      */
-    public function setMinimumMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure = null)
+    public function setMinimumMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumMeasure $minimumMeasure = null)
     {
         $this->minimumMeasure = $minimumMeasure;
         return $this;
@@ -396,7 +396,7 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure
      */
     public function getMaximumMeasure()
     {
@@ -416,10 +416,10 @@ class DimensionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure
      * @return self
      */
-    public function setMaximumMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure = null)
+    public function setMaximumMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumMeasure $maximumMeasure = null)
     {
         $this->maximumMeasure = $maximumMeasure;
         return $this;

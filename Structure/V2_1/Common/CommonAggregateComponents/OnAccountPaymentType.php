@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing OnAccountPaymentType
@@ -24,7 +24,7 @@ class OnAccountPaymentType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity
      */
     private $estimatedConsumedQuantity = null;
 
@@ -39,7 +39,7 @@ class OnAccountPaymentType
      *  Text. Type
      *  We make a reservation for price regulations. You will receive you next yearly statement about one year from today.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -55,7 +55,7 @@ class OnAccountPaymentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -74,7 +74,7 @@ class OnAccountPaymentType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity
      */
     public function getEstimatedConsumedQuantity()
     {
@@ -94,10 +94,10 @@ class OnAccountPaymentType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity
      * @return self
      */
-    public function setEstimatedConsumedQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity)
+    public function setEstimatedConsumedQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EstimatedConsumedQuantity $estimatedConsumedQuantity)
     {
         $this->estimatedConsumedQuantity = $estimatedConsumedQuantity;
         return $this;
@@ -117,9 +117,9 @@ class OnAccountPaymentType
      *  We make a reservation for price regulations. You will receive you next yearly statement about one year from today.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -180,7 +180,7 @@ class OnAccountPaymentType
      *  Text. Type
      *  We make a reservation for price regulations. You will receive you next yearly statement about one year from today.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -200,7 +200,7 @@ class OnAccountPaymentType
      *  Text. Type
      *  We make a reservation for price regulations. You will receive you next yearly statement about one year from today.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -222,9 +222,9 @@ class OnAccountPaymentType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -282,7 +282,7 @@ class OnAccountPaymentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -301,7 +301,7 @@ class OnAccountPaymentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(array $paymentTerms)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RequestForTenderLineType
@@ -16,7 +16,7 @@ class RequestForTenderLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -58,7 +58,7 @@ class RequestForTenderLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -74,7 +74,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -89,7 +89,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -104,7 +104,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -134,7 +134,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      */
     private $minimumAmount = null;
 
@@ -149,7 +149,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      */
     private $maximumAmount = null;
 
@@ -164,7 +164,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount
      */
     private $estimatedAmount = null;
 
@@ -178,7 +178,7 @@ class RequestForTenderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -195,7 +195,7 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[] $deliveryPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[] $deliveryPeriod
      */
     private $deliveryPeriod = [
         
@@ -212,7 +212,7 @@ class RequestForTenderLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      */
     private $requiredItemLocationQuantity = [
         
@@ -229,7 +229,7 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      */
     private $warrantyValidityPeriod = null;
 
@@ -243,7 +243,7 @@ class RequestForTenderLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -258,7 +258,7 @@ class RequestForTenderLineType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[] $subRequestForTenderLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[] $subRequestForTenderLine
      */
     private $subRequestForTenderLine = [
         
@@ -270,9 +270,9 @@ class RequestForTenderLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -309,7 +309,7 @@ class RequestForTenderLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -321,7 +321,7 @@ class RequestForTenderLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -342,7 +342,7 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -361,10 +361,10 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -382,7 +382,7 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -401,10 +401,10 @@ class RequestForTenderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -423,9 +423,9 @@ class RequestForTenderLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -483,7 +483,7 @@ class RequestForTenderLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -502,7 +502,7 @@ class RequestForTenderLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -523,7 +523,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -542,10 +542,10 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -564,7 +564,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -584,10 +584,10 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -606,7 +606,7 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -626,10 +626,10 @@ class RequestForTenderLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -690,7 +690,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
      */
     public function getMinimumAmount()
     {
@@ -710,10 +710,10 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      * @return self
      */
-    public function setMinimumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
+    public function setMinimumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
     {
         $this->minimumAmount = $minimumAmount;
         return $this;
@@ -732,7 +732,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
      */
     public function getMaximumAmount()
     {
@@ -752,10 +752,10 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      * @return self
      */
-    public function setMaximumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
+    public function setMaximumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
     {
         $this->maximumAmount = $maximumAmount;
         return $this;
@@ -774,7 +774,7 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount
      */
     public function getEstimatedAmount()
     {
@@ -794,10 +794,10 @@ class RequestForTenderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount
      * @return self
      */
-    public function setEstimatedAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount = null)
+    public function setEstimatedAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedAmount $estimatedAmount = null)
     {
         $this->estimatedAmount = $estimatedAmount;
         return $this;
@@ -816,9 +816,9 @@ class RequestForTenderLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -876,7 +876,7 @@ class RequestForTenderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -895,7 +895,7 @@ class RequestForTenderLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -918,9 +918,9 @@ class RequestForTenderLineType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod $deliveryPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod $deliveryPeriod
      */
-    public function addToDeliveryPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod $deliveryPeriod)
+    public function addToDeliveryPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod $deliveryPeriod)
     {
         $this->deliveryPeriod[] = $deliveryPeriod;
         return $this;
@@ -981,7 +981,7 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[]
      */
     public function getDeliveryPeriod()
     {
@@ -1001,7 +1001,7 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[] $deliveryPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeliveryPeriod[] $deliveryPeriod
      * @return self
      */
     public function setDeliveryPeriod(?array $deliveryPeriod = null)
@@ -1024,9 +1024,9 @@ class RequestForTenderLineType
      *  Item Location Quantity
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
      */
-    public function addToRequiredItemLocationQuantity(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
+    public function addToRequiredItemLocationQuantity(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
     {
         $this->requiredItemLocationQuantity[] = $requiredItemLocationQuantity;
         return $this;
@@ -1087,7 +1087,7 @@ class RequestForTenderLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
      */
     public function getRequiredItemLocationQuantity()
     {
@@ -1107,7 +1107,7 @@ class RequestForTenderLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      * @return self
      */
     public function setRequiredItemLocationQuantity(?array $requiredItemLocationQuantity = null)
@@ -1129,7 +1129,7 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
      */
     public function getWarrantyValidityPeriod()
     {
@@ -1149,10 +1149,10 @@ class RequestForTenderLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      * @return self
      */
-    public function setWarrantyValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
+    public function setWarrantyValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
     {
         $this->warrantyValidityPeriod = $warrantyValidityPeriod;
         return $this;
@@ -1170,7 +1170,7 @@ class RequestForTenderLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -1189,10 +1189,10 @@ class RequestForTenderLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;
@@ -1212,9 +1212,9 @@ class RequestForTenderLineType
      *  Request For Tender Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine $subRequestForTenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine $subRequestForTenderLine
      */
-    public function addToSubRequestForTenderLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine $subRequestForTenderLine)
+    public function addToSubRequestForTenderLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine $subRequestForTenderLine)
     {
         $this->subRequestForTenderLine[] = $subRequestForTenderLine;
         return $this;
@@ -1275,7 +1275,7 @@ class RequestForTenderLineType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[]
      */
     public function getSubRequestForTenderLine()
     {
@@ -1295,7 +1295,7 @@ class RequestForTenderLineType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[] $subRequestForTenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubRequestForTenderLine[] $subRequestForTenderLine
      * @return self
      */
     public function setSubRequestForTenderLine(?array $subRequestForTenderLine = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ForecastExceptionType
@@ -24,7 +24,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
      */
     private $forecastPurposeCode = null;
 
@@ -38,7 +38,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      */
     private $forecastTypeCode = null;
 
@@ -80,7 +80,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode
      */
     private $dataSourceCode = null;
 
@@ -94,7 +94,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode
      */
     private $comparisonDataCode = null;
 
@@ -139,7 +139,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode
      */
     public function getForecastPurposeCode()
     {
@@ -159,10 +159,10 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode
      * @return self
      */
-    public function setForecastPurposeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode)
+    public function setForecastPurposeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastPurposeCode $forecastPurposeCode)
     {
         $this->forecastPurposeCode = $forecastPurposeCode;
         return $this;
@@ -180,7 +180,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode
      */
     public function getForecastTypeCode()
     {
@@ -199,10 +199,10 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode
      * @return self
      */
-    public function setForecastTypeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
+    public function setForecastTypeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForecastTypeCode $forecastTypeCode)
     {
         $this->forecastTypeCode = $forecastTypeCode;
         return $this;
@@ -300,7 +300,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode
      */
     public function getDataSourceCode()
     {
@@ -319,10 +319,10 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode
      * @return self
      */
-    public function setDataSourceCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode)
+    public function setDataSourceCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DataSourceCode $dataSourceCode)
     {
         $this->dataSourceCode = $dataSourceCode;
         return $this;
@@ -340,7 +340,7 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode
      */
     public function getComparisonDataCode()
     {
@@ -359,10 +359,10 @@ class ForecastExceptionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode
      * @return self
      */
-    public function setComparisonDataCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode = null)
+    public function setComparisonDataCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ComparisonDataCode $comparisonDataCode = null)
     {
         $this->comparisonDataCode = $comparisonDataCode;
         return $this;

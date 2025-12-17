@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ProcurementProjectType
@@ -16,7 +16,7 @@ class ProcurementProjectType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ProcurementProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ProcurementProjectType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
      */
     private $name = [
         
@@ -60,7 +60,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -77,7 +77,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
      */
     private $procurementTypeCode = null;
 
@@ -92,7 +92,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode
      */
     private $procurementSubTypeCode = null;
 
@@ -106,7 +106,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode
      */
     private $qualityControlCode = null;
 
@@ -121,7 +121,7 @@ class ProcurementProjectType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount
      */
     private $requiredFeeAmount = null;
 
@@ -136,7 +136,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      */
     private $feeDescription = [
         
@@ -168,7 +168,7 @@ class ProcurementProjectType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity
      */
     private $estimatedOverallContractQuantity = null;
 
@@ -182,7 +182,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -212,7 +212,7 @@ class ProcurementProjectType
      *  Procurement Additional Type
      *  Procurement Additional Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[] $procurementAdditionalType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[] $procurementAdditionalType
      */
     private $procurementAdditionalType = [
         
@@ -228,7 +228,7 @@ class ProcurementProjectType
      *  Requested Tender Total
      *  Requested Tender Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal
      */
     private $requestedTenderTotal = null;
 
@@ -243,7 +243,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[] $mainCommodityClassification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[] $mainCommodityClassification
      */
     private $mainCommodityClassification = [
         
@@ -260,7 +260,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[] $additionalCommodityClassification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[] $additionalCommodityClassification
      */
     private $additionalCommodityClassification = [
         
@@ -277,7 +277,7 @@ class ProcurementProjectType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[] $realizedLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[] $realizedLocation
      */
     private $realizedLocation = [
         
@@ -294,7 +294,7 @@ class ProcurementProjectType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod
      */
     private $plannedPeriod = null;
 
@@ -308,7 +308,7 @@ class ProcurementProjectType
      *  Contract Extension
      *  Contract Extension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension
      */
     private $contractExtension = null;
 
@@ -322,7 +322,7 @@ class ProcurementProjectType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[] $requestForTenderLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[] $requestForTenderLine
      */
     private $requestForTenderLine = [
         
@@ -334,9 +334,9 @@ class ProcurementProjectType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -373,7 +373,7 @@ class ProcurementProjectType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -385,7 +385,7 @@ class ProcurementProjectType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -406,7 +406,7 @@ class ProcurementProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -425,10 +425,10 @@ class ProcurementProjectType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -447,9 +447,9 @@ class ProcurementProjectType
      *  Name. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
-    public function addToName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
+    public function addToName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
     {
         $this->name[] = $name;
         return $this;
@@ -507,7 +507,7 @@ class ProcurementProjectType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[]
      */
     public function getName()
     {
@@ -526,7 +526,7 @@ class ProcurementProjectType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
      * @return self
      */
     public function setName(?array $name = null)
@@ -548,9 +548,9 @@ class ProcurementProjectType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -608,7 +608,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -627,7 +627,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -649,7 +649,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode
      */
     public function getProcurementTypeCode()
     {
@@ -669,10 +669,10 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode
      * @return self
      */
-    public function setProcurementTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode = null)
+    public function setProcurementTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementTypeCode $procurementTypeCode = null)
     {
         $this->procurementTypeCode = $procurementTypeCode;
         return $this;
@@ -691,7 +691,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode
      */
     public function getProcurementSubTypeCode()
     {
@@ -711,10 +711,10 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode
      * @return self
      */
-    public function setProcurementSubTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode = null)
+    public function setProcurementSubTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProcurementSubTypeCode $procurementSubTypeCode = null)
     {
         $this->procurementSubTypeCode = $procurementSubTypeCode;
         return $this;
@@ -732,7 +732,7 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode
      */
     public function getQualityControlCode()
     {
@@ -751,10 +751,10 @@ class ProcurementProjectType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode
      * @return self
      */
-    public function setQualityControlCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode = null)
+    public function setQualityControlCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\QualityControlCode $qualityControlCode = null)
     {
         $this->qualityControlCode = $qualityControlCode;
         return $this;
@@ -773,7 +773,7 @@ class ProcurementProjectType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount
      */
     public function getRequiredFeeAmount()
     {
@@ -793,10 +793,10 @@ class ProcurementProjectType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount
      * @return self
      */
-    public function setRequiredFeeAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount = null)
+    public function setRequiredFeeAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredFeeAmount $requiredFeeAmount = null)
     {
         $this->requiredFeeAmount = $requiredFeeAmount;
         return $this;
@@ -816,9 +816,9 @@ class ProcurementProjectType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription
      */
-    public function addToFeeDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
+    public function addToFeeDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription $feeDescription)
     {
         $this->feeDescription[] = $feeDescription;
         return $this;
@@ -879,7 +879,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[]
      */
     public function getFeeDescription()
     {
@@ -899,7 +899,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FeeDescription[] $feeDescription
      * @return self
      */
     public function setFeeDescription(?array $feeDescription = null)
@@ -963,7 +963,7 @@ class ProcurementProjectType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity
      */
     public function getEstimatedOverallContractQuantity()
     {
@@ -983,10 +983,10 @@ class ProcurementProjectType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity
      * @return self
      */
-    public function setEstimatedOverallContractQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity = null)
+    public function setEstimatedOverallContractQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractQuantity $estimatedOverallContractQuantity = null)
     {
         $this->estimatedOverallContractQuantity = $estimatedOverallContractQuantity;
         return $this;
@@ -1005,9 +1005,9 @@ class ProcurementProjectType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1065,7 +1065,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1084,7 +1084,7 @@ class ProcurementProjectType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1146,9 +1146,9 @@ class ProcurementProjectType
      *  Procurement Additional Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType $procurementAdditionalType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType $procurementAdditionalType
      */
-    public function addToProcurementAdditionalType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType $procurementAdditionalType)
+    public function addToProcurementAdditionalType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType $procurementAdditionalType)
     {
         $this->procurementAdditionalType[] = $procurementAdditionalType;
         return $this;
@@ -1206,7 +1206,7 @@ class ProcurementProjectType
      *  Procurement Additional Type
      *  Procurement Additional Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[]
      */
     public function getProcurementAdditionalType()
     {
@@ -1225,7 +1225,7 @@ class ProcurementProjectType
      *  Procurement Additional Type
      *  Procurement Additional Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[] $procurementAdditionalType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementAdditionalType[] $procurementAdditionalType
      * @return self
      */
     public function setProcurementAdditionalType(?array $procurementAdditionalType = null)
@@ -1246,7 +1246,7 @@ class ProcurementProjectType
      *  Requested Tender Total
      *  Requested Tender Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal
      */
     public function getRequestedTenderTotal()
     {
@@ -1265,10 +1265,10 @@ class ProcurementProjectType
      *  Requested Tender Total
      *  Requested Tender Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal
      * @return self
      */
-    public function setRequestedTenderTotal(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal = null)
+    public function setRequestedTenderTotal(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedTenderTotal $requestedTenderTotal = null)
     {
         $this->requestedTenderTotal = $requestedTenderTotal;
         return $this;
@@ -1288,9 +1288,9 @@ class ProcurementProjectType
      *  Commodity Classification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification $mainCommodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification $mainCommodityClassification
      */
-    public function addToMainCommodityClassification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification $mainCommodityClassification)
+    public function addToMainCommodityClassification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification $mainCommodityClassification)
     {
         $this->mainCommodityClassification[] = $mainCommodityClassification;
         return $this;
@@ -1351,7 +1351,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[]
      */
     public function getMainCommodityClassification()
     {
@@ -1371,7 +1371,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[] $mainCommodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MainCommodityClassification[] $mainCommodityClassification
      * @return self
      */
     public function setMainCommodityClassification(?array $mainCommodityClassification = null)
@@ -1394,9 +1394,9 @@ class ProcurementProjectType
      *  Commodity Classification
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification $additionalCommodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification $additionalCommodityClassification
      */
-    public function addToAdditionalCommodityClassification(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification $additionalCommodityClassification)
+    public function addToAdditionalCommodityClassification(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification $additionalCommodityClassification)
     {
         $this->additionalCommodityClassification[] = $additionalCommodityClassification;
         return $this;
@@ -1457,7 +1457,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[]
      */
     public function getAdditionalCommodityClassification()
     {
@@ -1477,7 +1477,7 @@ class ProcurementProjectType
      *  Commodity Classification
      *  Commodity Classification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[] $additionalCommodityClassification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalCommodityClassification[] $additionalCommodityClassification
      * @return self
      */
     public function setAdditionalCommodityClassification(?array $additionalCommodityClassification = null)
@@ -1500,9 +1500,9 @@ class ProcurementProjectType
      *  Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation $realizedLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation $realizedLocation
      */
-    public function addToRealizedLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation $realizedLocation)
+    public function addToRealizedLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation $realizedLocation)
     {
         $this->realizedLocation[] = $realizedLocation;
         return $this;
@@ -1563,7 +1563,7 @@ class ProcurementProjectType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[]
      */
     public function getRealizedLocation()
     {
@@ -1583,7 +1583,7 @@ class ProcurementProjectType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[] $realizedLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RealizedLocation[] $realizedLocation
      * @return self
      */
     public function setRealizedLocation(?array $realizedLocation = null)
@@ -1605,7 +1605,7 @@ class ProcurementProjectType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod
      */
     public function getPlannedPeriod()
     {
@@ -1625,10 +1625,10 @@ class ProcurementProjectType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod
      * @return self
      */
-    public function setPlannedPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod = null)
+    public function setPlannedPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PlannedPeriod $plannedPeriod = null)
     {
         $this->plannedPeriod = $plannedPeriod;
         return $this;
@@ -1646,7 +1646,7 @@ class ProcurementProjectType
      *  Contract Extension
      *  Contract Extension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension
      */
     public function getContractExtension()
     {
@@ -1665,10 +1665,10 @@ class ProcurementProjectType
      *  Contract Extension
      *  Contract Extension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension
      * @return self
      */
-    public function setContractExtension(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension = null)
+    public function setContractExtension(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExtension $contractExtension = null)
     {
         $this->contractExtension = $contractExtension;
         return $this;
@@ -1687,9 +1687,9 @@ class ProcurementProjectType
      *  Request For Tender Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine $requestForTenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine $requestForTenderLine
      */
-    public function addToRequestForTenderLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine $requestForTenderLine)
+    public function addToRequestForTenderLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine $requestForTenderLine)
     {
         $this->requestForTenderLine[] = $requestForTenderLine;
         return $this;
@@ -1747,7 +1747,7 @@ class ProcurementProjectType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[]
      */
     public function getRequestForTenderLine()
     {
@@ -1766,7 +1766,7 @@ class ProcurementProjectType
      *  Request For Tender Line
      *  Request For Tender Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[] $requestForTenderLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestForTenderLine[] $requestForTenderLine
      * @return self
      */
     public function setRequestForTenderLine(?array $requestForTenderLine = null)

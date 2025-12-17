@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderResultType
@@ -16,7 +16,7 @@ class TenderResultType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TenderResultType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID
      */
     private $awardID = null;
 
@@ -45,7 +45,7 @@ class TenderResultType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode
      */
     private $tenderResultCode = null;
 
@@ -59,7 +59,7 @@ class TenderResultType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -75,7 +75,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount
      */
     private $advertisementAmount = null;
 
@@ -118,7 +118,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity
      */
     private $receivedTenderQuantity = null;
 
@@ -133,7 +133,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount
      */
     private $lowerTenderAmount = null;
 
@@ -148,7 +148,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount
      */
     private $higherTenderAmount = null;
 
@@ -177,7 +177,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity
      */
     private $receivedElectronicTenderQuantity = null;
 
@@ -192,7 +192,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity
      */
     private $receivedForeignTenderQuantity = null;
 
@@ -206,7 +206,7 @@ class TenderResultType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
      */
     private $contract = null;
 
@@ -221,7 +221,7 @@ class TenderResultType
      *  Tendered Project
      *  Tendered Project
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject
      */
     private $awardedTenderedProject = null;
 
@@ -236,7 +236,7 @@ class TenderResultType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod
      */
     private $contractFormalizationPeriod = null;
 
@@ -250,7 +250,7 @@ class TenderResultType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[] $subcontractTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[] $subcontractTerms
      */
     private $subcontractTerms = [
         
@@ -266,7 +266,7 @@ class TenderResultType
      *  Winning Party
      *  Winning Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[] $winningParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[] $winningParty
      */
     private $winningParty = [
         
@@ -278,9 +278,9 @@ class TenderResultType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -317,7 +317,7 @@ class TenderResultType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -329,7 +329,7 @@ class TenderResultType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -350,7 +350,7 @@ class TenderResultType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID
      */
     public function getAwardID()
     {
@@ -369,10 +369,10 @@ class TenderResultType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID
      * @return self
      */
-    public function setAwardID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID = null)
+    public function setAwardID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardID $awardID = null)
     {
         $this->awardID = $awardID;
         return $this;
@@ -391,7 +391,7 @@ class TenderResultType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode
      */
     public function getTenderResultCode()
     {
@@ -411,10 +411,10 @@ class TenderResultType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode
      * @return self
      */
-    public function setTenderResultCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode = null)
+    public function setTenderResultCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TenderResultCode $tenderResultCode = null)
     {
         $this->tenderResultCode = $tenderResultCode;
         return $this;
@@ -433,9 +433,9 @@ class TenderResultType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -493,7 +493,7 @@ class TenderResultType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -512,7 +512,7 @@ class TenderResultType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -533,7 +533,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount
      */
     public function getAdvertisementAmount()
     {
@@ -552,10 +552,10 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount
      * @return self
      */
-    public function setAdvertisementAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount = null)
+    public function setAdvertisementAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdvertisementAmount $advertisementAmount = null)
     {
         $this->advertisementAmount = $advertisementAmount;
         return $this;
@@ -654,7 +654,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity
      */
     public function getReceivedTenderQuantity()
     {
@@ -674,10 +674,10 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity
      * @return self
      */
-    public function setReceivedTenderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity = null)
+    public function setReceivedTenderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedTenderQuantity $receivedTenderQuantity = null)
     {
         $this->receivedTenderQuantity = $receivedTenderQuantity;
         return $this;
@@ -696,7 +696,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount
      */
     public function getLowerTenderAmount()
     {
@@ -716,10 +716,10 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount
      * @return self
      */
-    public function setLowerTenderAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount = null)
+    public function setLowerTenderAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerTenderAmount $lowerTenderAmount = null)
     {
         $this->lowerTenderAmount = $lowerTenderAmount;
         return $this;
@@ -738,7 +738,7 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount
      */
     public function getHigherTenderAmount()
     {
@@ -758,10 +758,10 @@ class TenderResultType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount
      * @return self
      */
-    public function setHigherTenderAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount = null)
+    public function setHigherTenderAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HigherTenderAmount $higherTenderAmount = null)
     {
         $this->higherTenderAmount = $higherTenderAmount;
         return $this;
@@ -820,7 +820,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity
      */
     public function getReceivedElectronicTenderQuantity()
     {
@@ -840,10 +840,10 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity
      * @return self
      */
-    public function setReceivedElectronicTenderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity = null)
+    public function setReceivedElectronicTenderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedElectronicTenderQuantity $receivedElectronicTenderQuantity = null)
     {
         $this->receivedElectronicTenderQuantity = $receivedElectronicTenderQuantity;
         return $this;
@@ -862,7 +862,7 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity
      */
     public function getReceivedForeignTenderQuantity()
     {
@@ -882,10 +882,10 @@ class TenderResultType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity
      * @return self
      */
-    public function setReceivedForeignTenderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity = null)
+    public function setReceivedForeignTenderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReceivedForeignTenderQuantity $receivedForeignTenderQuantity = null)
     {
         $this->receivedForeignTenderQuantity = $receivedForeignTenderQuantity;
         return $this;
@@ -903,7 +903,7 @@ class TenderResultType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract
      */
     public function getContract()
     {
@@ -922,10 +922,10 @@ class TenderResultType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract
      * @return self
      */
-    public function setContract(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract = null)
+    public function setContract(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contract $contract = null)
     {
         $this->contract = $contract;
         return $this;
@@ -944,7 +944,7 @@ class TenderResultType
      *  Tendered Project
      *  Tendered Project
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject
      */
     public function getAwardedTenderedProject()
     {
@@ -964,10 +964,10 @@ class TenderResultType
      *  Tendered Project
      *  Tendered Project
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject
      * @return self
      */
-    public function setAwardedTenderedProject(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject = null)
+    public function setAwardedTenderedProject(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardedTenderedProject $awardedTenderedProject = null)
     {
         $this->awardedTenderedProject = $awardedTenderedProject;
         return $this;
@@ -986,7 +986,7 @@ class TenderResultType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod
      */
     public function getContractFormalizationPeriod()
     {
@@ -1006,10 +1006,10 @@ class TenderResultType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod
      * @return self
      */
-    public function setContractFormalizationPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod = null)
+    public function setContractFormalizationPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractFormalizationPeriod $contractFormalizationPeriod = null)
     {
         $this->contractFormalizationPeriod = $contractFormalizationPeriod;
         return $this;
@@ -1028,9 +1028,9 @@ class TenderResultType
      *  Subcontract Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms $subcontractTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms $subcontractTerms
      */
-    public function addToSubcontractTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms $subcontractTerms)
+    public function addToSubcontractTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms $subcontractTerms)
     {
         $this->subcontractTerms[] = $subcontractTerms;
         return $this;
@@ -1088,7 +1088,7 @@ class TenderResultType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[]
      */
     public function getSubcontractTerms()
     {
@@ -1107,7 +1107,7 @@ class TenderResultType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[] $subcontractTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubcontractTerms[] $subcontractTerms
      * @return self
      */
     public function setSubcontractTerms(?array $subcontractTerms = null)
@@ -1129,9 +1129,9 @@ class TenderResultType
      *  Winning Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty $winningParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty $winningParty
      */
-    public function addToWinningParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty $winningParty)
+    public function addToWinningParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty $winningParty)
     {
         $this->winningParty[] = $winningParty;
         return $this;
@@ -1189,7 +1189,7 @@ class TenderResultType
      *  Winning Party
      *  Winning Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[]
      */
     public function getWinningParty()
     {
@@ -1208,7 +1208,7 @@ class TenderResultType
      *  Winning Party
      *  Winning Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[] $winningParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WinningParty[] $winningParty
      * @return self
      */
     public function setWinningParty(?array $winningParty = null)

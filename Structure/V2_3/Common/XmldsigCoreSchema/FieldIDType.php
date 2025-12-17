@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing FieldIDType
@@ -11,29 +11,29 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 class FieldIDType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime
      */
     private $prime = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB
      */
     private $tnB = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB
      */
     private $pnB = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB
      */
     private $gnB = null;
 
     /**
      * Gets as prime
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime
      */
     public function getPrime()
     {
@@ -43,10 +43,10 @@ class FieldIDType
     /**
      * Sets a new prime
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime
      * @return self
      */
-    public function setPrime(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime = null)
+    public function setPrime(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Prime $prime = null)
     {
         $this->prime = $prime;
         return $this;
@@ -55,7 +55,7 @@ class FieldIDType
     /**
      * Gets as tnB
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB
      */
     public function getTnB()
     {
@@ -65,10 +65,10 @@ class FieldIDType
     /**
      * Sets a new tnB
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB
      * @return self
      */
-    public function setTnB(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB = null)
+    public function setTnB(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\TnB $tnB = null)
     {
         $this->tnB = $tnB;
         return $this;
@@ -77,7 +77,7 @@ class FieldIDType
     /**
      * Gets as pnB
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB
      */
     public function getPnB()
     {
@@ -87,10 +87,10 @@ class FieldIDType
     /**
      * Sets a new pnB
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB
      * @return self
      */
-    public function setPnB(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB = null)
+    public function setPnB(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\PnB $pnB = null)
     {
         $this->pnB = $pnB;
         return $this;
@@ -99,7 +99,7 @@ class FieldIDType
     /**
      * Gets as gnB
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB
      */
     public function getGnB()
     {
@@ -109,10 +109,10 @@ class FieldIDType
     /**
      * Sets a new gnB
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB
      * @return self
      */
-    public function setGnB(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB = null)
+    public function setGnB(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\GnB $gnB = null)
     {
         $this->gnB = $gnB;
         return $this;

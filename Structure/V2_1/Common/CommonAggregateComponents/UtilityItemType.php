@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing UtilityItemType
@@ -24,7 +24,7 @@ class UtilityItemType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class UtilityItemType
      *  Identifier. Type
      *  98143211
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
      */
     private $subscriberID = null;
 
@@ -53,7 +53,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
      */
     private $subscriberType = null;
 
@@ -67,7 +67,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
      */
     private $subscriberTypeCode = null;
 
@@ -82,7 +82,7 @@ class UtilityItemType
      *  Text. Type
      *  Basis price quarter (5.761 kWh per 35,58 cents), Transport of electricity, etc.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -99,7 +99,7 @@ class UtilityItemType
      *  Quantity. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity
      */
     private $packQuantity = null;
 
@@ -113,7 +113,7 @@ class UtilityItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
      */
     private $packSizeNumeric = null;
 
@@ -128,7 +128,7 @@ class UtilityItemType
      *  Text. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      */
     private $consumptionType = null;
 
@@ -143,7 +143,7 @@ class UtilityItemType
      *  Code. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      */
     private $consumptionTypeCode = null;
 
@@ -158,7 +158,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType
      */
     private $currentChargeType = null;
 
@@ -173,7 +173,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode
      */
     private $currentChargeTypeCode = null;
 
@@ -188,7 +188,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType
      */
     private $oneTimeChargeType = null;
 
@@ -203,7 +203,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode
      */
     private $oneTimeChargeTypeCode = null;
 
@@ -217,7 +217,7 @@ class UtilityItemType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
      */
     private $taxCategory = null;
 
@@ -231,7 +231,7 @@ class UtilityItemType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
      */
     private $contract = null;
 
@@ -248,7 +248,7 @@ class UtilityItemType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -268,10 +268,10 @@ class UtilityItemType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -290,7 +290,7 @@ class UtilityItemType
      *  Identifier. Type
      *  98143211
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID
      */
     public function getSubscriberID()
     {
@@ -310,10 +310,10 @@ class UtilityItemType
      *  Identifier. Type
      *  98143211
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID
      * @return self
      */
-    public function setSubscriberID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID = null)
+    public function setSubscriberID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberID $subscriberID = null)
     {
         $this->subscriberID = $subscriberID;
         return $this;
@@ -331,7 +331,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType
      */
     public function getSubscriberType()
     {
@@ -350,10 +350,10 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType
      * @return self
      */
-    public function setSubscriberType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType = null)
+    public function setSubscriberType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberType $subscriberType = null)
     {
         $this->subscriberType = $subscriberType;
         return $this;
@@ -371,7 +371,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode
      */
     public function getSubscriberTypeCode()
     {
@@ -390,10 +390,10 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode
      * @return self
      */
-    public function setSubscriberTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode = null)
+    public function setSubscriberTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubscriberTypeCode $subscriberTypeCode = null)
     {
         $this->subscriberTypeCode = $subscriberTypeCode;
         return $this;
@@ -413,9 +413,9 @@ class UtilityItemType
      *  Basis price quarter (5.761 kWh per 35,58 cents), Transport of electricity, etc.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -476,7 +476,7 @@ class UtilityItemType
      *  Text. Type
      *  Basis price quarter (5.761 kWh per 35,58 cents), Transport of electricity, etc.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -496,7 +496,7 @@ class UtilityItemType
      *  Text. Type
      *  Basis price quarter (5.761 kWh per 35,58 cents), Transport of electricity, etc.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -518,7 +518,7 @@ class UtilityItemType
      *  Quantity. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity
      */
     public function getPackQuantity()
     {
@@ -538,10 +538,10 @@ class UtilityItemType
      *  Quantity. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity
      * @return self
      */
-    public function setPackQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity = null)
+    public function setPackQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackQuantity $packQuantity = null)
     {
         $this->packQuantity = $packQuantity;
         return $this;
@@ -559,7 +559,7 @@ class UtilityItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric
      */
     public function getPackSizeNumeric()
     {
@@ -578,10 +578,10 @@ class UtilityItemType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric
      * @return self
      */
-    public function setPackSizeNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric = null)
+    public function setPackSizeNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackSizeNumeric $packSizeNumeric = null)
     {
         $this->packSizeNumeric = $packSizeNumeric;
         return $this;
@@ -600,7 +600,7 @@ class UtilityItemType
      *  Text. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
      */
     public function getConsumptionType()
     {
@@ -620,10 +620,10 @@ class UtilityItemType
      *  Text. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      * @return self
      */
-    public function setConsumptionType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
+    public function setConsumptionType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
     {
         $this->consumptionType = $consumptionType;
         return $this;
@@ -642,7 +642,7 @@ class UtilityItemType
      *  Code. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
      */
     public function getConsumptionTypeCode()
     {
@@ -662,10 +662,10 @@ class UtilityItemType
      *  Code. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      * @return self
      */
-    public function setConsumptionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
+    public function setConsumptionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
     {
         $this->consumptionTypeCode = $consumptionTypeCode;
         return $this;
@@ -684,7 +684,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType
      */
     public function getCurrentChargeType()
     {
@@ -704,10 +704,10 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType
      * @return self
      */
-    public function setCurrentChargeType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType = null)
+    public function setCurrentChargeType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeType $currentChargeType = null)
     {
         $this->currentChargeType = $currentChargeType;
         return $this;
@@ -726,7 +726,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode
      */
     public function getCurrentChargeTypeCode()
     {
@@ -746,10 +746,10 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode
      * @return self
      */
-    public function setCurrentChargeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode = null)
+    public function setCurrentChargeTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrentChargeTypeCode $currentChargeTypeCode = null)
     {
         $this->currentChargeTypeCode = $currentChargeTypeCode;
         return $this;
@@ -768,7 +768,7 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType
      */
     public function getOneTimeChargeType()
     {
@@ -788,10 +788,10 @@ class UtilityItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType
      * @return self
      */
-    public function setOneTimeChargeType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType = null)
+    public function setOneTimeChargeType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeType $oneTimeChargeType = null)
     {
         $this->oneTimeChargeType = $oneTimeChargeType;
         return $this;
@@ -810,7 +810,7 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode
      */
     public function getOneTimeChargeTypeCode()
     {
@@ -830,10 +830,10 @@ class UtilityItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode
      * @return self
      */
-    public function setOneTimeChargeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode = null)
+    public function setOneTimeChargeTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OneTimeChargeTypeCode $oneTimeChargeTypeCode = null)
     {
         $this->oneTimeChargeTypeCode = $oneTimeChargeTypeCode;
         return $this;
@@ -851,7 +851,7 @@ class UtilityItemType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory
      */
     public function getTaxCategory()
     {
@@ -870,10 +870,10 @@ class UtilityItemType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory
      * @return self
      */
-    public function setTaxCategory(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory = null)
+    public function setTaxCategory(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxCategory $taxCategory = null)
     {
         $this->taxCategory = $taxCategory;
         return $this;
@@ -891,7 +891,7 @@ class UtilityItemType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract
      */
     public function getContract()
     {
@@ -910,10 +910,10 @@ class UtilityItemType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
      * @return self
      */
-    public function setContract(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract = null)
+    public function setContract(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract = null)
     {
         $this->contract = $contract;
         return $this;

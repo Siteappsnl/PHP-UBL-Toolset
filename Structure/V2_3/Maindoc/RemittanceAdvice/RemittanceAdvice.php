@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\RemittanceAdvice;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\RemittanceAdvice;
 
 /**
  * Class representing RemittanceAdvice

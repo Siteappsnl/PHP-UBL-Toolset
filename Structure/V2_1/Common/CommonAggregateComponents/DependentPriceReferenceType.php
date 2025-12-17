@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing DependentPriceReferenceType
@@ -23,7 +23,7 @@ class DependentPriceReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      */
     private $percent = null;
 
@@ -38,7 +38,7 @@ class DependentPriceReferenceType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress
      */
     private $locationAddress = null;
 
@@ -53,7 +53,7 @@ class DependentPriceReferenceType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference
      */
     private $dependentLineReference = null;
 
@@ -69,7 +69,7 @@ class DependentPriceReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
      */
     public function getPercent()
     {
@@ -88,10 +88,10 @@ class DependentPriceReferenceType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      * @return self
      */
-    public function setPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
+    public function setPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
     {
         $this->percent = $percent;
         return $this;
@@ -110,7 +110,7 @@ class DependentPriceReferenceType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress
      */
     public function getLocationAddress()
     {
@@ -130,10 +130,10 @@ class DependentPriceReferenceType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress
      * @return self
      */
-    public function setLocationAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress = null)
+    public function setLocationAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationAddress $locationAddress = null)
     {
         $this->locationAddress = $locationAddress;
         return $this;
@@ -152,7 +152,7 @@ class DependentPriceReferenceType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference
      */
     public function getDependentLineReference()
     {
@@ -172,10 +172,10 @@ class DependentPriceReferenceType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference
      * @return self
      */
-    public function setDependentLineReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference = null)
+    public function setDependentLineReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentLineReference $dependentLineReference = null)
     {
         $this->dependentLineReference = $dependentLineReference;
         return $this;

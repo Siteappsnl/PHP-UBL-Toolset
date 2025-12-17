@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EnvironmentalEmissionType
@@ -23,7 +23,7 @@ class EnvironmentalEmissionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode
      */
     private $environmentalEmissionTypeCode = null;
 
@@ -37,7 +37,7 @@ class EnvironmentalEmissionType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure
      */
     private $valueMeasure = null;
 
@@ -51,7 +51,7 @@ class EnvironmentalEmissionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -67,7 +67,7 @@ class EnvironmentalEmissionType
      *  Emission Calculation Method
      *  Emission Calculation Method
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[] $emissionCalculationMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[] $emissionCalculationMethod
      */
     private $emissionCalculationMethod = [
         
@@ -85,7 +85,7 @@ class EnvironmentalEmissionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode
      */
     public function getEnvironmentalEmissionTypeCode()
     {
@@ -104,10 +104,10 @@ class EnvironmentalEmissionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode
      * @return self
      */
-    public function setEnvironmentalEmissionTypeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode)
+    public function setEnvironmentalEmissionTypeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EnvironmentalEmissionTypeCode $environmentalEmissionTypeCode)
     {
         $this->environmentalEmissionTypeCode = $environmentalEmissionTypeCode;
         return $this;
@@ -125,7 +125,7 @@ class EnvironmentalEmissionType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure
      */
     public function getValueMeasure()
     {
@@ -144,10 +144,10 @@ class EnvironmentalEmissionType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure
      * @return self
      */
-    public function setValueMeasure(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure)
+    public function setValueMeasure(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ValueMeasure $valueMeasure)
     {
         $this->valueMeasure = $valueMeasure;
         return $this;
@@ -166,9 +166,9 @@ class EnvironmentalEmissionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -226,7 +226,7 @@ class EnvironmentalEmissionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -245,7 +245,7 @@ class EnvironmentalEmissionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -267,9 +267,9 @@ class EnvironmentalEmissionType
      *  Emission Calculation Method
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod $emissionCalculationMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod $emissionCalculationMethod
      */
-    public function addToEmissionCalculationMethod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod $emissionCalculationMethod)
+    public function addToEmissionCalculationMethod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod $emissionCalculationMethod)
     {
         $this->emissionCalculationMethod[] = $emissionCalculationMethod;
         return $this;
@@ -327,7 +327,7 @@ class EnvironmentalEmissionType
      *  Emission Calculation Method
      *  Emission Calculation Method
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[]
      */
     public function getEmissionCalculationMethod()
     {
@@ -346,7 +346,7 @@ class EnvironmentalEmissionType
      *  Emission Calculation Method
      *  Emission Calculation Method
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[] $emissionCalculationMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EmissionCalculationMethod[] $emissionCalculationMethod
      * @return self
      */
     public function setEmissionCalculationMethod(?array $emissionCalculationMethod = null)

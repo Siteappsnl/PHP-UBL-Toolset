@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertIDType
@@ -16,12 +16,12 @@ class CertIDType
     private $uRI = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
      */
     private $certDigest = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial
      */
     private $issuerSerial = null;
 
@@ -50,7 +50,7 @@ class CertIDType
     /**
      * Gets as certDigest
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
      */
     public function getCertDigest()
     {
@@ -60,10 +60,10 @@ class CertIDType
     /**
      * Sets a new certDigest
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
      * @return self
      */
-    public function setCertDigest(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest)
+    public function setCertDigest(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest)
     {
         $this->certDigest = $certDigest;
         return $this;
@@ -72,7 +72,7 @@ class CertIDType
     /**
      * Gets as issuerSerial
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType
      */
     public function getIssuerSerial()
     {
@@ -82,10 +82,10 @@ class CertIDType
     /**
      * Sets a new issuerSerial
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial
      * @return self
      */
-    public function setIssuerSerial(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial)
+    public function setIssuerSerial(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\X509IssuerSerialType $issuerSerial)
     {
         $this->issuerSerial = $issuerSerial;
         return $this;

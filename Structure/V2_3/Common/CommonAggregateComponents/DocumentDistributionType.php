@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DocumentDistributionType
@@ -16,7 +16,7 @@ class DocumentDistributionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DocumentDistributionType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      */
     private $documentTypeCode = null;
 
@@ -58,7 +58,7 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode
      */
     private $distributionTypeCode = null;
 
@@ -73,7 +73,7 @@ class DocumentDistributionType
      *  Text. Type
      *  "Collect", "Sent by courier", "Sent scanned copy"
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[] $distributionType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[] $distributionType
      */
     private $distributionType = [
         
@@ -90,7 +90,7 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier
      */
     private $printQualifier = null;
 
@@ -120,7 +120,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
      */
     private $maximumCopiesNumeric = null;
 
@@ -135,7 +135,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric
      */
     private $maximumOriginalsNumeric = null;
 
@@ -149,7 +149,7 @@ class DocumentDistributionType
      *  Communication
      *  Communication
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication
      */
     private $communication = null;
 
@@ -163,7 +163,7 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -173,9 +173,9 @@ class DocumentDistributionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -212,7 +212,7 @@ class DocumentDistributionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -224,7 +224,7 @@ class DocumentDistributionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -245,7 +245,7 @@ class DocumentDistributionType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -264,10 +264,10 @@ class DocumentDistributionType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -285,7 +285,7 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode
      */
     public function getDocumentTypeCode()
     {
@@ -304,10 +304,10 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode
      * @return self
      */
-    public function setDocumentTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
+    public function setDocumentTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentTypeCode $documentTypeCode = null)
     {
         $this->documentTypeCode = $documentTypeCode;
         return $this;
@@ -325,7 +325,7 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode
      */
     public function getDistributionTypeCode()
     {
@@ -344,10 +344,10 @@ class DocumentDistributionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode
      * @return self
      */
-    public function setDistributionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode = null)
+    public function setDistributionTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionTypeCode $distributionTypeCode = null)
     {
         $this->distributionTypeCode = $distributionTypeCode;
         return $this;
@@ -367,9 +367,9 @@ class DocumentDistributionType
      *  "Collect", "Sent by courier", "Sent scanned copy"
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType $distributionType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType $distributionType
      */
-    public function addToDistributionType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType $distributionType)
+    public function addToDistributionType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType $distributionType)
     {
         $this->distributionType[] = $distributionType;
         return $this;
@@ -430,7 +430,7 @@ class DocumentDistributionType
      *  Text. Type
      *  "Collect", "Sent by courier", "Sent scanned copy"
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[]
      */
     public function getDistributionType()
     {
@@ -450,7 +450,7 @@ class DocumentDistributionType
      *  Text. Type
      *  "Collect", "Sent by courier", "Sent scanned copy"
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[] $distributionType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DistributionType[] $distributionType
      * @return self
      */
     public function setDistributionType(?array $distributionType = null)
@@ -472,7 +472,7 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier
      */
     public function getPrintQualifier()
     {
@@ -492,10 +492,10 @@ class DocumentDistributionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier
      * @return self
      */
-    public function setPrintQualifier(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier = null)
+    public function setPrintQualifier(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrintQualifier $printQualifier = null)
     {
         $this->printQualifier = $printQualifier;
         return $this;
@@ -556,7 +556,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric
      */
     public function getMaximumCopiesNumeric()
     {
@@ -576,10 +576,10 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric
      * @return self
      */
-    public function setMaximumCopiesNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric = null)
+    public function setMaximumCopiesNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumCopiesNumeric $maximumCopiesNumeric = null)
     {
         $this->maximumCopiesNumeric = $maximumCopiesNumeric;
         return $this;
@@ -598,7 +598,7 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric
      */
     public function getMaximumOriginalsNumeric()
     {
@@ -618,10 +618,10 @@ class DocumentDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric
      * @return self
      */
-    public function setMaximumOriginalsNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric = null)
+    public function setMaximumOriginalsNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumOriginalsNumeric $maximumOriginalsNumeric = null)
     {
         $this->maximumOriginalsNumeric = $maximumOriginalsNumeric;
         return $this;
@@ -639,7 +639,7 @@ class DocumentDistributionType
      *  Communication
      *  Communication
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication
      */
     public function getCommunication()
     {
@@ -658,10 +658,10 @@ class DocumentDistributionType
      *  Communication
      *  Communication
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication
      * @return self
      */
-    public function setCommunication(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication = null)
+    public function setCommunication(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Communication $communication = null)
     {
         $this->communication = $communication;
         return $this;
@@ -679,7 +679,7 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -698,10 +698,10 @@ class DocumentDistributionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;

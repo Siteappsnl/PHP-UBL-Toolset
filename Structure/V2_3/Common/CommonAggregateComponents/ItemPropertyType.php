@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemPropertyType
@@ -16,7 +16,7 @@ class ItemPropertyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ItemPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class ItemPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -59,7 +59,7 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode
      */
     private $nameCode = null;
 
@@ -74,7 +74,7 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod
      */
     private $testMethod = null;
 
@@ -89,7 +89,7 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      */
     private $value = null;
 
@@ -104,7 +104,7 @@ class ItemPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      */
     private $valueQuantity = null;
 
@@ -118,7 +118,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
      */
     private $valueQualifier = [
         
@@ -134,7 +134,7 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode
      */
     private $importanceCode = null;
 
@@ -148,7 +148,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[] $listValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[] $listValue
      */
     private $listValue = [
         
@@ -165,7 +165,7 @@ class ItemPropertyType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod
      */
     private $usabilityPeriod = null;
 
@@ -179,7 +179,7 @@ class ItemPropertyType
      *  Item Property Group
      *  Item Property Group
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[] $itemPropertyGroup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[] $itemPropertyGroup
      */
     private $itemPropertyGroup = [
         
@@ -196,7 +196,7 @@ class ItemPropertyType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension
      */
     private $rangeDimension = null;
 
@@ -210,7 +210,7 @@ class ItemPropertyType
      *  Item Property Range
      *  Item Property Range
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange
      */
     private $itemPropertyRange = null;
 
@@ -225,7 +225,7 @@ class ItemPropertyType
      *  Property Identification
      *  Property Identification
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification
      */
     private $standardPropertyIdentification = null;
 
@@ -240,7 +240,7 @@ class ItemPropertyType
      *  Item Property
      *  Item Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[] $subItemProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[] $subItemProperty
      */
     private $subItemProperty = [
         
@@ -252,9 +252,9 @@ class ItemPropertyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -291,7 +291,7 @@ class ItemPropertyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -303,7 +303,7 @@ class ItemPropertyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -324,7 +324,7 @@ class ItemPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -343,10 +343,10 @@ class ItemPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -365,7 +365,7 @@ class ItemPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -385,10 +385,10 @@ class ItemPropertyType
      *  Name. Type
      *  Energy Rating , Collar Size , Fat Content
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
+    public function setName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
     {
         $this->name = $name;
         return $this;
@@ -406,7 +406,7 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode
      */
     public function getNameCode()
     {
@@ -425,10 +425,10 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode
      * @return self
      */
-    public function setNameCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode = null)
+    public function setNameCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NameCode $nameCode = null)
     {
         $this->nameCode = $nameCode;
         return $this;
@@ -447,7 +447,7 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod
      */
     public function getTestMethod()
     {
@@ -467,10 +467,10 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod
      * @return self
      */
-    public function setTestMethod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod = null)
+    public function setTestMethod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TestMethod $testMethod = null)
     {
         $this->testMethod = $testMethod;
         return $this;
@@ -489,7 +489,7 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value
      */
     public function getValue()
     {
@@ -509,10 +509,10 @@ class ItemPropertyType
      *  Text. Type
      *  100 watts , 15 European , 20% +/- 5%
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value
      * @return self
      */
-    public function setValue(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
+    public function setValue(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Value $value = null)
     {
         $this->value = $value;
         return $this;
@@ -531,7 +531,7 @@ class ItemPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity
      */
     public function getValueQuantity()
     {
@@ -551,10 +551,10 @@ class ItemPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity
      * @return self
      */
-    public function setValueQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
+    public function setValueQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQuantity $valueQuantity = null)
     {
         $this->valueQuantity = $valueQuantity;
         return $this;
@@ -573,9 +573,9 @@ class ItemPropertyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier $valueQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier $valueQualifier
      */
-    public function addToValueQualifier(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier $valueQualifier)
+    public function addToValueQualifier(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier $valueQualifier)
     {
         $this->valueQualifier[] = $valueQualifier;
         return $this;
@@ -633,7 +633,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[]
      */
     public function getValueQualifier()
     {
@@ -652,7 +652,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueQualifier[] $valueQualifier
      * @return self
      */
     public function setValueQualifier(?array $valueQualifier = null)
@@ -673,7 +673,7 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode
      */
     public function getImportanceCode()
     {
@@ -692,10 +692,10 @@ class ItemPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode
      * @return self
      */
-    public function setImportanceCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode = null)
+    public function setImportanceCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ImportanceCode $importanceCode = null)
     {
         $this->importanceCode = $importanceCode;
         return $this;
@@ -714,9 +714,9 @@ class ItemPropertyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue $listValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue $listValue
      */
-    public function addToListValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue $listValue)
+    public function addToListValue(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue $listValue)
     {
         $this->listValue[] = $listValue;
         return $this;
@@ -774,7 +774,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[]
      */
     public function getListValue()
     {
@@ -793,7 +793,7 @@ class ItemPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[] $listValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ListValue[] $listValue
      * @return self
      */
     public function setListValue(?array $listValue = null)
@@ -815,7 +815,7 @@ class ItemPropertyType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod
      */
     public function getUsabilityPeriod()
     {
@@ -835,10 +835,10 @@ class ItemPropertyType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod
      * @return self
      */
-    public function setUsabilityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod = null)
+    public function setUsabilityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\UsabilityPeriod $usabilityPeriod = null)
     {
         $this->usabilityPeriod = $usabilityPeriod;
         return $this;
@@ -857,9 +857,9 @@ class ItemPropertyType
      *  Item Property Group
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup $itemPropertyGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup $itemPropertyGroup
      */
-    public function addToItemPropertyGroup(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup $itemPropertyGroup)
+    public function addToItemPropertyGroup(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup $itemPropertyGroup)
     {
         $this->itemPropertyGroup[] = $itemPropertyGroup;
         return $this;
@@ -917,7 +917,7 @@ class ItemPropertyType
      *  Item Property Group
      *  Item Property Group
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[]
      */
     public function getItemPropertyGroup()
     {
@@ -936,7 +936,7 @@ class ItemPropertyType
      *  Item Property Group
      *  Item Property Group
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[] $itemPropertyGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyGroup[] $itemPropertyGroup
      * @return self
      */
     public function setItemPropertyGroup(?array $itemPropertyGroup = null)
@@ -958,7 +958,7 @@ class ItemPropertyType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension
      */
     public function getRangeDimension()
     {
@@ -978,10 +978,10 @@ class ItemPropertyType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension
      * @return self
      */
-    public function setRangeDimension(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension = null)
+    public function setRangeDimension(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RangeDimension $rangeDimension = null)
     {
         $this->rangeDimension = $rangeDimension;
         return $this;
@@ -999,7 +999,7 @@ class ItemPropertyType
      *  Item Property Range
      *  Item Property Range
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange
      */
     public function getItemPropertyRange()
     {
@@ -1018,10 +1018,10 @@ class ItemPropertyType
      *  Item Property Range
      *  Item Property Range
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange
      * @return self
      */
-    public function setItemPropertyRange(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange = null)
+    public function setItemPropertyRange(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ItemPropertyRange $itemPropertyRange = null)
     {
         $this->itemPropertyRange = $itemPropertyRange;
         return $this;
@@ -1040,7 +1040,7 @@ class ItemPropertyType
      *  Property Identification
      *  Property Identification
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification
      */
     public function getStandardPropertyIdentification()
     {
@@ -1060,10 +1060,10 @@ class ItemPropertyType
      *  Property Identification
      *  Property Identification
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification
      * @return self
      */
-    public function setStandardPropertyIdentification(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification = null)
+    public function setStandardPropertyIdentification(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\StandardPropertyIdentification $standardPropertyIdentification = null)
     {
         $this->standardPropertyIdentification = $standardPropertyIdentification;
         return $this;
@@ -1083,9 +1083,9 @@ class ItemPropertyType
      *  Item Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty $subItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty $subItemProperty
      */
-    public function addToSubItemProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty $subItemProperty)
+    public function addToSubItemProperty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty $subItemProperty)
     {
         $this->subItemProperty[] = $subItemProperty;
         return $this;
@@ -1146,7 +1146,7 @@ class ItemPropertyType
      *  Item Property
      *  Item Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[]
      */
     public function getSubItemProperty()
     {
@@ -1166,7 +1166,7 @@ class ItemPropertyType
      *  Item Property
      *  Item Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[] $subItemProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubItemProperty[] $subItemProperty
      * @return self
      */
     public function setSubItemProperty(?array $subItemProperty = null)

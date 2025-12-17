@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing StatusType
@@ -23,7 +23,7 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode
      */
     private $conditionCode = null;
 
@@ -65,7 +65,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -81,7 +81,7 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode
      */
     private $statusReasonCode = null;
 
@@ -96,7 +96,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[] $statusReason
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[] $statusReason
      */
     private $statusReason = [
         
@@ -112,7 +112,7 @@ class StatusType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
      */
     private $sequenceID = null;
 
@@ -126,7 +126,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[] $text
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[] $text
      */
     private $text = [
         
@@ -157,7 +157,7 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      */
     private $percent = null;
 
@@ -171,7 +171,7 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
      */
     private $reliabilityPercent = null;
 
@@ -185,7 +185,7 @@ class StatusType
      *  Condition
      *  Condition
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[] $condition
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[] $condition
      */
     private $condition = [
         
@@ -203,7 +203,7 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode
      */
     public function getConditionCode()
     {
@@ -222,10 +222,10 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode
      * @return self
      */
-    public function setConditionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode = null)
+    public function setConditionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConditionCode $conditionCode = null)
     {
         $this->conditionCode = $conditionCode;
         return $this;
@@ -324,9 +324,9 @@ class StatusType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -384,7 +384,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -403,7 +403,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -424,7 +424,7 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode
      */
     public function getStatusReasonCode()
     {
@@ -443,10 +443,10 @@ class StatusType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode
      * @return self
      */
-    public function setStatusReasonCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode = null)
+    public function setStatusReasonCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReasonCode $statusReasonCode = null)
     {
         $this->statusReasonCode = $statusReasonCode;
         return $this;
@@ -466,9 +466,9 @@ class StatusType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason $statusReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason $statusReason
      */
-    public function addToStatusReason(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason $statusReason)
+    public function addToStatusReason(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason $statusReason)
     {
         $this->statusReason[] = $statusReason;
         return $this;
@@ -529,7 +529,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[]
      */
     public function getStatusReason()
     {
@@ -549,7 +549,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[] $statusReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StatusReason[] $statusReason
      * @return self
      */
     public function setStatusReason(?array $statusReason = null)
@@ -570,7 +570,7 @@ class StatusType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID
      */
     public function getSequenceID()
     {
@@ -589,10 +589,10 @@ class StatusType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
      * @return self
      */
-    public function setSequenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID = null)
+    public function setSequenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID = null)
     {
         $this->sequenceID = $sequenceID;
         return $this;
@@ -611,9 +611,9 @@ class StatusType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text $text
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text $text
      */
-    public function addToText(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text $text)
+    public function addToText(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text $text)
     {
         $this->text[] = $text;
         return $this;
@@ -671,7 +671,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[]
      */
     public function getText()
     {
@@ -690,7 +690,7 @@ class StatusType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[] $text
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Text[] $text
      * @return self
      */
     public function setText(?array $text = null)
@@ -753,7 +753,7 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent
      */
     public function getPercent()
     {
@@ -772,10 +772,10 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent
      * @return self
      */
-    public function setPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
+    public function setPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Percent $percent = null)
     {
         $this->percent = $percent;
         return $this;
@@ -793,7 +793,7 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent
      */
     public function getReliabilityPercent()
     {
@@ -812,10 +812,10 @@ class StatusType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent
      * @return self
      */
-    public function setReliabilityPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent = null)
+    public function setReliabilityPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReliabilityPercent $reliabilityPercent = null)
     {
         $this->reliabilityPercent = $reliabilityPercent;
         return $this;
@@ -834,9 +834,9 @@ class StatusType
      *  Condition
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition $condition
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition $condition
      */
-    public function addToCondition(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition $condition)
+    public function addToCondition(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition $condition)
     {
         $this->condition[] = $condition;
         return $this;
@@ -894,7 +894,7 @@ class StatusType
      *  Condition
      *  Condition
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[]
      */
     public function getCondition()
     {
@@ -913,7 +913,7 @@ class StatusType
      *  Condition
      *  Condition
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[] $condition
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Condition[] $condition
      * @return self
      */
     public function setCondition(?array $condition = null)

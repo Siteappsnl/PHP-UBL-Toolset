@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ExceptionNotificationLineType
@@ -16,7 +16,7 @@ class ExceptionNotificationLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ExceptionNotificationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -60,7 +60,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -76,7 +76,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
      */
     private $exceptionStatusCode = null;
 
@@ -91,7 +91,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
      */
     private $collaborationPriorityCode = null;
 
@@ -105,7 +105,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode
      */
     private $resolutionCode = null;
 
@@ -119,7 +119,7 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure
      */
     private $comparedValueMeasure = null;
 
@@ -133,7 +133,7 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure
      */
     private $sourceValueMeasure = null;
 
@@ -147,7 +147,7 @@ class ExceptionNotificationLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity
      */
     private $varianceQuantity = null;
 
@@ -161,7 +161,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      */
     private $supplyChainActivityTypeCode = null;
 
@@ -175,7 +175,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      */
     private $performanceMetricTypeCode = null;
 
@@ -190,7 +190,7 @@ class ExceptionNotificationLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod
      */
     private $exceptionObservationPeriod = null;
 
@@ -204,7 +204,7 @@ class ExceptionNotificationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -220,7 +220,7 @@ class ExceptionNotificationLineType
      *  Forecast Exception
      *  Forecast Exception
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException
      */
     private $forecastException = null;
 
@@ -235,7 +235,7 @@ class ExceptionNotificationLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem
      */
     private $supplyItem = null;
 
@@ -245,9 +245,9 @@ class ExceptionNotificationLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -284,7 +284,7 @@ class ExceptionNotificationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -296,7 +296,7 @@ class ExceptionNotificationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -317,7 +317,7 @@ class ExceptionNotificationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -336,10 +336,10 @@ class ExceptionNotificationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -358,9 +358,9 @@ class ExceptionNotificationLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -418,7 +418,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -437,7 +437,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -459,9 +459,9 @@ class ExceptionNotificationLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -519,7 +519,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -538,7 +538,7 @@ class ExceptionNotificationLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -559,7 +559,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode
      */
     public function getExceptionStatusCode()
     {
@@ -578,10 +578,10 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
      * @return self
      */
-    public function setExceptionStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode = null)
+    public function setExceptionStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode = null)
     {
         $this->exceptionStatusCode = $exceptionStatusCode;
         return $this;
@@ -600,7 +600,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode
      */
     public function getCollaborationPriorityCode()
     {
@@ -620,10 +620,10 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
      * @return self
      */
-    public function setCollaborationPriorityCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode = null)
+    public function setCollaborationPriorityCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode = null)
     {
         $this->collaborationPriorityCode = $collaborationPriorityCode;
         return $this;
@@ -641,7 +641,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode
      */
     public function getResolutionCode()
     {
@@ -660,10 +660,10 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode
      * @return self
      */
-    public function setResolutionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode = null)
+    public function setResolutionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResolutionCode $resolutionCode = null)
     {
         $this->resolutionCode = $resolutionCode;
         return $this;
@@ -681,7 +681,7 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure
      */
     public function getComparedValueMeasure()
     {
@@ -700,10 +700,10 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure
      * @return self
      */
-    public function setComparedValueMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure)
+    public function setComparedValueMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ComparedValueMeasure $comparedValueMeasure)
     {
         $this->comparedValueMeasure = $comparedValueMeasure;
         return $this;
@@ -721,7 +721,7 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure
      */
     public function getSourceValueMeasure()
     {
@@ -740,10 +740,10 @@ class ExceptionNotificationLineType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure
      * @return self
      */
-    public function setSourceValueMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure)
+    public function setSourceValueMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceValueMeasure $sourceValueMeasure)
     {
         $this->sourceValueMeasure = $sourceValueMeasure;
         return $this;
@@ -761,7 +761,7 @@ class ExceptionNotificationLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity
      */
     public function getVarianceQuantity()
     {
@@ -780,10 +780,10 @@ class ExceptionNotificationLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity
      * @return self
      */
-    public function setVarianceQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity = null)
+    public function setVarianceQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VarianceQuantity $varianceQuantity = null)
     {
         $this->varianceQuantity = $varianceQuantity;
         return $this;
@@ -801,7 +801,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode
      */
     public function getSupplyChainActivityTypeCode()
     {
@@ -820,10 +820,10 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      * @return self
      */
-    public function setSupplyChainActivityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
+    public function setSupplyChainActivityTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
     {
         $this->supplyChainActivityTypeCode = $supplyChainActivityTypeCode;
         return $this;
@@ -841,7 +841,7 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode
      */
     public function getPerformanceMetricTypeCode()
     {
@@ -860,10 +860,10 @@ class ExceptionNotificationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      * @return self
      */
-    public function setPerformanceMetricTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
+    public function setPerformanceMetricTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
     {
         $this->performanceMetricTypeCode = $performanceMetricTypeCode;
         return $this;
@@ -882,7 +882,7 @@ class ExceptionNotificationLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod
      */
     public function getExceptionObservationPeriod()
     {
@@ -902,10 +902,10 @@ class ExceptionNotificationLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod
      * @return self
      */
-    public function setExceptionObservationPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod = null)
+    public function setExceptionObservationPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExceptionObservationPeriod $exceptionObservationPeriod = null)
     {
         $this->exceptionObservationPeriod = $exceptionObservationPeriod;
         return $this;
@@ -924,9 +924,9 @@ class ExceptionNotificationLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -984,7 +984,7 @@ class ExceptionNotificationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1003,7 +1003,7 @@ class ExceptionNotificationLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1024,7 +1024,7 @@ class ExceptionNotificationLineType
      *  Forecast Exception
      *  Forecast Exception
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException
      */
     public function getForecastException()
     {
@@ -1043,10 +1043,10 @@ class ExceptionNotificationLineType
      *  Forecast Exception
      *  Forecast Exception
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException
      * @return self
      */
-    public function setForecastException(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException = null)
+    public function setForecastException(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForecastException $forecastException = null)
     {
         $this->forecastException = $forecastException;
         return $this;
@@ -1065,7 +1065,7 @@ class ExceptionNotificationLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem
      */
     public function getSupplyItem()
     {
@@ -1085,10 +1085,10 @@ class ExceptionNotificationLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem
      * @return self
      */
-    public function setSupplyItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem)
+    public function setSupplyItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupplyItem $supplyItem)
     {
         $this->supplyItem = $supplyItem;
         return $this;

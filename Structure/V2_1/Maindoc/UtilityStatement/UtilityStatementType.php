@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\UtilityStatement;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\UtilityStatement;
 
 /**
  * Class representing UtilityStatementType
@@ -16,7 +16,7 @@ class UtilityStatementType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  2.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  OIOUBL-2.02
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  Reference-Utility-1.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -91,7 +91,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  61014906x-1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -121,7 +121,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  9756b4d0-8815-1029-857a-e388fe63f499
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -166,7 +166,7 @@ class UtilityStatementType
      *  Code. Type
      *  Electricity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
      */
     private $utilityStatementTypeCode = null;
 
@@ -181,7 +181,7 @@ class UtilityStatementType
      *  Text. Type
      *  Concerning account remark
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -199,7 +199,7 @@ class UtilityStatementType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      */
     private $documentCurrencyCode = null;
 
@@ -214,7 +214,7 @@ class UtilityStatementType
      *  Code. Type
      *  5050.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -228,7 +228,7 @@ class UtilityStatementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -243,7 +243,7 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference
      */
     private $parentDocumentReference = null;
 
@@ -258,7 +258,7 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      */
     private $additionalDocumentReference = [
         
@@ -274,7 +274,7 @@ class UtilityStatementType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -291,7 +291,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -306,7 +306,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -320,7 +320,7 @@ class UtilityStatementType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty
      */
     private $customerParty = null;
 
@@ -335,7 +335,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
      */
     private $subscriberParty = null;
 
@@ -350,7 +350,7 @@ class UtilityStatementType
      *  On Account Payment
      *  On Account Payment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[] $mainOnAccountPayment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[] $mainOnAccountPayment
      */
     private $mainOnAccountPayment = [
         
@@ -366,7 +366,7 @@ class UtilityStatementType
      *  Subscriber Consumption
      *  Subscriber Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[] $subscriberConsumption
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[] $subscriberConsumption
      */
     private $subscriberConsumption = [
         
@@ -378,9 +378,9 @@ class UtilityStatementType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -417,7 +417,7 @@ class UtilityStatementType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -429,7 +429,7 @@ class UtilityStatementType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -451,7 +451,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  2.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -471,10 +471,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  2.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -493,7 +493,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  OIOUBL-2.02
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -513,10 +513,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  OIOUBL-2.02
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -535,7 +535,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  Reference-Utility-1.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -555,10 +555,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  Reference-Utility-1.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -577,7 +577,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -597,10 +597,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -619,7 +619,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  61014906x-1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -639,10 +639,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  61014906x-1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -703,7 +703,7 @@ class UtilityStatementType
      *  Identifier. Type
      *  9756b4d0-8815-1029-857a-e388fe63f499
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -723,10 +723,10 @@ class UtilityStatementType
      *  Identifier. Type
      *  9756b4d0-8815-1029-857a-e388fe63f499
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -829,7 +829,7 @@ class UtilityStatementType
      *  Code. Type
      *  Electricity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode
      */
     public function getUtilityStatementTypeCode()
     {
@@ -849,10 +849,10 @@ class UtilityStatementType
      *  Code. Type
      *  Electricity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode
      * @return self
      */
-    public function setUtilityStatementTypeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode)
+    public function setUtilityStatementTypeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UtilityStatementTypeCode $utilityStatementTypeCode)
     {
         $this->utilityStatementTypeCode = $utilityStatementTypeCode;
         return $this;
@@ -872,9 +872,9 @@ class UtilityStatementType
      *  Concerning account remark
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -935,7 +935,7 @@ class UtilityStatementType
      *  Text. Type
      *  Concerning account remark
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -955,7 +955,7 @@ class UtilityStatementType
      *  Text. Type
      *  Concerning account remark
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -978,7 +978,7 @@ class UtilityStatementType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode
      */
     public function getDocumentCurrencyCode()
     {
@@ -999,10 +999,10 @@ class UtilityStatementType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode
      * @return self
      */
-    public function setDocumentCurrencyCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode)
+    public function setDocumentCurrencyCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DocumentCurrencyCode $documentCurrencyCode)
     {
         $this->documentCurrencyCode = $documentCurrencyCode;
         return $this;
@@ -1021,7 +1021,7 @@ class UtilityStatementType
      *  Code. Type
      *  5050.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -1041,10 +1041,10 @@ class UtilityStatementType
      *  Code. Type
      *  5050.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -1062,7 +1062,7 @@ class UtilityStatementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -1081,10 +1081,10 @@ class UtilityStatementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -1103,7 +1103,7 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference
      */
     public function getParentDocumentReference()
     {
@@ -1123,10 +1123,10 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference
      * @return self
      */
-    public function setParentDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference)
+    public function setParentDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ParentDocumentReference $parentDocumentReference)
     {
         $this->parentDocumentReference = $parentDocumentReference;
         return $this;
@@ -1146,9 +1146,9 @@ class UtilityStatementType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference
      */
-    public function addToAdditionalDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
+    public function addToAdditionalDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference $additionalDocumentReference)
     {
         $this->additionalDocumentReference[] = $additionalDocumentReference;
         return $this;
@@ -1209,7 +1209,7 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[]
      */
     public function getAdditionalDocumentReference()
     {
@@ -1229,7 +1229,7 @@ class UtilityStatementType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AdditionalDocumentReference[] $additionalDocumentReference
      * @return self
      */
     public function setAdditionalDocumentReference(?array $additionalDocumentReference = null)
@@ -1251,9 +1251,9 @@ class UtilityStatementType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1311,7 +1311,7 @@ class UtilityStatementType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1330,7 +1330,7 @@ class UtilityStatementType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1352,7 +1352,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1372,10 +1372,10 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty)
+    public function setSenderParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1394,7 +1394,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1414,10 +1414,10 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
+    public function setReceiverParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1435,7 +1435,7 @@ class UtilityStatementType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty
      */
     public function getCustomerParty()
     {
@@ -1454,10 +1454,10 @@ class UtilityStatementType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty
      * @return self
      */
-    public function setCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty = null)
+    public function setCustomerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomerParty $customerParty = null)
     {
         $this->customerParty = $customerParty;
         return $this;
@@ -1476,7 +1476,7 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty
      */
     public function getSubscriberParty()
     {
@@ -1496,10 +1496,10 @@ class UtilityStatementType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty
      * @return self
      */
-    public function setSubscriberParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty = null)
+    public function setSubscriberParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberParty $subscriberParty = null)
     {
         $this->subscriberParty = $subscriberParty;
         return $this;
@@ -1519,9 +1519,9 @@ class UtilityStatementType
      *  On Account Payment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment $mainOnAccountPayment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment $mainOnAccountPayment
      */
-    public function addToMainOnAccountPayment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment $mainOnAccountPayment)
+    public function addToMainOnAccountPayment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment $mainOnAccountPayment)
     {
         $this->mainOnAccountPayment[] = $mainOnAccountPayment;
         return $this;
@@ -1582,7 +1582,7 @@ class UtilityStatementType
      *  On Account Payment
      *  On Account Payment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[]
      */
     public function getMainOnAccountPayment()
     {
@@ -1602,7 +1602,7 @@ class UtilityStatementType
      *  On Account Payment
      *  On Account Payment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[] $mainOnAccountPayment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainOnAccountPayment[] $mainOnAccountPayment
      * @return self
      */
     public function setMainOnAccountPayment(?array $mainOnAccountPayment = null)
@@ -1624,9 +1624,9 @@ class UtilityStatementType
      *  Subscriber Consumption
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption $subscriberConsumption
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption $subscriberConsumption
      */
-    public function addToSubscriberConsumption(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption $subscriberConsumption)
+    public function addToSubscriberConsumption(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption $subscriberConsumption)
     {
         $this->subscriberConsumption[] = $subscriberConsumption;
         return $this;
@@ -1684,7 +1684,7 @@ class UtilityStatementType
      *  Subscriber Consumption
      *  Subscriber Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[]
      */
     public function getSubscriberConsumption()
     {
@@ -1703,7 +1703,7 @@ class UtilityStatementType
      *  Subscriber Consumption
      *  Subscriber Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[] $subscriberConsumption
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubscriberConsumption[] $subscriberConsumption
      * @return self
      */
     public function setSubscriberConsumption(?array $subscriberConsumption = null)

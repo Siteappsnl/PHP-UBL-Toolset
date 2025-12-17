@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DespatchLineType
@@ -16,7 +16,7 @@ class DespatchLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -58,7 +58,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -75,7 +75,7 @@ class DespatchLineType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      */
     private $lineStatusCode = null;
 
@@ -90,7 +90,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
      */
     private $deliveredQuantity = null;
 
@@ -105,7 +105,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity
      */
     private $backorderQuantity = null;
 
@@ -120,7 +120,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[] $backorderReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[] $backorderReason
      */
     private $backorderReason = [
         
@@ -137,7 +137,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity
      */
     private $outstandingQuantity = null;
 
@@ -152,7 +152,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[] $outstandingReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[] $outstandingReason
      */
     private $outstandingReason = [
         
@@ -169,7 +169,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
      */
     private $oversupplyQuantity = null;
 
@@ -183,7 +183,7 @@ class DespatchLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      */
     private $orderLineReference = [
         
@@ -199,7 +199,7 @@ class DespatchLineType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -215,7 +215,7 @@ class DespatchLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -229,7 +229,7 @@ class DespatchLineType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
      */
     private $shipment = [
         
@@ -246,7 +246,7 @@ class DespatchLineType
      *  Despatch Line
      *  Despatch Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[] $subDespatchLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[] $subDespatchLine
      */
     private $subDespatchLine = [
         
@@ -258,9 +258,9 @@ class DespatchLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -297,7 +297,7 @@ class DespatchLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -309,7 +309,7 @@ class DespatchLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -330,7 +330,7 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -349,10 +349,10 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -370,7 +370,7 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -389,10 +389,10 @@ class DespatchLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -411,9 +411,9 @@ class DespatchLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -471,7 +471,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -490,7 +490,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -512,7 +512,7 @@ class DespatchLineType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode
      */
     public function getLineStatusCode()
     {
@@ -532,10 +532,10 @@ class DespatchLineType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      * @return self
      */
-    public function setLineStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
+    public function setLineStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
     {
         $this->lineStatusCode = $lineStatusCode;
         return $this;
@@ -554,7 +554,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity
      */
     public function getDeliveredQuantity()
     {
@@ -574,10 +574,10 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity
      * @return self
      */
-    public function setDeliveredQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity = null)
+    public function setDeliveredQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DeliveredQuantity $deliveredQuantity = null)
     {
         $this->deliveredQuantity = $deliveredQuantity;
         return $this;
@@ -596,7 +596,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity
      */
     public function getBackorderQuantity()
     {
@@ -616,10 +616,10 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity
      * @return self
      */
-    public function setBackorderQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity = null)
+    public function setBackorderQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderQuantity $backorderQuantity = null)
     {
         $this->backorderQuantity = $backorderQuantity;
         return $this;
@@ -639,9 +639,9 @@ class DespatchLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason $backorderReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason $backorderReason
      */
-    public function addToBackorderReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason $backorderReason)
+    public function addToBackorderReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason $backorderReason)
     {
         $this->backorderReason[] = $backorderReason;
         return $this;
@@ -702,7 +702,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[]
      */
     public function getBackorderReason()
     {
@@ -722,7 +722,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[] $backorderReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BackorderReason[] $backorderReason
      * @return self
      */
     public function setBackorderReason(?array $backorderReason = null)
@@ -744,7 +744,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity
      */
     public function getOutstandingQuantity()
     {
@@ -764,10 +764,10 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity
      * @return self
      */
-    public function setOutstandingQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity = null)
+    public function setOutstandingQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingQuantity $outstandingQuantity = null)
     {
         $this->outstandingQuantity = $outstandingQuantity;
         return $this;
@@ -787,9 +787,9 @@ class DespatchLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason $outstandingReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason $outstandingReason
      */
-    public function addToOutstandingReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason $outstandingReason)
+    public function addToOutstandingReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason $outstandingReason)
     {
         $this->outstandingReason[] = $outstandingReason;
         return $this;
@@ -850,7 +850,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[]
      */
     public function getOutstandingReason()
     {
@@ -870,7 +870,7 @@ class DespatchLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[] $outstandingReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OutstandingReason[] $outstandingReason
      * @return self
      */
     public function setOutstandingReason(?array $outstandingReason = null)
@@ -892,7 +892,7 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity
      */
     public function getOversupplyQuantity()
     {
@@ -912,10 +912,10 @@ class DespatchLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity
      * @return self
      */
-    public function setOversupplyQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity = null)
+    public function setOversupplyQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OversupplyQuantity $oversupplyQuantity = null)
     {
         $this->oversupplyQuantity = $oversupplyQuantity;
         return $this;
@@ -934,9 +934,9 @@ class DespatchLineType
      *  Order Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference
      */
-    public function addToOrderLineReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
+    public function addToOrderLineReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference $orderLineReference)
     {
         $this->orderLineReference[] = $orderLineReference;
         return $this;
@@ -994,7 +994,7 @@ class DespatchLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[]
      */
     public function getOrderLineReference()
     {
@@ -1013,7 +1013,7 @@ class DespatchLineType
      *  Order Line Reference
      *  Order Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\OrderLineReference[] $orderLineReference
      * @return self
      */
     public function setOrderLineReference(array $orderLineReference)
@@ -1035,9 +1035,9 @@ class DespatchLineType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1095,7 +1095,7 @@ class DespatchLineType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1114,7 +1114,7 @@ class DespatchLineType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1135,7 +1135,7 @@ class DespatchLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -1154,10 +1154,10 @@ class DespatchLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;
@@ -1176,9 +1176,9 @@ class DespatchLineType
      *  Shipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment
      */
-    public function addToShipment(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
+    public function addToShipment(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment $shipment)
     {
         $this->shipment[] = $shipment;
         return $this;
@@ -1236,7 +1236,7 @@ class DespatchLineType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[]
      */
     public function getShipment()
     {
@@ -1255,7 +1255,7 @@ class DespatchLineType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Shipment[] $shipment
      * @return self
      */
     public function setShipment(?array $shipment = null)
@@ -1278,9 +1278,9 @@ class DespatchLineType
      *  Despatch Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine $subDespatchLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine $subDespatchLine
      */
-    public function addToSubDespatchLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine $subDespatchLine)
+    public function addToSubDespatchLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine $subDespatchLine)
     {
         $this->subDespatchLine[] = $subDespatchLine;
         return $this;
@@ -1341,7 +1341,7 @@ class DespatchLineType
      *  Despatch Line
      *  Despatch Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[]
      */
     public function getSubDespatchLine()
     {
@@ -1361,7 +1361,7 @@ class DespatchLineType
      *  Despatch Line
      *  Despatch Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[] $subDespatchLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubDespatchLine[] $subDespatchLine
      * @return self
      */
     public function setSubDespatchLine(?array $subDespatchLine = null)

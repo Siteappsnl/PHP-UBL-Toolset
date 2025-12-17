@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents;
 
 /**
  * Class representing UBLExtensionsType
@@ -13,7 +13,7 @@ class UBLExtensionsType
     /**
      * A single extension for private use.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtension
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtension
      */
     private $uBLExtension = [
         
@@ -25,9 +25,9 @@ class UBLExtensionsType
      * A single extension for private use.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtension(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtension(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtension[] = $uBLExtension;
         return $this;
@@ -64,7 +64,7 @@ class UBLExtensionsType
      *
      * A single extension for private use.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtension()
     {
@@ -76,7 +76,7 @@ class UBLExtensionsType
      *
      * A single extension for private use.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtension
      * @return self
      */
     public function setUBLExtension(array $uBLExtension)

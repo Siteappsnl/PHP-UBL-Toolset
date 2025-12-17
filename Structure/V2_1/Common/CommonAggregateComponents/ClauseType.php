@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ClauseType
@@ -23,7 +23,7 @@ class ClauseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ClauseType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[] $content
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[] $content
      */
     private $content = [
         
@@ -55,7 +55,7 @@ class ClauseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -74,10 +74,10 @@ class ClauseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -96,9 +96,9 @@ class ClauseType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content $content
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content $content
      */
-    public function addToContent(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content $content)
+    public function addToContent(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content $content)
     {
         $this->content[] = $content;
         return $this;
@@ -156,7 +156,7 @@ class ClauseType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[]
      */
     public function getContent()
     {
@@ -175,7 +175,7 @@ class ClauseType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[] $content
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Content[] $content
      * @return self
      */
     public function setContent(?array $content = null)

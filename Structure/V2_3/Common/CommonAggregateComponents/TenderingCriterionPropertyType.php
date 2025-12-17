@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderingCriterionPropertyType
@@ -16,7 +16,7 @@ class TenderingCriterionPropertyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class TenderingCriterionPropertyType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,7 +74,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -88,7 +88,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode
      */
     private $valueDataTypeCode = null;
 
@@ -103,7 +103,7 @@ class TenderingCriterionPropertyType
      *  Unit Of Measure
      *  Unit Of Measure_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode
      */
     private $valueUnitCode = null;
 
@@ -118,7 +118,7 @@ class TenderingCriterionPropertyType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode
      */
     private $valueCurrencyCode = null;
 
@@ -133,7 +133,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount
      */
     private $expectedAmount = null;
 
@@ -148,7 +148,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID
      */
     private $expectedID = null;
 
@@ -178,7 +178,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode
      */
     private $expectedCode = null;
 
@@ -193,7 +193,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric
      */
     private $expectedValueNumeric = null;
 
@@ -208,7 +208,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription
      */
     private $expectedDescription = null;
 
@@ -223,7 +223,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI
      */
     private $expectedURI = null;
 
@@ -238,7 +238,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      */
     private $maximumAmount = null;
 
@@ -253,7 +253,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      */
     private $minimumAmount = null;
 
@@ -268,7 +268,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric
      */
     private $maximumValueNumeric = null;
 
@@ -283,7 +283,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric
      */
     private $minimumValueNumeric = null;
 
@@ -298,7 +298,7 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -313,7 +313,7 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -327,7 +327,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode
      */
     private $translationTypeCode = null;
 
@@ -341,7 +341,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[] $certificationLevelDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[] $certificationLevelDescription
      */
     private $certificationLevelDescription = [
         
@@ -357,7 +357,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode
      */
     private $copyQualityTypeCode = null;
 
@@ -372,7 +372,7 @@ class TenderingCriterionPropertyType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
      */
     private $applicablePeriod = [
         
@@ -389,7 +389,7 @@ class TenderingCriterionPropertyType
      *  Evidence
      *  Evidence
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[] $templateEvidence
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[] $templateEvidence
      */
     private $templateEvidence = [
         
@@ -401,9 +401,9 @@ class TenderingCriterionPropertyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -440,7 +440,7 @@ class TenderingCriterionPropertyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -452,7 +452,7 @@ class TenderingCriterionPropertyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -473,7 +473,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -492,10 +492,10 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -513,7 +513,7 @@ class TenderingCriterionPropertyType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -532,10 +532,10 @@ class TenderingCriterionPropertyType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -554,9 +554,9 @@ class TenderingCriterionPropertyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -614,7 +614,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -633,7 +633,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -654,7 +654,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -673,10 +673,10 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -694,7 +694,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode
      */
     public function getValueDataTypeCode()
     {
@@ -713,10 +713,10 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode
      * @return self
      */
-    public function setValueDataTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode = null)
+    public function setValueDataTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueDataTypeCode $valueDataTypeCode = null)
     {
         $this->valueDataTypeCode = $valueDataTypeCode;
         return $this;
@@ -735,7 +735,7 @@ class TenderingCriterionPropertyType
      *  Unit Of Measure
      *  Unit Of Measure_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode
      */
     public function getValueUnitCode()
     {
@@ -755,10 +755,10 @@ class TenderingCriterionPropertyType
      *  Unit Of Measure
      *  Unit Of Measure_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode
      * @return self
      */
-    public function setValueUnitCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode = null)
+    public function setValueUnitCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueUnitCode $valueUnitCode = null)
     {
         $this->valueUnitCode = $valueUnitCode;
         return $this;
@@ -777,7 +777,7 @@ class TenderingCriterionPropertyType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode
      */
     public function getValueCurrencyCode()
     {
@@ -797,10 +797,10 @@ class TenderingCriterionPropertyType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode
      * @return self
      */
-    public function setValueCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode = null)
+    public function setValueCurrencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValueCurrencyCode $valueCurrencyCode = null)
     {
         $this->valueCurrencyCode = $valueCurrencyCode;
         return $this;
@@ -819,7 +819,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount
      */
     public function getExpectedAmount()
     {
@@ -839,10 +839,10 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount
      * @return self
      */
-    public function setExpectedAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount = null)
+    public function setExpectedAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedAmount $expectedAmount = null)
     {
         $this->expectedAmount = $expectedAmount;
         return $this;
@@ -861,7 +861,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID
      */
     public function getExpectedID()
     {
@@ -881,10 +881,10 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID
      * @return self
      */
-    public function setExpectedID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID = null)
+    public function setExpectedID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedID $expectedID = null)
     {
         $this->expectedID = $expectedID;
         return $this;
@@ -945,7 +945,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode
      */
     public function getExpectedCode()
     {
@@ -965,10 +965,10 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode
      * @return self
      */
-    public function setExpectedCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode = null)
+    public function setExpectedCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedCode $expectedCode = null)
     {
         $this->expectedCode = $expectedCode;
         return $this;
@@ -987,7 +987,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric
      */
     public function getExpectedValueNumeric()
     {
@@ -1007,10 +1007,10 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric
      * @return self
      */
-    public function setExpectedValueNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric = null)
+    public function setExpectedValueNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedValueNumeric $expectedValueNumeric = null)
     {
         $this->expectedValueNumeric = $expectedValueNumeric;
         return $this;
@@ -1029,7 +1029,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription
      */
     public function getExpectedDescription()
     {
@@ -1049,10 +1049,10 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription
      * @return self
      */
-    public function setExpectedDescription(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription = null)
+    public function setExpectedDescription(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedDescription $expectedDescription = null)
     {
         $this->expectedDescription = $expectedDescription;
         return $this;
@@ -1071,7 +1071,7 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI
      */
     public function getExpectedURI()
     {
@@ -1091,10 +1091,10 @@ class TenderingCriterionPropertyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI
      * @return self
      */
-    public function setExpectedURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI = null)
+    public function setExpectedURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExpectedURI $expectedURI = null)
     {
         $this->expectedURI = $expectedURI;
         return $this;
@@ -1113,7 +1113,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
      */
     public function getMaximumAmount()
     {
@@ -1133,10 +1133,10 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      * @return self
      */
-    public function setMaximumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
+    public function setMaximumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
     {
         $this->maximumAmount = $maximumAmount;
         return $this;
@@ -1155,7 +1155,7 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
      */
     public function getMinimumAmount()
     {
@@ -1175,10 +1175,10 @@ class TenderingCriterionPropertyType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      * @return self
      */
-    public function setMinimumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
+    public function setMinimumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
     {
         $this->minimumAmount = $minimumAmount;
         return $this;
@@ -1197,7 +1197,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric
      */
     public function getMaximumValueNumeric()
     {
@@ -1217,10 +1217,10 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric
      * @return self
      */
-    public function setMaximumValueNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric = null)
+    public function setMaximumValueNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumValueNumeric $maximumValueNumeric = null)
     {
         $this->maximumValueNumeric = $maximumValueNumeric;
         return $this;
@@ -1239,7 +1239,7 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric
      */
     public function getMinimumValueNumeric()
     {
@@ -1259,10 +1259,10 @@ class TenderingCriterionPropertyType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric
      * @return self
      */
-    public function setMinimumValueNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric = null)
+    public function setMinimumValueNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumValueNumeric $minimumValueNumeric = null)
     {
         $this->minimumValueNumeric = $minimumValueNumeric;
         return $this;
@@ -1281,7 +1281,7 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -1301,10 +1301,10 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -1323,7 +1323,7 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -1343,10 +1343,10 @@ class TenderingCriterionPropertyType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -1364,7 +1364,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode
      */
     public function getTranslationTypeCode()
     {
@@ -1383,10 +1383,10 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode
      * @return self
      */
-    public function setTranslationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode = null)
+    public function setTranslationTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TranslationTypeCode $translationTypeCode = null)
     {
         $this->translationTypeCode = $translationTypeCode;
         return $this;
@@ -1405,9 +1405,9 @@ class TenderingCriterionPropertyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription $certificationLevelDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription $certificationLevelDescription
      */
-    public function addToCertificationLevelDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription $certificationLevelDescription)
+    public function addToCertificationLevelDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription $certificationLevelDescription)
     {
         $this->certificationLevelDescription[] = $certificationLevelDescription;
         return $this;
@@ -1465,7 +1465,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[]
      */
     public function getCertificationLevelDescription()
     {
@@ -1484,7 +1484,7 @@ class TenderingCriterionPropertyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[] $certificationLevelDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CertificationLevelDescription[] $certificationLevelDescription
      * @return self
      */
     public function setCertificationLevelDescription(?array $certificationLevelDescription = null)
@@ -1505,7 +1505,7 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode
      */
     public function getCopyQualityTypeCode()
     {
@@ -1524,10 +1524,10 @@ class TenderingCriterionPropertyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode
      * @return self
      */
-    public function setCopyQualityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode = null)
+    public function setCopyQualityTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CopyQualityTypeCode $copyQualityTypeCode = null)
     {
         $this->copyQualityTypeCode = $copyQualityTypeCode;
         return $this;
@@ -1547,9 +1547,9 @@ class TenderingCriterionPropertyType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod
      */
-    public function addToApplicablePeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod)
+    public function addToApplicablePeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod $applicablePeriod)
     {
         $this->applicablePeriod[] = $applicablePeriod;
         return $this;
@@ -1610,7 +1610,7 @@ class TenderingCriterionPropertyType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[]
      */
     public function getApplicablePeriod()
     {
@@ -1630,7 +1630,7 @@ class TenderingCriterionPropertyType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicablePeriod[] $applicablePeriod
      * @return self
      */
     public function setApplicablePeriod(?array $applicablePeriod = null)
@@ -1653,9 +1653,9 @@ class TenderingCriterionPropertyType
      *  Evidence
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence $templateEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence $templateEvidence
      */
-    public function addToTemplateEvidence(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence $templateEvidence)
+    public function addToTemplateEvidence(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence $templateEvidence)
     {
         $this->templateEvidence[] = $templateEvidence;
         return $this;
@@ -1716,7 +1716,7 @@ class TenderingCriterionPropertyType
      *  Evidence
      *  Evidence
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[]
      */
     public function getTemplateEvidence()
     {
@@ -1736,7 +1736,7 @@ class TenderingCriterionPropertyType
      *  Evidence
      *  Evidence
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[] $templateEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TemplateEvidence[] $templateEvidence
      * @return self
      */
     public function setTemplateEvidence(?array $templateEvidence = null)

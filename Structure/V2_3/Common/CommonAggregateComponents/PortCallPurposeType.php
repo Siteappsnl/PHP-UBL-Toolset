@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PortCallPurposeType
@@ -16,7 +16,7 @@ class PortCallPurposeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class PortCallPurposeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode
      */
     private $purposeTypeCode = null;
 
@@ -46,7 +46,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[] $purposeType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[] $purposeType
      */
     private $purposeType = [
         
@@ -62,7 +62,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,9 +74,9 @@ class PortCallPurposeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -113,7 +113,7 @@ class PortCallPurposeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -125,7 +125,7 @@ class PortCallPurposeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -147,7 +147,7 @@ class PortCallPurposeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode
      */
     public function getPurposeTypeCode()
     {
@@ -167,10 +167,10 @@ class PortCallPurposeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode
      * @return self
      */
-    public function setPurposeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode = null)
+    public function setPurposeTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeTypeCode $purposeTypeCode = null)
     {
         $this->purposeTypeCode = $purposeTypeCode;
         return $this;
@@ -190,9 +190,9 @@ class PortCallPurposeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType $purposeType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType $purposeType
      */
-    public function addToPurposeType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType $purposeType)
+    public function addToPurposeType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType $purposeType)
     {
         $this->purposeType[] = $purposeType;
         return $this;
@@ -253,7 +253,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[]
      */
     public function getPurposeType()
     {
@@ -273,7 +273,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[] $purposeType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PurposeType[] $purposeType
      * @return self
      */
     public function setPurposeType(?array $purposeType = null)
@@ -295,9 +295,9 @@ class PortCallPurposeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -355,7 +355,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -374,7 +374,7 @@ class PortCallPurposeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)

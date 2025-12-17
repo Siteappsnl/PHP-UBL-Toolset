@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LocationCoordinateType
@@ -16,7 +16,7 @@ class LocationCoordinateType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LocationCoordinateType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode
      */
     private $coordinateSystemCode = null;
 
@@ -45,7 +45,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure
      */
     private $latitudeDegreesMeasure = null;
 
@@ -60,7 +60,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure
      */
     private $latitudeMinutesMeasure = null;
 
@@ -75,7 +75,7 @@ class LocationCoordinateType
      *  Latitude Direction
      *  Latitude Direction_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode
      */
     private $latitudeDirectionCode = null;
 
@@ -90,7 +90,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure
      */
     private $longitudeDegreesMeasure = null;
 
@@ -105,7 +105,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure
      */
     private $longitudeMinutesMeasure = null;
 
@@ -120,7 +120,7 @@ class LocationCoordinateType
      *  Longitude Direction
      *  Longitude Direction_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode
      */
     private $longitudeDirectionCode = null;
 
@@ -134,7 +134,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure
      */
     private $altitudeMeasure = null;
 
@@ -144,9 +144,9 @@ class LocationCoordinateType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -183,7 +183,7 @@ class LocationCoordinateType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -195,7 +195,7 @@ class LocationCoordinateType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -216,7 +216,7 @@ class LocationCoordinateType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode
      */
     public function getCoordinateSystemCode()
     {
@@ -235,10 +235,10 @@ class LocationCoordinateType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode
      * @return self
      */
-    public function setCoordinateSystemCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode = null)
+    public function setCoordinateSystemCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CoordinateSystemCode $coordinateSystemCode = null)
     {
         $this->coordinateSystemCode = $coordinateSystemCode;
         return $this;
@@ -257,7 +257,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure
      */
     public function getLatitudeDegreesMeasure()
     {
@@ -277,10 +277,10 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure
      * @return self
      */
-    public function setLatitudeDegreesMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure = null)
+    public function setLatitudeDegreesMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDegreesMeasure $latitudeDegreesMeasure = null)
     {
         $this->latitudeDegreesMeasure = $latitudeDegreesMeasure;
         return $this;
@@ -299,7 +299,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure
      */
     public function getLatitudeMinutesMeasure()
     {
@@ -319,10 +319,10 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure
      * @return self
      */
-    public function setLatitudeMinutesMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure = null)
+    public function setLatitudeMinutesMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeMinutesMeasure $latitudeMinutesMeasure = null)
     {
         $this->latitudeMinutesMeasure = $latitudeMinutesMeasure;
         return $this;
@@ -341,7 +341,7 @@ class LocationCoordinateType
      *  Latitude Direction
      *  Latitude Direction_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode
      */
     public function getLatitudeDirectionCode()
     {
@@ -361,10 +361,10 @@ class LocationCoordinateType
      *  Latitude Direction
      *  Latitude Direction_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode
      * @return self
      */
-    public function setLatitudeDirectionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode = null)
+    public function setLatitudeDirectionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LatitudeDirectionCode $latitudeDirectionCode = null)
     {
         $this->latitudeDirectionCode = $latitudeDirectionCode;
         return $this;
@@ -383,7 +383,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure
      */
     public function getLongitudeDegreesMeasure()
     {
@@ -403,10 +403,10 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure
      * @return self
      */
-    public function setLongitudeDegreesMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure = null)
+    public function setLongitudeDegreesMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDegreesMeasure $longitudeDegreesMeasure = null)
     {
         $this->longitudeDegreesMeasure = $longitudeDegreesMeasure;
         return $this;
@@ -425,7 +425,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure
      */
     public function getLongitudeMinutesMeasure()
     {
@@ -445,10 +445,10 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure
      * @return self
      */
-    public function setLongitudeMinutesMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure = null)
+    public function setLongitudeMinutesMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeMinutesMeasure $longitudeMinutesMeasure = null)
     {
         $this->longitudeMinutesMeasure = $longitudeMinutesMeasure;
         return $this;
@@ -467,7 +467,7 @@ class LocationCoordinateType
      *  Longitude Direction
      *  Longitude Direction_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode
      */
     public function getLongitudeDirectionCode()
     {
@@ -487,10 +487,10 @@ class LocationCoordinateType
      *  Longitude Direction
      *  Longitude Direction_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode
      * @return self
      */
-    public function setLongitudeDirectionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode = null)
+    public function setLongitudeDirectionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LongitudeDirectionCode $longitudeDirectionCode = null)
     {
         $this->longitudeDirectionCode = $longitudeDirectionCode;
         return $this;
@@ -508,7 +508,7 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure
      */
     public function getAltitudeMeasure()
     {
@@ -527,10 +527,10 @@ class LocationCoordinateType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure
      * @return self
      */
-    public function setAltitudeMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure = null)
+    public function setAltitudeMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AltitudeMeasure $altitudeMeasure = null)
     {
         $this->altitudeMeasure = $altitudeMeasure;
         return $this;

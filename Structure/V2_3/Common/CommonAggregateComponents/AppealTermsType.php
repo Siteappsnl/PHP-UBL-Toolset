@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AppealTermsType
@@ -16,7 +16,7 @@ class AppealTermsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class AppealTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -47,7 +47,7 @@ class AppealTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod
      */
     private $presentationPeriod = null;
 
@@ -62,7 +62,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty
      */
     private $appealInformationParty = null;
 
@@ -77,7 +77,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty
      */
     private $appealReceiverParty = null;
 
@@ -92,7 +92,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty
      */
     private $mediationParty = null;
 
@@ -102,9 +102,9 @@ class AppealTermsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -141,7 +141,7 @@ class AppealTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -153,7 +153,7 @@ class AppealTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -175,9 +175,9 @@ class AppealTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -235,7 +235,7 @@ class AppealTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -254,7 +254,7 @@ class AppealTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -276,7 +276,7 @@ class AppealTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod
      */
     public function getPresentationPeriod()
     {
@@ -296,10 +296,10 @@ class AppealTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod
      * @return self
      */
-    public function setPresentationPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod = null)
+    public function setPresentationPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PresentationPeriod $presentationPeriod = null)
     {
         $this->presentationPeriod = $presentationPeriod;
         return $this;
@@ -318,7 +318,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty
      */
     public function getAppealInformationParty()
     {
@@ -338,10 +338,10 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty
      * @return self
      */
-    public function setAppealInformationParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty = null)
+    public function setAppealInformationParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealInformationParty $appealInformationParty = null)
     {
         $this->appealInformationParty = $appealInformationParty;
         return $this;
@@ -360,7 +360,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty
      */
     public function getAppealReceiverParty()
     {
@@ -380,10 +380,10 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty
      * @return self
      */
-    public function setAppealReceiverParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty = null)
+    public function setAppealReceiverParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealReceiverParty $appealReceiverParty = null)
     {
         $this->appealReceiverParty = $appealReceiverParty;
         return $this;
@@ -402,7 +402,7 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty
      */
     public function getMediationParty()
     {
@@ -422,10 +422,10 @@ class AppealTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty
      * @return self
      */
-    public function setMediationParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty = null)
+    public function setMediationParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MediationParty $mediationParty = null)
     {
         $this->mediationParty = $mediationParty;
         return $this;

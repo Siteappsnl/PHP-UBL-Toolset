@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing SupplierConsumptionType
@@ -24,7 +24,7 @@ class SupplierConsumptionType
      *  Text. Type
      *  This is what you pay for electricity to DONG Energy North Utility
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -41,7 +41,7 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty
      */
     private $utilitySupplierParty = null;
 
@@ -56,7 +56,7 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty
      */
     private $utilityCustomerParty = null;
 
@@ -70,7 +70,7 @@ class SupplierConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption
      */
     private $consumption = null;
 
@@ -84,7 +84,7 @@ class SupplierConsumptionType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
      */
     private $contract = null;
 
@@ -98,7 +98,7 @@ class SupplierConsumptionType
      *  Consumption Line
      *  Consumption Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[] $consumptionLine
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[] $consumptionLine
      */
     private $consumptionLine = [
         
@@ -118,9 +118,9 @@ class SupplierConsumptionType
      *  This is what you pay for electricity to DONG Energy North Utility
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -181,7 +181,7 @@ class SupplierConsumptionType
      *  Text. Type
      *  This is what you pay for electricity to DONG Energy North Utility
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -201,7 +201,7 @@ class SupplierConsumptionType
      *  Text. Type
      *  This is what you pay for electricity to DONG Energy North Utility
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -223,7 +223,7 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty
      */
     public function getUtilitySupplierParty()
     {
@@ -243,10 +243,10 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty
      * @return self
      */
-    public function setUtilitySupplierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty = null)
+    public function setUtilitySupplierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilitySupplierParty $utilitySupplierParty = null)
     {
         $this->utilitySupplierParty = $utilitySupplierParty;
         return $this;
@@ -265,7 +265,7 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty
      */
     public function getUtilityCustomerParty()
     {
@@ -285,10 +285,10 @@ class SupplierConsumptionType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty
      * @return self
      */
-    public function setUtilityCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty = null)
+    public function setUtilityCustomerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityCustomerParty $utilityCustomerParty = null)
     {
         $this->utilityCustomerParty = $utilityCustomerParty;
         return $this;
@@ -306,7 +306,7 @@ class SupplierConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption
      */
     public function getConsumption()
     {
@@ -325,10 +325,10 @@ class SupplierConsumptionType
      *  Consumption
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption
      * @return self
      */
-    public function setConsumption(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption)
+    public function setConsumption(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consumption $consumption)
     {
         $this->consumption = $consumption;
         return $this;
@@ -346,7 +346,7 @@ class SupplierConsumptionType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract
      */
     public function getContract()
     {
@@ -365,10 +365,10 @@ class SupplierConsumptionType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract
      * @return self
      */
-    public function setContract(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract = null)
+    public function setContract(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contract $contract = null)
     {
         $this->contract = $contract;
         return $this;
@@ -387,9 +387,9 @@ class SupplierConsumptionType
      *  Consumption Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine $consumptionLine
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine $consumptionLine
      */
-    public function addToConsumptionLine(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine $consumptionLine)
+    public function addToConsumptionLine(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine $consumptionLine)
     {
         $this->consumptionLine[] = $consumptionLine;
         return $this;
@@ -447,7 +447,7 @@ class SupplierConsumptionType
      *  Consumption Line
      *  Consumption Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[]
      */
     public function getConsumptionLine()
     {
@@ -466,7 +466,7 @@ class SupplierConsumptionType
      *  Consumption Line
      *  Consumption Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[] $consumptionLine
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsumptionLine[] $consumptionLine
      * @return self
      */
     public function setConsumptionLine(array $consumptionLine)

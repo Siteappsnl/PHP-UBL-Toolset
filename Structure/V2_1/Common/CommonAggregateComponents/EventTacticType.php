@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EventTacticType
@@ -23,7 +23,7 @@ class EventTacticType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
      */
     private $comment = null;
 
@@ -37,7 +37,7 @@ class EventTacticType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -51,7 +51,7 @@ class EventTacticType
      *  Event Tactic Enumeration
      *  Event Tactic Enumeration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration
      */
     private $eventTacticEnumeration = null;
 
@@ -65,7 +65,7 @@ class EventTacticType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -81,7 +81,7 @@ class EventTacticType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment
      */
     public function getComment()
     {
@@ -100,10 +100,10 @@ class EventTacticType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
      * @return self
      */
-    public function setComment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment = null)
+    public function setComment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment = null)
     {
         $this->comment = $comment;
         return $this;
@@ -121,7 +121,7 @@ class EventTacticType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -140,10 +140,10 @@ class EventTacticType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -161,7 +161,7 @@ class EventTacticType
      *  Event Tactic Enumeration
      *  Event Tactic Enumeration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration
      */
     public function getEventTacticEnumeration()
     {
@@ -180,10 +180,10 @@ class EventTacticType
      *  Event Tactic Enumeration
      *  Event Tactic Enumeration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration
      * @return self
      */
-    public function setEventTacticEnumeration(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration)
+    public function setEventTacticEnumeration(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EventTacticEnumeration $eventTacticEnumeration)
     {
         $this->eventTacticEnumeration = $eventTacticEnumeration;
         return $this;
@@ -201,7 +201,7 @@ class EventTacticType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -220,10 +220,10 @@ class EventTacticType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;

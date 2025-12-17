@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TaxSchemeType
@@ -24,7 +24,7 @@ class TaxSchemeType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/EDIFICASEU_TaxExemptionReason_D09B.xsd
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class TaxSchemeType
      *  Name. Type
      *  Value Added Tax , Wholesale Tax , Sales Tax , State Tax
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -54,7 +54,7 @@ class TaxSchemeType
      *  Code. Type
      *  Consumption , Sales
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode
      */
     private $taxTypeCode = null;
 
@@ -69,7 +69,7 @@ class TaxSchemeType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode
      */
     private $currencyCode = null;
 
@@ -84,7 +84,7 @@ class TaxSchemeType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      */
     private $jurisdictionRegionAddress = [
         
@@ -103,7 +103,7 @@ class TaxSchemeType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/EDIFICASEU_TaxExemptionReason_D09B.xsd
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -123,10 +123,10 @@ class TaxSchemeType
      *  Identifier. Type
      *  http://www.unece.org/uncefact/codelist/standard/EDIFICASEU_TaxExemptionReason_D09B.xsd
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -145,7 +145,7 @@ class TaxSchemeType
      *  Name. Type
      *  Value Added Tax , Wholesale Tax , Sales Tax , State Tax
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -165,10 +165,10 @@ class TaxSchemeType
      *  Name. Type
      *  Value Added Tax , Wholesale Tax , Sales Tax , State Tax
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -187,7 +187,7 @@ class TaxSchemeType
      *  Code. Type
      *  Consumption , Sales
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode
      */
     public function getTaxTypeCode()
     {
@@ -207,10 +207,10 @@ class TaxSchemeType
      *  Code. Type
      *  Consumption , Sales
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode
      * @return self
      */
-    public function setTaxTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode = null)
+    public function setTaxTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxTypeCode $taxTypeCode = null)
     {
         $this->taxTypeCode = $taxTypeCode;
         return $this;
@@ -229,7 +229,7 @@ class TaxSchemeType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode
      */
     public function getCurrencyCode()
     {
@@ -249,10 +249,10 @@ class TaxSchemeType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode
      * @return self
      */
-    public function setCurrencyCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode = null)
+    public function setCurrencyCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CurrencyCode $currencyCode = null)
     {
         $this->currencyCode = $currencyCode;
         return $this;
@@ -272,9 +272,9 @@ class TaxSchemeType
      *  Address
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
      */
-    public function addToJurisdictionRegionAddress(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
+    public function addToJurisdictionRegionAddress(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
     {
         $this->jurisdictionRegionAddress[] = $jurisdictionRegionAddress;
         return $this;
@@ -335,7 +335,7 @@ class TaxSchemeType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
      */
     public function getJurisdictionRegionAddress()
     {
@@ -355,7 +355,7 @@ class TaxSchemeType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      * @return self
      */
     public function setJurisdictionRegionAddress(?array $jurisdictionRegionAddress = null)

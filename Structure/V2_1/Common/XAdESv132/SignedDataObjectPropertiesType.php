@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing SignedDataObjectPropertiesType
@@ -16,28 +16,28 @@ class SignedDataObjectPropertiesType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[] $dataObjectFormat
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[] $dataObjectFormat
      */
     private $dataObjectFormat = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[] $commitmentTypeIndication
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[] $commitmentTypeIndication
      */
     private $commitmentTypeIndication = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $allDataObjectsTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $allDataObjectsTimeStamp
      */
     private $allDataObjectsTimeStamp = [
         
     ];
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $individualDataObjectsTimeStamp
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $individualDataObjectsTimeStamp
      */
     private $individualDataObjectsTimeStamp = [
         
@@ -69,9 +69,9 @@ class SignedDataObjectPropertiesType
      * Adds as dataObjectFormat
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType $dataObjectFormat
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType $dataObjectFormat
      */
-    public function addToDataObjectFormat(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType $dataObjectFormat)
+    public function addToDataObjectFormat(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType $dataObjectFormat)
     {
         $this->dataObjectFormat[] = $dataObjectFormat;
         return $this;
@@ -102,7 +102,7 @@ class SignedDataObjectPropertiesType
     /**
      * Gets as dataObjectFormat
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[]
      */
     public function getDataObjectFormat()
     {
@@ -112,7 +112,7 @@ class SignedDataObjectPropertiesType
     /**
      * Sets a new dataObjectFormat
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[] $dataObjectFormat
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\DataObjectFormatType[] $dataObjectFormat
      * @return self
      */
     public function setDataObjectFormat(?array $dataObjectFormat = null)
@@ -125,9 +125,9 @@ class SignedDataObjectPropertiesType
      * Adds as commitmentTypeIndication
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType $commitmentTypeIndication
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType $commitmentTypeIndication
      */
-    public function addToCommitmentTypeIndication(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType $commitmentTypeIndication)
+    public function addToCommitmentTypeIndication(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType $commitmentTypeIndication)
     {
         $this->commitmentTypeIndication[] = $commitmentTypeIndication;
         return $this;
@@ -158,7 +158,7 @@ class SignedDataObjectPropertiesType
     /**
      * Gets as commitmentTypeIndication
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[]
      */
     public function getCommitmentTypeIndication()
     {
@@ -168,7 +168,7 @@ class SignedDataObjectPropertiesType
     /**
      * Sets a new commitmentTypeIndication
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[] $commitmentTypeIndication
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CommitmentTypeIndicationType[] $commitmentTypeIndication
      * @return self
      */
     public function setCommitmentTypeIndication(?array $commitmentTypeIndication = null)
@@ -181,9 +181,9 @@ class SignedDataObjectPropertiesType
      * Adds as allDataObjectsTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $allDataObjectsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $allDataObjectsTimeStamp
      */
-    public function addToAllDataObjectsTimeStamp(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $allDataObjectsTimeStamp)
+    public function addToAllDataObjectsTimeStamp(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $allDataObjectsTimeStamp)
     {
         $this->allDataObjectsTimeStamp[] = $allDataObjectsTimeStamp;
         return $this;
@@ -214,7 +214,7 @@ class SignedDataObjectPropertiesType
     /**
      * Gets as allDataObjectsTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[]
      */
     public function getAllDataObjectsTimeStamp()
     {
@@ -224,7 +224,7 @@ class SignedDataObjectPropertiesType
     /**
      * Sets a new allDataObjectsTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $allDataObjectsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $allDataObjectsTimeStamp
      * @return self
      */
     public function setAllDataObjectsTimeStamp(?array $allDataObjectsTimeStamp = null)
@@ -237,9 +237,9 @@ class SignedDataObjectPropertiesType
      * Adds as individualDataObjectsTimeStamp
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $individualDataObjectsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $individualDataObjectsTimeStamp
      */
-    public function addToIndividualDataObjectsTimeStamp(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $individualDataObjectsTimeStamp)
+    public function addToIndividualDataObjectsTimeStamp(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType $individualDataObjectsTimeStamp)
     {
         $this->individualDataObjectsTimeStamp[] = $individualDataObjectsTimeStamp;
         return $this;
@@ -270,7 +270,7 @@ class SignedDataObjectPropertiesType
     /**
      * Gets as individualDataObjectsTimeStamp
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[]
      */
     public function getIndividualDataObjectsTimeStamp()
     {
@@ -280,7 +280,7 @@ class SignedDataObjectPropertiesType
     /**
      * Sets a new individualDataObjectsTimeStamp
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $individualDataObjectsTimeStamp
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\XAdESTimeStampType[] $individualDataObjectsTimeStamp
      * @return self
      */
     public function setIndividualDataObjectsTimeStamp(?array $individualDataObjectsTimeStamp = null)

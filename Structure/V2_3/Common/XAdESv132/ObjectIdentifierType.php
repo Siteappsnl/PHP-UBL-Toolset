@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing ObjectIdentifierType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class ObjectIdentifierType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier
      */
     private $identifier = null;
 
@@ -28,7 +28,7 @@ class ObjectIdentifierType
     /**
      * Gets as identifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType
      */
     public function getIdentifier()
     {
@@ -38,10 +38,10 @@ class ObjectIdentifierType
     /**
      * Sets a new identifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier
      * @return self
      */
-    public function setIdentifier(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier)
+    public function setIdentifier(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\IdentifierType $identifier)
     {
         $this->identifier = $identifier;
         return $this;

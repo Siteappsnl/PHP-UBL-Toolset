@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing WinningPartyType
@@ -23,7 +23,7 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank
      */
     private $rank = null;
 
@@ -37,7 +37,7 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -53,7 +53,7 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank
      */
     public function getRank()
     {
@@ -72,10 +72,10 @@ class WinningPartyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank
      * @return self
      */
-    public function setRank(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank = null)
+    public function setRank(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rank $rank = null)
     {
         $this->rank = $rank;
         return $this;
@@ -93,7 +93,7 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -112,10 +112,10 @@ class WinningPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;

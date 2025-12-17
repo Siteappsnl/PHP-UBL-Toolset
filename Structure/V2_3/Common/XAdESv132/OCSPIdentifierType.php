@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing OCSPIdentifierType
@@ -16,7 +16,7 @@ class OCSPIdentifierType
     private $uRI = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID
      */
     private $responderID = null;
 
@@ -50,7 +50,7 @@ class OCSPIdentifierType
     /**
      * Gets as responderID
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType
      */
     public function getResponderID()
     {
@@ -60,10 +60,10 @@ class OCSPIdentifierType
     /**
      * Sets a new responderID
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID
      * @return self
      */
-    public function setResponderID(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID)
+    public function setResponderID(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ResponderIDType $responderID)
     {
         $this->responderID = $responderID;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing VesselDynamicsType
@@ -16,7 +16,7 @@ class VesselDynamicsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class VesselDynamicsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode
      */
     private $navigationStatusCode = null;
 
@@ -60,7 +60,7 @@ class VesselDynamicsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection
      */
     private $courseOverGroundDirection = null;
 
@@ -74,7 +74,7 @@ class VesselDynamicsType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure
      */
     private $speedOverGroundMeasure = null;
 
@@ -89,7 +89,7 @@ class VesselDynamicsType
      *  Measure. Type
      *  ROTI
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure
      */
     private $rateOfTurnMeasure = null;
 
@@ -99,9 +99,9 @@ class VesselDynamicsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -138,7 +138,7 @@ class VesselDynamicsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -150,7 +150,7 @@ class VesselDynamicsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -172,7 +172,7 @@ class VesselDynamicsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode
      */
     public function getNavigationStatusCode()
     {
@@ -192,10 +192,10 @@ class VesselDynamicsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode
      * @return self
      */
-    public function setNavigationStatusCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode = null)
+    public function setNavigationStatusCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NavigationStatusCode $navigationStatusCode = null)
     {
         $this->navigationStatusCode = $navigationStatusCode;
         return $this;
@@ -255,7 +255,7 @@ class VesselDynamicsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection
      */
     public function getCourseOverGroundDirection()
     {
@@ -274,10 +274,10 @@ class VesselDynamicsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection
      * @return self
      */
-    public function setCourseOverGroundDirection(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection = null)
+    public function setCourseOverGroundDirection(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CourseOverGroundDirection $courseOverGroundDirection = null)
     {
         $this->courseOverGroundDirection = $courseOverGroundDirection;
         return $this;
@@ -295,7 +295,7 @@ class VesselDynamicsType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure
      */
     public function getSpeedOverGroundMeasure()
     {
@@ -314,10 +314,10 @@ class VesselDynamicsType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure
      * @return self
      */
-    public function setSpeedOverGroundMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure = null)
+    public function setSpeedOverGroundMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SpeedOverGroundMeasure $speedOverGroundMeasure = null)
     {
         $this->speedOverGroundMeasure = $speedOverGroundMeasure;
         return $this;
@@ -336,7 +336,7 @@ class VesselDynamicsType
      *  Measure. Type
      *  ROTI
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure
      */
     public function getRateOfTurnMeasure()
     {
@@ -356,10 +356,10 @@ class VesselDynamicsType
      *  Measure. Type
      *  ROTI
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure
      * @return self
      */
-    public function setRateOfTurnMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure = null)
+    public function setRateOfTurnMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RateOfTurnMeasure $rateOfTurnMeasure = null)
     {
         $this->rateOfTurnMeasure = $rateOfTurnMeasure;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ISPSRequirementsType
@@ -16,7 +16,7 @@ class ISPSRequirementsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ISPSRequirementsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -60,7 +60,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[] $iSSCAbsenceReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[] $iSSCAbsenceReason
      */
     private $iSSCAbsenceReason = [
         
@@ -122,7 +122,7 @@ class ISPSRequirementsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode
      */
     private $currentOperatingSecurityLevelCode = null;
 
@@ -137,7 +137,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[] $additionalMattersDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[] $additionalMattersDescription
      */
     private $additionalMattersDescription = [
         
@@ -154,7 +154,7 @@ class ISPSRequirementsType
      *  Security Measure
      *  Security Measure
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[] $additionalSecurityMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[] $additionalSecurityMeasure
      */
     private $additionalSecurityMeasure = [
         
@@ -170,7 +170,7 @@ class ISPSRequirementsType
      *  Port Call Record
      *  Port Call Record
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[] $portCallRecord
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[] $portCallRecord
      */
     private $portCallRecord = [
         
@@ -186,7 +186,7 @@ class ISPSRequirementsType
      *  Ship To Ship Activity Record
      *  Ship To Ship Activity Record
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[] $shipToShipActivityRecord
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[] $shipToShipActivityRecord
      */
     private $shipToShipActivityRecord = [
         
@@ -203,7 +203,7 @@ class ISPSRequirementsType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation
      */
     private $reportLocation = null;
 
@@ -218,7 +218,7 @@ class ISPSRequirementsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty
      */
     private $iSSCIssuerParty = null;
 
@@ -234,7 +234,7 @@ class ISPSRequirementsType
      *  Person
      *  SSO
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
      */
     private $securityOfficerPerson = null;
 
@@ -244,9 +244,9 @@ class ISPSRequirementsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -283,7 +283,7 @@ class ISPSRequirementsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -295,7 +295,7 @@ class ISPSRequirementsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -316,7 +316,7 @@ class ISPSRequirementsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -335,10 +335,10 @@ class ISPSRequirementsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -400,9 +400,9 @@ class ISPSRequirementsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason $iSSCAbsenceReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason $iSSCAbsenceReason
      */
-    public function addToISSCAbsenceReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason $iSSCAbsenceReason)
+    public function addToISSCAbsenceReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason $iSSCAbsenceReason)
     {
         $this->iSSCAbsenceReason[] = $iSSCAbsenceReason;
         return $this;
@@ -463,7 +463,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[]
      */
     public function getISSCAbsenceReason()
     {
@@ -483,7 +483,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[] $iSSCAbsenceReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ISSCAbsenceReason[] $iSSCAbsenceReason
      * @return self
      */
     public function setISSCAbsenceReason(?array $iSSCAbsenceReason = null)
@@ -631,7 +631,7 @@ class ISPSRequirementsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode
      */
     public function getCurrentOperatingSecurityLevelCode()
     {
@@ -651,10 +651,10 @@ class ISPSRequirementsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode
      * @return self
      */
-    public function setCurrentOperatingSecurityLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode = null)
+    public function setCurrentOperatingSecurityLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CurrentOperatingSecurityLevelCode $currentOperatingSecurityLevelCode = null)
     {
         $this->currentOperatingSecurityLevelCode = $currentOperatingSecurityLevelCode;
         return $this;
@@ -674,9 +674,9 @@ class ISPSRequirementsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription $additionalMattersDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription $additionalMattersDescription
      */
-    public function addToAdditionalMattersDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription $additionalMattersDescription)
+    public function addToAdditionalMattersDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription $additionalMattersDescription)
     {
         $this->additionalMattersDescription[] = $additionalMattersDescription;
         return $this;
@@ -737,7 +737,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[]
      */
     public function getAdditionalMattersDescription()
     {
@@ -757,7 +757,7 @@ class ISPSRequirementsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[] $additionalMattersDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalMattersDescription[] $additionalMattersDescription
      * @return self
      */
     public function setAdditionalMattersDescription(?array $additionalMattersDescription = null)
@@ -780,9 +780,9 @@ class ISPSRequirementsType
      *  Security Measure
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure $additionalSecurityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure $additionalSecurityMeasure
      */
-    public function addToAdditionalSecurityMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure $additionalSecurityMeasure)
+    public function addToAdditionalSecurityMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure $additionalSecurityMeasure)
     {
         $this->additionalSecurityMeasure[] = $additionalSecurityMeasure;
         return $this;
@@ -843,7 +843,7 @@ class ISPSRequirementsType
      *  Security Measure
      *  Security Measure
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[]
      */
     public function getAdditionalSecurityMeasure()
     {
@@ -863,7 +863,7 @@ class ISPSRequirementsType
      *  Security Measure
      *  Security Measure
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[] $additionalSecurityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalSecurityMeasure[] $additionalSecurityMeasure
      * @return self
      */
     public function setAdditionalSecurityMeasure(?array $additionalSecurityMeasure = null)
@@ -885,9 +885,9 @@ class ISPSRequirementsType
      *  Port Call Record
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord $portCallRecord
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord $portCallRecord
      */
-    public function addToPortCallRecord(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord $portCallRecord)
+    public function addToPortCallRecord(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord $portCallRecord)
     {
         $this->portCallRecord[] = $portCallRecord;
         return $this;
@@ -945,7 +945,7 @@ class ISPSRequirementsType
      *  Port Call Record
      *  Port Call Record
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[]
      */
     public function getPortCallRecord()
     {
@@ -964,7 +964,7 @@ class ISPSRequirementsType
      *  Port Call Record
      *  Port Call Record
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[] $portCallRecord
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortCallRecord[] $portCallRecord
      * @return self
      */
     public function setPortCallRecord(?array $portCallRecord = null)
@@ -986,9 +986,9 @@ class ISPSRequirementsType
      *  Ship To Ship Activity Record
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord $shipToShipActivityRecord
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord $shipToShipActivityRecord
      */
-    public function addToShipToShipActivityRecord(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord $shipToShipActivityRecord)
+    public function addToShipToShipActivityRecord(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord $shipToShipActivityRecord)
     {
         $this->shipToShipActivityRecord[] = $shipToShipActivityRecord;
         return $this;
@@ -1046,7 +1046,7 @@ class ISPSRequirementsType
      *  Ship To Ship Activity Record
      *  Ship To Ship Activity Record
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[]
      */
     public function getShipToShipActivityRecord()
     {
@@ -1065,7 +1065,7 @@ class ISPSRequirementsType
      *  Ship To Ship Activity Record
      *  Ship To Ship Activity Record
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[] $shipToShipActivityRecord
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipToShipActivityRecord[] $shipToShipActivityRecord
      * @return self
      */
     public function setShipToShipActivityRecord(?array $shipToShipActivityRecord = null)
@@ -1087,7 +1087,7 @@ class ISPSRequirementsType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation
      */
     public function getReportLocation()
     {
@@ -1107,10 +1107,10 @@ class ISPSRequirementsType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation
      * @return self
      */
-    public function setReportLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation = null)
+    public function setReportLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportLocation $reportLocation = null)
     {
         $this->reportLocation = $reportLocation;
         return $this;
@@ -1129,7 +1129,7 @@ class ISPSRequirementsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty
      */
     public function getISSCIssuerParty()
     {
@@ -1149,10 +1149,10 @@ class ISPSRequirementsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty
      * @return self
      */
-    public function setISSCIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty = null)
+    public function setISSCIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ISSCIssuerParty $iSSCIssuerParty = null)
     {
         $this->iSSCIssuerParty = $iSSCIssuerParty;
         return $this;
@@ -1172,7 +1172,7 @@ class ISPSRequirementsType
      *  Person
      *  SSO
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson
      */
     public function getSecurityOfficerPerson()
     {
@@ -1193,10 +1193,10 @@ class ISPSRequirementsType
      *  Person
      *  SSO
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson
      * @return self
      */
-    public function setSecurityOfficerPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson = null)
+    public function setSecurityOfficerPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityOfficerPerson $securityOfficerPerson = null)
     {
         $this->securityOfficerPerson = $securityOfficerPerson;
         return $this;

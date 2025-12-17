@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing WebSiteType
@@ -16,7 +16,7 @@ class WebSiteType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class WebSiteType
      *  Identifier. Type
      *  UBL
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class WebSiteType
      *  Name. Type
      *  UBL Online Community
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -61,7 +61,7 @@ class WebSiteType
      *  Text. Type
      *  Online community for the Universal Business Language (UBL) OASIS Standard
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -78,7 +78,7 @@ class WebSiteType
      *  Code. Type
      *  Satellite, Portal, Operative, Industry, ...
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode
      */
     private $webSiteTypeCode = null;
 
@@ -93,7 +93,7 @@ class WebSiteType
      *  Identifier. Type
      *  http://ubl.xml.org/
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      */
     private $uRI = null;
 
@@ -107,7 +107,7 @@ class WebSiteType
      *  Web Site Access
      *  Web Site Access
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[] $webSiteAccess
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[] $webSiteAccess
      */
     private $webSiteAccess = [
         
@@ -119,9 +119,9 @@ class WebSiteType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -158,7 +158,7 @@ class WebSiteType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -170,7 +170,7 @@ class WebSiteType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -192,7 +192,7 @@ class WebSiteType
      *  Identifier. Type
      *  UBL
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -212,10 +212,10 @@ class WebSiteType
      *  Identifier. Type
      *  UBL
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -234,7 +234,7 @@ class WebSiteType
      *  Name. Type
      *  UBL Online Community
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -254,10 +254,10 @@ class WebSiteType
      *  Name. Type
      *  UBL Online Community
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -277,9 +277,9 @@ class WebSiteType
      *  Online community for the Universal Business Language (UBL) OASIS Standard
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -340,7 +340,7 @@ class WebSiteType
      *  Text. Type
      *  Online community for the Universal Business Language (UBL) OASIS Standard
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -360,7 +360,7 @@ class WebSiteType
      *  Text. Type
      *  Online community for the Universal Business Language (UBL) OASIS Standard
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -382,7 +382,7 @@ class WebSiteType
      *  Code. Type
      *  Satellite, Portal, Operative, Industry, ...
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode
      */
     public function getWebSiteTypeCode()
     {
@@ -402,10 +402,10 @@ class WebSiteType
      *  Code. Type
      *  Satellite, Portal, Operative, Industry, ...
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode
      * @return self
      */
-    public function setWebSiteTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode = null)
+    public function setWebSiteTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WebSiteTypeCode $webSiteTypeCode = null)
     {
         $this->webSiteTypeCode = $webSiteTypeCode;
         return $this;
@@ -424,7 +424,7 @@ class WebSiteType
      *  Identifier. Type
      *  http://ubl.xml.org/
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI
      */
     public function getURI()
     {
@@ -444,10 +444,10 @@ class WebSiteType
      *  Identifier. Type
      *  http://ubl.xml.org/
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      * @return self
      */
-    public function setURI(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
+    public function setURI(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
     {
         $this->uRI = $uRI;
         return $this;
@@ -466,9 +466,9 @@ class WebSiteType
      *  Web Site Access
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess
      */
-    public function addToWebSiteAccess(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess)
+    public function addToWebSiteAccess(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess $webSiteAccess)
     {
         $this->webSiteAccess[] = $webSiteAccess;
         return $this;
@@ -526,7 +526,7 @@ class WebSiteType
      *  Web Site Access
      *  Web Site Access
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[]
      */
     public function getWebSiteAccess()
     {
@@ -545,7 +545,7 @@ class WebSiteType
      *  Web Site Access
      *  Web Site Access
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[] $webSiteAccess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WebSiteAccess[] $webSiteAccess
      * @return self
      */
     public function setWebSiteAccess(?array $webSiteAccess = null)

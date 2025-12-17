@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CompletedTaskType
@@ -24,7 +24,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount
      */
     private $annualAverageAmount = null;
 
@@ -38,7 +38,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount
      */
     private $totalTaskAmount = null;
 
@@ -52,7 +52,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount
      */
     private $partyCapacityAmount = null;
 
@@ -66,7 +66,7 @@ class CompletedTaskType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -82,7 +82,7 @@ class CompletedTaskType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      */
     private $evidenceSupplied = [
         
@@ -98,7 +98,7 @@ class CompletedTaskType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -113,7 +113,7 @@ class CompletedTaskType
      *  Customer Party
      *  Customer Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty
      */
     private $recipientCustomerParty = null;
 
@@ -130,7 +130,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount
      */
     public function getAnnualAverageAmount()
     {
@@ -150,10 +150,10 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount
      * @return self
      */
-    public function setAnnualAverageAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount = null)
+    public function setAnnualAverageAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AnnualAverageAmount $annualAverageAmount = null)
     {
         $this->annualAverageAmount = $annualAverageAmount;
         return $this;
@@ -171,7 +171,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount
      */
     public function getTotalTaskAmount()
     {
@@ -190,10 +190,10 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount
      * @return self
      */
-    public function setTotalTaskAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount = null)
+    public function setTotalTaskAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaskAmount $totalTaskAmount = null)
     {
         $this->totalTaskAmount = $totalTaskAmount;
         return $this;
@@ -211,7 +211,7 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount
      */
     public function getPartyCapacityAmount()
     {
@@ -230,10 +230,10 @@ class CompletedTaskType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount
      * @return self
      */
-    public function setPartyCapacityAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount = null)
+    public function setPartyCapacityAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyCapacityAmount $partyCapacityAmount = null)
     {
         $this->partyCapacityAmount = $partyCapacityAmount;
         return $this;
@@ -252,9 +252,9 @@ class CompletedTaskType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -312,7 +312,7 @@ class CompletedTaskType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -331,7 +331,7 @@ class CompletedTaskType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -353,9 +353,9 @@ class CompletedTaskType
      *  Evidence Supplied
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied
      */
-    public function addToEvidenceSupplied(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
+    public function addToEvidenceSupplied(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied $evidenceSupplied)
     {
         $this->evidenceSupplied[] = $evidenceSupplied;
         return $this;
@@ -413,7 +413,7 @@ class CompletedTaskType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[]
      */
     public function getEvidenceSupplied()
     {
@@ -432,7 +432,7 @@ class CompletedTaskType
      *  Evidence Supplied
      *  Evidence Supplied
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EvidenceSupplied[] $evidenceSupplied
      * @return self
      */
     public function setEvidenceSupplied(?array $evidenceSupplied = null)
@@ -453,7 +453,7 @@ class CompletedTaskType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -472,10 +472,10 @@ class CompletedTaskType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -494,7 +494,7 @@ class CompletedTaskType
      *  Customer Party
      *  Customer Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty
      */
     public function getRecipientCustomerParty()
     {
@@ -514,10 +514,10 @@ class CompletedTaskType
      *  Customer Party
      *  Customer Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty
      * @return self
      */
-    public function setRecipientCustomerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty = null)
+    public function setRecipientCustomerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RecipientCustomerParty $recipientCustomerParty = null)
     {
         $this->recipientCustomerParty = $recipientCustomerParty;
         return $this;

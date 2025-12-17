@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DigitalServiceType
@@ -17,7 +17,7 @@ class DigitalServiceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -47,7 +47,7 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0:extended:urn:www.peppol.eu:bis:peppol5a:ver2.0
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class DigitalServiceType
      *  Document Metadata
      *  Document Metadata
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[] $digitalDocumentMetadata
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[] $digitalDocumentMetadata
      */
     private $digitalDocumentMetadata = [
         
@@ -79,7 +79,7 @@ class DigitalServiceType
      *  Delivery Channel
      *  Delivery Channel
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[] $digitalDeliveryChannel
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[] $digitalDeliveryChannel
      */
     private $digitalDeliveryChannel = [
         
@@ -96,7 +96,7 @@ class DigitalServiceType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
      */
     private $certificationDocumentReference = [
         
@@ -108,9 +108,9 @@ class DigitalServiceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -147,7 +147,7 @@ class DigitalServiceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -159,7 +159,7 @@ class DigitalServiceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -181,7 +181,7 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -201,10 +201,10 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -223,7 +223,7 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0:extended:urn:www.peppol.eu:bis:peppol5a:ver2.0
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -243,10 +243,10 @@ class DigitalServiceType
      *  Identifier. Type
      *  urn:www.cenbii.eu:transaction:biitrns010:ver2.0:extended:urn:www.peppol.eu:bis:peppol5a:ver2.0
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -266,9 +266,9 @@ class DigitalServiceType
      *  Document Metadata
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata $digitalDocumentMetadata
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata $digitalDocumentMetadata
      */
-    public function addToDigitalDocumentMetadata(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata $digitalDocumentMetadata)
+    public function addToDigitalDocumentMetadata(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata $digitalDocumentMetadata)
     {
         $this->digitalDocumentMetadata[] = $digitalDocumentMetadata;
         return $this;
@@ -329,7 +329,7 @@ class DigitalServiceType
      *  Document Metadata
      *  Document Metadata
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[]
      */
     public function getDigitalDocumentMetadata()
     {
@@ -349,7 +349,7 @@ class DigitalServiceType
      *  Document Metadata
      *  Document Metadata
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[] $digitalDocumentMetadata
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDocumentMetadata[] $digitalDocumentMetadata
      * @return self
      */
     public function setDigitalDocumentMetadata(array $digitalDocumentMetadata)
@@ -372,9 +372,9 @@ class DigitalServiceType
      *  Delivery Channel
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel $digitalDeliveryChannel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel $digitalDeliveryChannel
      */
-    public function addToDigitalDeliveryChannel(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel $digitalDeliveryChannel)
+    public function addToDigitalDeliveryChannel(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel $digitalDeliveryChannel)
     {
         $this->digitalDeliveryChannel[] = $digitalDeliveryChannel;
         return $this;
@@ -435,7 +435,7 @@ class DigitalServiceType
      *  Delivery Channel
      *  Delivery Channel
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[]
      */
     public function getDigitalDeliveryChannel()
     {
@@ -455,7 +455,7 @@ class DigitalServiceType
      *  Delivery Channel
      *  Delivery Channel
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[] $digitalDeliveryChannel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalDeliveryChannel[] $digitalDeliveryChannel
      * @return self
      */
     public function setDigitalDeliveryChannel(?array $digitalDeliveryChannel = null)
@@ -478,9 +478,9 @@ class DigitalServiceType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference
      */
-    public function addToCertificationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference)
+    public function addToCertificationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference $certificationDocumentReference)
     {
         $this->certificationDocumentReference[] = $certificationDocumentReference;
         return $this;
@@ -541,7 +541,7 @@ class DigitalServiceType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[]
      */
     public function getCertificationDocumentReference()
     {
@@ -561,7 +561,7 @@ class DigitalServiceType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificationDocumentReference[] $certificationDocumentReference
      * @return self
      */
     public function setCertificationDocumentReference(?array $certificationDocumentReference = null)

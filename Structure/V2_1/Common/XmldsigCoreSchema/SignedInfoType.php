@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema;
 
 /**
  * Class representing SignedInfoType
@@ -16,17 +16,17 @@ class SignedInfoType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
      */
     private $canonicalizationMethod = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod
      */
     private $signatureMethod = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[] $reference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[] $reference
      */
     private $reference = [
         
@@ -57,7 +57,7 @@ class SignedInfoType
     /**
      * Gets as canonicalizationMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod
      */
     public function getCanonicalizationMethod()
     {
@@ -67,10 +67,10 @@ class SignedInfoType
     /**
      * Sets a new canonicalizationMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod
      * @return self
      */
-    public function setCanonicalizationMethod(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod)
+    public function setCanonicalizationMethod(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\CanonicalizationMethod $canonicalizationMethod)
     {
         $this->canonicalizationMethod = $canonicalizationMethod;
         return $this;
@@ -79,7 +79,7 @@ class SignedInfoType
     /**
      * Gets as signatureMethod
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod
      */
     public function getSignatureMethod()
     {
@@ -89,10 +89,10 @@ class SignedInfoType
     /**
      * Sets a new signatureMethod
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod
      * @return self
      */
-    public function setSignatureMethod(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod)
+    public function setSignatureMethod(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\SignatureMethod $signatureMethod)
     {
         $this->signatureMethod = $signatureMethod;
         return $this;
@@ -102,9 +102,9 @@ class SignedInfoType
      * Adds as reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference $reference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference $reference
      */
-    public function addToReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference $reference)
+    public function addToReference(\Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference $reference)
     {
         $this->reference[] = $reference;
         return $this;
@@ -135,7 +135,7 @@ class SignedInfoType
     /**
      * Gets as reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[]
      */
     public function getReference()
     {
@@ -145,7 +145,7 @@ class SignedInfoType
     /**
      * Sets a new reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[] $reference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XmldsigCoreSchema\Reference[] $reference
      * @return self
      */
     public function setReference(array $reference)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ShipToShipActivityRecordType
@@ -17,7 +17,7 @@ class ShipToShipActivityRecordType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ShipToShipActivityRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class ShipToShipActivityRecordType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -62,7 +62,7 @@ class ShipToShipActivityRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[] $appliedSecurityMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[] $appliedSecurityMeasure
      */
     private $appliedSecurityMeasure = [
         
@@ -78,7 +78,7 @@ class ShipToShipActivityRecordType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -92,7 +92,7 @@ class ShipToShipActivityRecordType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      */
     private $location = null;
 
@@ -102,9 +102,9 @@ class ShipToShipActivityRecordType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -141,7 +141,7 @@ class ShipToShipActivityRecordType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -153,7 +153,7 @@ class ShipToShipActivityRecordType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -174,7 +174,7 @@ class ShipToShipActivityRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -193,10 +193,10 @@ class ShipToShipActivityRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -215,9 +215,9 @@ class ShipToShipActivityRecordType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -275,7 +275,7 @@ class ShipToShipActivityRecordType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -294,7 +294,7 @@ class ShipToShipActivityRecordType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(array $description)
@@ -317,9 +317,9 @@ class ShipToShipActivityRecordType
      *  Security Measure
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure $appliedSecurityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure $appliedSecurityMeasure
      */
-    public function addToAppliedSecurityMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure $appliedSecurityMeasure)
+    public function addToAppliedSecurityMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure $appliedSecurityMeasure)
     {
         $this->appliedSecurityMeasure[] = $appliedSecurityMeasure;
         return $this;
@@ -380,7 +380,7 @@ class ShipToShipActivityRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[]
      */
     public function getAppliedSecurityMeasure()
     {
@@ -400,7 +400,7 @@ class ShipToShipActivityRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[] $appliedSecurityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppliedSecurityMeasure[] $appliedSecurityMeasure
      * @return self
      */
     public function setAppliedSecurityMeasure(?array $appliedSecurityMeasure = null)
@@ -421,7 +421,7 @@ class ShipToShipActivityRecordType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -440,10 +440,10 @@ class ShipToShipActivityRecordType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -461,7 +461,7 @@ class ShipToShipActivityRecordType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
      */
     public function getLocation()
     {
@@ -480,10 +480,10 @@ class ShipToShipActivityRecordType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      * @return self
      */
-    public function setLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
+    public function setLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
     {
         $this->location = $location;
         return $this;

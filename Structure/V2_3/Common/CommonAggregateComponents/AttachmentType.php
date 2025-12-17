@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AttachmentType
@@ -16,7 +16,7 @@ class AttachmentType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
      */
     private $embeddedDocumentBinaryObject = null;
 
@@ -46,7 +46,7 @@ class AttachmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument
      */
     private $embeddedDocument = null;
 
@@ -60,7 +60,7 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference
      */
     private $externalReference = null;
 
@@ -70,9 +70,9 @@ class AttachmentType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -109,7 +109,7 @@ class AttachmentType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -121,7 +121,7 @@ class AttachmentType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -143,7 +143,7 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject
      */
     public function getEmbeddedDocumentBinaryObject()
     {
@@ -163,10 +163,10 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
      * @return self
      */
-    public function setEmbeddedDocumentBinaryObject(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject = null)
+    public function setEmbeddedDocumentBinaryObject(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject = null)
     {
         $this->embeddedDocumentBinaryObject = $embeddedDocumentBinaryObject;
         return $this;
@@ -185,7 +185,7 @@ class AttachmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument
      */
     public function getEmbeddedDocument()
     {
@@ -205,10 +205,10 @@ class AttachmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument
      * @return self
      */
-    public function setEmbeddedDocument(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument = null)
+    public function setEmbeddedDocument(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmbeddedDocument $embeddedDocument = null)
     {
         $this->embeddedDocument = $embeddedDocument;
         return $this;
@@ -226,7 +226,7 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference
      */
     public function getExternalReference()
     {
@@ -245,10 +245,10 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference
      * @return self
      */
-    public function setExternalReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference = null)
+    public function setExternalReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExternalReference $externalReference = null)
     {
         $this->externalReference = $externalReference;
         return $this;

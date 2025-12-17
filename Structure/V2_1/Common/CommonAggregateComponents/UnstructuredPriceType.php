@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing UnstructuredPriceType
@@ -24,7 +24,7 @@ class UnstructuredPriceType
      *  Amount. Type
      *  23.45
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      */
     private $priceAmount = null;
 
@@ -38,7 +38,7 @@ class UnstructuredPriceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount
      */
     private $timeAmount = null;
 
@@ -55,7 +55,7 @@ class UnstructuredPriceType
      *  Amount. Type
      *  23.45
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount
      */
     public function getPriceAmount()
     {
@@ -75,10 +75,10 @@ class UnstructuredPriceType
      *  Amount. Type
      *  23.45
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount
      * @return self
      */
-    public function setPriceAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount = null)
+    public function setPriceAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PriceAmount $priceAmount = null)
     {
         $this->priceAmount = $priceAmount;
         return $this;
@@ -96,7 +96,7 @@ class UnstructuredPriceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount
      */
     public function getTimeAmount()
     {
@@ -115,10 +115,10 @@ class UnstructuredPriceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount
      * @return self
      */
-    public function setTimeAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount = null)
+    public function setTimeAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimeAmount $timeAmount = null)
     {
         $this->timeAmount = $timeAmount;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PerformanceDataLineType
@@ -23,7 +23,7 @@ class PerformanceDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class PerformanceDataLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -53,7 +53,7 @@ class PerformanceDataLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity
      */
     private $performanceValueQuantity = null;
 
@@ -67,7 +67,7 @@ class PerformanceDataLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      */
     private $performanceMetricTypeCode = null;
 
@@ -81,7 +81,7 @@ class PerformanceDataLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -95,7 +95,7 @@ class PerformanceDataLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -111,7 +111,7 @@ class PerformanceDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -130,10 +130,10 @@ class PerformanceDataLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -152,9 +152,9 @@ class PerformanceDataLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -212,7 +212,7 @@ class PerformanceDataLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -231,7 +231,7 @@ class PerformanceDataLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -252,7 +252,7 @@ class PerformanceDataLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity
      */
     public function getPerformanceValueQuantity()
     {
@@ -271,10 +271,10 @@ class PerformanceDataLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity
      * @return self
      */
-    public function setPerformanceValueQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity)
+    public function setPerformanceValueQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceValueQuantity $performanceValueQuantity)
     {
         $this->performanceValueQuantity = $performanceValueQuantity;
         return $this;
@@ -292,7 +292,7 @@ class PerformanceDataLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
      */
     public function getPerformanceMetricTypeCode()
     {
@@ -311,10 +311,10 @@ class PerformanceDataLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      * @return self
      */
-    public function setPerformanceMetricTypeCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode)
+    public function setPerformanceMetricTypeCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode)
     {
         $this->performanceMetricTypeCode = $performanceMetricTypeCode;
         return $this;
@@ -332,7 +332,7 @@ class PerformanceDataLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -351,10 +351,10 @@ class PerformanceDataLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -372,7 +372,7 @@ class PerformanceDataLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -391,10 +391,10 @@ class PerformanceDataLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item = null)
+    public function setItem(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item = null)
     {
         $this->item = $item;
         return $this;

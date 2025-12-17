@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TransportEventType
@@ -16,7 +16,7 @@ class TransportEventType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TransportEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID
      */
     private $identificationID = null;
 
@@ -72,7 +72,7 @@ class TransportEventType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode
      */
     private $transportEventTypeCode = null;
 
@@ -86,7 +86,7 @@ class TransportEventType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -118,7 +118,7 @@ class TransportEventType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment
      */
     private $reportedShipment = null;
 
@@ -133,7 +133,7 @@ class TransportEventType
      *  Status
      *  Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
      */
     private $currentStatus = [
         
@@ -149,7 +149,7 @@ class TransportEventType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[] $contact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[] $contact
      */
     private $contact = [
         
@@ -165,7 +165,7 @@ class TransportEventType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      */
     private $location = null;
 
@@ -179,7 +179,7 @@ class TransportEventType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
     private $signature = null;
 
@@ -193,7 +193,7 @@ class TransportEventType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[] $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[] $period
      */
     private $period = [
         
@@ -205,9 +205,9 @@ class TransportEventType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -244,7 +244,7 @@ class TransportEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -256,7 +256,7 @@ class TransportEventType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -277,7 +277,7 @@ class TransportEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID
      */
     public function getIdentificationID()
     {
@@ -296,10 +296,10 @@ class TransportEventType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID
      * @return self
      */
-    public function setIdentificationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID = null)
+    public function setIdentificationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IdentificationID $identificationID = null)
     {
         $this->identificationID = $identificationID;
         return $this;
@@ -397,7 +397,7 @@ class TransportEventType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode
      */
     public function getTransportEventTypeCode()
     {
@@ -416,10 +416,10 @@ class TransportEventType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode
      * @return self
      */
-    public function setTransportEventTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode = null)
+    public function setTransportEventTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TransportEventTypeCode $transportEventTypeCode = null)
     {
         $this->transportEventTypeCode = $transportEventTypeCode;
         return $this;
@@ -438,9 +438,9 @@ class TransportEventType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -498,7 +498,7 @@ class TransportEventType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -517,7 +517,7 @@ class TransportEventType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -581,7 +581,7 @@ class TransportEventType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment
      */
     public function getReportedShipment()
     {
@@ -601,10 +601,10 @@ class TransportEventType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment
      * @return self
      */
-    public function setReportedShipment(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment = null)
+    public function setReportedShipment(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReportedShipment $reportedShipment = null)
     {
         $this->reportedShipment = $reportedShipment;
         return $this;
@@ -624,9 +624,9 @@ class TransportEventType
      *  Status
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus $currentStatus
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus $currentStatus
      */
-    public function addToCurrentStatus(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus $currentStatus)
+    public function addToCurrentStatus(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus $currentStatus)
     {
         $this->currentStatus[] = $currentStatus;
         return $this;
@@ -687,7 +687,7 @@ class TransportEventType
      *  Status
      *  Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[]
      */
     public function getCurrentStatus()
     {
@@ -707,7 +707,7 @@ class TransportEventType
      *  Status
      *  Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CurrentStatus[] $currentStatus
      * @return self
      */
     public function setCurrentStatus(?array $currentStatus = null)
@@ -729,9 +729,9 @@ class TransportEventType
      *  Contact
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact $contact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact $contact
      */
-    public function addToContact(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact $contact)
+    public function addToContact(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact $contact)
     {
         $this->contact[] = $contact;
         return $this;
@@ -789,7 +789,7 @@ class TransportEventType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[]
      */
     public function getContact()
     {
@@ -808,7 +808,7 @@ class TransportEventType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[] $contact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Contact[] $contact
      * @return self
      */
     public function setContact(?array $contact = null)
@@ -829,7 +829,7 @@ class TransportEventType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location
      */
     public function getLocation()
     {
@@ -848,10 +848,10 @@ class TransportEventType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location
      * @return self
      */
-    public function setLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
+    public function setLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Location $location = null)
     {
         $this->location = $location;
         return $this;
@@ -869,7 +869,7 @@ class TransportEventType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature
      */
     public function getSignature()
     {
@@ -888,10 +888,10 @@ class TransportEventType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      * @return self
      */
-    public function setSignature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature = null)
+    public function setSignature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature = null)
     {
         $this->signature = $signature;
         return $this;
@@ -910,9 +910,9 @@ class TransportEventType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
-    public function addToPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
+    public function addToPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
     {
         $this->period[] = $period;
         return $this;
@@ -970,7 +970,7 @@ class TransportEventType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[]
      */
     public function getPeriod()
     {
@@ -989,7 +989,7 @@ class TransportEventType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[] $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period[] $period
      * @return self
      */
     public function setPeriod(?array $period = null)

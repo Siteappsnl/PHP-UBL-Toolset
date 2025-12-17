@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertifiedRoleTypeV2Type
@@ -11,19 +11,19 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CertifiedRoleTypeV2Type
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate
      */
     private $x509AttributeCertificate = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate
      */
     private $otherAttributeCertificate = null;
 
     /**
      * Gets as x509AttributeCertificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate
      */
     public function getX509AttributeCertificate()
     {
@@ -33,10 +33,10 @@ class CertifiedRoleTypeV2Type
     /**
      * Sets a new x509AttributeCertificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate
      * @return self
      */
-    public function setX509AttributeCertificate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate = null)
+    public function setX509AttributeCertificate(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\X509AttributeCertificate $x509AttributeCertificate = null)
     {
         $this->x509AttributeCertificate = $x509AttributeCertificate;
         return $this;
@@ -45,7 +45,7 @@ class CertifiedRoleTypeV2Type
     /**
      * Gets as otherAttributeCertificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate
      */
     public function getOtherAttributeCertificate()
     {
@@ -55,10 +55,10 @@ class CertifiedRoleTypeV2Type
     /**
      * Sets a new otherAttributeCertificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate
      * @return self
      */
-    public function setOtherAttributeCertificate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate = null)
+    public function setOtherAttributeCertificate(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\OtherAttributeCertificate $otherAttributeCertificate = null)
     {
         $this->otherAttributeCertificate = $otherAttributeCertificate;
         return $this;

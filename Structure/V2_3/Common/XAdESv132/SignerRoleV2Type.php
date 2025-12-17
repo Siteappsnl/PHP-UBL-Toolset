@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing SignerRoleV2Type
@@ -11,17 +11,17 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class SignerRoleV2Type
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $claimedRoles
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $claimedRoles
      */
     private $claimedRoles = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRolesV2
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRolesV2
      */
     private $certifiedRolesV2 = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertions
      */
     private $signedAssertions = null;
 
@@ -29,9 +29,9 @@ class SignerRoleV2Type
      * Adds as claimedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $claimedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $claimedRole
      */
-    public function addToClaimedRoles(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $claimedRole)
+    public function addToClaimedRoles(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $claimedRole)
     {
         $this->claimedRoles[] = $claimedRole;
         return $this;
@@ -62,7 +62,7 @@ class SignerRoleV2Type
     /**
      * Gets as claimedRoles
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getClaimedRoles()
     {
@@ -72,7 +72,7 @@ class SignerRoleV2Type
     /**
      * Sets a new claimedRoles
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $claimedRoles
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $claimedRoles
      * @return self
      */
     public function setClaimedRoles(?array $claimedRoles = null)
@@ -85,9 +85,9 @@ class SignerRoleV2Type
      * Adds as certifiedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole
      */
-    public function addToCertifiedRolesV2(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole)
+    public function addToCertifiedRolesV2(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole)
     {
         $this->certifiedRolesV2[] = $certifiedRole;
         return $this;
@@ -118,7 +118,7 @@ class SignerRoleV2Type
     /**
      * Gets as certifiedRolesV2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[]
      */
     public function getCertifiedRolesV2()
     {
@@ -128,7 +128,7 @@ class SignerRoleV2Type
     /**
      * Sets a new certifiedRolesV2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRolesV2
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRolesV2
      * @return self
      */
     public function setCertifiedRolesV2(?array $certifiedRolesV2 = null)
@@ -141,9 +141,9 @@ class SignerRoleV2Type
      * Adds as signedAssertion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion
      */
-    public function addToSignedAssertions(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion)
+    public function addToSignedAssertions(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion)
     {
         $this->signedAssertions[] = $signedAssertion;
         return $this;
@@ -174,7 +174,7 @@ class SignerRoleV2Type
     /**
      * Gets as signedAssertions
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[]
      */
     public function getSignedAssertions()
     {
@@ -184,7 +184,7 @@ class SignerRoleV2Type
     /**
      * Sets a new signedAssertions
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertions
      * @return self
      */
     public function setSignedAssertions(?array $signedAssertions = null)

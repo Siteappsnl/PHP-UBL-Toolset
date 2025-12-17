@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PortCallType
@@ -16,7 +16,7 @@ class PortCallType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[] $plannedOperationsDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[] $plannedOperationsDescription
      */
     private $plannedOperationsDescription = [
         
@@ -62,7 +62,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[] $plannedWorksDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[] $plannedWorksDescription
      */
     private $plannedWorksDescription = [
         
@@ -79,7 +79,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[] $plannedInspectionsDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[] $plannedInspectionsDescription
      */
     private $plannedInspectionsDescription = [
         
@@ -109,7 +109,7 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID
      */
     private $positionInPortID = null;
 
@@ -124,7 +124,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[] $cargoAndBallastTankConditionDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[] $cargoAndBallastTankConditionDescription
      */
     private $cargoAndBallastTankConditionDescription = [
         
@@ -140,7 +140,7 @@ class PortCallType
      *  Ship Requirement
      *  Ship Requirement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[] $shipRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[] $shipRequirement
      */
     private $shipRequirement = [
         
@@ -157,7 +157,7 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose
      */
     private $primaryPortCallPurpose = null;
 
@@ -172,7 +172,7 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[] $additionalPortCallPurpose
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[] $additionalPortCallPurpose
      */
     private $additionalPortCallPurpose = [
         
@@ -189,7 +189,7 @@ class PortCallType
      *  Event
      *  Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent
      */
     private $requestedArrivalEvent = null;
 
@@ -199,9 +199,9 @@ class PortCallType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -238,7 +238,7 @@ class PortCallType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -250,7 +250,7 @@ class PortCallType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -271,7 +271,7 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -290,10 +290,10 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -313,9 +313,9 @@ class PortCallType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription $plannedOperationsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription $plannedOperationsDescription
      */
-    public function addToPlannedOperationsDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription $plannedOperationsDescription)
+    public function addToPlannedOperationsDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription $plannedOperationsDescription)
     {
         $this->plannedOperationsDescription[] = $plannedOperationsDescription;
         return $this;
@@ -376,7 +376,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[]
      */
     public function getPlannedOperationsDescription()
     {
@@ -396,7 +396,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[] $plannedOperationsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedOperationsDescription[] $plannedOperationsDescription
      * @return self
      */
     public function setPlannedOperationsDescription(?array $plannedOperationsDescription = null)
@@ -419,9 +419,9 @@ class PortCallType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription $plannedWorksDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription $plannedWorksDescription
      */
-    public function addToPlannedWorksDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription $plannedWorksDescription)
+    public function addToPlannedWorksDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription $plannedWorksDescription)
     {
         $this->plannedWorksDescription[] = $plannedWorksDescription;
         return $this;
@@ -482,7 +482,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[]
      */
     public function getPlannedWorksDescription()
     {
@@ -502,7 +502,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[] $plannedWorksDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedWorksDescription[] $plannedWorksDescription
      * @return self
      */
     public function setPlannedWorksDescription(?array $plannedWorksDescription = null)
@@ -525,9 +525,9 @@ class PortCallType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription $plannedInspectionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription $plannedInspectionsDescription
      */
-    public function addToPlannedInspectionsDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription $plannedInspectionsDescription)
+    public function addToPlannedInspectionsDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription $plannedInspectionsDescription)
     {
         $this->plannedInspectionsDescription[] = $plannedInspectionsDescription;
         return $this;
@@ -588,7 +588,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[]
      */
     public function getPlannedInspectionsDescription()
     {
@@ -608,7 +608,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[] $plannedInspectionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlannedInspectionsDescription[] $plannedInspectionsDescription
      * @return self
      */
     public function setPlannedInspectionsDescription(?array $plannedInspectionsDescription = null)
@@ -669,7 +669,7 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID
      */
     public function getPositionInPortID()
     {
@@ -688,10 +688,10 @@ class PortCallType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID
      * @return self
      */
-    public function setPositionInPortID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID = null)
+    public function setPositionInPortID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PositionInPortID $positionInPortID = null)
     {
         $this->positionInPortID = $positionInPortID;
         return $this;
@@ -711,9 +711,9 @@ class PortCallType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription $cargoAndBallastTankConditionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription $cargoAndBallastTankConditionDescription
      */
-    public function addToCargoAndBallastTankConditionDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription $cargoAndBallastTankConditionDescription)
+    public function addToCargoAndBallastTankConditionDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription $cargoAndBallastTankConditionDescription)
     {
         $this->cargoAndBallastTankConditionDescription[] = $cargoAndBallastTankConditionDescription;
         return $this;
@@ -774,7 +774,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[]
      */
     public function getCargoAndBallastTankConditionDescription()
     {
@@ -794,7 +794,7 @@ class PortCallType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[] $cargoAndBallastTankConditionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CargoAndBallastTankConditionDescription[] $cargoAndBallastTankConditionDescription
      * @return self
      */
     public function setCargoAndBallastTankConditionDescription(?array $cargoAndBallastTankConditionDescription = null)
@@ -816,9 +816,9 @@ class PortCallType
      *  Ship Requirement
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement $shipRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement $shipRequirement
      */
-    public function addToShipRequirement(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement $shipRequirement)
+    public function addToShipRequirement(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement $shipRequirement)
     {
         $this->shipRequirement[] = $shipRequirement;
         return $this;
@@ -876,7 +876,7 @@ class PortCallType
      *  Ship Requirement
      *  Ship Requirement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[]
      */
     public function getShipRequirement()
     {
@@ -895,7 +895,7 @@ class PortCallType
      *  Ship Requirement
      *  Ship Requirement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[] $shipRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ShipRequirement[] $shipRequirement
      * @return self
      */
     public function setShipRequirement(?array $shipRequirement = null)
@@ -917,7 +917,7 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose
      */
     public function getPrimaryPortCallPurpose()
     {
@@ -937,10 +937,10 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose
      * @return self
      */
-    public function setPrimaryPortCallPurpose(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose = null)
+    public function setPrimaryPortCallPurpose(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PrimaryPortCallPurpose $primaryPortCallPurpose = null)
     {
         $this->primaryPortCallPurpose = $primaryPortCallPurpose;
         return $this;
@@ -960,9 +960,9 @@ class PortCallType
      *  Port Call Purpose
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose $additionalPortCallPurpose
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose $additionalPortCallPurpose
      */
-    public function addToAdditionalPortCallPurpose(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose $additionalPortCallPurpose)
+    public function addToAdditionalPortCallPurpose(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose $additionalPortCallPurpose)
     {
         $this->additionalPortCallPurpose[] = $additionalPortCallPurpose;
         return $this;
@@ -1023,7 +1023,7 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[]
      */
     public function getAdditionalPortCallPurpose()
     {
@@ -1043,7 +1043,7 @@ class PortCallType
      *  Port Call Purpose
      *  Port Call Purpose
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[] $additionalPortCallPurpose
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalPortCallPurpose[] $additionalPortCallPurpose
      * @return self
      */
     public function setAdditionalPortCallPurpose(?array $additionalPortCallPurpose = null)
@@ -1065,7 +1065,7 @@ class PortCallType
      *  Event
      *  Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent
      */
     public function getRequestedArrivalEvent()
     {
@@ -1085,10 +1085,10 @@ class PortCallType
      *  Event
      *  Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent
      * @return self
      */
-    public function setRequestedArrivalEvent(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent = null)
+    public function setRequestedArrivalEvent(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequestedArrivalEvent $requestedArrivalEvent = null)
     {
         $this->requestedArrivalEvent = $requestedArrivalEvent;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing RetrievalMethodType
@@ -21,7 +21,7 @@ class RetrievalMethodType
     private $type = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      */
     private $transforms = null;
 
@@ -73,9 +73,9 @@ class RetrievalMethodType
      * Adds as transform
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
      */
-    public function addToTransforms(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
+    public function addToTransforms(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
     {
         $this->transforms[] = $transform;
         return $this;
@@ -106,7 +106,7 @@ class RetrievalMethodType
     /**
      * Gets as transforms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
      */
     public function getTransforms()
     {
@@ -116,7 +116,7 @@ class RetrievalMethodType
     /**
      * Sets a new transforms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      * @return self
      */
     public function setTransforms(?array $transforms = null)

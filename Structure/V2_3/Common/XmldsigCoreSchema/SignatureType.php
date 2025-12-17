@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing SignatureType
@@ -16,22 +16,22 @@ class SignatureType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo
      */
     private $signedInfo = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue
      */
     private $signatureValue = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo
      */
     private $keyInfo = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[] $object
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[] $object
      */
     private $object = [
         
@@ -62,7 +62,7 @@ class SignatureType
     /**
      * Gets as signedInfo
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo
      */
     public function getSignedInfo()
     {
@@ -72,10 +72,10 @@ class SignatureType
     /**
      * Sets a new signedInfo
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo
      * @return self
      */
-    public function setSignedInfo(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo)
+    public function setSignedInfo(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignedInfo $signedInfo)
     {
         $this->signedInfo = $signedInfo;
         return $this;
@@ -84,7 +84,7 @@ class SignatureType
     /**
      * Gets as signatureValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue
      */
     public function getSignatureValue()
     {
@@ -94,10 +94,10 @@ class SignatureType
     /**
      * Sets a new signatureValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue
      * @return self
      */
-    public function setSignatureValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue)
+    public function setSignatureValue(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\SignatureValue $signatureValue)
     {
         $this->signatureValue = $signatureValue;
         return $this;
@@ -106,7 +106,7 @@ class SignatureType
     /**
      * Gets as keyInfo
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo
      */
     public function getKeyInfo()
     {
@@ -116,10 +116,10 @@ class SignatureType
     /**
      * Sets a new keyInfo
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo
      * @return self
      */
-    public function setKeyInfo(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo = null)
+    public function setKeyInfo(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\KeyInfo $keyInfo = null)
     {
         $this->keyInfo = $keyInfo;
         return $this;
@@ -129,9 +129,9 @@ class SignatureType
      * Adds as object
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd $object
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd $object
      */
-    public function addToObject(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd $object)
+    public function addToObject(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd $object)
     {
         $this->object[] = $object;
         return $this;
@@ -162,7 +162,7 @@ class SignatureType
     /**
      * Gets as object
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[]
      */
     public function getObject()
     {
@@ -172,7 +172,7 @@ class SignatureType
     /**
      * Sets a new object
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[] $object
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ObjectXsd[] $object
      * @return self
      */
     public function setObject(?array $object = null)

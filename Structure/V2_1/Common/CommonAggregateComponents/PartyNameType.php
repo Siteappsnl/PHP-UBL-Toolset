@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PartyNameType
@@ -24,7 +24,7 @@ class PartyNameType
      *  Name. Type
      *  Microsoft
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -41,7 +41,7 @@ class PartyNameType
      *  Name. Type
      *  Microsoft
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -61,10 +61,10 @@ class PartyNameType
      *  Name. Type
      *  Microsoft
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
+    public function setName(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
     {
         $this->name = $name;
         return $this;

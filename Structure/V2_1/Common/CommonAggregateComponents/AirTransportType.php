@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AirTransportType
@@ -23,7 +23,7 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID
      */
     private $aircraftID = null;
 
@@ -39,7 +39,7 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID
      */
     public function getAircraftID()
     {
@@ -58,10 +58,10 @@ class AirTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID
      * @return self
      */
-    public function setAircraftID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID)
+    public function setAircraftID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AircraftID $aircraftID)
     {
         $this->aircraftID = $aircraftID;
         return $this;

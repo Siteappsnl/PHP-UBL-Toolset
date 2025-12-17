@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RegulationType
@@ -17,7 +17,7 @@ class RegulationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class RegulationType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
      */
     private $name = [
         
@@ -48,7 +48,7 @@ class RegulationType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference
      */
     private $legalReference = null;
 
@@ -62,7 +62,7 @@ class RegulationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI
      */
     private $ontologyURI = null;
 
@@ -72,9 +72,9 @@ class RegulationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -111,7 +111,7 @@ class RegulationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -123,7 +123,7 @@ class RegulationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -145,9 +145,9 @@ class RegulationType
      *  Name. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
-    public function addToName(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
+    public function addToName(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name)
     {
         $this->name[] = $name;
         return $this;
@@ -205,7 +205,7 @@ class RegulationType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[]
      */
     public function getName()
     {
@@ -224,7 +224,7 @@ class RegulationType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name[] $name
      * @return self
      */
     public function setName(array $name)
@@ -246,7 +246,7 @@ class RegulationType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference
      */
     public function getLegalReference()
     {
@@ -266,10 +266,10 @@ class RegulationType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference
      * @return self
      */
-    public function setLegalReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference = null)
+    public function setLegalReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LegalReference $legalReference = null)
     {
         $this->legalReference = $legalReference;
         return $this;
@@ -287,7 +287,7 @@ class RegulationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI
      */
     public function getOntologyURI()
     {
@@ -306,10 +306,10 @@ class RegulationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI
      * @return self
      */
-    public function setOntologyURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI = null)
+    public function setOntologyURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OntologyURI $ontologyURI = null)
     {
         $this->ontologyURI = $ontologyURI;
         return $this;

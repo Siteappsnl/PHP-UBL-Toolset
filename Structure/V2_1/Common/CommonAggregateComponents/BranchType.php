@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing BranchType
@@ -23,7 +23,7 @@ class BranchType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class BranchType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -51,7 +51,7 @@ class BranchType
      *  Financial Institution
      *  Financial Institution
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution
      */
     private $financialInstitution = null;
 
@@ -65,7 +65,7 @@ class BranchType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
      */
     private $address = null;
 
@@ -81,7 +81,7 @@ class BranchType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -100,10 +100,10 @@ class BranchType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -121,7 +121,7 @@ class BranchType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -140,10 +140,10 @@ class BranchType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -161,7 +161,7 @@ class BranchType
      *  Financial Institution
      *  Financial Institution
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution
      */
     public function getFinancialInstitution()
     {
@@ -180,10 +180,10 @@ class BranchType
      *  Financial Institution
      *  Financial Institution
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution
      * @return self
      */
-    public function setFinancialInstitution(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution = null)
+    public function setFinancialInstitution(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialInstitution $financialInstitution = null)
     {
         $this->financialInstitution = $financialInstitution;
         return $this;
@@ -201,7 +201,7 @@ class BranchType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address
      */
     public function getAddress()
     {
@@ -220,10 +220,10 @@ class BranchType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address
      * @return self
      */
-    public function setAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address = null)
+    public function setAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Address $address = null)
     {
         $this->address = $address;
         return $this;

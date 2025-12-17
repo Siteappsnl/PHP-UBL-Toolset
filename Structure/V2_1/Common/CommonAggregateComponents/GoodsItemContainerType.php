@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing GoodsItemContainerType
@@ -23,7 +23,7 @@ class GoodsItemContainerType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class GoodsItemContainerType
      *  Quantity. Type
      *  Number of packages stuffed
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -52,7 +52,7 @@ class GoodsItemContainerType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
      */
     private $transportEquipment = [
         
@@ -70,7 +70,7 @@ class GoodsItemContainerType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -89,10 +89,10 @@ class GoodsItemContainerType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -111,7 +111,7 @@ class GoodsItemContainerType
      *  Quantity. Type
      *  Number of packages stuffed
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -131,10 +131,10 @@ class GoodsItemContainerType
      *  Quantity. Type
      *  Number of packages stuffed
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -153,9 +153,9 @@ class GoodsItemContainerType
      *  Transport Equipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment $transportEquipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment $transportEquipment
      */
-    public function addToTransportEquipment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment $transportEquipment)
+    public function addToTransportEquipment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment $transportEquipment)
     {
         $this->transportEquipment[] = $transportEquipment;
         return $this;
@@ -213,7 +213,7 @@ class GoodsItemContainerType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[]
      */
     public function getTransportEquipment()
     {
@@ -232,7 +232,7 @@ class GoodsItemContainerType
      *  Transport Equipment
      *  Transport Equipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEquipment[] $transportEquipment
      * @return self
      */
     public function setTransportEquipment(?array $transportEquipment = null)

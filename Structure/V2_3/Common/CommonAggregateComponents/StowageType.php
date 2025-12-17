@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing StowageType
@@ -16,7 +16,7 @@ class StowageType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class StowageType
      *  Identifier. Type
      *  Cell Location, coded
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID
      */
     private $locationID = null;
 
@@ -46,7 +46,7 @@ class StowageType
      *  Text. Type
      *  Cell Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[] $location
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[] $location
      */
     private $location = [
         
@@ -63,7 +63,7 @@ class StowageType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -75,9 +75,9 @@ class StowageType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -114,7 +114,7 @@ class StowageType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -126,7 +126,7 @@ class StowageType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -148,7 +148,7 @@ class StowageType
      *  Identifier. Type
      *  Cell Location, coded
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID
      */
     public function getLocationID()
     {
@@ -168,10 +168,10 @@ class StowageType
      *  Identifier. Type
      *  Cell Location, coded
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID
      * @return self
      */
-    public function setLocationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID = null)
+    public function setLocationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LocationID $locationID = null)
     {
         $this->locationID = $locationID;
         return $this;
@@ -191,9 +191,9 @@ class StowageType
      *  Cell Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location $location
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location $location
      */
-    public function addToLocation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location $location)
+    public function addToLocation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location $location)
     {
         $this->location[] = $location;
         return $this;
@@ -254,7 +254,7 @@ class StowageType
      *  Text. Type
      *  Cell Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[]
      */
     public function getLocation()
     {
@@ -274,7 +274,7 @@ class StowageType
      *  Text. Type
      *  Cell Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[] $location
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Location[] $location
      * @return self
      */
     public function setLocation(?array $location = null)
@@ -297,9 +297,9 @@ class StowageType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -360,7 +360,7 @@ class StowageType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -380,7 +380,7 @@ class StowageType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AttestationLineType
@@ -16,7 +16,7 @@ class AttestationLineType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class AttestationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class AttestationLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -59,7 +59,7 @@ class AttestationLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -75,7 +75,7 @@ class AttestationLineType
      *  Criterion Item
      *  Criterion Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
      */
     private $criterionItem = [
         
@@ -92,7 +92,7 @@ class AttestationLineType
      *  Attestation Line
      *  Attestation Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[] $subAttestationLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[] $subAttestationLine
      */
     private $subAttestationLine = [
         
@@ -104,9 +104,9 @@ class AttestationLineType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -143,7 +143,7 @@ class AttestationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -155,7 +155,7 @@ class AttestationLineType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -176,7 +176,7 @@ class AttestationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -195,10 +195,10 @@ class AttestationLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -217,7 +217,7 @@ class AttestationLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -237,10 +237,10 @@ class AttestationLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -259,9 +259,9 @@ class AttestationLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -319,7 +319,7 @@ class AttestationLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -338,7 +338,7 @@ class AttestationLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -360,9 +360,9 @@ class AttestationLineType
      *  Criterion Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem
      */
-    public function addToCriterionItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem)
+    public function addToCriterionItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem)
     {
         $this->criterionItem[] = $criterionItem;
         return $this;
@@ -420,7 +420,7 @@ class AttestationLineType
      *  Criterion Item
      *  Criterion Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[]
      */
     public function getCriterionItem()
     {
@@ -439,7 +439,7 @@ class AttestationLineType
      *  Criterion Item
      *  Criterion Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
      * @return self
      */
     public function setCriterionItem(?array $criterionItem = null)
@@ -462,9 +462,9 @@ class AttestationLineType
      *  Attestation Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine $subAttestationLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine $subAttestationLine
      */
-    public function addToSubAttestationLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine $subAttestationLine)
+    public function addToSubAttestationLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine $subAttestationLine)
     {
         $this->subAttestationLine[] = $subAttestationLine;
         return $this;
@@ -525,7 +525,7 @@ class AttestationLineType
      *  Attestation Line
      *  Attestation Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[]
      */
     public function getSubAttestationLine()
     {
@@ -545,7 +545,7 @@ class AttestationLineType
      *  Attestation Line
      *  Attestation Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[] $subAttestationLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubAttestationLine[] $subAttestationLine
      * @return self
      */
     public function setSubAttestationLine(?array $subAttestationLine = null)

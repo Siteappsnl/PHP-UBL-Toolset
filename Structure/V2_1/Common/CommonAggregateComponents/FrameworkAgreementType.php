@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing FrameworkAgreementType
@@ -24,7 +24,7 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity
      */
     private $expectedOperatorQuantity = null;
 
@@ -39,7 +39,7 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity
      */
     private $maximumOperatorQuantity = null;
 
@@ -53,7 +53,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[] $justification
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[] $justification
      */
     private $justification = [
         
@@ -69,7 +69,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[] $frequency
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[] $frequency
      */
     private $frequency = [
         
@@ -86,7 +86,7 @@ class FrameworkAgreementType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
      */
     private $durationPeriod = null;
 
@@ -102,7 +102,7 @@ class FrameworkAgreementType
      *  Tender Requirement
      *  Curricula required
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[] $subsequentProcessTenderRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[] $subsequentProcessTenderRequirement
      */
     private $subsequentProcessTenderRequirement = [
         
@@ -121,7 +121,7 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity
      */
     public function getExpectedOperatorQuantity()
     {
@@ -141,10 +141,10 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity
      * @return self
      */
-    public function setExpectedOperatorQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity = null)
+    public function setExpectedOperatorQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedOperatorQuantity $expectedOperatorQuantity = null)
     {
         $this->expectedOperatorQuantity = $expectedOperatorQuantity;
         return $this;
@@ -163,7 +163,7 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity
      */
     public function getMaximumOperatorQuantity()
     {
@@ -183,10 +183,10 @@ class FrameworkAgreementType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity
      * @return self
      */
-    public function setMaximumOperatorQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity = null)
+    public function setMaximumOperatorQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumOperatorQuantity $maximumOperatorQuantity = null)
     {
         $this->maximumOperatorQuantity = $maximumOperatorQuantity;
         return $this;
@@ -205,9 +205,9 @@ class FrameworkAgreementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification $justification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification $justification
      */
-    public function addToJustification(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification $justification)
+    public function addToJustification(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification $justification)
     {
         $this->justification[] = $justification;
         return $this;
@@ -265,7 +265,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[]
      */
     public function getJustification()
     {
@@ -284,7 +284,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[] $justification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Justification[] $justification
      * @return self
      */
     public function setJustification(?array $justification = null)
@@ -306,9 +306,9 @@ class FrameworkAgreementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency $frequency
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency $frequency
      */
-    public function addToFrequency(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency $frequency)
+    public function addToFrequency(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency $frequency)
     {
         $this->frequency[] = $frequency;
         return $this;
@@ -366,7 +366,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[]
      */
     public function getFrequency()
     {
@@ -385,7 +385,7 @@ class FrameworkAgreementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[] $frequency
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Frequency[] $frequency
      * @return self
      */
     public function setFrequency(?array $frequency = null)
@@ -407,7 +407,7 @@ class FrameworkAgreementType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod
      */
     public function getDurationPeriod()
     {
@@ -427,10 +427,10 @@ class FrameworkAgreementType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod
      * @return self
      */
-    public function setDurationPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod = null)
+    public function setDurationPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DurationPeriod $durationPeriod = null)
     {
         $this->durationPeriod = $durationPeriod;
         return $this;
@@ -451,9 +451,9 @@ class FrameworkAgreementType
      *  Curricula required
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement $subsequentProcessTenderRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement $subsequentProcessTenderRequirement
      */
-    public function addToSubsequentProcessTenderRequirement(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement $subsequentProcessTenderRequirement)
+    public function addToSubsequentProcessTenderRequirement(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement $subsequentProcessTenderRequirement)
     {
         $this->subsequentProcessTenderRequirement[] = $subsequentProcessTenderRequirement;
         return $this;
@@ -517,7 +517,7 @@ class FrameworkAgreementType
      *  Tender Requirement
      *  Curricula required
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[]
      */
     public function getSubsequentProcessTenderRequirement()
     {
@@ -538,7 +538,7 @@ class FrameworkAgreementType
      *  Tender Requirement
      *  Curricula required
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[] $subsequentProcessTenderRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubsequentProcessTenderRequirement[] $subsequentProcessTenderRequirement
      * @return self
      */
     public function setSubsequentProcessTenderRequirement(?array $subsequentProcessTenderRequirement = null)

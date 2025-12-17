@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing DespatchType
@@ -23,7 +23,7 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -157,7 +157,7 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID
      */
     private $releaseID = null;
 
@@ -171,7 +171,7 @@ class DespatchType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[] $instructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[] $instructions
      */
     private $instructions = [
         
@@ -188,7 +188,7 @@ class DespatchType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress
      */
     private $despatchAddress = null;
 
@@ -203,7 +203,7 @@ class DespatchType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation
      */
     private $despatchLocation = null;
 
@@ -218,7 +218,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty
      */
     private $despatchParty = null;
 
@@ -233,7 +233,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      */
     private $carrierParty = null;
 
@@ -248,7 +248,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      */
     private $notifyParty = [
         
@@ -264,7 +264,7 @@ class DespatchType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      */
     private $contact = null;
 
@@ -279,7 +279,7 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod
      */
     private $estimatedDespatchPeriod = null;
 
@@ -294,7 +294,7 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod
      */
     private $requestedDespatchPeriod = null;
 
@@ -310,7 +310,7 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -329,10 +329,10 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -686,7 +686,7 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID
      */
     public function getReleaseID()
     {
@@ -705,10 +705,10 @@ class DespatchType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID
      * @return self
      */
-    public function setReleaseID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID = null)
+    public function setReleaseID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReleaseID $releaseID = null)
     {
         $this->releaseID = $releaseID;
         return $this;
@@ -727,9 +727,9 @@ class DespatchType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions $instructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions $instructions
      */
-    public function addToInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions $instructions)
+    public function addToInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions $instructions)
     {
         $this->instructions[] = $instructions;
         return $this;
@@ -787,7 +787,7 @@ class DespatchType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[]
      */
     public function getInstructions()
     {
@@ -806,7 +806,7 @@ class DespatchType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[] $instructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Instructions[] $instructions
      * @return self
      */
     public function setInstructions(?array $instructions = null)
@@ -828,7 +828,7 @@ class DespatchType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress
      */
     public function getDespatchAddress()
     {
@@ -848,10 +848,10 @@ class DespatchType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress
      * @return self
      */
-    public function setDespatchAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress = null)
+    public function setDespatchAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchAddress $despatchAddress = null)
     {
         $this->despatchAddress = $despatchAddress;
         return $this;
@@ -870,7 +870,7 @@ class DespatchType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation
      */
     public function getDespatchLocation()
     {
@@ -890,10 +890,10 @@ class DespatchType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation
      * @return self
      */
-    public function setDespatchLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation = null)
+    public function setDespatchLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchLocation $despatchLocation = null)
     {
         $this->despatchLocation = $despatchLocation;
         return $this;
@@ -912,7 +912,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty
      */
     public function getDespatchParty()
     {
@@ -932,10 +932,10 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty
      * @return self
      */
-    public function setDespatchParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty = null)
+    public function setDespatchParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DespatchParty $despatchParty = null)
     {
         $this->despatchParty = $despatchParty;
         return $this;
@@ -954,7 +954,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
      */
     public function getCarrierParty()
     {
@@ -974,10 +974,10 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      * @return self
      */
-    public function setCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
+    public function setCarrierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
     {
         $this->carrierParty = $carrierParty;
         return $this;
@@ -997,9 +997,9 @@ class DespatchType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
      */
-    public function addToNotifyParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty)
+    public function addToNotifyParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty)
     {
         $this->notifyParty[] = $notifyParty;
         return $this;
@@ -1060,7 +1060,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[]
      */
     public function getNotifyParty()
     {
@@ -1080,7 +1080,7 @@ class DespatchType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty[] $notifyParty
      * @return self
      */
     public function setNotifyParty(?array $notifyParty = null)
@@ -1101,7 +1101,7 @@ class DespatchType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
      */
     public function getContact()
     {
@@ -1120,10 +1120,10 @@ class DespatchType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      * @return self
      */
-    public function setContact(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
+    public function setContact(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
     {
         $this->contact = $contact;
         return $this;
@@ -1142,7 +1142,7 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod
      */
     public function getEstimatedDespatchPeriod()
     {
@@ -1162,10 +1162,10 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod
      * @return self
      */
-    public function setEstimatedDespatchPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod = null)
+    public function setEstimatedDespatchPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EstimatedDespatchPeriod $estimatedDespatchPeriod = null)
     {
         $this->estimatedDespatchPeriod = $estimatedDespatchPeriod;
         return $this;
@@ -1184,7 +1184,7 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod
      */
     public function getRequestedDespatchPeriod()
     {
@@ -1204,10 +1204,10 @@ class DespatchType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod
      * @return self
      */
-    public function setRequestedDespatchPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod = null)
+    public function setRequestedDespatchPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDespatchPeriod $requestedDespatchPeriod = null)
     {
         $this->requestedDespatchPeriod = $requestedDespatchPeriod;
         return $this;

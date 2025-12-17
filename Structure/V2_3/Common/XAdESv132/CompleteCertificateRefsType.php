@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CompleteCertificateRefsType
@@ -16,7 +16,7 @@ class CompleteCertificateRefsType
     private $id = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[] $certRefs
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[] $certRefs
      */
     private $certRefs = null;
 
@@ -46,9 +46,9 @@ class CompleteCertificateRefsType
      * Adds as cert
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType $cert
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType $cert
      */
-    public function addToCertRefs(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType $cert)
+    public function addToCertRefs(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType $cert)
     {
         $this->certRefs[] = $cert;
         return $this;
@@ -79,7 +79,7 @@ class CompleteCertificateRefsType
     /**
      * Gets as certRefs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[]
      */
     public function getCertRefs()
     {
@@ -89,7 +89,7 @@ class CompleteCertificateRefsType
     /**
      * Sets a new certRefs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[] $certRefs
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertIDType[] $certRefs
      * @return self
      */
     public function setCertRefs(array $certRefs)

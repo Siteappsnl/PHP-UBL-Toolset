@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PartyTaxSchemeType
@@ -25,7 +25,7 @@ class PartyTaxSchemeType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName
      */
     private $registrationName = null;
 
@@ -41,7 +41,7 @@ class PartyTaxSchemeType
      *  VAT Number
      *  3556625
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID
      */
     private $companyID = null;
 
@@ -55,7 +55,7 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode
      */
     private $taxLevelCode = null;
 
@@ -69,7 +69,7 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode
      */
     private $exemptionReasonCode = null;
 
@@ -84,7 +84,7 @@ class PartyTaxSchemeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[] $exemptionReason
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[] $exemptionReason
      */
     private $exemptionReason = [
         
@@ -101,7 +101,7 @@ class PartyTaxSchemeType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
      */
     private $registrationAddress = null;
 
@@ -115,7 +115,7 @@ class PartyTaxSchemeType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
      */
     private $taxScheme = null;
 
@@ -133,7 +133,7 @@ class PartyTaxSchemeType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName
      */
     public function getRegistrationName()
     {
@@ -154,10 +154,10 @@ class PartyTaxSchemeType
      *  Name. Type
      *  Microsoft Corporation
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName
      * @return self
      */
-    public function setRegistrationName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName = null)
+    public function setRegistrationName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RegistrationName $registrationName = null)
     {
         $this->registrationName = $registrationName;
         return $this;
@@ -177,7 +177,7 @@ class PartyTaxSchemeType
      *  VAT Number
      *  3556625
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID
      */
     public function getCompanyID()
     {
@@ -198,10 +198,10 @@ class PartyTaxSchemeType
      *  VAT Number
      *  3556625
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID
      * @return self
      */
-    public function setCompanyID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID = null)
+    public function setCompanyID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyID $companyID = null)
     {
         $this->companyID = $companyID;
         return $this;
@@ -219,7 +219,7 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode
      */
     public function getTaxLevelCode()
     {
@@ -238,10 +238,10 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode
      * @return self
      */
-    public function setTaxLevelCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode = null)
+    public function setTaxLevelCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxLevelCode $taxLevelCode = null)
     {
         $this->taxLevelCode = $taxLevelCode;
         return $this;
@@ -259,7 +259,7 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode
      */
     public function getExemptionReasonCode()
     {
@@ -278,10 +278,10 @@ class PartyTaxSchemeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode
      * @return self
      */
-    public function setExemptionReasonCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode = null)
+    public function setExemptionReasonCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReasonCode $exemptionReasonCode = null)
     {
         $this->exemptionReasonCode = $exemptionReasonCode;
         return $this;
@@ -301,9 +301,9 @@ class PartyTaxSchemeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason $exemptionReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason $exemptionReason
      */
-    public function addToExemptionReason(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason $exemptionReason)
+    public function addToExemptionReason(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason $exemptionReason)
     {
         $this->exemptionReason[] = $exemptionReason;
         return $this;
@@ -364,7 +364,7 @@ class PartyTaxSchemeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[]
      */
     public function getExemptionReason()
     {
@@ -384,7 +384,7 @@ class PartyTaxSchemeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[] $exemptionReason
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExemptionReason[] $exemptionReason
      * @return self
      */
     public function setExemptionReason(?array $exemptionReason = null)
@@ -406,7 +406,7 @@ class PartyTaxSchemeType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress
      */
     public function getRegistrationAddress()
     {
@@ -426,10 +426,10 @@ class PartyTaxSchemeType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress
      * @return self
      */
-    public function setRegistrationAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress = null)
+    public function setRegistrationAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RegistrationAddress $registrationAddress = null)
     {
         $this->registrationAddress = $registrationAddress;
         return $this;
@@ -447,7 +447,7 @@ class PartyTaxSchemeType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme
      */
     public function getTaxScheme()
     {
@@ -466,10 +466,10 @@ class PartyTaxSchemeType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
      * @return self
      */
-    public function setTaxScheme(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme)
+    public function setTaxScheme(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme)
     {
         $this->taxScheme = $taxScheme;
         return $this;

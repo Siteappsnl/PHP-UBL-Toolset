@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\DigitalAgreement;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\DigitalAgreement;
 
 /**
  * Class representing DigitalAgreementType
@@ -17,7 +17,7 @@ class DigitalAgreementType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  2.2
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -47,7 +47,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  EESPA
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -62,7 +62,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -77,7 +77,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -91,7 +91,7 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -105,7 +105,7 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -148,7 +148,7 @@ class DigitalAgreementType
      *  Code. Type
      *  multi-lateral
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode
      */
     private $agreementTypeCode = null;
 
@@ -163,7 +163,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -178,7 +178,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
      */
     private $previousVersionID = null;
 
@@ -194,7 +194,7 @@ class DigitalAgreementType
      *  Code. Type
      *  RM2
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode
      */
     private $requiredResponseMessageLevelCode = null;
 
@@ -208,7 +208,7 @@ class DigitalAgreementType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -225,7 +225,7 @@ class DigitalAgreementType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty
      */
     private $governorParty = null;
 
@@ -239,7 +239,7 @@ class DigitalAgreementType
      *  Participant Party
      *  Participant Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[] $participantParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[] $participantParty
      */
     private $participantParty = [
         
@@ -256,7 +256,7 @@ class DigitalAgreementType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[] $agreementCountry
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[] $agreementCountry
      */
     private $agreementCountry = [
         
@@ -273,7 +273,7 @@ class DigitalAgreementType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[] $requiredCertificationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[] $requiredCertificationDocumentReference
      */
     private $requiredCertificationDocumentReference = [
         
@@ -289,7 +289,7 @@ class DigitalAgreementType
      *  Digital Agreement Terms
      *  Digital Agreement Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms
      */
     private $digitalAgreementTerms = null;
 
@@ -303,7 +303,7 @@ class DigitalAgreementType
      *  Digital Process
      *  Digital Process
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[] $digitalProcess
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[] $digitalProcess
      */
     private $digitalProcess = [
         
@@ -315,9 +315,9 @@ class DigitalAgreementType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -354,7 +354,7 @@ class DigitalAgreementType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -366,7 +366,7 @@ class DigitalAgreementType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -388,7 +388,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  2.2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -408,10 +408,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  2.2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -430,7 +430,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  EESPA
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -450,10 +450,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  EESPA
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -472,7 +472,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -492,10 +492,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -514,7 +514,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -534,10 +534,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -555,7 +555,7 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -574,10 +574,10 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -595,7 +595,7 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -614,10 +614,10 @@ class DigitalAgreementType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -716,7 +716,7 @@ class DigitalAgreementType
      *  Code. Type
      *  multi-lateral
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode
      */
     public function getAgreementTypeCode()
     {
@@ -736,10 +736,10 @@ class DigitalAgreementType
      *  Code. Type
      *  multi-lateral
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode
      * @return self
      */
-    public function setAgreementTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode = null)
+    public function setAgreementTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AgreementTypeCode $agreementTypeCode = null)
     {
         $this->agreementTypeCode = $agreementTypeCode;
         return $this;
@@ -758,7 +758,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -778,10 +778,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID)
+    public function setVersionID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID)
     {
         $this->versionID = $versionID;
         return $this;
@@ -800,7 +800,7 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID
      */
     public function getPreviousVersionID()
     {
@@ -820,10 +820,10 @@ class DigitalAgreementType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID
      * @return self
      */
-    public function setPreviousVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID = null)
+    public function setPreviousVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PreviousVersionID $previousVersionID = null)
     {
         $this->previousVersionID = $previousVersionID;
         return $this;
@@ -843,7 +843,7 @@ class DigitalAgreementType
      *  Code. Type
      *  RM2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode
      */
     public function getRequiredResponseMessageLevelCode()
     {
@@ -864,10 +864,10 @@ class DigitalAgreementType
      *  Code. Type
      *  RM2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode
      * @return self
      */
-    public function setRequiredResponseMessageLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode = null)
+    public function setRequiredResponseMessageLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredResponseMessageLevelCode $requiredResponseMessageLevelCode = null)
     {
         $this->requiredResponseMessageLevelCode = $requiredResponseMessageLevelCode;
         return $this;
@@ -886,9 +886,9 @@ class DigitalAgreementType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -946,7 +946,7 @@ class DigitalAgreementType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -965,7 +965,7 @@ class DigitalAgreementType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -987,7 +987,7 @@ class DigitalAgreementType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty
      */
     public function getGovernorParty()
     {
@@ -1007,10 +1007,10 @@ class DigitalAgreementType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty
      * @return self
      */
-    public function setGovernorParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty = null)
+    public function setGovernorParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\GovernorParty $governorParty = null)
     {
         $this->governorParty = $governorParty;
         return $this;
@@ -1029,9 +1029,9 @@ class DigitalAgreementType
      *  Participant Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty $participantParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty $participantParty
      */
-    public function addToParticipantParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty $participantParty)
+    public function addToParticipantParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty $participantParty)
     {
         $this->participantParty[] = $participantParty;
         return $this;
@@ -1089,7 +1089,7 @@ class DigitalAgreementType
      *  Participant Party
      *  Participant Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[]
      */
     public function getParticipantParty()
     {
@@ -1108,7 +1108,7 @@ class DigitalAgreementType
      *  Participant Party
      *  Participant Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[] $participantParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ParticipantParty[] $participantParty
      * @return self
      */
     public function setParticipantParty(array $participantParty)
@@ -1131,9 +1131,9 @@ class DigitalAgreementType
      *  Country
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry $agreementCountry
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry $agreementCountry
      */
-    public function addToAgreementCountry(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry $agreementCountry)
+    public function addToAgreementCountry(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry $agreementCountry)
     {
         $this->agreementCountry[] = $agreementCountry;
         return $this;
@@ -1194,7 +1194,7 @@ class DigitalAgreementType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[]
      */
     public function getAgreementCountry()
     {
@@ -1214,7 +1214,7 @@ class DigitalAgreementType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[] $agreementCountry
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AgreementCountry[] $agreementCountry
      * @return self
      */
     public function setAgreementCountry(?array $agreementCountry = null)
@@ -1237,9 +1237,9 @@ class DigitalAgreementType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference $requiredCertificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference $requiredCertificationDocumentReference
      */
-    public function addToRequiredCertificationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference $requiredCertificationDocumentReference)
+    public function addToRequiredCertificationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference $requiredCertificationDocumentReference)
     {
         $this->requiredCertificationDocumentReference[] = $requiredCertificationDocumentReference;
         return $this;
@@ -1300,7 +1300,7 @@ class DigitalAgreementType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[]
      */
     public function getRequiredCertificationDocumentReference()
     {
@@ -1320,7 +1320,7 @@ class DigitalAgreementType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[] $requiredCertificationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredCertificationDocumentReference[] $requiredCertificationDocumentReference
      * @return self
      */
     public function setRequiredCertificationDocumentReference(?array $requiredCertificationDocumentReference = null)
@@ -1341,7 +1341,7 @@ class DigitalAgreementType
      *  Digital Agreement Terms
      *  Digital Agreement Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms
      */
     public function getDigitalAgreementTerms()
     {
@@ -1360,10 +1360,10 @@ class DigitalAgreementType
      *  Digital Agreement Terms
      *  Digital Agreement Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms
      * @return self
      */
-    public function setDigitalAgreementTerms(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms = null)
+    public function setDigitalAgreementTerms(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalAgreementTerms $digitalAgreementTerms = null)
     {
         $this->digitalAgreementTerms = $digitalAgreementTerms;
         return $this;
@@ -1382,9 +1382,9 @@ class DigitalAgreementType
      *  Digital Process
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess $digitalProcess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess $digitalProcess
      */
-    public function addToDigitalProcess(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess $digitalProcess)
+    public function addToDigitalProcess(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess $digitalProcess)
     {
         $this->digitalProcess[] = $digitalProcess;
         return $this;
@@ -1442,7 +1442,7 @@ class DigitalAgreementType
      *  Digital Process
      *  Digital Process
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[]
      */
     public function getDigitalProcess()
     {
@@ -1461,7 +1461,7 @@ class DigitalAgreementType
      *  Digital Process
      *  Digital Process
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[] $digitalProcess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalProcess[] $digitalProcess
      * @return self
      */
     public function setDigitalProcess(array $digitalProcess)

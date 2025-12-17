@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContractingPartyTypeType
@@ -23,7 +23,7 @@ class ContractingPartyTypeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode
      */
     private $partyTypeCode = null;
 
@@ -37,7 +37,7 @@ class ContractingPartyTypeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType
      */
     private $partyType = null;
 
@@ -53,7 +53,7 @@ class ContractingPartyTypeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode
      */
     public function getPartyTypeCode()
     {
@@ -72,10 +72,10 @@ class ContractingPartyTypeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode
      * @return self
      */
-    public function setPartyTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode = null)
+    public function setPartyTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyTypeCode $partyTypeCode = null)
     {
         $this->partyTypeCode = $partyTypeCode;
         return $this;
@@ -93,7 +93,7 @@ class ContractingPartyTypeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType
      */
     public function getPartyType()
     {
@@ -112,10 +112,10 @@ class ContractingPartyTypeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType
      * @return self
      */
-    public function setPartyType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType = null)
+    public function setPartyType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PartyType $partyType = null)
     {
         $this->partyType = $partyType;
         return $this;

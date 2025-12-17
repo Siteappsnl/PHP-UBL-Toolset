@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContractingRepresentationTypeType
@@ -16,7 +16,7 @@ class ContractingRepresentationTypeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ContractingRepresentationTypeType
      *  Code. Type
      *  CPB, SP, ..
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode
      */
     private $representationTypeCode = null;
 
@@ -46,7 +46,7 @@ class ContractingRepresentationTypeType
      *  Text. Type
      *  Central Purchasing Body, Service Provider, ...
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[] $representationType
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[] $representationType
      */
     private $representationType = [
         
@@ -58,9 +58,9 @@ class ContractingRepresentationTypeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -97,7 +97,7 @@ class ContractingRepresentationTypeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -109,7 +109,7 @@ class ContractingRepresentationTypeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -131,7 +131,7 @@ class ContractingRepresentationTypeType
      *  Code. Type
      *  CPB, SP, ..
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode
      */
     public function getRepresentationTypeCode()
     {
@@ -151,10 +151,10 @@ class ContractingRepresentationTypeType
      *  Code. Type
      *  CPB, SP, ..
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode
      * @return self
      */
-    public function setRepresentationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode = null)
+    public function setRepresentationTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationTypeCode $representationTypeCode = null)
     {
         $this->representationTypeCode = $representationTypeCode;
         return $this;
@@ -174,9 +174,9 @@ class ContractingRepresentationTypeType
      *  Central Purchasing Body, Service Provider, ...
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType $representationType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType $representationType
      */
-    public function addToRepresentationType(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType $representationType)
+    public function addToRepresentationType(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType $representationType)
     {
         $this->representationType[] = $representationType;
         return $this;
@@ -237,7 +237,7 @@ class ContractingRepresentationTypeType
      *  Text. Type
      *  Central Purchasing Body, Service Provider, ...
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[]
      */
     public function getRepresentationType()
     {
@@ -257,7 +257,7 @@ class ContractingRepresentationTypeType
      *  Text. Type
      *  Central Purchasing Body, Service Provider, ...
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[] $representationType
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RepresentationType[] $representationType
      * @return self
      */
     public function setRepresentationType(?array $representationType = null)

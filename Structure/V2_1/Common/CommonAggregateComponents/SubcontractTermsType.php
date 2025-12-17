@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing SubcontractTermsType
@@ -23,7 +23,7 @@ class SubcontractTermsType
      *  Rate
      *  Rate. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate
      */
     private $rate = null;
 
@@ -52,7 +52,7 @@ class SubcontractTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -68,7 +68,7 @@ class SubcontractTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -82,7 +82,7 @@ class SubcontractTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode
      */
     private $subcontractingConditionsCode = null;
 
@@ -97,7 +97,7 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent
      */
     private $maximumPercent = null;
 
@@ -112,7 +112,7 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent
      */
     private $minimumPercent = null;
 
@@ -128,7 +128,7 @@ class SubcontractTermsType
      *  Rate
      *  Rate. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate
      */
     public function getRate()
     {
@@ -147,10 +147,10 @@ class SubcontractTermsType
      *  Rate
      *  Rate. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate
      * @return self
      */
-    public function setRate(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate = null)
+    public function setRate(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Rate $rate = null)
     {
         $this->rate = $rate;
         return $this;
@@ -211,9 +211,9 @@ class SubcontractTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -271,7 +271,7 @@ class SubcontractTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -290,7 +290,7 @@ class SubcontractTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -311,7 +311,7 @@ class SubcontractTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -330,10 +330,10 @@ class SubcontractTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -351,7 +351,7 @@ class SubcontractTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode
      */
     public function getSubcontractingConditionsCode()
     {
@@ -370,10 +370,10 @@ class SubcontractTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode
      * @return self
      */
-    public function setSubcontractingConditionsCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode = null)
+    public function setSubcontractingConditionsCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SubcontractingConditionsCode $subcontractingConditionsCode = null)
     {
         $this->subcontractingConditionsCode = $subcontractingConditionsCode;
         return $this;
@@ -392,7 +392,7 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent
      */
     public function getMaximumPercent()
     {
@@ -412,10 +412,10 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent
      * @return self
      */
-    public function setMaximumPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent = null)
+    public function setMaximumPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumPercent $maximumPercent = null)
     {
         $this->maximumPercent = $maximumPercent;
         return $this;
@@ -434,7 +434,7 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent
      */
     public function getMinimumPercent()
     {
@@ -454,10 +454,10 @@ class SubcontractTermsType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent
      * @return self
      */
-    public function setMinimumPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent = null)
+    public function setMinimumPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumPercent $minimumPercent = null)
     {
         $this->minimumPercent = $minimumPercent;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DigitalCollaborationType
@@ -17,7 +17,7 @@ class DigitalCollaborationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DigitalCollaborationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService
      */
     private $sendingDigitalService = null;
 
@@ -61,7 +61,7 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService
      */
     private $receivingDigitalService = null;
 
@@ -71,9 +71,9 @@ class DigitalCollaborationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -110,7 +110,7 @@ class DigitalCollaborationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -122,7 +122,7 @@ class DigitalCollaborationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -143,7 +143,7 @@ class DigitalCollaborationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -162,10 +162,10 @@ class DigitalCollaborationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -184,7 +184,7 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService
      */
     public function getSendingDigitalService()
     {
@@ -204,10 +204,10 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService
      * @return self
      */
-    public function setSendingDigitalService(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService = null)
+    public function setSendingDigitalService(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SendingDigitalService $sendingDigitalService = null)
     {
         $this->sendingDigitalService = $sendingDigitalService;
         return $this;
@@ -226,7 +226,7 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService
      */
     public function getReceivingDigitalService()
     {
@@ -246,10 +246,10 @@ class DigitalCollaborationType
      *  Digital Service
      *  Digital Service
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService
      * @return self
      */
-    public function setReceivingDigitalService(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService = null)
+    public function setReceivingDigitalService(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReceivingDigitalService $receivingDigitalService = null)
     {
         $this->receivingDigitalService = $receivingDigitalService;
         return $this;

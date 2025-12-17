@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CriterionItemType
@@ -16,7 +16,7 @@ class CriterionItemType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class CriterionItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class CriterionItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -58,7 +58,7 @@ class CriterionItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[] $criterionDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[] $criterionDescription
      */
     private $criterionDescription = [
         
@@ -75,7 +75,7 @@ class CriterionItemType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem
      */
     private $declaredPropertyItem = null;
 
@@ -85,9 +85,9 @@ class CriterionItemType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -124,7 +124,7 @@ class CriterionItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -136,7 +136,7 @@ class CriterionItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -157,7 +157,7 @@ class CriterionItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -176,10 +176,10 @@ class CriterionItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -197,7 +197,7 @@ class CriterionItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -216,10 +216,10 @@ class CriterionItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -238,9 +238,9 @@ class CriterionItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription $criterionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription $criterionDescription
      */
-    public function addToCriterionDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription $criterionDescription)
+    public function addToCriterionDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription $criterionDescription)
     {
         $this->criterionDescription[] = $criterionDescription;
         return $this;
@@ -298,7 +298,7 @@ class CriterionItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[]
      */
     public function getCriterionDescription()
     {
@@ -317,7 +317,7 @@ class CriterionItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[] $criterionDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CriterionDescription[] $criterionDescription
      * @return self
      */
     public function setCriterionDescription(array $criterionDescription)
@@ -339,7 +339,7 @@ class CriterionItemType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem
      */
     public function getDeclaredPropertyItem()
     {
@@ -359,10 +359,10 @@ class CriterionItemType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem
      * @return self
      */
-    public function setDeclaredPropertyItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem)
+    public function setDeclaredPropertyItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DeclaredPropertyItem $declaredPropertyItem)
     {
         $this->declaredPropertyItem = $declaredPropertyItem;
         return $this;

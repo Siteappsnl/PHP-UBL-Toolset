@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing OrderedShipmentType
@@ -23,7 +23,7 @@ class OrderedShipmentType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
      */
     private $shipment = null;
 
@@ -37,7 +37,7 @@ class OrderedShipmentType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[] $package
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[] $package
      */
     private $package = [
         
@@ -55,7 +55,7 @@ class OrderedShipmentType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment
      */
     public function getShipment()
     {
@@ -74,10 +74,10 @@ class OrderedShipmentType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment
      * @return self
      */
-    public function setShipment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment)
+    public function setShipment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Shipment $shipment)
     {
         $this->shipment = $shipment;
         return $this;
@@ -96,9 +96,9 @@ class OrderedShipmentType
      *  Package
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
      */
-    public function addToPackage(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package)
+    public function addToPackage(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package)
     {
         $this->package[] = $package;
         return $this;
@@ -156,7 +156,7 @@ class OrderedShipmentType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[]
      */
     public function getPackage()
     {
@@ -175,7 +175,7 @@ class OrderedShipmentType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[] $package
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package[] $package
      * @return self
      */
     public function setPackage(?array $package = null)

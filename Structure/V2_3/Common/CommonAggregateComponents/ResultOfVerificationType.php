@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ResultOfVerificationType
@@ -16,7 +16,7 @@ class ResultOfVerificationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ResultOfVerificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID
      */
     private $validatorID = null;
 
@@ -45,7 +45,7 @@ class ResultOfVerificationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode
      */
     private $validationResultCode = null;
 
@@ -88,7 +88,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess
      */
     private $validateProcess = null;
 
@@ -103,7 +103,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool
      */
     private $validateTool = null;
 
@@ -118,7 +118,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion
      */
     private $validateToolVersion = null;
 
@@ -133,7 +133,7 @@ class ResultOfVerificationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
      */
     private $signatoryParty = null;
 
@@ -143,9 +143,9 @@ class ResultOfVerificationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -182,7 +182,7 @@ class ResultOfVerificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -194,7 +194,7 @@ class ResultOfVerificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -215,7 +215,7 @@ class ResultOfVerificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID
      */
     public function getValidatorID()
     {
@@ -234,10 +234,10 @@ class ResultOfVerificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID
      * @return self
      */
-    public function setValidatorID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID = null)
+    public function setValidatorID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidatorID $validatorID = null)
     {
         $this->validatorID = $validatorID;
         return $this;
@@ -256,7 +256,7 @@ class ResultOfVerificationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode
      */
     public function getValidationResultCode()
     {
@@ -276,10 +276,10 @@ class ResultOfVerificationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode
      * @return self
      */
-    public function setValidationResultCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode = null)
+    public function setValidationResultCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidationResultCode $validationResultCode = null)
     {
         $this->validationResultCode = $validationResultCode;
         return $this;
@@ -378,7 +378,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess
      */
     public function getValidateProcess()
     {
@@ -398,10 +398,10 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess
      * @return self
      */
-    public function setValidateProcess(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess = null)
+    public function setValidateProcess(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateProcess $validateProcess = null)
     {
         $this->validateProcess = $validateProcess;
         return $this;
@@ -420,7 +420,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool
      */
     public function getValidateTool()
     {
@@ -440,10 +440,10 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool
      * @return self
      */
-    public function setValidateTool(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool = null)
+    public function setValidateTool(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateTool $validateTool = null)
     {
         $this->validateTool = $validateTool;
         return $this;
@@ -462,7 +462,7 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion
      */
     public function getValidateToolVersion()
     {
@@ -482,10 +482,10 @@ class ResultOfVerificationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion
      * @return self
      */
-    public function setValidateToolVersion(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion = null)
+    public function setValidateToolVersion(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ValidateToolVersion $validateToolVersion = null)
     {
         $this->validateToolVersion = $validateToolVersion;
         return $this;
@@ -504,7 +504,7 @@ class ResultOfVerificationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty
      */
     public function getSignatoryParty()
     {
@@ -524,10 +524,10 @@ class ResultOfVerificationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty
      * @return self
      */
-    public function setSignatoryParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty = null)
+    public function setSignatoryParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SignatoryParty $signatoryParty = null)
     {
         $this->signatoryParty = $signatoryParty;
         return $this;

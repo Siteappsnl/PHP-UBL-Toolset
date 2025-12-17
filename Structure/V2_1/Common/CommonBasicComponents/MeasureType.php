@@ -1,8 +1,8 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents;
 
-use ECSSolutions\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\MeasureType as MeasureTypeBase;
+use Siteapps\UblToolset\Structure\V2_1\Common\UnqualifiedDataTypes\MeasureType as MeasureTypeBase;
 
 /**
  * Class representing MeasureType

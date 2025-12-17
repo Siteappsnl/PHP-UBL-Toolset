@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContractExtensionType
@@ -23,7 +23,7 @@ class ContractExtensionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[] $optionsDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[] $optionsDescription
      */
     private $optionsDescription = [
         
@@ -40,7 +40,7 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric
      */
     private $minimumNumberNumeric = null;
 
@@ -55,7 +55,7 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric
      */
     private $maximumNumberNumeric = null;
 
@@ -70,7 +70,7 @@ class ContractExtensionType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod
      */
     private $optionValidityPeriod = null;
 
@@ -84,7 +84,7 @@ class ContractExtensionType
      *  Renewal
      *  Renewal
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[] $renewal
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[] $renewal
      */
     private $renewal = [
         
@@ -103,9 +103,9 @@ class ContractExtensionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription $optionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription $optionsDescription
      */
-    public function addToOptionsDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription $optionsDescription)
+    public function addToOptionsDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription $optionsDescription)
     {
         $this->optionsDescription[] = $optionsDescription;
         return $this;
@@ -163,7 +163,7 @@ class ContractExtensionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[]
      */
     public function getOptionsDescription()
     {
@@ -182,7 +182,7 @@ class ContractExtensionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[] $optionsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OptionsDescription[] $optionsDescription
      * @return self
      */
     public function setOptionsDescription(?array $optionsDescription = null)
@@ -204,7 +204,7 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric
      */
     public function getMinimumNumberNumeric()
     {
@@ -224,10 +224,10 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric
      * @return self
      */
-    public function setMinimumNumberNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric = null)
+    public function setMinimumNumberNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumNumberNumeric $minimumNumberNumeric = null)
     {
         $this->minimumNumberNumeric = $minimumNumberNumeric;
         return $this;
@@ -246,7 +246,7 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric
      */
     public function getMaximumNumberNumeric()
     {
@@ -266,10 +266,10 @@ class ContractExtensionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric
      * @return self
      */
-    public function setMaximumNumberNumeric(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric = null)
+    public function setMaximumNumberNumeric(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumNumberNumeric $maximumNumberNumeric = null)
     {
         $this->maximumNumberNumeric = $maximumNumberNumeric;
         return $this;
@@ -288,7 +288,7 @@ class ContractExtensionType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod
      */
     public function getOptionValidityPeriod()
     {
@@ -308,10 +308,10 @@ class ContractExtensionType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod
      * @return self
      */
-    public function setOptionValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod = null)
+    public function setOptionValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OptionValidityPeriod $optionValidityPeriod = null)
     {
         $this->optionValidityPeriod = $optionValidityPeriod;
         return $this;
@@ -330,9 +330,9 @@ class ContractExtensionType
      *  Renewal
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal $renewal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal $renewal
      */
-    public function addToRenewal(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal $renewal)
+    public function addToRenewal(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal $renewal)
     {
         $this->renewal[] = $renewal;
         return $this;
@@ -390,7 +390,7 @@ class ContractExtensionType
      *  Renewal
      *  Renewal
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[]
      */
     public function getRenewal()
     {
@@ -409,7 +409,7 @@ class ContractExtensionType
      *  Renewal
      *  Renewal
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[] $renewal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Renewal[] $renewal
      * @return self
      */
     public function setRenewal(?array $renewal = null)

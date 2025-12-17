@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing MonetaryTotalType
@@ -16,7 +16,7 @@ class MonetaryTotalType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      */
     private $lineExtensionAmount = null;
 
@@ -44,7 +44,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount
      */
     private $taxExclusiveAmount = null;
 
@@ -58,7 +58,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount
      */
     private $taxInclusiveAmount = null;
 
@@ -73,7 +73,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount
      */
     private $allowanceTotalAmount = null;
 
@@ -88,7 +88,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount
      */
     private $chargeTotalAmount = null;
 
@@ -103,7 +103,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount
      */
     private $withholdingTaxTotalAmount = null;
 
@@ -117,7 +117,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount
      */
     private $prepaidAmount = null;
 
@@ -132,7 +132,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount
      */
     private $payableRoundingAmount = null;
 
@@ -147,7 +147,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount
      */
     private $payableAmount = null;
 
@@ -162,7 +162,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount
      */
     private $payableAlternativeAmount = null;
 
@@ -172,9 +172,9 @@ class MonetaryTotalType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -211,7 +211,7 @@ class MonetaryTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -223,7 +223,7 @@ class MonetaryTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -244,7 +244,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount
      */
     public function getLineExtensionAmount()
     {
@@ -263,10 +263,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      * @return self
      */
-    public function setLineExtensionAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
+    public function setLineExtensionAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
     {
         $this->lineExtensionAmount = $lineExtensionAmount;
         return $this;
@@ -284,7 +284,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount
      */
     public function getTaxExclusiveAmount()
     {
@@ -303,10 +303,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount
      * @return self
      */
-    public function setTaxExclusiveAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount = null)
+    public function setTaxExclusiveAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxExclusiveAmount $taxExclusiveAmount = null)
     {
         $this->taxExclusiveAmount = $taxExclusiveAmount;
         return $this;
@@ -324,7 +324,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount
      */
     public function getTaxInclusiveAmount()
     {
@@ -343,10 +343,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount
      * @return self
      */
-    public function setTaxInclusiveAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount = null)
+    public function setTaxInclusiveAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxInclusiveAmount $taxInclusiveAmount = null)
     {
         $this->taxInclusiveAmount = $taxInclusiveAmount;
         return $this;
@@ -365,7 +365,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount
      */
     public function getAllowanceTotalAmount()
     {
@@ -385,10 +385,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount
      * @return self
      */
-    public function setAllowanceTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount = null)
+    public function setAllowanceTotalAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceTotalAmount $allowanceTotalAmount = null)
     {
         $this->allowanceTotalAmount = $allowanceTotalAmount;
         return $this;
@@ -407,7 +407,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount
      */
     public function getChargeTotalAmount()
     {
@@ -427,10 +427,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount
      * @return self
      */
-    public function setChargeTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount = null)
+    public function setChargeTotalAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeTotalAmount $chargeTotalAmount = null)
     {
         $this->chargeTotalAmount = $chargeTotalAmount;
         return $this;
@@ -449,7 +449,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount
      */
     public function getWithholdingTaxTotalAmount()
     {
@@ -469,10 +469,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount
      * @return self
      */
-    public function setWithholdingTaxTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount = null)
+    public function setWithholdingTaxTotalAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\WithholdingTaxTotalAmount $withholdingTaxTotalAmount = null)
     {
         $this->withholdingTaxTotalAmount = $withholdingTaxTotalAmount;
         return $this;
@@ -490,7 +490,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount
      */
     public function getPrepaidAmount()
     {
@@ -509,10 +509,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount
      * @return self
      */
-    public function setPrepaidAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount = null)
+    public function setPrepaidAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PrepaidAmount $prepaidAmount = null)
     {
         $this->prepaidAmount = $prepaidAmount;
         return $this;
@@ -531,7 +531,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount
      */
     public function getPayableRoundingAmount()
     {
@@ -551,10 +551,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount
      * @return self
      */
-    public function setPayableRoundingAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount = null)
+    public function setPayableRoundingAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableRoundingAmount $payableRoundingAmount = null)
     {
         $this->payableRoundingAmount = $payableRoundingAmount;
         return $this;
@@ -573,7 +573,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount
      */
     public function getPayableAmount()
     {
@@ -593,10 +593,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount
      * @return self
      */
-    public function setPayableAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount)
+    public function setPayableAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAmount $payableAmount)
     {
         $this->payableAmount = $payableAmount;
         return $this;
@@ -615,7 +615,7 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount
      */
     public function getPayableAlternativeAmount()
     {
@@ -635,10 +635,10 @@ class MonetaryTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount
      * @return self
      */
-    public function setPayableAlternativeAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount = null)
+    public function setPayableAlternativeAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayableAlternativeAmount $payableAlternativeAmount = null)
     {
         $this->payableAlternativeAmount = $payableAlternativeAmount;
         return $this;

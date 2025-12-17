@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing SignaturePolicyIdentifierType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class SignaturePolicyIdentifierType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId
      */
     private $signaturePolicyId = null;
 
@@ -23,7 +23,7 @@ class SignaturePolicyIdentifierType
     /**
      * Gets as signaturePolicyId
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType
      */
     public function getSignaturePolicyId()
     {
@@ -33,10 +33,10 @@ class SignaturePolicyIdentifierType
     /**
      * Sets a new signaturePolicyId
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId
      * @return self
      */
-    public function setSignaturePolicyId(?\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId = null)
+    public function setSignaturePolicyId(?\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\SignaturePolicyIdType $signaturePolicyId = null)
     {
         $this->signaturePolicyId = $signaturePolicyId;
         return $this;

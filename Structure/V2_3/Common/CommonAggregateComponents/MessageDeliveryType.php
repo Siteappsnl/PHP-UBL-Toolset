@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing MessageDeliveryType
@@ -16,7 +16,7 @@ class MessageDeliveryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class MessageDeliveryType
      *  Identifier. Type
      *  AS2, ebMS2, AS4, WS-RM
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID
      */
     private $protocolID = null;
 
@@ -46,7 +46,7 @@ class MessageDeliveryType
      *  Code. Type
      *  BDE
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode
      */
     private $envelopeTypeCode = null;
 
@@ -61,7 +61,7 @@ class MessageDeliveryType
      *  Identifier. Type
      *  https://services.enterprise.com/participant-id/rx
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI
      */
     private $endpointURI = null;
 
@@ -71,9 +71,9 @@ class MessageDeliveryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -110,7 +110,7 @@ class MessageDeliveryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -122,7 +122,7 @@ class MessageDeliveryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -144,7 +144,7 @@ class MessageDeliveryType
      *  Identifier. Type
      *  AS2, ebMS2, AS4, WS-RM
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID
      */
     public function getProtocolID()
     {
@@ -164,10 +164,10 @@ class MessageDeliveryType
      *  Identifier. Type
      *  AS2, ebMS2, AS4, WS-RM
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID
      * @return self
      */
-    public function setProtocolID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID = null)
+    public function setProtocolID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProtocolID $protocolID = null)
     {
         $this->protocolID = $protocolID;
         return $this;
@@ -186,7 +186,7 @@ class MessageDeliveryType
      *  Code. Type
      *  BDE
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode
      */
     public function getEnvelopeTypeCode()
     {
@@ -206,10 +206,10 @@ class MessageDeliveryType
      *  Code. Type
      *  BDE
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode
      * @return self
      */
-    public function setEnvelopeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode = null)
+    public function setEnvelopeTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EnvelopeTypeCode $envelopeTypeCode = null)
     {
         $this->envelopeTypeCode = $envelopeTypeCode;
         return $this;
@@ -228,7 +228,7 @@ class MessageDeliveryType
      *  Identifier. Type
      *  https://services.enterprise.com/participant-id/rx
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI
      */
     public function getEndpointURI()
     {
@@ -248,10 +248,10 @@ class MessageDeliveryType
      *  Identifier. Type
      *  https://services.enterprise.com/participant-id/rx
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI
      * @return self
      */
-    public function setEndpointURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI = null)
+    public function setEndpointURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EndpointURI $endpointURI = null)
     {
         $this->endpointURI = $endpointURI;
         return $this;

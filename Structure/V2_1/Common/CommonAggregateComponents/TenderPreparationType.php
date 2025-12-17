@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderPreparationType
@@ -23,7 +23,7 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
      */
     private $tenderEnvelopeID = null;
 
@@ -37,7 +37,7 @@ class TenderPreparationType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
      */
     private $tenderEnvelopeTypeCode = null;
 
@@ -51,7 +51,7 @@ class TenderPreparationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -67,7 +67,7 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID
      */
     private $openTenderID = null;
 
@@ -81,7 +81,7 @@ class TenderPreparationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      */
     private $procurementProjectLot = [
         
@@ -99,7 +99,7 @@ class TenderPreparationType
      *  Tender Requirement
      *  Curricula required, Experience required, ....
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[] $documentTenderRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[] $documentTenderRequirement
      */
     private $documentTenderRequirement = [
         
@@ -117,7 +117,7 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID
      */
     public function getTenderEnvelopeID()
     {
@@ -136,10 +136,10 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID
      * @return self
      */
-    public function setTenderEnvelopeID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID)
+    public function setTenderEnvelopeID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeID $tenderEnvelopeID)
     {
         $this->tenderEnvelopeID = $tenderEnvelopeID;
         return $this;
@@ -157,7 +157,7 @@ class TenderPreparationType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode
      */
     public function getTenderEnvelopeTypeCode()
     {
@@ -176,10 +176,10 @@ class TenderPreparationType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode
      * @return self
      */
-    public function setTenderEnvelopeTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode = null)
+    public function setTenderEnvelopeTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TenderEnvelopeTypeCode $tenderEnvelopeTypeCode = null)
     {
         $this->tenderEnvelopeTypeCode = $tenderEnvelopeTypeCode;
         return $this;
@@ -198,9 +198,9 @@ class TenderPreparationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -258,7 +258,7 @@ class TenderPreparationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -277,7 +277,7 @@ class TenderPreparationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -298,7 +298,7 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID
      */
     public function getOpenTenderID()
     {
@@ -317,10 +317,10 @@ class TenderPreparationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID
      * @return self
      */
-    public function setOpenTenderID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID = null)
+    public function setOpenTenderID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OpenTenderID $openTenderID = null)
     {
         $this->openTenderID = $openTenderID;
         return $this;
@@ -339,9 +339,9 @@ class TenderPreparationType
      *  Procurement Project Lot
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      */
-    public function addToProcurementProjectLot(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
+    public function addToProcurementProjectLot(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot)
     {
         $this->procurementProjectLot[] = $procurementProjectLot;
         return $this;
@@ -399,7 +399,7 @@ class TenderPreparationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[]
      */
     public function getProcurementProjectLot()
     {
@@ -418,7 +418,7 @@ class TenderPreparationType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ProcurementProjectLot[] $procurementProjectLot
      * @return self
      */
     public function setProcurementProjectLot(?array $procurementProjectLot = null)
@@ -442,9 +442,9 @@ class TenderPreparationType
      *  Curricula required, Experience required, ....
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement $documentTenderRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement $documentTenderRequirement
      */
-    public function addToDocumentTenderRequirement(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement $documentTenderRequirement)
+    public function addToDocumentTenderRequirement(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement $documentTenderRequirement)
     {
         $this->documentTenderRequirement[] = $documentTenderRequirement;
         return $this;
@@ -508,7 +508,7 @@ class TenderPreparationType
      *  Tender Requirement
      *  Curricula required, Experience required, ....
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[]
      */
     public function getDocumentTenderRequirement()
     {
@@ -529,7 +529,7 @@ class TenderPreparationType
      *  Tender Requirement
      *  Curricula required, Experience required, ....
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[] $documentTenderRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentTenderRequirement[] $documentTenderRequirement
      * @return self
      */
     public function setDocumentTenderRequirement(?array $documentTenderRequirement = null)

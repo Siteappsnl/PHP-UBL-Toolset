@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing DeliveryTermsType
@@ -24,7 +24,7 @@ class DeliveryTermsType
      *  Identifier. Type
      *  CIF, FOB, or EXW from the INCOTERMS Terms of Delivery. (2000 version preferred.)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[] $specialTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[] $specialTerms
      */
     private $specialTerms = [
         
@@ -55,7 +55,7 @@ class DeliveryTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode
      */
     private $lossRiskResponsibilityCode = null;
 
@@ -69,7 +69,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[] $lossRisk
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[] $lossRisk
      */
     private $lossRisk = [
         
@@ -85,7 +85,7 @@ class DeliveryTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -100,7 +100,7 @@ class DeliveryTermsType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
      */
     private $deliveryLocation = null;
 
@@ -114,7 +114,7 @@ class DeliveryTermsType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
     private $allowanceCharge = null;
 
@@ -131,7 +131,7 @@ class DeliveryTermsType
      *  Identifier. Type
      *  CIF, FOB, or EXW from the INCOTERMS Terms of Delivery. (2000 version preferred.)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -151,10 +151,10 @@ class DeliveryTermsType
      *  Identifier. Type
      *  CIF, FOB, or EXW from the INCOTERMS Terms of Delivery. (2000 version preferred.)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -174,9 +174,9 @@ class DeliveryTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms $specialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms $specialTerms
      */
-    public function addToSpecialTerms(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms $specialTerms)
+    public function addToSpecialTerms(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms $specialTerms)
     {
         $this->specialTerms[] = $specialTerms;
         return $this;
@@ -237,7 +237,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[]
      */
     public function getSpecialTerms()
     {
@@ -257,7 +257,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[] $specialTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialTerms[] $specialTerms
      * @return self
      */
     public function setSpecialTerms(?array $specialTerms = null)
@@ -278,7 +278,7 @@ class DeliveryTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode
      */
     public function getLossRiskResponsibilityCode()
     {
@@ -297,10 +297,10 @@ class DeliveryTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode
      * @return self
      */
-    public function setLossRiskResponsibilityCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode = null)
+    public function setLossRiskResponsibilityCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRiskResponsibilityCode $lossRiskResponsibilityCode = null)
     {
         $this->lossRiskResponsibilityCode = $lossRiskResponsibilityCode;
         return $this;
@@ -319,9 +319,9 @@ class DeliveryTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk $lossRisk
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk $lossRisk
      */
-    public function addToLossRisk(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk $lossRisk)
+    public function addToLossRisk(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk $lossRisk)
     {
         $this->lossRisk[] = $lossRisk;
         return $this;
@@ -379,7 +379,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[]
      */
     public function getLossRisk()
     {
@@ -398,7 +398,7 @@ class DeliveryTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[] $lossRisk
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LossRisk[] $lossRisk
      * @return self
      */
     public function setLossRisk(?array $lossRisk = null)
@@ -419,7 +419,7 @@ class DeliveryTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -438,10 +438,10 @@ class DeliveryTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -460,7 +460,7 @@ class DeliveryTermsType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation
      */
     public function getDeliveryLocation()
     {
@@ -480,10 +480,10 @@ class DeliveryTermsType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation
      * @return self
      */
-    public function setDeliveryLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation = null)
+    public function setDeliveryLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryLocation $deliveryLocation = null)
     {
         $this->deliveryLocation = $deliveryLocation;
         return $this;
@@ -501,7 +501,7 @@ class DeliveryTermsType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge
      */
     public function getAllowanceCharge()
     {
@@ -520,10 +520,10 @@ class DeliveryTermsType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      * @return self
      */
-    public function setAllowanceCharge(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge = null)
+    public function setAllowanceCharge(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge = null)
     {
         $this->allowanceCharge = $allowanceCharge;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing SalesItemType
@@ -23,7 +23,7 @@ class SalesItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -37,7 +37,7 @@ class SalesItemType
      *  Activity Property
      *  Activity Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[] $activityProperty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[] $activityProperty
      */
     private $activityProperty = [
         
@@ -54,7 +54,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[] $taxExclusivePrice
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[] $taxExclusivePrice
      */
     private $taxExclusivePrice = [
         
@@ -71,7 +71,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[] $taxInclusivePrice
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[] $taxInclusivePrice
      */
     private $taxInclusivePrice = [
         
@@ -87,7 +87,7 @@ class SalesItemType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -103,7 +103,7 @@ class SalesItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -122,10 +122,10 @@ class SalesItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity)
+    public function setQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity)
     {
         $this->quantity = $quantity;
         return $this;
@@ -144,9 +144,9 @@ class SalesItemType
      *  Activity Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty $activityProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty $activityProperty
      */
-    public function addToActivityProperty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty $activityProperty)
+    public function addToActivityProperty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty $activityProperty)
     {
         $this->activityProperty[] = $activityProperty;
         return $this;
@@ -204,7 +204,7 @@ class SalesItemType
      *  Activity Property
      *  Activity Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[]
      */
     public function getActivityProperty()
     {
@@ -223,7 +223,7 @@ class SalesItemType
      *  Activity Property
      *  Activity Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[] $activityProperty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ActivityProperty[] $activityProperty
      * @return self
      */
     public function setActivityProperty(?array $activityProperty = null)
@@ -246,9 +246,9 @@ class SalesItemType
      *  Price
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice $taxExclusivePrice
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice $taxExclusivePrice
      */
-    public function addToTaxExclusivePrice(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice $taxExclusivePrice)
+    public function addToTaxExclusivePrice(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice $taxExclusivePrice)
     {
         $this->taxExclusivePrice[] = $taxExclusivePrice;
         return $this;
@@ -309,7 +309,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[]
      */
     public function getTaxExclusivePrice()
     {
@@ -329,7 +329,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[] $taxExclusivePrice
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxExclusivePrice[] $taxExclusivePrice
      * @return self
      */
     public function setTaxExclusivePrice(?array $taxExclusivePrice = null)
@@ -352,9 +352,9 @@ class SalesItemType
      *  Price
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice $taxInclusivePrice
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice $taxInclusivePrice
      */
-    public function addToTaxInclusivePrice(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice $taxInclusivePrice)
+    public function addToTaxInclusivePrice(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice $taxInclusivePrice)
     {
         $this->taxInclusivePrice[] = $taxInclusivePrice;
         return $this;
@@ -415,7 +415,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[]
      */
     public function getTaxInclusivePrice()
     {
@@ -435,7 +435,7 @@ class SalesItemType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[] $taxInclusivePrice
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxInclusivePrice[] $taxInclusivePrice
      * @return self
      */
     public function setTaxInclusivePrice(?array $taxInclusivePrice = null)
@@ -456,7 +456,7 @@ class SalesItemType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -475,10 +475,10 @@ class SalesItemType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;

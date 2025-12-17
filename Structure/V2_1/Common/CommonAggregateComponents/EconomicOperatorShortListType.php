@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EconomicOperatorShortListType
@@ -24,7 +24,7 @@ class EconomicOperatorShortListType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[] $limitationDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[] $limitationDescription
      */
     private $limitationDescription = [
         
@@ -41,7 +41,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity
      */
     private $expectedQuantity = null;
 
@@ -56,7 +56,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -71,7 +71,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -86,7 +86,7 @@ class EconomicOperatorShortListType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[] $preSelectedParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[] $preSelectedParty
      */
     private $preSelectedParty = [
         
@@ -106,9 +106,9 @@ class EconomicOperatorShortListType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription $limitationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription $limitationDescription
      */
-    public function addToLimitationDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription $limitationDescription)
+    public function addToLimitationDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription $limitationDescription)
     {
         $this->limitationDescription[] = $limitationDescription;
         return $this;
@@ -169,7 +169,7 @@ class EconomicOperatorShortListType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[]
      */
     public function getLimitationDescription()
     {
@@ -189,7 +189,7 @@ class EconomicOperatorShortListType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[] $limitationDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LimitationDescription[] $limitationDescription
      * @return self
      */
     public function setLimitationDescription(?array $limitationDescription = null)
@@ -211,7 +211,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity
      */
     public function getExpectedQuantity()
     {
@@ -231,10 +231,10 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity
      * @return self
      */
-    public function setExpectedQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity = null)
+    public function setExpectedQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExpectedQuantity $expectedQuantity = null)
     {
         $this->expectedQuantity = $expectedQuantity;
         return $this;
@@ -253,7 +253,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -273,10 +273,10 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -295,7 +295,7 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -315,10 +315,10 @@ class EconomicOperatorShortListType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -338,9 +338,9 @@ class EconomicOperatorShortListType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty $preSelectedParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty $preSelectedParty
      */
-    public function addToPreSelectedParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty $preSelectedParty)
+    public function addToPreSelectedParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty $preSelectedParty)
     {
         $this->preSelectedParty[] = $preSelectedParty;
         return $this;
@@ -401,7 +401,7 @@ class EconomicOperatorShortListType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[]
      */
     public function getPreSelectedParty()
     {
@@ -421,7 +421,7 @@ class EconomicOperatorShortListType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[] $preSelectedParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreSelectedParty[] $preSelectedParty
      * @return self
      */
     public function setPreSelectedParty(?array $preSelectedParty = null)

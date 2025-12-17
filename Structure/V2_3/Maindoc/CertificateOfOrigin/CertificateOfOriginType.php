@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\CertificateOfOrigin;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\CertificateOfOrigin;
 
 /**
  * Class representing CertificateOfOriginType
@@ -16,7 +16,7 @@ class CertificateOfOriginType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -104,7 +104,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -146,7 +146,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -162,7 +162,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -178,7 +178,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      */
     private $versionID = null;
 
@@ -192,7 +192,7 @@ class CertificateOfOriginType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -210,7 +210,7 @@ class CertificateOfOriginType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      */
     private $exporterParty = null;
 
@@ -226,7 +226,7 @@ class CertificateOfOriginType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
      */
     private $importerParty = null;
 
@@ -240,7 +240,7 @@ class CertificateOfOriginType
      *  Endorser Party
      *  Endorser Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[] $endorserParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[] $endorserParty
      */
     private $endorserParty = [
         
@@ -256,7 +256,7 @@ class CertificateOfOriginType
      *  Certificate Of Origin Application
      *  Certificate Of Origin Application
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication
      */
     private $certificateOfOriginApplication = null;
 
@@ -271,7 +271,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
      */
     private $issuerEndorsement = null;
 
@@ -286,7 +286,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement
      */
     private $embassyEndorsement = null;
 
@@ -301,7 +301,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement
      */
     private $insuranceEndorsement = null;
 
@@ -311,9 +311,9 @@ class CertificateOfOriginType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -350,7 +350,7 @@ class CertificateOfOriginType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -362,7 +362,7 @@ class CertificateOfOriginType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -384,7 +384,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -404,10 +404,10 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -426,7 +426,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -446,10 +446,10 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -468,7 +468,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -488,10 +488,10 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -510,7 +510,7 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -530,10 +530,10 @@ class CertificateOfOriginType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -551,7 +551,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -570,10 +570,10 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -591,7 +591,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -610,10 +610,10 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -712,9 +712,9 @@ class CertificateOfOriginType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -772,7 +772,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -791,7 +791,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -813,9 +813,9 @@ class CertificateOfOriginType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -873,7 +873,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -892,7 +892,7 @@ class CertificateOfOriginType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -913,7 +913,7 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID
      */
     public function getVersionID()
     {
@@ -932,10 +932,10 @@ class CertificateOfOriginType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID
      * @return self
      */
-    public function setVersionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
+    public function setVersionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VersionID $versionID = null)
     {
         $this->versionID = $versionID;
         return $this;
@@ -954,9 +954,9 @@ class CertificateOfOriginType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1014,7 +1014,7 @@ class CertificateOfOriginType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1033,7 +1033,7 @@ class CertificateOfOriginType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1056,7 +1056,7 @@ class CertificateOfOriginType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty
      */
     public function getExporterParty()
     {
@@ -1077,10 +1077,10 @@ class CertificateOfOriginType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty
      * @return self
      */
-    public function setExporterParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
+    public function setExporterParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
     {
         $this->exporterParty = $exporterParty;
         return $this;
@@ -1100,7 +1100,7 @@ class CertificateOfOriginType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty
      */
     public function getImporterParty()
     {
@@ -1121,10 +1121,10 @@ class CertificateOfOriginType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty
      * @return self
      */
-    public function setImporterParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
+    public function setImporterParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
     {
         $this->importerParty = $importerParty;
         return $this;
@@ -1143,9 +1143,9 @@ class CertificateOfOriginType
      *  Endorser Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
      */
-    public function addToEndorserParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty)
+    public function addToEndorserParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty)
     {
         $this->endorserParty[] = $endorserParty;
         return $this;
@@ -1203,7 +1203,7 @@ class CertificateOfOriginType
      *  Endorser Party
      *  Endorser Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[]
      */
     public function getEndorserParty()
     {
@@ -1222,7 +1222,7 @@ class CertificateOfOriginType
      *  Endorser Party
      *  Endorser Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[] $endorserParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty[] $endorserParty
      * @return self
      */
     public function setEndorserParty(?array $endorserParty = null)
@@ -1243,7 +1243,7 @@ class CertificateOfOriginType
      *  Certificate Of Origin Application
      *  Certificate Of Origin Application
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication
      */
     public function getCertificateOfOriginApplication()
     {
@@ -1262,10 +1262,10 @@ class CertificateOfOriginType
      *  Certificate Of Origin Application
      *  Certificate Of Origin Application
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication
      * @return self
      */
-    public function setCertificateOfOriginApplication(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication)
+    public function setCertificateOfOriginApplication(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CertificateOfOriginApplication $certificateOfOriginApplication)
     {
         $this->certificateOfOriginApplication = $certificateOfOriginApplication;
         return $this;
@@ -1284,7 +1284,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement
      */
     public function getIssuerEndorsement()
     {
@@ -1304,10 +1304,10 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement
      * @return self
      */
-    public function setIssuerEndorsement(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement)
+    public function setIssuerEndorsement(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerEndorsement $issuerEndorsement)
     {
         $this->issuerEndorsement = $issuerEndorsement;
         return $this;
@@ -1326,7 +1326,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement
      */
     public function getEmbassyEndorsement()
     {
@@ -1346,10 +1346,10 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement
      * @return self
      */
-    public function setEmbassyEndorsement(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement = null)
+    public function setEmbassyEndorsement(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmbassyEndorsement $embassyEndorsement = null)
     {
         $this->embassyEndorsement = $embassyEndorsement;
         return $this;
@@ -1368,7 +1368,7 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement
      */
     public function getInsuranceEndorsement()
     {
@@ -1388,10 +1388,10 @@ class CertificateOfOriginType
      *  Endorsement
      *  Endorsement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement
      * @return self
      */
-    public function setInsuranceEndorsement(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement = null)
+    public function setInsuranceEndorsement(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\InsuranceEndorsement $insuranceEndorsement = null)
     {
         $this->insuranceEndorsement = $insuranceEndorsement;
         return $this;

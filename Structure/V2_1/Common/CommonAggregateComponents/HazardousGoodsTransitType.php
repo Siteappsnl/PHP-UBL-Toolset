@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing HazardousGoodsTransitType
@@ -24,7 +24,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  TREM card
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode
      */
     private $transportEmergencyCardCode = null;
 
@@ -39,7 +39,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Packing Group
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode
      */
     private $packingCriteriaCode = null;
 
@@ -53,7 +53,7 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode
      */
     private $hazardousRegulationCode = null;
 
@@ -67,7 +67,7 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode
      */
     private $inhalationToxicityZoneCode = null;
 
@@ -82,7 +82,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Permission for Transport
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode
      */
     private $transportAuthorizationCode = null;
 
@@ -97,7 +97,7 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      */
     private $maximumTemperature = null;
 
@@ -112,7 +112,7 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      */
     private $minimumTemperature = null;
 
@@ -129,7 +129,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  TREM card
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode
      */
     public function getTransportEmergencyCardCode()
     {
@@ -149,10 +149,10 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  TREM card
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode
      * @return self
      */
-    public function setTransportEmergencyCardCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode = null)
+    public function setTransportEmergencyCardCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportEmergencyCardCode $transportEmergencyCardCode = null)
     {
         $this->transportEmergencyCardCode = $transportEmergencyCardCode;
         return $this;
@@ -171,7 +171,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Packing Group
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode
      */
     public function getPackingCriteriaCode()
     {
@@ -191,10 +191,10 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Packing Group
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode
      * @return self
      */
-    public function setPackingCriteriaCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode = null)
+    public function setPackingCriteriaCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PackingCriteriaCode $packingCriteriaCode = null)
     {
         $this->packingCriteriaCode = $packingCriteriaCode;
         return $this;
@@ -212,7 +212,7 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode
      */
     public function getHazardousRegulationCode()
     {
@@ -231,10 +231,10 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode
      * @return self
      */
-    public function setHazardousRegulationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode = null)
+    public function setHazardousRegulationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HazardousRegulationCode $hazardousRegulationCode = null)
     {
         $this->hazardousRegulationCode = $hazardousRegulationCode;
         return $this;
@@ -252,7 +252,7 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode
      */
     public function getInhalationToxicityZoneCode()
     {
@@ -271,10 +271,10 @@ class HazardousGoodsTransitType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode
      * @return self
      */
-    public function setInhalationToxicityZoneCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode = null)
+    public function setInhalationToxicityZoneCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhalationToxicityZoneCode $inhalationToxicityZoneCode = null)
     {
         $this->inhalationToxicityZoneCode = $inhalationToxicityZoneCode;
         return $this;
@@ -293,7 +293,7 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Permission for Transport
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode
      */
     public function getTransportAuthorizationCode()
     {
@@ -313,10 +313,10 @@ class HazardousGoodsTransitType
      *  Code. Type
      *  Permission for Transport
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode
      * @return self
      */
-    public function setTransportAuthorizationCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode = null)
+    public function setTransportAuthorizationCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportAuthorizationCode $transportAuthorizationCode = null)
     {
         $this->transportAuthorizationCode = $transportAuthorizationCode;
         return $this;
@@ -335,7 +335,7 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature
      */
     public function getMaximumTemperature()
     {
@@ -355,10 +355,10 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature
      * @return self
      */
-    public function setMaximumTemperature(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
+    public function setMaximumTemperature(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MaximumTemperature $maximumTemperature = null)
     {
         $this->maximumTemperature = $maximumTemperature;
         return $this;
@@ -377,7 +377,7 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature
      */
     public function getMinimumTemperature()
     {
@@ -397,10 +397,10 @@ class HazardousGoodsTransitType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature
      * @return self
      */
-    public function setMinimumTemperature(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
+    public function setMinimumTemperature(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MinimumTemperature $minimumTemperature = null)
     {
         $this->minimumTemperature = $minimumTemperature;
         return $this;

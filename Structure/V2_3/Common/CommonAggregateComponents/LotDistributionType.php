@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LotDistributionType
@@ -16,7 +16,7 @@ class LotDistributionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric
      */
     private $maximumLotsAwardedNumeric = null;
 
@@ -44,7 +44,7 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric
      */
     private $maximumLotsSubmittedNumeric = null;
 
@@ -58,7 +58,7 @@ class LotDistributionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[] $groupingLots
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[] $groupingLots
      */
     private $groupingLots = [
         
@@ -74,7 +74,7 @@ class LotDistributionType
      *  Lots Group
      *  Lots Group
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[] $lotsGroup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[] $lotsGroup
      */
     private $lotsGroup = [
         
@@ -86,9 +86,9 @@ class LotDistributionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -125,7 +125,7 @@ class LotDistributionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -137,7 +137,7 @@ class LotDistributionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -158,7 +158,7 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric
      */
     public function getMaximumLotsAwardedNumeric()
     {
@@ -177,10 +177,10 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric
      * @return self
      */
-    public function setMaximumLotsAwardedNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric = null)
+    public function setMaximumLotsAwardedNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsAwardedNumeric $maximumLotsAwardedNumeric = null)
     {
         $this->maximumLotsAwardedNumeric = $maximumLotsAwardedNumeric;
         return $this;
@@ -198,7 +198,7 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric
      */
     public function getMaximumLotsSubmittedNumeric()
     {
@@ -217,10 +217,10 @@ class LotDistributionType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric
      * @return self
      */
-    public function setMaximumLotsSubmittedNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric = null)
+    public function setMaximumLotsSubmittedNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumLotsSubmittedNumeric $maximumLotsSubmittedNumeric = null)
     {
         $this->maximumLotsSubmittedNumeric = $maximumLotsSubmittedNumeric;
         return $this;
@@ -239,9 +239,9 @@ class LotDistributionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots $groupingLots
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots $groupingLots
      */
-    public function addToGroupingLots(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots $groupingLots)
+    public function addToGroupingLots(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots $groupingLots)
     {
         $this->groupingLots[] = $groupingLots;
         return $this;
@@ -299,7 +299,7 @@ class LotDistributionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[]
      */
     public function getGroupingLots()
     {
@@ -318,7 +318,7 @@ class LotDistributionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[] $groupingLots
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\GroupingLots[] $groupingLots
      * @return self
      */
     public function setGroupingLots(?array $groupingLots = null)
@@ -340,9 +340,9 @@ class LotDistributionType
      *  Lots Group
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup $lotsGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup $lotsGroup
      */
-    public function addToLotsGroup(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup $lotsGroup)
+    public function addToLotsGroup(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup $lotsGroup)
     {
         $this->lotsGroup[] = $lotsGroup;
         return $this;
@@ -400,7 +400,7 @@ class LotDistributionType
      *  Lots Group
      *  Lots Group
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[]
      */
     public function getLotsGroup()
     {
@@ -419,7 +419,7 @@ class LotDistributionType
      *  Lots Group
      *  Lots Group
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[] $lotsGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotsGroup[] $lotsGroup
      * @return self
      */
     public function setLotsGroup(?array $lotsGroup = null)

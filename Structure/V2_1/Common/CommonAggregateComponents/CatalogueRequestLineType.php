@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CatalogueRequestLineType
@@ -24,7 +24,7 @@ class CatalogueRequestLineType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class CatalogueRequestLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
      */
     private $contractSubdivision = null;
 
@@ -53,7 +53,7 @@ class CatalogueRequestLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -70,7 +70,7 @@ class CatalogueRequestLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
      */
     private $lineValidityPeriod = null;
 
@@ -85,7 +85,7 @@ class CatalogueRequestLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      */
     private $requiredItemLocationQuantity = [
         
@@ -101,7 +101,7 @@ class CatalogueRequestLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -118,7 +118,7 @@ class CatalogueRequestLineType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -138,10 +138,10 @@ class CatalogueRequestLineType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -160,7 +160,7 @@ class CatalogueRequestLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision
      */
     public function getContractSubdivision()
     {
@@ -180,10 +180,10 @@ class CatalogueRequestLineType
      *  Text. Type
      *  Installation , Phase One , Support and Maintenance
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision
      * @return self
      */
-    public function setContractSubdivision(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision = null)
+    public function setContractSubdivision(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractSubdivision $contractSubdivision = null)
     {
         $this->contractSubdivision = $contractSubdivision;
         return $this;
@@ -202,9 +202,9 @@ class CatalogueRequestLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -262,7 +262,7 @@ class CatalogueRequestLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -281,7 +281,7 @@ class CatalogueRequestLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -303,7 +303,7 @@ class CatalogueRequestLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod
      */
     public function getLineValidityPeriod()
     {
@@ -323,10 +323,10 @@ class CatalogueRequestLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod
      * @return self
      */
-    public function setLineValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod = null)
+    public function setLineValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineValidityPeriod $lineValidityPeriod = null)
     {
         $this->lineValidityPeriod = $lineValidityPeriod;
         return $this;
@@ -346,9 +346,9 @@ class CatalogueRequestLineType
      *  Item Location Quantity
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity
      */
-    public function addToRequiredItemLocationQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
+    public function addToRequiredItemLocationQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity $requiredItemLocationQuantity)
     {
         $this->requiredItemLocationQuantity[] = $requiredItemLocationQuantity;
         return $this;
@@ -409,7 +409,7 @@ class CatalogueRequestLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[]
      */
     public function getRequiredItemLocationQuantity()
     {
@@ -429,7 +429,7 @@ class CatalogueRequestLineType
      *  Item Location Quantity
      *  Item Location Quantity
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredItemLocationQuantity[] $requiredItemLocationQuantity
      * @return self
      */
     public function setRequiredItemLocationQuantity(?array $requiredItemLocationQuantity = null)
@@ -450,7 +450,7 @@ class CatalogueRequestLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -469,10 +469,10 @@ class CatalogueRequestLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemLocationQuantityType
@@ -24,7 +24,7 @@ class ItemLocationQuantityType
      *  Measure. Type
      *  2 days , 24 hours
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure
      */
     private $leadTimeMeasure = null;
 
@@ -40,7 +40,7 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -56,7 +56,7 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -87,7 +87,7 @@ class ItemLocationQuantityType
      *  Text. Type
      *  not for export
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[] $tradingRestrictions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[] $tradingRestrictions
      */
     private $tradingRestrictions = [
         
@@ -104,7 +104,7 @@ class ItemLocationQuantityType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[] $applicableTerritoryAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[] $applicableTerritoryAddress
      */
     private $applicableTerritoryAddress = [
         
@@ -120,7 +120,7 @@ class ItemLocationQuantityType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      */
     private $price = null;
 
@@ -134,7 +134,7 @@ class ItemLocationQuantityType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
      */
     private $deliveryUnit = [
         
@@ -151,7 +151,7 @@ class ItemLocationQuantityType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
      */
     private $applicableTaxCategory = [
         
@@ -167,7 +167,7 @@ class ItemLocationQuantityType
      *  Package
      *  Package
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
      */
     private $package = null;
 
@@ -181,7 +181,7 @@ class ItemLocationQuantityType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -197,7 +197,7 @@ class ItemLocationQuantityType
      *  Dependent Price Reference
      *  Dependent Price Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference
      */
     private $dependentPriceReference = null;
 
@@ -214,7 +214,7 @@ class ItemLocationQuantityType
      *  Measure. Type
      *  2 days , 24 hours
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure
      */
     public function getLeadTimeMeasure()
     {
@@ -234,10 +234,10 @@ class ItemLocationQuantityType
      *  Measure. Type
      *  2 days , 24 hours
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure
      * @return self
      */
-    public function setLeadTimeMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure = null)
+    public function setLeadTimeMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LeadTimeMeasure $leadTimeMeasure = null)
     {
         $this->leadTimeMeasure = $leadTimeMeasure;
         return $this;
@@ -257,7 +257,7 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -278,10 +278,10 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -301,7 +301,7 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -322,10 +322,10 @@ class ItemLocationQuantityType
      *  Quantity. Type
      *  10 boxes , 1 carton , 1000 sheets
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -389,9 +389,9 @@ class ItemLocationQuantityType
      *  not for export
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions $tradingRestrictions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions $tradingRestrictions
      */
-    public function addToTradingRestrictions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions $tradingRestrictions)
+    public function addToTradingRestrictions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions $tradingRestrictions)
     {
         $this->tradingRestrictions[] = $tradingRestrictions;
         return $this;
@@ -452,7 +452,7 @@ class ItemLocationQuantityType
      *  Text. Type
      *  not for export
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[]
      */
     public function getTradingRestrictions()
     {
@@ -472,7 +472,7 @@ class ItemLocationQuantityType
      *  Text. Type
      *  not for export
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[] $tradingRestrictions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TradingRestrictions[] $tradingRestrictions
      * @return self
      */
     public function setTradingRestrictions(?array $tradingRestrictions = null)
@@ -495,9 +495,9 @@ class ItemLocationQuantityType
      *  Address
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress
      */
-    public function addToApplicableTerritoryAddress(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress)
+    public function addToApplicableTerritoryAddress(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress $applicableTerritoryAddress)
     {
         $this->applicableTerritoryAddress[] = $applicableTerritoryAddress;
         return $this;
@@ -558,7 +558,7 @@ class ItemLocationQuantityType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[]
      */
     public function getApplicableTerritoryAddress()
     {
@@ -578,7 +578,7 @@ class ItemLocationQuantityType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[] $applicableTerritoryAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTerritoryAddress[] $applicableTerritoryAddress
      * @return self
      */
     public function setApplicableTerritoryAddress(?array $applicableTerritoryAddress = null)
@@ -599,7 +599,7 @@ class ItemLocationQuantityType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
      */
     public function getPrice()
     {
@@ -618,10 +618,10 @@ class ItemLocationQuantityType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      * @return self
      */
-    public function setPrice(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
+    public function setPrice(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
     {
         $this->price = $price;
         return $this;
@@ -640,9 +640,9 @@ class ItemLocationQuantityType
      *  Delivery Unit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit
      */
-    public function addToDeliveryUnit(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit)
+    public function addToDeliveryUnit(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit $deliveryUnit)
     {
         $this->deliveryUnit[] = $deliveryUnit;
         return $this;
@@ -700,7 +700,7 @@ class ItemLocationQuantityType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[]
      */
     public function getDeliveryUnit()
     {
@@ -719,7 +719,7 @@ class ItemLocationQuantityType
      *  Delivery Unit
      *  Delivery Unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryUnit[] $deliveryUnit
      * @return self
      */
     public function setDeliveryUnit(?array $deliveryUnit = null)
@@ -742,9 +742,9 @@ class ItemLocationQuantityType
      *  Tax Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory
      */
-    public function addToApplicableTaxCategory(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory)
+    public function addToApplicableTaxCategory(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory)
     {
         $this->applicableTaxCategory[] = $applicableTaxCategory;
         return $this;
@@ -805,7 +805,7 @@ class ItemLocationQuantityType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[]
      */
     public function getApplicableTaxCategory()
     {
@@ -825,7 +825,7 @@ class ItemLocationQuantityType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
      * @return self
      */
     public function setApplicableTaxCategory(?array $applicableTaxCategory = null)
@@ -846,7 +846,7 @@ class ItemLocationQuantityType
      *  Package
      *  Package
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package
      */
     public function getPackage()
     {
@@ -865,10 +865,10 @@ class ItemLocationQuantityType
      *  Package
      *  Package
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package
      * @return self
      */
-    public function setPackage(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package = null)
+    public function setPackage(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Package $package = null)
     {
         $this->package = $package;
         return $this;
@@ -887,9 +887,9 @@ class ItemLocationQuantityType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -947,7 +947,7 @@ class ItemLocationQuantityType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -966,7 +966,7 @@ class ItemLocationQuantityType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -987,7 +987,7 @@ class ItemLocationQuantityType
      *  Dependent Price Reference
      *  Dependent Price Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference
      */
     public function getDependentPriceReference()
     {
@@ -1006,10 +1006,10 @@ class ItemLocationQuantityType
      *  Dependent Price Reference
      *  Dependent Price Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference
      * @return self
      */
-    public function setDependentPriceReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference = null)
+    public function setDependentPriceReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DependentPriceReference $dependentPriceReference = null)
     {
         $this->dependentPriceReference = $dependentPriceReference;
         return $this;

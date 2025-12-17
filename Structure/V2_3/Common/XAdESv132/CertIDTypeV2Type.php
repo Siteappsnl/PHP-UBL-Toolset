@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertIDTypeV2Type
@@ -16,7 +16,7 @@ class CertIDTypeV2Type
     private $uRI = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
      */
     private $certDigest = null;
 
@@ -50,7 +50,7 @@ class CertIDTypeV2Type
     /**
      * Gets as certDigest
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
      */
     public function getCertDigest()
     {
@@ -60,10 +60,10 @@ class CertIDTypeV2Type
     /**
      * Sets a new certDigest
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest
      * @return self
      */
-    public function setCertDigest(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest)
+    public function setCertDigest(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $certDigest)
     {
         $this->certDigest = $certDigest;
         return $this;

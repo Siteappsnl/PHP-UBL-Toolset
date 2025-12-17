@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EndorsementType
@@ -16,7 +16,7 @@ class EndorsementType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class EndorsementType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID
      */
     private $documentID = null;
 
@@ -45,7 +45,7 @@ class EndorsementType
      *  Text. Type
      *  Authentication Code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus
      */
     private $approvalStatus = null;
 
@@ -59,7 +59,7 @@ class EndorsementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[] $remarks
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[] $remarks
      */
     private $remarks = [
         
@@ -75,7 +75,7 @@ class EndorsementType
      *  Endorser Party
      *  Endorser Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
      */
     private $endorserParty = null;
 
@@ -89,7 +89,7 @@ class EndorsementType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -101,9 +101,9 @@ class EndorsementType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -140,7 +140,7 @@ class EndorsementType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -152,7 +152,7 @@ class EndorsementType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -173,7 +173,7 @@ class EndorsementType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID
      */
     public function getDocumentID()
     {
@@ -192,10 +192,10 @@ class EndorsementType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID
      * @return self
      */
-    public function setDocumentID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID)
+    public function setDocumentID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentID $documentID)
     {
         $this->documentID = $documentID;
         return $this;
@@ -214,7 +214,7 @@ class EndorsementType
      *  Text. Type
      *  Authentication Code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus
      */
     public function getApprovalStatus()
     {
@@ -234,10 +234,10 @@ class EndorsementType
      *  Text. Type
      *  Authentication Code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus
      * @return self
      */
-    public function setApprovalStatus(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus)
+    public function setApprovalStatus(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ApprovalStatus $approvalStatus)
     {
         $this->approvalStatus = $approvalStatus;
         return $this;
@@ -256,9 +256,9 @@ class EndorsementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks $remarks
      */
-    public function addToRemarks(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks $remarks)
+    public function addToRemarks(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks $remarks)
     {
         $this->remarks[] = $remarks;
         return $this;
@@ -316,7 +316,7 @@ class EndorsementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[]
      */
     public function getRemarks()
     {
@@ -335,7 +335,7 @@ class EndorsementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[] $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Remarks[] $remarks
      * @return self
      */
     public function setRemarks(?array $remarks = null)
@@ -356,7 +356,7 @@ class EndorsementType
      *  Endorser Party
      *  Endorser Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty
      */
     public function getEndorserParty()
     {
@@ -375,10 +375,10 @@ class EndorsementType
      *  Endorser Party
      *  Endorser Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty
      * @return self
      */
-    public function setEndorserParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty)
+    public function setEndorserParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EndorserParty $endorserParty)
     {
         $this->endorserParty = $endorserParty;
         return $this;
@@ -397,9 +397,9 @@ class EndorsementType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -457,7 +457,7 @@ class EndorsementType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -476,7 +476,7 @@ class EndorsementType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)

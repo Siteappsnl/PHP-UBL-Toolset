@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing SupplierPartyType
@@ -16,7 +16,7 @@ class SupplierPartyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID
      */
     private $customerAssignedAccountID = null;
 
@@ -46,7 +46,7 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[] $additionalAccountID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[] $additionalAccountID
      */
     private $additionalAccountID = [
         
@@ -62,7 +62,7 @@ class SupplierPartyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability
      */
     private $dataSendingCapability = null;
 
@@ -76,7 +76,7 @@ class SupplierPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -91,7 +91,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact
      */
     private $despatchContact = null;
 
@@ -106,7 +106,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact
      */
     private $accountingContact = null;
 
@@ -121,7 +121,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact
      */
     private $sellerContact = null;
 
@@ -131,9 +131,9 @@ class SupplierPartyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -170,7 +170,7 @@ class SupplierPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -182,7 +182,7 @@ class SupplierPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -204,7 +204,7 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID
      */
     public function getCustomerAssignedAccountID()
     {
@@ -224,10 +224,10 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID
      * @return self
      */
-    public function setCustomerAssignedAccountID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID = null)
+    public function setCustomerAssignedAccountID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CustomerAssignedAccountID $customerAssignedAccountID = null)
     {
         $this->customerAssignedAccountID = $customerAssignedAccountID;
         return $this;
@@ -247,9 +247,9 @@ class SupplierPartyType
      *  Identifier. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID $additionalAccountID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID $additionalAccountID
      */
-    public function addToAdditionalAccountID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID $additionalAccountID)
+    public function addToAdditionalAccountID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID $additionalAccountID)
     {
         $this->additionalAccountID[] = $additionalAccountID;
         return $this;
@@ -310,7 +310,7 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[]
      */
     public function getAdditionalAccountID()
     {
@@ -330,7 +330,7 @@ class SupplierPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[] $additionalAccountID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalAccountID[] $additionalAccountID
      * @return self
      */
     public function setAdditionalAccountID(?array $additionalAccountID = null)
@@ -351,7 +351,7 @@ class SupplierPartyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability
      */
     public function getDataSendingCapability()
     {
@@ -370,10 +370,10 @@ class SupplierPartyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability
      * @return self
      */
-    public function setDataSendingCapability(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability = null)
+    public function setDataSendingCapability(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DataSendingCapability $dataSendingCapability = null)
     {
         $this->dataSendingCapability = $dataSendingCapability;
         return $this;
@@ -391,7 +391,7 @@ class SupplierPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -410,10 +410,10 @@ class SupplierPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party = null)
+    public function setParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party = null)
     {
         $this->party = $party;
         return $this;
@@ -432,7 +432,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact
      */
     public function getDespatchContact()
     {
@@ -452,10 +452,10 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact
      * @return self
      */
-    public function setDespatchContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact = null)
+    public function setDespatchContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DespatchContact $despatchContact = null)
     {
         $this->despatchContact = $despatchContact;
         return $this;
@@ -474,7 +474,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact
      */
     public function getAccountingContact()
     {
@@ -494,10 +494,10 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact
      * @return self
      */
-    public function setAccountingContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact = null)
+    public function setAccountingContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AccountingContact $accountingContact = null)
     {
         $this->accountingContact = $accountingContact;
         return $this;
@@ -516,7 +516,7 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact
      */
     public function getSellerContact()
     {
@@ -536,10 +536,10 @@ class SupplierPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact
      * @return self
      */
-    public function setSellerContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact = null)
+    public function setSellerContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SellerContact $sellerContact = null)
     {
         $this->sellerContact = $sellerContact;
         return $this;

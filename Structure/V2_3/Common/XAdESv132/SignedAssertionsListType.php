@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing SignedAssertionsListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class SignedAssertionsListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertion
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertion
      */
     private $signedAssertion = [
         
@@ -21,9 +21,9 @@ class SignedAssertionsListType
      * Adds as signedAssertion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion
      */
-    public function addToSignedAssertion(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion)
+    public function addToSignedAssertion(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion $signedAssertion)
     {
         $this->signedAssertion[] = $signedAssertion;
         return $this;
@@ -54,7 +54,7 @@ class SignedAssertionsListType
     /**
      * Gets as signedAssertion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[]
      */
     public function getSignedAssertion()
     {
@@ -64,7 +64,7 @@ class SignedAssertionsListType
     /**
      * Sets a new signedAssertion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertion
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\SignedAssertion[] $signedAssertion
      * @return self
      */
     public function setSignedAssertion(array $signedAssertion)

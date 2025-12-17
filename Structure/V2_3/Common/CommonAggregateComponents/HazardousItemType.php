@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing HazardousItemType
@@ -16,7 +16,7 @@ class HazardousItemType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Round Up
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class HazardousItemType
      *  Text. Type
      *  5.1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation
      */
     private $placardNotation = null;
 
@@ -61,7 +61,7 @@ class HazardousItemType
      *  Text. Type
      *  2
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
      */
     private $placardEndorsement = null;
 
@@ -77,7 +77,7 @@ class HazardousItemType
      *  Text. Type
      *  Must be stored away from flammable materials N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
      */
     private $additionalInformation = [
         
@@ -94,7 +94,7 @@ class HazardousItemType
      *  Code. Type
      *  UN Code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode
      */
     private $uNDGCode = null;
 
@@ -108,7 +108,7 @@ class HazardousItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode
      */
     private $uNPackingGroupCode = null;
 
@@ -122,7 +122,7 @@ class HazardousItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[] $uNPackingGroup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[] $uNPackingGroup
      */
     private $uNPackingGroup = [
         
@@ -139,7 +139,7 @@ class HazardousItemType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
      */
     private $emergencyProceduresCode = null;
 
@@ -154,7 +154,7 @@ class HazardousItemType
      *  Code. Type
      *  MFAG page number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode
      */
     private $medicalFirstAidGuideCode = null;
 
@@ -169,7 +169,7 @@ class HazardousItemType
      *  Code. Type
      *  B1000C
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode
      */
     private $tunnelRestrictionCode = null;
 
@@ -186,7 +186,7 @@ class HazardousItemType
      *  IMDG code
      *  PP
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode
      */
     private $maritimePollutantCode = null;
 
@@ -202,7 +202,7 @@ class HazardousItemType
      *  Name. Type
      *  Granular Sodium Chlorate WeedKiller
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName
      */
     private $technicalName = null;
 
@@ -216,7 +216,7 @@ class HazardousItemType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName
      */
     private $categoryName = null;
 
@@ -231,7 +231,7 @@ class HazardousItemType
      *  Code. Type
      *  Hazardous material class code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode
      */
     private $hazardousCategoryCode = null;
 
@@ -247,7 +247,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Hazard identification number (upper part)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID
      */
     private $upperOrangeHazardPlacardID = null;
 
@@ -263,7 +263,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Substance identification number (lower part)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID
      */
     private $lowerOrangeHazardPlacardID = null;
 
@@ -278,7 +278,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Dangerous goods label marking
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID
      */
     private $markingID = null;
 
@@ -293,7 +293,7 @@ class HazardousItemType
      *  Identifier. Type
      *  IMDG Class Number, ADR/RID Class Number
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID
      */
     private $hazardClassID = null;
 
@@ -308,7 +308,7 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      */
     private $netWeightMeasure = null;
 
@@ -323,7 +323,7 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      */
     private $netVolumeMeasure = null;
 
@@ -337,7 +337,7 @@ class HazardousItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -352,7 +352,7 @@ class HazardousItemType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty
      */
     private $contactParty = null;
 
@@ -366,7 +366,7 @@ class HazardousItemType
      *  Secondary Hazard
      *  Secondary Hazard
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[] $secondaryHazard
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[] $secondaryHazard
      */
     private $secondaryHazard = [
         
@@ -382,7 +382,7 @@ class HazardousItemType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
      */
     private $hazardousGoodsTransit = [
         
@@ -399,7 +399,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature
      */
     private $emergencyTemperature = null;
 
@@ -414,7 +414,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature
      */
     private $flashpointTemperature = null;
 
@@ -429,7 +429,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[] $additionalTemperature
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[] $additionalTemperature
      */
     private $additionalTemperature = [
         
@@ -446,7 +446,7 @@ class HazardousItemType
      *  Stowage
      *  Stowage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage
      */
     private $positionOnBoardStowage = null;
 
@@ -456,9 +456,9 @@ class HazardousItemType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -495,7 +495,7 @@ class HazardousItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -507,7 +507,7 @@ class HazardousItemType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -529,7 +529,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Round Up
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -549,10 +549,10 @@ class HazardousItemType
      *  Identifier. Type
      *  Round Up
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -571,7 +571,7 @@ class HazardousItemType
      *  Text. Type
      *  5.1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation
      */
     public function getPlacardNotation()
     {
@@ -591,10 +591,10 @@ class HazardousItemType
      *  Text. Type
      *  5.1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation
      * @return self
      */
-    public function setPlacardNotation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation = null)
+    public function setPlacardNotation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardNotation $placardNotation = null)
     {
         $this->placardNotation = $placardNotation;
         return $this;
@@ -613,7 +613,7 @@ class HazardousItemType
      *  Text. Type
      *  2
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement
      */
     public function getPlacardEndorsement()
     {
@@ -633,10 +633,10 @@ class HazardousItemType
      *  Text. Type
      *  2
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement
      * @return self
      */
-    public function setPlacardEndorsement(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement = null)
+    public function setPlacardEndorsement(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PlacardEndorsement $placardEndorsement = null)
     {
         $this->placardEndorsement = $placardEndorsement;
         return $this;
@@ -657,9 +657,9 @@ class HazardousItemType
      *  Must be stored away from flammable materials N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation
      */
-    public function addToAdditionalInformation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation)
+    public function addToAdditionalInformation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation $additionalInformation)
     {
         $this->additionalInformation[] = $additionalInformation;
         return $this;
@@ -723,7 +723,7 @@ class HazardousItemType
      *  Text. Type
      *  Must be stored away from flammable materials N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[]
      */
     public function getAdditionalInformation()
     {
@@ -744,7 +744,7 @@ class HazardousItemType
      *  Text. Type
      *  Must be stored away from flammable materials N.O.S. or a Waste Characteristics Code in conjunction with an EPA Waste Stream code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalInformation[] $additionalInformation
      * @return self
      */
     public function setAdditionalInformation(?array $additionalInformation = null)
@@ -766,7 +766,7 @@ class HazardousItemType
      *  Code. Type
      *  UN Code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode
      */
     public function getUNDGCode()
     {
@@ -786,10 +786,10 @@ class HazardousItemType
      *  Code. Type
      *  UN Code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode
      * @return self
      */
-    public function setUNDGCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode = null)
+    public function setUNDGCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNDGCode $uNDGCode = null)
     {
         $this->uNDGCode = $uNDGCode;
         return $this;
@@ -807,7 +807,7 @@ class HazardousItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode
      */
     public function getUNPackingGroupCode()
     {
@@ -826,10 +826,10 @@ class HazardousItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode
      * @return self
      */
-    public function setUNPackingGroupCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode = null)
+    public function setUNPackingGroupCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroupCode $uNPackingGroupCode = null)
     {
         $this->uNPackingGroupCode = $uNPackingGroupCode;
         return $this;
@@ -848,9 +848,9 @@ class HazardousItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup $uNPackingGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup $uNPackingGroup
      */
-    public function addToUNPackingGroup(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup $uNPackingGroup)
+    public function addToUNPackingGroup(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup $uNPackingGroup)
     {
         $this->uNPackingGroup[] = $uNPackingGroup;
         return $this;
@@ -908,7 +908,7 @@ class HazardousItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[]
      */
     public function getUNPackingGroup()
     {
@@ -927,7 +927,7 @@ class HazardousItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[] $uNPackingGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UNPackingGroup[] $uNPackingGroup
      * @return self
      */
     public function setUNPackingGroup(?array $uNPackingGroup = null)
@@ -949,7 +949,7 @@ class HazardousItemType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode
      */
     public function getEmergencyProceduresCode()
     {
@@ -969,10 +969,10 @@ class HazardousItemType
      *  Code. Type
      *  EMG code, EMS Page Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode
      * @return self
      */
-    public function setEmergencyProceduresCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode = null)
+    public function setEmergencyProceduresCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EmergencyProceduresCode $emergencyProceduresCode = null)
     {
         $this->emergencyProceduresCode = $emergencyProceduresCode;
         return $this;
@@ -991,7 +991,7 @@ class HazardousItemType
      *  Code. Type
      *  MFAG page number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode
      */
     public function getMedicalFirstAidGuideCode()
     {
@@ -1011,10 +1011,10 @@ class HazardousItemType
      *  Code. Type
      *  MFAG page number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode
      * @return self
      */
-    public function setMedicalFirstAidGuideCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode = null)
+    public function setMedicalFirstAidGuideCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MedicalFirstAidGuideCode $medicalFirstAidGuideCode = null)
     {
         $this->medicalFirstAidGuideCode = $medicalFirstAidGuideCode;
         return $this;
@@ -1033,7 +1033,7 @@ class HazardousItemType
      *  Code. Type
      *  B1000C
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode
      */
     public function getTunnelRestrictionCode()
     {
@@ -1053,10 +1053,10 @@ class HazardousItemType
      *  Code. Type
      *  B1000C
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode
      * @return self
      */
-    public function setTunnelRestrictionCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode = null)
+    public function setTunnelRestrictionCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TunnelRestrictionCode $tunnelRestrictionCode = null)
     {
         $this->tunnelRestrictionCode = $tunnelRestrictionCode;
         return $this;
@@ -1077,7 +1077,7 @@ class HazardousItemType
      *  IMDG code
      *  PP
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode
      */
     public function getMaritimePollutantCode()
     {
@@ -1099,10 +1099,10 @@ class HazardousItemType
      *  IMDG code
      *  PP
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode
      * @return self
      */
-    public function setMaritimePollutantCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode = null)
+    public function setMaritimePollutantCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaritimePollutantCode $maritimePollutantCode = null)
     {
         $this->maritimePollutantCode = $maritimePollutantCode;
         return $this;
@@ -1122,7 +1122,7 @@ class HazardousItemType
      *  Name. Type
      *  Granular Sodium Chlorate WeedKiller
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName
      */
     public function getTechnicalName()
     {
@@ -1143,10 +1143,10 @@ class HazardousItemType
      *  Name. Type
      *  Granular Sodium Chlorate WeedKiller
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName
      * @return self
      */
-    public function setTechnicalName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName = null)
+    public function setTechnicalName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TechnicalName $technicalName = null)
     {
         $this->technicalName = $technicalName;
         return $this;
@@ -1164,7 +1164,7 @@ class HazardousItemType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName
      */
     public function getCategoryName()
     {
@@ -1183,10 +1183,10 @@ class HazardousItemType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName
      * @return self
      */
-    public function setCategoryName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName = null)
+    public function setCategoryName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CategoryName $categoryName = null)
     {
         $this->categoryName = $categoryName;
         return $this;
@@ -1205,7 +1205,7 @@ class HazardousItemType
      *  Code. Type
      *  Hazardous material class code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode
      */
     public function getHazardousCategoryCode()
     {
@@ -1225,10 +1225,10 @@ class HazardousItemType
      *  Code. Type
      *  Hazardous material class code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode
      * @return self
      */
-    public function setHazardousCategoryCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode = null)
+    public function setHazardousCategoryCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardousCategoryCode $hazardousCategoryCode = null)
     {
         $this->hazardousCategoryCode = $hazardousCategoryCode;
         return $this;
@@ -1248,7 +1248,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Hazard identification number (upper part)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID
      */
     public function getUpperOrangeHazardPlacardID()
     {
@@ -1269,10 +1269,10 @@ class HazardousItemType
      *  Identifier. Type
      *  Hazard identification number (upper part)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID
      * @return self
      */
-    public function setUpperOrangeHazardPlacardID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID = null)
+    public function setUpperOrangeHazardPlacardID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\UpperOrangeHazardPlacardID $upperOrangeHazardPlacardID = null)
     {
         $this->upperOrangeHazardPlacardID = $upperOrangeHazardPlacardID;
         return $this;
@@ -1292,7 +1292,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Substance identification number (lower part)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID
      */
     public function getLowerOrangeHazardPlacardID()
     {
@@ -1313,10 +1313,10 @@ class HazardousItemType
      *  Identifier. Type
      *  Substance identification number (lower part)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID
      * @return self
      */
-    public function setLowerOrangeHazardPlacardID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID = null)
+    public function setLowerOrangeHazardPlacardID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\LowerOrangeHazardPlacardID $lowerOrangeHazardPlacardID = null)
     {
         $this->lowerOrangeHazardPlacardID = $lowerOrangeHazardPlacardID;
         return $this;
@@ -1335,7 +1335,7 @@ class HazardousItemType
      *  Identifier. Type
      *  Dangerous goods label marking
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID
      */
     public function getMarkingID()
     {
@@ -1355,10 +1355,10 @@ class HazardousItemType
      *  Identifier. Type
      *  Dangerous goods label marking
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID
      * @return self
      */
-    public function setMarkingID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID = null)
+    public function setMarkingID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MarkingID $markingID = null)
     {
         $this->markingID = $markingID;
         return $this;
@@ -1377,7 +1377,7 @@ class HazardousItemType
      *  Identifier. Type
      *  IMDG Class Number, ADR/RID Class Number
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID
      */
     public function getHazardClassID()
     {
@@ -1397,10 +1397,10 @@ class HazardousItemType
      *  Identifier. Type
      *  IMDG Class Number, ADR/RID Class Number
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID
      * @return self
      */
-    public function setHazardClassID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID = null)
+    public function setHazardClassID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\HazardClassID $hazardClassID = null)
     {
         $this->hazardClassID = $hazardClassID;
         return $this;
@@ -1419,7 +1419,7 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure
      */
     public function getNetWeightMeasure()
     {
@@ -1439,10 +1439,10 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      * @return self
      */
-    public function setNetWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
+    public function setNetWeightMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
     {
         $this->netWeightMeasure = $netWeightMeasure;
         return $this;
@@ -1461,7 +1461,7 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure
      */
     public function getNetVolumeMeasure()
     {
@@ -1481,10 +1481,10 @@ class HazardousItemType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      * @return self
      */
-    public function setNetVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
+    public function setNetVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
     {
         $this->netVolumeMeasure = $netVolumeMeasure;
         return $this;
@@ -1502,7 +1502,7 @@ class HazardousItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -1521,10 +1521,10 @@ class HazardousItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -1543,7 +1543,7 @@ class HazardousItemType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty
      */
     public function getContactParty()
     {
@@ -1563,10 +1563,10 @@ class HazardousItemType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty
      * @return self
      */
-    public function setContactParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty = null)
+    public function setContactParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContactParty $contactParty = null)
     {
         $this->contactParty = $contactParty;
         return $this;
@@ -1585,9 +1585,9 @@ class HazardousItemType
      *  Secondary Hazard
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard $secondaryHazard
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard $secondaryHazard
      */
-    public function addToSecondaryHazard(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard $secondaryHazard)
+    public function addToSecondaryHazard(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard $secondaryHazard)
     {
         $this->secondaryHazard[] = $secondaryHazard;
         return $this;
@@ -1645,7 +1645,7 @@ class HazardousItemType
      *  Secondary Hazard
      *  Secondary Hazard
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[]
      */
     public function getSecondaryHazard()
     {
@@ -1664,7 +1664,7 @@ class HazardousItemType
      *  Secondary Hazard
      *  Secondary Hazard
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[] $secondaryHazard
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecondaryHazard[] $secondaryHazard
      * @return self
      */
     public function setSecondaryHazard(?array $secondaryHazard = null)
@@ -1686,9 +1686,9 @@ class HazardousItemType
      *  Hazardous Goods Transit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit
      */
-    public function addToHazardousGoodsTransit(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit)
+    public function addToHazardousGoodsTransit(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit $hazardousGoodsTransit)
     {
         $this->hazardousGoodsTransit[] = $hazardousGoodsTransit;
         return $this;
@@ -1746,7 +1746,7 @@ class HazardousItemType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[]
      */
     public function getHazardousGoodsTransit()
     {
@@ -1765,7 +1765,7 @@ class HazardousItemType
      *  Hazardous Goods Transit
      *  Hazardous Goods Transit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\HazardousGoodsTransit[] $hazardousGoodsTransit
      * @return self
      */
     public function setHazardousGoodsTransit(?array $hazardousGoodsTransit = null)
@@ -1787,7 +1787,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature
      */
     public function getEmergencyTemperature()
     {
@@ -1807,10 +1807,10 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature
      * @return self
      */
-    public function setEmergencyTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature = null)
+    public function setEmergencyTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmergencyTemperature $emergencyTemperature = null)
     {
         $this->emergencyTemperature = $emergencyTemperature;
         return $this;
@@ -1829,7 +1829,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature
      */
     public function getFlashpointTemperature()
     {
@@ -1849,10 +1849,10 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature
      * @return self
      */
-    public function setFlashpointTemperature(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature = null)
+    public function setFlashpointTemperature(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FlashpointTemperature $flashpointTemperature = null)
     {
         $this->flashpointTemperature = $flashpointTemperature;
         return $this;
@@ -1872,9 +1872,9 @@ class HazardousItemType
      *  Temperature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature $additionalTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature $additionalTemperature
      */
-    public function addToAdditionalTemperature(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature $additionalTemperature)
+    public function addToAdditionalTemperature(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature $additionalTemperature)
     {
         $this->additionalTemperature[] = $additionalTemperature;
         return $this;
@@ -1935,7 +1935,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[]
      */
     public function getAdditionalTemperature()
     {
@@ -1955,7 +1955,7 @@ class HazardousItemType
      *  Temperature
      *  Temperature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[] $additionalTemperature
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalTemperature[] $additionalTemperature
      * @return self
      */
     public function setAdditionalTemperature(?array $additionalTemperature = null)
@@ -1977,7 +1977,7 @@ class HazardousItemType
      *  Stowage
      *  Stowage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage
      */
     public function getPositionOnBoardStowage()
     {
@@ -1997,10 +1997,10 @@ class HazardousItemType
      *  Stowage
      *  Stowage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage
      * @return self
      */
-    public function setPositionOnBoardStowage(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage = null)
+    public function setPositionOnBoardStowage(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PositionOnBoardStowage $positionOnBoardStowage = null)
     {
         $this->positionOnBoardStowage = $positionOnBoardStowage;
         return $this;

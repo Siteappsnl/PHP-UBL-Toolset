@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TelecommunicationsServiceType
@@ -16,7 +16,7 @@ class TelecommunicationsServiceType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TelecommunicationsServiceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -77,7 +77,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  12345679
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled
      */
     private $serviceNumberCalled = null;
 
@@ -92,7 +92,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  Subscription
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory
      */
     private $telecommunicationsServiceCategory = null;
 
@@ -107,7 +107,7 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  Subscription
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode
      */
     private $telecommunicationsServiceCategoryCode = null;
 
@@ -122,7 +122,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  The Matrix
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle
      */
     private $movieTitle = null;
 
@@ -136,7 +136,7 @@ class TelecommunicationsServiceType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName
      */
     private $roamingPartnerName = null;
 
@@ -150,7 +150,7 @@ class TelecommunicationsServiceType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView
      */
     private $payPerView = null;
 
@@ -165,7 +165,7 @@ class TelecommunicationsServiceType
      *  Quantity. Type
      *  5761
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -180,7 +180,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  CallAttempt
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall
      */
     private $telecommunicationsServiceCall = null;
 
@@ -195,7 +195,7 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  CallAttempt
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode
      */
     private $telecommunicationsServiceCallCode = null;
 
@@ -210,7 +210,7 @@ class TelecommunicationsServiceType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount
      */
     private $callBaseAmount = null;
 
@@ -226,7 +226,7 @@ class TelecommunicationsServiceType
      *  Amount. Type
      *  542.44
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount
      */
     private $callExtensionAmount = null;
 
@@ -240,7 +240,7 @@ class TelecommunicationsServiceType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price
      */
     private $price = null;
 
@@ -254,7 +254,7 @@ class TelecommunicationsServiceType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
      */
     private $country = null;
 
@@ -268,7 +268,7 @@ class TelecommunicationsServiceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      */
     private $exchangeRate = [
         
@@ -284,7 +284,7 @@ class TelecommunicationsServiceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -300,7 +300,7 @@ class TelecommunicationsServiceType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -317,7 +317,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[] $callDuty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[] $callDuty
      */
     private $callDuty = [
         
@@ -334,7 +334,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[] $timeDuty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[] $timeDuty
      */
     private $timeDuty = [
         
@@ -346,9 +346,9 @@ class TelecommunicationsServiceType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -385,7 +385,7 @@ class TelecommunicationsServiceType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -397,7 +397,7 @@ class TelecommunicationsServiceType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -418,7 +418,7 @@ class TelecommunicationsServiceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -437,10 +437,10 @@ class TelecommunicationsServiceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -547,7 +547,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  12345679
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled
      */
     public function getServiceNumberCalled()
     {
@@ -567,10 +567,10 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  12345679
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled
      * @return self
      */
-    public function setServiceNumberCalled(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled)
+    public function setServiceNumberCalled(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceNumberCalled $serviceNumberCalled)
     {
         $this->serviceNumberCalled = $serviceNumberCalled;
         return $this;
@@ -589,7 +589,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  Subscription
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory
      */
     public function getTelecommunicationsServiceCategory()
     {
@@ -609,10 +609,10 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  Subscription
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory
      * @return self
      */
-    public function setTelecommunicationsServiceCategory(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory = null)
+    public function setTelecommunicationsServiceCategory(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategory $telecommunicationsServiceCategory = null)
     {
         $this->telecommunicationsServiceCategory = $telecommunicationsServiceCategory;
         return $this;
@@ -631,7 +631,7 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  Subscription
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode
      */
     public function getTelecommunicationsServiceCategoryCode()
     {
@@ -651,10 +651,10 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  Subscription
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode
      * @return self
      */
-    public function setTelecommunicationsServiceCategoryCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode = null)
+    public function setTelecommunicationsServiceCategoryCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCategoryCode $telecommunicationsServiceCategoryCode = null)
     {
         $this->telecommunicationsServiceCategoryCode = $telecommunicationsServiceCategoryCode;
         return $this;
@@ -673,7 +673,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  The Matrix
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle
      */
     public function getMovieTitle()
     {
@@ -693,10 +693,10 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  The Matrix
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle
      * @return self
      */
-    public function setMovieTitle(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle = null)
+    public function setMovieTitle(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MovieTitle $movieTitle = null)
     {
         $this->movieTitle = $movieTitle;
         return $this;
@@ -714,7 +714,7 @@ class TelecommunicationsServiceType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName
      */
     public function getRoamingPartnerName()
     {
@@ -733,10 +733,10 @@ class TelecommunicationsServiceType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName
      * @return self
      */
-    public function setRoamingPartnerName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName = null)
+    public function setRoamingPartnerName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoamingPartnerName $roamingPartnerName = null)
     {
         $this->roamingPartnerName = $roamingPartnerName;
         return $this;
@@ -754,7 +754,7 @@ class TelecommunicationsServiceType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView
      */
     public function getPayPerView()
     {
@@ -773,10 +773,10 @@ class TelecommunicationsServiceType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView
      * @return self
      */
-    public function setPayPerView(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView = null)
+    public function setPayPerView(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PayPerView $payPerView = null)
     {
         $this->payPerView = $payPerView;
         return $this;
@@ -795,7 +795,7 @@ class TelecommunicationsServiceType
      *  Quantity. Type
      *  5761
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -815,10 +815,10 @@ class TelecommunicationsServiceType
      *  Quantity. Type
      *  5761
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -837,7 +837,7 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  CallAttempt
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall
      */
     public function getTelecommunicationsServiceCall()
     {
@@ -857,10 +857,10 @@ class TelecommunicationsServiceType
      *  Text. Type
      *  CallAttempt
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall
      * @return self
      */
-    public function setTelecommunicationsServiceCall(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall = null)
+    public function setTelecommunicationsServiceCall(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCall $telecommunicationsServiceCall = null)
     {
         $this->telecommunicationsServiceCall = $telecommunicationsServiceCall;
         return $this;
@@ -879,7 +879,7 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  CallAttempt
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode
      */
     public function getTelecommunicationsServiceCallCode()
     {
@@ -899,10 +899,10 @@ class TelecommunicationsServiceType
      *  Code. Type
      *  CallAttempt
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode
      * @return self
      */
-    public function setTelecommunicationsServiceCallCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode = null)
+    public function setTelecommunicationsServiceCallCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TelecommunicationsServiceCallCode $telecommunicationsServiceCallCode = null)
     {
         $this->telecommunicationsServiceCallCode = $telecommunicationsServiceCallCode;
         return $this;
@@ -921,7 +921,7 @@ class TelecommunicationsServiceType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount
      */
     public function getCallBaseAmount()
     {
@@ -941,10 +941,10 @@ class TelecommunicationsServiceType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount
      * @return self
      */
-    public function setCallBaseAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount = null)
+    public function setCallBaseAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallBaseAmount $callBaseAmount = null)
     {
         $this->callBaseAmount = $callBaseAmount;
         return $this;
@@ -964,7 +964,7 @@ class TelecommunicationsServiceType
      *  Amount. Type
      *  542.44
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount
      */
     public function getCallExtensionAmount()
     {
@@ -985,10 +985,10 @@ class TelecommunicationsServiceType
      *  Amount. Type
      *  542.44
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount
      * @return self
      */
-    public function setCallExtensionAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount = null)
+    public function setCallExtensionAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CallExtensionAmount $callExtensionAmount = null)
     {
         $this->callExtensionAmount = $callExtensionAmount;
         return $this;
@@ -1006,7 +1006,7 @@ class TelecommunicationsServiceType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price
      */
     public function getPrice()
     {
@@ -1025,10 +1025,10 @@ class TelecommunicationsServiceType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price
      * @return self
      */
-    public function setPrice(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price = null)
+    public function setPrice(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Price $price = null)
     {
         $this->price = $price;
         return $this;
@@ -1046,7 +1046,7 @@ class TelecommunicationsServiceType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country
      */
     public function getCountry()
     {
@@ -1065,10 +1065,10 @@ class TelecommunicationsServiceType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country
      * @return self
      */
-    public function setCountry(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country = null)
+    public function setCountry(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Country $country = null)
     {
         $this->country = $country;
         return $this;
@@ -1087,9 +1087,9 @@ class TelecommunicationsServiceType
      *  Exchange Rate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      */
-    public function addToExchangeRate(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
+    public function addToExchangeRate(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate $exchangeRate)
     {
         $this->exchangeRate[] = $exchangeRate;
         return $this;
@@ -1147,7 +1147,7 @@ class TelecommunicationsServiceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[]
      */
     public function getExchangeRate()
     {
@@ -1166,7 +1166,7 @@ class TelecommunicationsServiceType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ExchangeRate[] $exchangeRate
      * @return self
      */
     public function setExchangeRate(?array $exchangeRate = null)
@@ -1188,9 +1188,9 @@ class TelecommunicationsServiceType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -1248,7 +1248,7 @@ class TelecommunicationsServiceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -1267,7 +1267,7 @@ class TelecommunicationsServiceType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -1289,9 +1289,9 @@ class TelecommunicationsServiceType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -1349,7 +1349,7 @@ class TelecommunicationsServiceType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -1368,7 +1368,7 @@ class TelecommunicationsServiceType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -1391,9 +1391,9 @@ class TelecommunicationsServiceType
      *  Duty
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty $callDuty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty $callDuty
      */
-    public function addToCallDuty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty $callDuty)
+    public function addToCallDuty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty $callDuty)
     {
         $this->callDuty[] = $callDuty;
         return $this;
@@ -1454,7 +1454,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[]
      */
     public function getCallDuty()
     {
@@ -1474,7 +1474,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[] $callDuty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallDuty[] $callDuty
      * @return self
      */
     public function setCallDuty(?array $callDuty = null)
@@ -1497,9 +1497,9 @@ class TelecommunicationsServiceType
      *  Duty
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty $timeDuty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty $timeDuty
      */
-    public function addToTimeDuty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty $timeDuty)
+    public function addToTimeDuty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty $timeDuty)
     {
         $this->timeDuty[] = $timeDuty;
         return $this;
@@ -1560,7 +1560,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[]
      */
     public function getTimeDuty()
     {
@@ -1580,7 +1580,7 @@ class TelecommunicationsServiceType
      *  Duty
      *  Duty
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[] $timeDuty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TimeDuty[] $timeDuty
      * @return self
      */
     public function setTimeDuty(?array $timeDuty = null)

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CreditAccountType
@@ -16,7 +16,7 @@ class CreditAccountType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID
      */
     private $accountID = null;
 
@@ -41,9 +41,9 @@ class CreditAccountType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -80,7 +80,7 @@ class CreditAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -92,7 +92,7 @@ class CreditAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -114,7 +114,7 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID
      */
     public function getAccountID()
     {
@@ -134,10 +134,10 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID
      * @return self
      */
-    public function setAccountID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID)
+    public function setAccountID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountID $accountID)
     {
         $this->accountID = $accountID;
         return $this;

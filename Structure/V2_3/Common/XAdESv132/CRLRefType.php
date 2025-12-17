@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CRLRefType
@@ -11,19 +11,19 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CRLRefType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
      */
     private $digestAlgAndValue = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier
      */
     private $cRLIdentifier = null;
 
     /**
      * Gets as digestAlgAndValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
      */
     public function getDigestAlgAndValue()
     {
@@ -33,10 +33,10 @@ class CRLRefType
     /**
      * Sets a new digestAlgAndValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue
      * @return self
      */
-    public function setDigestAlgAndValue(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue)
+    public function setDigestAlgAndValue(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $digestAlgAndValue)
     {
         $this->digestAlgAndValue = $digestAlgAndValue;
         return $this;
@@ -45,7 +45,7 @@ class CRLRefType
     /**
      * Gets as cRLIdentifier
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType
      */
     public function getCRLIdentifier()
     {
@@ -55,10 +55,10 @@ class CRLRefType
     /**
      * Sets a new cRLIdentifier
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier
      * @return self
      */
-    public function setCRLIdentifier(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier = null)
+    public function setCRLIdentifier(?\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLIdentifierType $cRLIdentifier = null)
     {
         $this->cRLIdentifier = $cRLIdentifier;
         return $this;

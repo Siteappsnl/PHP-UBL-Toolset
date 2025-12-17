@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionLineType
@@ -24,7 +24,7 @@ class ConsumptionLineType
      *  Identifier. Type
      *  1
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -40,7 +40,7 @@ class ConsumptionLineType
      *  Identifier. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID
      */
     private $parentDocumentLineReferenceID = null;
 
@@ -55,7 +55,7 @@ class ConsumptionLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity
      */
     private $invoicedQuantity = null;
 
@@ -69,7 +69,7 @@ class ConsumptionLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      */
     private $lineExtensionAmount = null;
 
@@ -83,7 +83,7 @@ class ConsumptionLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -97,7 +97,7 @@ class ConsumptionLineType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
      */
     private $delivery = [
         
@@ -113,7 +113,7 @@ class ConsumptionLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -129,7 +129,7 @@ class ConsumptionLineType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -145,7 +145,7 @@ class ConsumptionLineType
      *  Utility Item
      *  Utility Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem
      */
     private $utilityItem = null;
 
@@ -159,7 +159,7 @@ class ConsumptionLineType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      */
     private $price = null;
 
@@ -173,7 +173,7 @@ class ConsumptionLineType
      *  Unstructured Price
      *  Unstructured Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice
      */
     private $unstructuredPrice = null;
 
@@ -190,7 +190,7 @@ class ConsumptionLineType
      *  Identifier. Type
      *  1
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -210,10 +210,10 @@ class ConsumptionLineType
      *  Identifier. Type
      *  1
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -233,7 +233,7 @@ class ConsumptionLineType
      *  Identifier. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID
      */
     public function getParentDocumentLineReferenceID()
     {
@@ -254,10 +254,10 @@ class ConsumptionLineType
      *  Identifier. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID
      * @return self
      */
-    public function setParentDocumentLineReferenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID = null)
+    public function setParentDocumentLineReferenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ParentDocumentLineReferenceID $parentDocumentLineReferenceID = null)
     {
         $this->parentDocumentLineReferenceID = $parentDocumentLineReferenceID;
         return $this;
@@ -276,7 +276,7 @@ class ConsumptionLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity
      */
     public function getInvoicedQuantity()
     {
@@ -296,10 +296,10 @@ class ConsumptionLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity
      * @return self
      */
-    public function setInvoicedQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity)
+    public function setInvoicedQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicedQuantity $invoicedQuantity)
     {
         $this->invoicedQuantity = $invoicedQuantity;
         return $this;
@@ -317,7 +317,7 @@ class ConsumptionLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
      */
     public function getLineExtensionAmount()
     {
@@ -336,10 +336,10 @@ class ConsumptionLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      * @return self
      */
-    public function setLineExtensionAmount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount)
+    public function setLineExtensionAmount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount)
     {
         $this->lineExtensionAmount = $lineExtensionAmount;
         return $this;
@@ -357,7 +357,7 @@ class ConsumptionLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -376,10 +376,10 @@ class ConsumptionLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -398,9 +398,9 @@ class ConsumptionLineType
      *  Delivery
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery
      */
-    public function addToDelivery(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery)
+    public function addToDelivery(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery)
     {
         $this->delivery[] = $delivery;
         return $this;
@@ -458,7 +458,7 @@ class ConsumptionLineType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[]
      */
     public function getDelivery()
     {
@@ -477,7 +477,7 @@ class ConsumptionLineType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
      * @return self
      */
     public function setDelivery(?array $delivery = null)
@@ -499,9 +499,9 @@ class ConsumptionLineType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -559,7 +559,7 @@ class ConsumptionLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -578,7 +578,7 @@ class ConsumptionLineType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -600,9 +600,9 @@ class ConsumptionLineType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -660,7 +660,7 @@ class ConsumptionLineType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -679,7 +679,7 @@ class ConsumptionLineType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -700,7 +700,7 @@ class ConsumptionLineType
      *  Utility Item
      *  Utility Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem
      */
     public function getUtilityItem()
     {
@@ -719,10 +719,10 @@ class ConsumptionLineType
      *  Utility Item
      *  Utility Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem
      * @return self
      */
-    public function setUtilityItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem)
+    public function setUtilityItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UtilityItem $utilityItem)
     {
         $this->utilityItem = $utilityItem;
         return $this;
@@ -740,7 +740,7 @@ class ConsumptionLineType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
      */
     public function getPrice()
     {
@@ -759,10 +759,10 @@ class ConsumptionLineType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      * @return self
      */
-    public function setPrice(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
+    public function setPrice(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
     {
         $this->price = $price;
         return $this;
@@ -780,7 +780,7 @@ class ConsumptionLineType
      *  Unstructured Price
      *  Unstructured Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice
      */
     public function getUnstructuredPrice()
     {
@@ -799,10 +799,10 @@ class ConsumptionLineType
      *  Unstructured Price
      *  Unstructured Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice
      * @return self
      */
-    public function setUnstructuredPrice(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice = null)
+    public function setUnstructuredPrice(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\UnstructuredPrice $unstructuredPrice = null)
     {
         $this->unstructuredPrice = $unstructuredPrice;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing DeliveryChannelType
@@ -16,7 +16,7 @@ class DeliveryChannelType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class DeliveryChannelType
      *  Identifier. Type
      *  OpenPEPPOL
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID
      */
     private $networkID = null;
 
@@ -46,7 +46,7 @@ class DeliveryChannelType
      *  Identifier. Type
      *  5790002221134
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID
      */
     private $participantID = null;
 
@@ -76,7 +76,7 @@ class DeliveryChannelType
      *  Certificate
      *  Certificate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate
      */
     private $digitalCertificate = null;
 
@@ -91,7 +91,7 @@ class DeliveryChannelType
      *  Message Delivery
      *  Message Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery
      */
     private $digitalMessageDelivery = null;
 
@@ -101,9 +101,9 @@ class DeliveryChannelType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -140,7 +140,7 @@ class DeliveryChannelType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -152,7 +152,7 @@ class DeliveryChannelType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -174,7 +174,7 @@ class DeliveryChannelType
      *  Identifier. Type
      *  OpenPEPPOL
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID
      */
     public function getNetworkID()
     {
@@ -194,10 +194,10 @@ class DeliveryChannelType
      *  Identifier. Type
      *  OpenPEPPOL
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID
      * @return self
      */
-    public function setNetworkID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID = null)
+    public function setNetworkID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\NetworkID $networkID = null)
     {
         $this->networkID = $networkID;
         return $this;
@@ -216,7 +216,7 @@ class DeliveryChannelType
      *  Identifier. Type
      *  5790002221134
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID
      */
     public function getParticipantID()
     {
@@ -236,10 +236,10 @@ class DeliveryChannelType
      *  Identifier. Type
      *  5790002221134
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID
      * @return self
      */
-    public function setParticipantID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID = null)
+    public function setParticipantID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ParticipantID $participantID = null)
     {
         $this->participantID = $participantID;
         return $this;
@@ -300,7 +300,7 @@ class DeliveryChannelType
      *  Certificate
      *  Certificate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate
      */
     public function getDigitalCertificate()
     {
@@ -320,10 +320,10 @@ class DeliveryChannelType
      *  Certificate
      *  Certificate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate
      * @return self
      */
-    public function setDigitalCertificate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate = null)
+    public function setDigitalCertificate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalCertificate $digitalCertificate = null)
     {
         $this->digitalCertificate = $digitalCertificate;
         return $this;
@@ -342,7 +342,7 @@ class DeliveryChannelType
      *  Message Delivery
      *  Message Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery
      */
     public function getDigitalMessageDelivery()
     {
@@ -362,10 +362,10 @@ class DeliveryChannelType
      *  Message Delivery
      *  Message Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery
      * @return self
      */
-    public function setDigitalMessageDelivery(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery = null)
+    public function setDigitalMessageDelivery(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DigitalMessageDelivery $digitalMessageDelivery = null)
     {
         $this->digitalMessageDelivery = $digitalMessageDelivery;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing QualificationResolutionType
@@ -16,7 +16,7 @@ class QualificationResolutionType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class QualificationResolutionType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode
      */
     private $admissionCode = null;
 
@@ -44,7 +44,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[] $exclusionReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[] $exclusionReason
      */
     private $exclusionReason = [
         
@@ -60,7 +60,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[] $resolution
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[] $resolution
      */
     private $resolution = [
         
@@ -104,7 +104,7 @@ class QualificationResolutionType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      */
     private $procurementProjectLot = null;
 
@@ -114,9 +114,9 @@ class QualificationResolutionType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -153,7 +153,7 @@ class QualificationResolutionType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -165,7 +165,7 @@ class QualificationResolutionType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -186,7 +186,7 @@ class QualificationResolutionType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode
      */
     public function getAdmissionCode()
     {
@@ -205,10 +205,10 @@ class QualificationResolutionType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode
      * @return self
      */
-    public function setAdmissionCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode)
+    public function setAdmissionCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdmissionCode $admissionCode)
     {
         $this->admissionCode = $admissionCode;
         return $this;
@@ -227,9 +227,9 @@ class QualificationResolutionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason $exclusionReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason $exclusionReason
      */
-    public function addToExclusionReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason $exclusionReason)
+    public function addToExclusionReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason $exclusionReason)
     {
         $this->exclusionReason[] = $exclusionReason;
         return $this;
@@ -287,7 +287,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[]
      */
     public function getExclusionReason()
     {
@@ -306,7 +306,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[] $exclusionReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExclusionReason[] $exclusionReason
      * @return self
      */
     public function setExclusionReason(?array $exclusionReason = null)
@@ -328,9 +328,9 @@ class QualificationResolutionType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution $resolution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution $resolution
      */
-    public function addToResolution(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution $resolution)
+    public function addToResolution(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution $resolution)
     {
         $this->resolution[] = $resolution;
         return $this;
@@ -388,7 +388,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[]
      */
     public function getResolution()
     {
@@ -407,7 +407,7 @@ class QualificationResolutionType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[] $resolution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Resolution[] $resolution
      * @return self
      */
     public function setResolution(?array $resolution = null)
@@ -508,7 +508,7 @@ class QualificationResolutionType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot
      */
     public function getProcurementProjectLot()
     {
@@ -527,10 +527,10 @@ class QualificationResolutionType
      *  Procurement Project Lot
      *  Procurement Project Lot
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot
      * @return self
      */
-    public function setProcurementProjectLot(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot = null)
+    public function setProcurementProjectLot(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementProjectLot $procurementProjectLot = null)
     {
         $this->procurementProjectLot = $procurementProjectLot;
         return $this;

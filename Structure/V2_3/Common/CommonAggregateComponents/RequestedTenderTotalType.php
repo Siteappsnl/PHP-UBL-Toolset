@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing RequestedTenderTotalType
@@ -16,7 +16,7 @@ class RequestedTenderTotalType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount
      */
     private $estimatedOverallContractAmount = null;
 
@@ -46,7 +46,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount
      */
     private $estimatedOverallFrameworkContractsAmount = null;
 
@@ -61,7 +61,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
      */
     private $totalAmount = null;
 
@@ -91,7 +91,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      */
     private $minimumAmount = null;
 
@@ -106,7 +106,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      */
     private $maximumAmount = null;
 
@@ -120,7 +120,7 @@ class RequestedTenderTotalType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[] $monetaryScope
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[] $monetaryScope
      */
     private $monetaryScope = [
         
@@ -137,7 +137,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount
      */
     private $averageSubsequentContractAmount = null;
 
@@ -152,7 +152,7 @@ class RequestedTenderTotalType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
      */
     private $applicableTaxCategory = [
         
@@ -164,9 +164,9 @@ class RequestedTenderTotalType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -203,7 +203,7 @@ class RequestedTenderTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -215,7 +215,7 @@ class RequestedTenderTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -237,7 +237,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount
      */
     public function getEstimatedOverallContractAmount()
     {
@@ -257,10 +257,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount
      * @return self
      */
-    public function setEstimatedOverallContractAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount = null)
+    public function setEstimatedOverallContractAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallContractAmount $estimatedOverallContractAmount = null)
     {
         $this->estimatedOverallContractAmount = $estimatedOverallContractAmount;
         return $this;
@@ -279,7 +279,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount
      */
     public function getEstimatedOverallFrameworkContractsAmount()
     {
@@ -299,10 +299,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount
      * @return self
      */
-    public function setEstimatedOverallFrameworkContractsAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount = null)
+    public function setEstimatedOverallFrameworkContractsAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedOverallFrameworkContractsAmount $estimatedOverallFrameworkContractsAmount = null)
     {
         $this->estimatedOverallFrameworkContractsAmount = $estimatedOverallFrameworkContractsAmount;
         return $this;
@@ -321,7 +321,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount
      */
     public function getTotalAmount()
     {
@@ -341,10 +341,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount
      * @return self
      */
-    public function setTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
+    public function setTotalAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
     {
         $this->totalAmount = $totalAmount;
         return $this;
@@ -405,7 +405,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount
      */
     public function getMinimumAmount()
     {
@@ -425,10 +425,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount
      * @return self
      */
-    public function setMinimumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
+    public function setMinimumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MinimumAmount $minimumAmount = null)
     {
         $this->minimumAmount = $minimumAmount;
         return $this;
@@ -447,7 +447,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount
      */
     public function getMaximumAmount()
     {
@@ -467,10 +467,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount
      * @return self
      */
-    public function setMaximumAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
+    public function setMaximumAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAmount $maximumAmount = null)
     {
         $this->maximumAmount = $maximumAmount;
         return $this;
@@ -489,9 +489,9 @@ class RequestedTenderTotalType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope $monetaryScope
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope $monetaryScope
      */
-    public function addToMonetaryScope(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope $monetaryScope)
+    public function addToMonetaryScope(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope $monetaryScope)
     {
         $this->monetaryScope[] = $monetaryScope;
         return $this;
@@ -549,7 +549,7 @@ class RequestedTenderTotalType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[]
      */
     public function getMonetaryScope()
     {
@@ -568,7 +568,7 @@ class RequestedTenderTotalType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[] $monetaryScope
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MonetaryScope[] $monetaryScope
      * @return self
      */
     public function setMonetaryScope(?array $monetaryScope = null)
@@ -590,7 +590,7 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount
      */
     public function getAverageSubsequentContractAmount()
     {
@@ -610,10 +610,10 @@ class RequestedTenderTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount
      * @return self
      */
-    public function setAverageSubsequentContractAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount = null)
+    public function setAverageSubsequentContractAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AverageSubsequentContractAmount $averageSubsequentContractAmount = null)
     {
         $this->averageSubsequentContractAmount = $averageSubsequentContractAmount;
         return $this;
@@ -633,9 +633,9 @@ class RequestedTenderTotalType
      *  Tax Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory
      */
-    public function addToApplicableTaxCategory(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory)
+    public function addToApplicableTaxCategory(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory $applicableTaxCategory)
     {
         $this->applicableTaxCategory[] = $applicableTaxCategory;
         return $this;
@@ -696,7 +696,7 @@ class RequestedTenderTotalType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[]
      */
     public function getApplicableTaxCategory()
     {
@@ -716,7 +716,7 @@ class RequestedTenderTotalType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ApplicableTaxCategory[] $applicableTaxCategory
      * @return self
      */
     public function setApplicableTaxCategory(?array $applicableTaxCategory = null)

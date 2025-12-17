@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing EncryptionSymmetricAlgorithmType
@@ -16,7 +16,7 @@ class EncryptionSymmetricAlgorithmType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  AES-256 Rijndael CBC
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  2.16.840.1.101.3.4.1.42
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID
      */
     private $oID = null;
 
@@ -56,9 +56,9 @@ class EncryptionSymmetricAlgorithmType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -95,7 +95,7 @@ class EncryptionSymmetricAlgorithmType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -107,7 +107,7 @@ class EncryptionSymmetricAlgorithmType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -129,7 +129,7 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  AES-256 Rijndael CBC
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -149,10 +149,10 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  AES-256 Rijndael CBC
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -171,7 +171,7 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  2.16.840.1.101.3.4.1.42
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID
      */
     public function getOID()
     {
@@ -191,10 +191,10 @@ class EncryptionSymmetricAlgorithmType
      *  Identifier. Type
      *  2.16.840.1.101.3.4.1.42
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID
      * @return self
      */
-    public function setOID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID = null)
+    public function setOID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\OID $oID = null)
     {
         $this->oID = $oID;
         return $this;

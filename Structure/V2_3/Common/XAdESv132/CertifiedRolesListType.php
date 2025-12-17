@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertifiedRolesListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CertifiedRolesListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRole
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRole
      */
     private $certifiedRole = [
         
@@ -21,9 +21,9 @@ class CertifiedRolesListType
      * Adds as certifiedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole
      */
-    public function addToCertifiedRole(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole)
+    public function addToCertifiedRole(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole)
     {
         $this->certifiedRole[] = $certifiedRole;
         return $this;
@@ -54,7 +54,7 @@ class CertifiedRolesListType
     /**
      * Gets as certifiedRole
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getCertifiedRole()
     {
@@ -64,7 +64,7 @@ class CertifiedRolesListType
     /**
      * Sets a new certifiedRole
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRole
      * @return self
      */
     public function setCertifiedRole(array $certifiedRole)

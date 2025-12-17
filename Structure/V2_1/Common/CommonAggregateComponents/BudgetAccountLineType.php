@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing BudgetAccountLineType
@@ -23,7 +23,7 @@ class BudgetAccountLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class BudgetAccountLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount
      */
     private $totalAmount = null;
 
@@ -52,7 +52,7 @@ class BudgetAccountLineType
      *  Budget Account
      *  Budget Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[] $budgetAccount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[] $budgetAccount
      */
     private $budgetAccount = [
         
@@ -70,7 +70,7 @@ class BudgetAccountLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -89,10 +89,10 @@ class BudgetAccountLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -111,7 +111,7 @@ class BudgetAccountLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount
      */
     public function getTotalAmount()
     {
@@ -131,10 +131,10 @@ class BudgetAccountLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount
      * @return self
      */
-    public function setTotalAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
+    public function setTotalAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalAmount $totalAmount = null)
     {
         $this->totalAmount = $totalAmount;
         return $this;
@@ -153,9 +153,9 @@ class BudgetAccountLineType
      *  Budget Account
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount $budgetAccount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount $budgetAccount
      */
-    public function addToBudgetAccount(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount $budgetAccount)
+    public function addToBudgetAccount(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount $budgetAccount)
     {
         $this->budgetAccount[] = $budgetAccount;
         return $this;
@@ -213,7 +213,7 @@ class BudgetAccountLineType
      *  Budget Account
      *  Budget Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[]
      */
     public function getBudgetAccount()
     {
@@ -232,7 +232,7 @@ class BudgetAccountLineType
      *  Budget Account
      *  Budget Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[] $budgetAccount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BudgetAccount[] $budgetAccount
      * @return self
      */
     public function setBudgetAccount(?array $budgetAccount = null)

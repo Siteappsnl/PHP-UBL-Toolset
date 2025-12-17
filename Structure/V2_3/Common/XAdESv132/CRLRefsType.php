@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CRLRefsType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CRLRefsType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRef
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRef
      */
     private $cRLRef = [
         
@@ -21,9 +21,9 @@ class CRLRefsType
      * Adds as cRLRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef
      */
-    public function addToCRLRef(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef)
+    public function addToCRLRef(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType $cRLRef)
     {
         $this->cRLRef[] = $cRLRef;
         return $this;
@@ -54,7 +54,7 @@ class CRLRefsType
     /**
      * Gets as cRLRef
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[]
      */
     public function getCRLRef()
     {
@@ -64,7 +64,7 @@ class CRLRefsType
     /**
      * Sets a new cRLRef
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRef
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CRLRefType[] $cRLRef
      * @return self
      */
     public function setCRLRef(array $cRLRef)

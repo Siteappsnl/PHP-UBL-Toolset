@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EnergyTaxReportType
@@ -24,7 +24,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  3087.90
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount
      */
     private $taxEnergyAmount = null;
 
@@ -40,7 +40,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  2855.40
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount
      */
     private $taxEnergyOnAccountAmount = null;
 
@@ -55,7 +55,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  232.49
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount
      */
     private $taxEnergyBalanceAmount = null;
 
@@ -69,7 +69,7 @@ class EnergyTaxReportType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
      */
     private $taxScheme = null;
 
@@ -86,7 +86,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  3087.90
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount
      */
     public function getTaxEnergyAmount()
     {
@@ -106,10 +106,10 @@ class EnergyTaxReportType
      *  Amount. Type
      *  3087.90
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount
      * @return self
      */
-    public function setTaxEnergyAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount = null)
+    public function setTaxEnergyAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyAmount $taxEnergyAmount = null)
     {
         $this->taxEnergyAmount = $taxEnergyAmount;
         return $this;
@@ -129,7 +129,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  2855.40
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount
      */
     public function getTaxEnergyOnAccountAmount()
     {
@@ -150,10 +150,10 @@ class EnergyTaxReportType
      *  Amount. Type
      *  2855.40
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount
      * @return self
      */
-    public function setTaxEnergyOnAccountAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount = null)
+    public function setTaxEnergyOnAccountAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyOnAccountAmount $taxEnergyOnAccountAmount = null)
     {
         $this->taxEnergyOnAccountAmount = $taxEnergyOnAccountAmount;
         return $this;
@@ -172,7 +172,7 @@ class EnergyTaxReportType
      *  Amount. Type
      *  232.49
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount
      */
     public function getTaxEnergyBalanceAmount()
     {
@@ -192,10 +192,10 @@ class EnergyTaxReportType
      *  Amount. Type
      *  232.49
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount
      * @return self
      */
-    public function setTaxEnergyBalanceAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount = null)
+    public function setTaxEnergyBalanceAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TaxEnergyBalanceAmount $taxEnergyBalanceAmount = null)
     {
         $this->taxEnergyBalanceAmount = $taxEnergyBalanceAmount;
         return $this;
@@ -213,7 +213,7 @@ class EnergyTaxReportType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme
      */
     public function getTaxScheme()
     {
@@ -232,10 +232,10 @@ class EnergyTaxReportType
      *  Tax Scheme
      *  Tax Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme
      * @return self
      */
-    public function setTaxScheme(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme)
+    public function setTaxScheme(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxScheme $taxScheme)
     {
         $this->taxScheme = $taxScheme;
         return $this;

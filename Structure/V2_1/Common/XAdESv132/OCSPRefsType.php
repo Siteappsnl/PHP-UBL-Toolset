@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing OCSPRefsType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class OCSPRefsType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[] $oCSPRef
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[] $oCSPRef
      */
     private $oCSPRef = [
         
@@ -21,9 +21,9 @@ class OCSPRefsType
      * Adds as oCSPRef
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType $oCSPRef
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType $oCSPRef
      */
-    public function addToOCSPRef(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType $oCSPRef)
+    public function addToOCSPRef(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType $oCSPRef)
     {
         $this->oCSPRef[] = $oCSPRef;
         return $this;
@@ -54,7 +54,7 @@ class OCSPRefsType
     /**
      * Gets as oCSPRef
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[]
      */
     public function getOCSPRef()
     {
@@ -64,7 +64,7 @@ class OCSPRefsType
     /**
      * Sets a new oCSPRef
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[] $oCSPRef
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\OCSPRefType[] $oCSPRef
      * @return self
      */
     public function setOCSPRef(array $oCSPRef)

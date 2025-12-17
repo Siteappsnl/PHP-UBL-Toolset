@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing ClaimedRolesListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class ClaimedRolesListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRole
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRole
      */
     private $claimedRole = [
         
@@ -21,9 +21,9 @@ class ClaimedRolesListType
      * Adds as claimedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole
      */
-    public function addToClaimedRole(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole)
+    public function addToClaimedRole(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole)
     {
         $this->claimedRole[] = $claimedRole;
         return $this;
@@ -54,7 +54,7 @@ class ClaimedRolesListType
     /**
      * Gets as claimedRole
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getClaimedRole()
     {
@@ -64,7 +64,7 @@ class ClaimedRolesListType
     /**
      * Sets a new claimedRole
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRole
      * @return self
      */
     public function setClaimedRole(array $claimedRole)

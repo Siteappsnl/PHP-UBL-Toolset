@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ServiceProviderPartyType
@@ -23,7 +23,7 @@ class ServiceProviderPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ServiceProviderPartyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
      */
     private $serviceTypeCode = null;
 
@@ -51,7 +51,7 @@ class ServiceProviderPartyType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[] $serviceType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[] $serviceType
      */
     private $serviceType = [
         
@@ -67,7 +67,7 @@ class ServiceProviderPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -82,7 +82,7 @@ class ServiceProviderPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact
      */
     private $sellerContact = null;
 
@@ -98,7 +98,7 @@ class ServiceProviderPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -117,10 +117,10 @@ class ServiceProviderPartyType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -138,7 +138,7 @@ class ServiceProviderPartyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode
      */
     public function getServiceTypeCode()
     {
@@ -157,10 +157,10 @@ class ServiceProviderPartyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode
      * @return self
      */
-    public function setServiceTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode = null)
+    public function setServiceTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceTypeCode $serviceTypeCode = null)
     {
         $this->serviceTypeCode = $serviceTypeCode;
         return $this;
@@ -179,9 +179,9 @@ class ServiceProviderPartyType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType $serviceType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType $serviceType
      */
-    public function addToServiceType(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType $serviceType)
+    public function addToServiceType(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType $serviceType)
     {
         $this->serviceType[] = $serviceType;
         return $this;
@@ -239,7 +239,7 @@ class ServiceProviderPartyType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[]
      */
     public function getServiceType()
     {
@@ -258,7 +258,7 @@ class ServiceProviderPartyType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[] $serviceType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ServiceType[] $serviceType
      * @return self
      */
     public function setServiceType(?array $serviceType = null)
@@ -279,7 +279,7 @@ class ServiceProviderPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -298,10 +298,10 @@ class ServiceProviderPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;
@@ -320,7 +320,7 @@ class ServiceProviderPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact
      */
     public function getSellerContact()
     {
@@ -340,10 +340,10 @@ class ServiceProviderPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact
      * @return self
      */
-    public function setSellerContact(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact = null)
+    public function setSellerContact(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SellerContact $sellerContact = null)
     {
         $this->sellerContact = $sellerContact;
         return $this;

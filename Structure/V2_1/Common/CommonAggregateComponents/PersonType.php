@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PersonType
@@ -23,7 +23,7 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName
      */
     private $firstName = null;
 
@@ -53,7 +53,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName
      */
     private $familyName = null;
 
@@ -67,7 +67,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title
      */
     private $title = null;
 
@@ -82,7 +82,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName
      */
     private $middleName = null;
 
@@ -98,7 +98,7 @@ class PersonType
      *  Name. Type
      *  Delivery Dock
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName
      */
     private $otherName = null;
 
@@ -112,7 +112,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix
      */
     private $nameSuffix = null;
 
@@ -126,7 +126,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle
      */
     private $jobTitle = null;
 
@@ -140,7 +140,7 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID
      */
     private $nationalityID = null;
 
@@ -154,7 +154,7 @@ class PersonType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode
      */
     private $genderCode = null;
 
@@ -182,7 +182,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName
      */
     private $birthplaceName = null;
 
@@ -197,7 +197,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment
      */
     private $organizationDepartment = null;
 
@@ -211,7 +211,7 @@ class PersonType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      */
     private $contact = null;
 
@@ -225,7 +225,7 @@ class PersonType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
      */
     private $financialAccount = null;
 
@@ -240,7 +240,7 @@ class PersonType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[] $identityDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[] $identityDocumentReference
      */
     private $identityDocumentReference = [
         
@@ -257,7 +257,7 @@ class PersonType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress
      */
     private $residenceAddress = null;
 
@@ -273,7 +273,7 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -292,10 +292,10 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -314,7 +314,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName
      */
     public function getFirstName()
     {
@@ -334,10 +334,10 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName
      * @return self
      */
-    public function setFirstName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName = null)
+    public function setFirstName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FirstName $firstName = null)
     {
         $this->firstName = $firstName;
         return $this;
@@ -356,7 +356,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName
      */
     public function getFamilyName()
     {
@@ -376,10 +376,10 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName
      * @return self
      */
-    public function setFamilyName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName = null)
+    public function setFamilyName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FamilyName $familyName = null)
     {
         $this->familyName = $familyName;
         return $this;
@@ -397,7 +397,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title
      */
     public function getTitle()
     {
@@ -416,10 +416,10 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title
      * @return self
      */
-    public function setTitle(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title = null)
+    public function setTitle(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Title $title = null)
     {
         $this->title = $title;
         return $this;
@@ -438,7 +438,7 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName
      */
     public function getMiddleName()
     {
@@ -458,10 +458,10 @@ class PersonType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName
      * @return self
      */
-    public function setMiddleName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName = null)
+    public function setMiddleName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MiddleName $middleName = null)
     {
         $this->middleName = $middleName;
         return $this;
@@ -481,7 +481,7 @@ class PersonType
      *  Name. Type
      *  Delivery Dock
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName
      */
     public function getOtherName()
     {
@@ -502,10 +502,10 @@ class PersonType
      *  Name. Type
      *  Delivery Dock
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName
      * @return self
      */
-    public function setOtherName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName = null)
+    public function setOtherName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherName $otherName = null)
     {
         $this->otherName = $otherName;
         return $this;
@@ -523,7 +523,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix
      */
     public function getNameSuffix()
     {
@@ -542,10 +542,10 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix
      * @return self
      */
-    public function setNameSuffix(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix = null)
+    public function setNameSuffix(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NameSuffix $nameSuffix = null)
     {
         $this->nameSuffix = $nameSuffix;
         return $this;
@@ -563,7 +563,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle
      */
     public function getJobTitle()
     {
@@ -582,10 +582,10 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle
      * @return self
      */
-    public function setJobTitle(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle = null)
+    public function setJobTitle(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\JobTitle $jobTitle = null)
     {
         $this->jobTitle = $jobTitle;
         return $this;
@@ -603,7 +603,7 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID
      */
     public function getNationalityID()
     {
@@ -622,10 +622,10 @@ class PersonType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID
      * @return self
      */
-    public function setNationalityID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID = null)
+    public function setNationalityID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NationalityID $nationalityID = null)
     {
         $this->nationalityID = $nationalityID;
         return $this;
@@ -643,7 +643,7 @@ class PersonType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode
      */
     public function getGenderCode()
     {
@@ -662,10 +662,10 @@ class PersonType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode
      * @return self
      */
-    public function setGenderCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode = null)
+    public function setGenderCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GenderCode $genderCode = null)
     {
         $this->genderCode = $genderCode;
         return $this;
@@ -723,7 +723,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName
      */
     public function getBirthplaceName()
     {
@@ -742,10 +742,10 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName
      * @return self
      */
-    public function setBirthplaceName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName = null)
+    public function setBirthplaceName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BirthplaceName $birthplaceName = null)
     {
         $this->birthplaceName = $birthplaceName;
         return $this;
@@ -764,7 +764,7 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment
      */
     public function getOrganizationDepartment()
     {
@@ -784,10 +784,10 @@ class PersonType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment
      * @return self
      */
-    public function setOrganizationDepartment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment = null)
+    public function setOrganizationDepartment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OrganizationDepartment $organizationDepartment = null)
     {
         $this->organizationDepartment = $organizationDepartment;
         return $this;
@@ -805,7 +805,7 @@ class PersonType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact
      */
     public function getContact()
     {
@@ -824,10 +824,10 @@ class PersonType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact
      * @return self
      */
-    public function setContact(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
+    public function setContact(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Contact $contact = null)
     {
         $this->contact = $contact;
         return $this;
@@ -845,7 +845,7 @@ class PersonType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount
      */
     public function getFinancialAccount()
     {
@@ -864,10 +864,10 @@ class PersonType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount
      * @return self
      */
-    public function setFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount = null)
+    public function setFinancialAccount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialAccount $financialAccount = null)
     {
         $this->financialAccount = $financialAccount;
         return $this;
@@ -887,9 +887,9 @@ class PersonType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference $identityDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference $identityDocumentReference
      */
-    public function addToIdentityDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference $identityDocumentReference)
+    public function addToIdentityDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference $identityDocumentReference)
     {
         $this->identityDocumentReference[] = $identityDocumentReference;
         return $this;
@@ -950,7 +950,7 @@ class PersonType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[]
      */
     public function getIdentityDocumentReference()
     {
@@ -970,7 +970,7 @@ class PersonType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[] $identityDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IdentityDocumentReference[] $identityDocumentReference
      * @return self
      */
     public function setIdentityDocumentReference(?array $identityDocumentReference = null)
@@ -992,7 +992,7 @@ class PersonType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress
      */
     public function getResidenceAddress()
     {
@@ -1012,10 +1012,10 @@ class PersonType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress
      * @return self
      */
-    public function setResidenceAddress(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress = null)
+    public function setResidenceAddress(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ResidenceAddress $residenceAddress = null)
     {
         $this->residenceAddress = $residenceAddress;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing AllowanceChargeType
@@ -16,7 +16,7 @@ class AllowanceChargeType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class AllowanceChargeType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -60,7 +60,7 @@ class AllowanceChargeType
      *  Allowance Charge Reason
      *  Allowance Charge Reason_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode
      */
     private $allowanceChargeReasonCode = null;
 
@@ -75,7 +75,7 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[] $allowanceChargeReason
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[] $allowanceChargeReason
      */
     private $allowanceChargeReason = [
         
@@ -93,7 +93,7 @@ class AllowanceChargeType
      *  Numeric. Type
      *  0.20
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric
      */
     private $multiplierFactorNumeric = null;
 
@@ -123,7 +123,7 @@ class AllowanceChargeType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      */
     private $sequenceNumeric = null;
 
@@ -138,7 +138,7 @@ class AllowanceChargeType
      *  Amount. Type
      *  35,23
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -153,7 +153,7 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount
      */
     private $baseAmount = null;
 
@@ -167,7 +167,7 @@ class AllowanceChargeType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -181,7 +181,7 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -196,7 +196,7 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      */
     private $perUnitAmount = null;
 
@@ -210,7 +210,7 @@ class AllowanceChargeType
      *  Tax Category
      *  Tax Category
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[] $taxCategory
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[] $taxCategory
      */
     private $taxCategory = [
         
@@ -226,7 +226,7 @@ class AllowanceChargeType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
     private $taxTotal = null;
 
@@ -240,7 +240,7 @@ class AllowanceChargeType
      *  Payment Means
      *  Payment Means
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      */
     private $paymentMeans = [
         
@@ -252,9 +252,9 @@ class AllowanceChargeType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -291,7 +291,7 @@ class AllowanceChargeType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -303,7 +303,7 @@ class AllowanceChargeType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -324,7 +324,7 @@ class AllowanceChargeType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -343,10 +343,10 @@ class AllowanceChargeType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -407,7 +407,7 @@ class AllowanceChargeType
      *  Allowance Charge Reason
      *  Allowance Charge Reason_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode
      */
     public function getAllowanceChargeReasonCode()
     {
@@ -427,10 +427,10 @@ class AllowanceChargeType
      *  Allowance Charge Reason
      *  Allowance Charge Reason_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode
      * @return self
      */
-    public function setAllowanceChargeReasonCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode = null)
+    public function setAllowanceChargeReasonCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReasonCode $allowanceChargeReasonCode = null)
     {
         $this->allowanceChargeReasonCode = $allowanceChargeReasonCode;
         return $this;
@@ -450,9 +450,9 @@ class AllowanceChargeType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason $allowanceChargeReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason $allowanceChargeReason
      */
-    public function addToAllowanceChargeReason(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason $allowanceChargeReason)
+    public function addToAllowanceChargeReason(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason $allowanceChargeReason)
     {
         $this->allowanceChargeReason[] = $allowanceChargeReason;
         return $this;
@@ -513,7 +513,7 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[]
      */
     public function getAllowanceChargeReason()
     {
@@ -533,7 +533,7 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[] $allowanceChargeReason
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AllowanceChargeReason[] $allowanceChargeReason
      * @return self
      */
     public function setAllowanceChargeReason(?array $allowanceChargeReason = null)
@@ -556,7 +556,7 @@ class AllowanceChargeType
      *  Numeric. Type
      *  0.20
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric
      */
     public function getMultiplierFactorNumeric()
     {
@@ -577,10 +577,10 @@ class AllowanceChargeType
      *  Numeric. Type
      *  0.20
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric
      * @return self
      */
-    public function setMultiplierFactorNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric = null)
+    public function setMultiplierFactorNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultiplierFactorNumeric $multiplierFactorNumeric = null)
     {
         $this->multiplierFactorNumeric = $multiplierFactorNumeric;
         return $this;
@@ -641,7 +641,7 @@ class AllowanceChargeType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric
      */
     public function getSequenceNumeric()
     {
@@ -661,10 +661,10 @@ class AllowanceChargeType
      *  Numeric. Type
      *  1, 2, 3, 4, etc.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      * @return self
      */
-    public function setSequenceNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric = null)
+    public function setSequenceNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric = null)
     {
         $this->sequenceNumeric = $sequenceNumeric;
         return $this;
@@ -683,7 +683,7 @@ class AllowanceChargeType
      *  Amount. Type
      *  35,23
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -703,10 +703,10 @@ class AllowanceChargeType
      *  Amount. Type
      *  35,23
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
+    public function setAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount)
     {
         $this->amount = $amount;
         return $this;
@@ -725,7 +725,7 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount
      */
     public function getBaseAmount()
     {
@@ -745,10 +745,10 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount
      * @return self
      */
-    public function setBaseAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount = null)
+    public function setBaseAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BaseAmount $baseAmount = null)
     {
         $this->baseAmount = $baseAmount;
         return $this;
@@ -766,7 +766,7 @@ class AllowanceChargeType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -785,10 +785,10 @@ class AllowanceChargeType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -806,7 +806,7 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -825,10 +825,10 @@ class AllowanceChargeType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -847,7 +847,7 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount
      */
     public function getPerUnitAmount()
     {
@@ -867,10 +867,10 @@ class AllowanceChargeType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount
      * @return self
      */
-    public function setPerUnitAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
+    public function setPerUnitAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PerUnitAmount $perUnitAmount = null)
     {
         $this->perUnitAmount = $perUnitAmount;
         return $this;
@@ -889,9 +889,9 @@ class AllowanceChargeType
      *  Tax Category
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory
      */
-    public function addToTaxCategory(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory)
+    public function addToTaxCategory(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory $taxCategory)
     {
         $this->taxCategory[] = $taxCategory;
         return $this;
@@ -949,7 +949,7 @@ class AllowanceChargeType
      *  Tax Category
      *  Tax Category
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[]
      */
     public function getTaxCategory()
     {
@@ -968,7 +968,7 @@ class AllowanceChargeType
      *  Tax Category
      *  Tax Category
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[] $taxCategory
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxCategory[] $taxCategory
      * @return self
      */
     public function setTaxCategory(?array $taxCategory = null)
@@ -989,7 +989,7 @@ class AllowanceChargeType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal
      */
     public function getTaxTotal()
     {
@@ -1008,10 +1008,10 @@ class AllowanceChargeType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal
      * @return self
      */
-    public function setTaxTotal(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal = null)
+    public function setTaxTotal(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxTotal $taxTotal = null)
     {
         $this->taxTotal = $taxTotal;
         return $this;
@@ -1030,9 +1030,9 @@ class AllowanceChargeType
      *  Payment Means
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans
      */
-    public function addToPaymentMeans(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
+    public function addToPaymentMeans(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans $paymentMeans)
     {
         $this->paymentMeans[] = $paymentMeans;
         return $this;
@@ -1090,7 +1090,7 @@ class AllowanceChargeType
      *  Payment Means
      *  Payment Means
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[]
      */
     public function getPaymentMeans()
     {
@@ -1109,7 +1109,7 @@ class AllowanceChargeType
      *  Payment Means
      *  Payment Means
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMeans[] $paymentMeans
      * @return self
      */
     public function setPaymentMeans(?array $paymentMeans = null)

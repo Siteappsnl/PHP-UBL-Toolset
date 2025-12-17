@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing OrderLineReferenceType
@@ -23,7 +23,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID
      */
     private $lineID = null;
 
@@ -38,7 +38,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID
      */
     private $salesOrderLineID = null;
 
@@ -52,7 +52,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -67,7 +67,7 @@ class OrderLineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      */
     private $lineStatusCode = null;
 
@@ -81,7 +81,7 @@ class OrderLineReferenceType
      *  Order Reference
      *  Order Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference
      */
     private $orderReference = null;
 
@@ -97,7 +97,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID
      */
     public function getLineID()
     {
@@ -116,10 +116,10 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID
      * @return self
      */
-    public function setLineID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID)
+    public function setLineID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineID $lineID)
     {
         $this->lineID = $lineID;
         return $this;
@@ -138,7 +138,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID
      */
     public function getSalesOrderLineID()
     {
@@ -158,10 +158,10 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID
      * @return self
      */
-    public function setSalesOrderLineID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID = null)
+    public function setSalesOrderLineID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderLineID $salesOrderLineID = null)
     {
         $this->salesOrderLineID = $salesOrderLineID;
         return $this;
@@ -179,7 +179,7 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -198,10 +198,10 @@ class OrderLineReferenceType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -220,7 +220,7 @@ class OrderLineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode
      */
     public function getLineStatusCode()
     {
@@ -240,10 +240,10 @@ class OrderLineReferenceType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      * @return self
      */
-    public function setLineStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
+    public function setLineStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
     {
         $this->lineStatusCode = $lineStatusCode;
         return $this;
@@ -261,7 +261,7 @@ class OrderLineReferenceType
      *  Order Reference
      *  Order Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference
      */
     public function getOrderReference()
     {
@@ -280,10 +280,10 @@ class OrderLineReferenceType
      *  Order Reference
      *  Order Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference
      * @return self
      */
-    public function setOrderReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference = null)
+    public function setOrderReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderReference $orderReference = null)
     {
         $this->orderReference = $orderReference;
         return $this;

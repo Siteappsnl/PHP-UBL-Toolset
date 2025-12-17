@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EndorserPartyType
@@ -23,7 +23,7 @@ class EndorserPartyType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
      */
     private $roleCode = null;
 
@@ -37,7 +37,7 @@ class EndorserPartyType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      */
     private $sequenceNumeric = null;
 
@@ -51,7 +51,7 @@ class EndorserPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -66,7 +66,7 @@ class EndorserPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact
      */
     private $signatoryContact = null;
 
@@ -82,7 +82,7 @@ class EndorserPartyType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode
      */
     public function getRoleCode()
     {
@@ -101,10 +101,10 @@ class EndorserPartyType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode
      * @return self
      */
-    public function setRoleCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode)
+    public function setRoleCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RoleCode $roleCode)
     {
         $this->roleCode = $roleCode;
         return $this;
@@ -122,7 +122,7 @@ class EndorserPartyType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric
      */
     public function getSequenceNumeric()
     {
@@ -141,10 +141,10 @@ class EndorserPartyType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric
      * @return self
      */
-    public function setSequenceNumeric(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
+    public function setSequenceNumeric(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceNumeric $sequenceNumeric)
     {
         $this->sequenceNumeric = $sequenceNumeric;
         return $this;
@@ -162,7 +162,7 @@ class EndorserPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -181,10 +181,10 @@ class EndorserPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;
@@ -203,7 +203,7 @@ class EndorserPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact
      */
     public function getSignatoryContact()
     {
@@ -223,10 +223,10 @@ class EndorserPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact
      * @return self
      */
-    public function setSignatoryContact(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact)
+    public function setSignatoryContact(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SignatoryContact $signatoryContact)
     {
         $this->signatoryContact = $signatoryContact;
         return $this;

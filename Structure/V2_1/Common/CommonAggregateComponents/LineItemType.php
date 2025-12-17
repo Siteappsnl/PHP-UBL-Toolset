@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing LineItemType
@@ -23,7 +23,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      */
     private $salesOrderID = null;
 
@@ -52,7 +52,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -66,7 +66,7 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -83,7 +83,7 @@ class LineItemType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      */
     private $lineStatusCode = null;
 
@@ -97,7 +97,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -111,7 +111,7 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      */
     private $lineExtensionAmount = null;
 
@@ -126,7 +126,7 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount
      */
     private $totalTaxAmount = null;
 
@@ -141,7 +141,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      */
     private $minimumQuantity = null;
 
@@ -156,7 +156,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      */
     private $maximumQuantity = null;
 
@@ -171,7 +171,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity
      */
     private $minimumBackorderQuantity = null;
 
@@ -186,7 +186,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity
      */
     private $maximumBackorderQuantity = null;
 
@@ -200,7 +200,7 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode
      */
     private $inspectionMethodCode = null;
 
@@ -242,7 +242,7 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -256,7 +256,7 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -272,7 +272,7 @@ class LineItemType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
      */
     private $warrantyInformation = [
         
@@ -288,7 +288,7 @@ class LineItemType
      *  Delivery
      *  Delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
      */
     private $delivery = [
         
@@ -304,7 +304,7 @@ class LineItemType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
     private $deliveryTerms = null;
 
@@ -319,7 +319,7 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty
      */
     private $originatorParty = null;
 
@@ -333,7 +333,7 @@ class LineItemType
      *  Ordered Shipment
      *  Ordered Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[] $orderedShipment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[] $orderedShipment
      */
     private $orderedShipment = [
         
@@ -349,7 +349,7 @@ class LineItemType
      *  Pricing Reference
      *  Pricing Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference
      */
     private $pricingReference = null;
 
@@ -363,7 +363,7 @@ class LineItemType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      */
     private $allowanceCharge = [
         
@@ -379,7 +379,7 @@ class LineItemType
      *  Price
      *  Price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      */
     private $price = null;
 
@@ -393,7 +393,7 @@ class LineItemType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      */
     private $item = null;
 
@@ -408,7 +408,7 @@ class LineItemType
      *  Line Item
      *  Line Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[] $subLineItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[] $subLineItem
      */
     private $subLineItem = [
         
@@ -425,7 +425,7 @@ class LineItemType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      */
     private $warrantyValidityPeriod = null;
 
@@ -440,7 +440,7 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
      */
     private $warrantyParty = null;
 
@@ -454,7 +454,7 @@ class LineItemType
      *  Tax Total
      *  Tax Total
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      */
     private $taxTotal = [
         
@@ -471,7 +471,7 @@ class LineItemType
      *  Price Extension
      *  Price Extension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension
      */
     private $itemPriceExtension = null;
 
@@ -485,7 +485,7 @@ class LineItemType
      *  Line Reference
      *  Line Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[] $lineReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[] $lineReference
      */
     private $lineReference = [
         
@@ -503,7 +503,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -522,10 +522,10 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -544,7 +544,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID
      */
     public function getSalesOrderID()
     {
@@ -564,10 +564,10 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID
      * @return self
      */
-    public function setSalesOrderID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
+    public function setSalesOrderID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SalesOrderID $salesOrderID = null)
     {
         $this->salesOrderID = $salesOrderID;
         return $this;
@@ -585,7 +585,7 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -604,10 +604,10 @@ class LineItemType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -626,9 +626,9 @@ class LineItemType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -686,7 +686,7 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -705,7 +705,7 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -727,7 +727,7 @@ class LineItemType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode
      */
     public function getLineStatusCode()
     {
@@ -747,10 +747,10 @@ class LineItemType
      *  Line Status
      *  Line Status_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode
      * @return self
      */
-    public function setLineStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
+    public function setLineStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineStatusCode $lineStatusCode = null)
     {
         $this->lineStatusCode = $lineStatusCode;
         return $this;
@@ -768,7 +768,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -787,10 +787,10 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
+    public function setQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Quantity $quantity = null)
     {
         $this->quantity = $quantity;
         return $this;
@@ -808,7 +808,7 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount
      */
     public function getLineExtensionAmount()
     {
@@ -827,10 +827,10 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount
      * @return self
      */
-    public function setLineExtensionAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
+    public function setLineExtensionAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LineExtensionAmount $lineExtensionAmount = null)
     {
         $this->lineExtensionAmount = $lineExtensionAmount;
         return $this;
@@ -849,7 +849,7 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount
      */
     public function getTotalTaxAmount()
     {
@@ -869,10 +869,10 @@ class LineItemType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount
      * @return self
      */
-    public function setTotalTaxAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount = null)
+    public function setTotalTaxAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTaxAmount $totalTaxAmount = null)
     {
         $this->totalTaxAmount = $totalTaxAmount;
         return $this;
@@ -891,7 +891,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity
      */
     public function getMinimumQuantity()
     {
@@ -911,10 +911,10 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity
      * @return self
      */
-    public function setMinimumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
+    public function setMinimumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumQuantity $minimumQuantity = null)
     {
         $this->minimumQuantity = $minimumQuantity;
         return $this;
@@ -933,7 +933,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity
      */
     public function getMaximumQuantity()
     {
@@ -953,10 +953,10 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity
      * @return self
      */
-    public function setMaximumQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
+    public function setMaximumQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumQuantity $maximumQuantity = null)
     {
         $this->maximumQuantity = $maximumQuantity;
         return $this;
@@ -975,7 +975,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity
      */
     public function getMinimumBackorderQuantity()
     {
@@ -995,10 +995,10 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity
      * @return self
      */
-    public function setMinimumBackorderQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity = null)
+    public function setMinimumBackorderQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MinimumBackorderQuantity $minimumBackorderQuantity = null)
     {
         $this->minimumBackorderQuantity = $minimumBackorderQuantity;
         return $this;
@@ -1017,7 +1017,7 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity
      */
     public function getMaximumBackorderQuantity()
     {
@@ -1037,10 +1037,10 @@ class LineItemType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity
      * @return self
      */
-    public function setMaximumBackorderQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity = null)
+    public function setMaximumBackorderQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MaximumBackorderQuantity $maximumBackorderQuantity = null)
     {
         $this->maximumBackorderQuantity = $maximumBackorderQuantity;
         return $this;
@@ -1058,7 +1058,7 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode
      */
     public function getInspectionMethodCode()
     {
@@ -1077,10 +1077,10 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode
      * @return self
      */
-    public function setInspectionMethodCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode = null)
+    public function setInspectionMethodCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InspectionMethodCode $inspectionMethodCode = null)
     {
         $this->inspectionMethodCode = $inspectionMethodCode;
         return $this;
@@ -1178,7 +1178,7 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -1197,10 +1197,10 @@ class LineItemType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -1218,7 +1218,7 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -1237,10 +1237,10 @@ class LineItemType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -1261,9 +1261,9 @@ class LineItemType
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation
      */
-    public function addToWarrantyInformation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation)
+    public function addToWarrantyInformation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation $warrantyInformation)
     {
         $this->warrantyInformation[] = $warrantyInformation;
         return $this;
@@ -1327,7 +1327,7 @@ class LineItemType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[]
      */
     public function getWarrantyInformation()
     {
@@ -1348,7 +1348,7 @@ class LineItemType
      *  Text. Type
      *  Unless specified otherwise and in addition to any rights the Customer may have under statute, Dell warrants to the Customer that Dell branded Products (excluding third party products and software), will be free from defects in materials and workmanship affecting normal use for a period of one year from invoice date ( Standard Warranty ).
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WarrantyInformation[] $warrantyInformation
      * @return self
      */
     public function setWarrantyInformation(?array $warrantyInformation = null)
@@ -1370,9 +1370,9 @@ class LineItemType
      *  Delivery
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery
      */
-    public function addToDelivery(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery)
+    public function addToDelivery(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery $delivery)
     {
         $this->delivery[] = $delivery;
         return $this;
@@ -1430,7 +1430,7 @@ class LineItemType
      *  Delivery
      *  Delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[]
      */
     public function getDelivery()
     {
@@ -1449,7 +1449,7 @@ class LineItemType
      *  Delivery
      *  Delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Delivery[] $delivery
      * @return self
      */
     public function setDelivery(?array $delivery = null)
@@ -1470,7 +1470,7 @@ class LineItemType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms
      */
     public function getDeliveryTerms()
     {
@@ -1489,10 +1489,10 @@ class LineItemType
      *  Delivery Terms
      *  Delivery Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      * @return self
      */
-    public function setDeliveryTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms = null)
+    public function setDeliveryTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms = null)
     {
         $this->deliveryTerms = $deliveryTerms;
         return $this;
@@ -1511,7 +1511,7 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty
      */
     public function getOriginatorParty()
     {
@@ -1531,10 +1531,10 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty
      * @return self
      */
-    public function setOriginatorParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty = null)
+    public function setOriginatorParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginatorParty $originatorParty = null)
     {
         $this->originatorParty = $originatorParty;
         return $this;
@@ -1553,9 +1553,9 @@ class LineItemType
      *  Ordered Shipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment $orderedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment $orderedShipment
      */
-    public function addToOrderedShipment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment $orderedShipment)
+    public function addToOrderedShipment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment $orderedShipment)
     {
         $this->orderedShipment[] = $orderedShipment;
         return $this;
@@ -1613,7 +1613,7 @@ class LineItemType
      *  Ordered Shipment
      *  Ordered Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[]
      */
     public function getOrderedShipment()
     {
@@ -1632,7 +1632,7 @@ class LineItemType
      *  Ordered Shipment
      *  Ordered Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[] $orderedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OrderedShipment[] $orderedShipment
      * @return self
      */
     public function setOrderedShipment(?array $orderedShipment = null)
@@ -1653,7 +1653,7 @@ class LineItemType
      *  Pricing Reference
      *  Pricing Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference
      */
     public function getPricingReference()
     {
@@ -1672,10 +1672,10 @@ class LineItemType
      *  Pricing Reference
      *  Pricing Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference
      * @return self
      */
-    public function setPricingReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference = null)
+    public function setPricingReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PricingReference $pricingReference = null)
     {
         $this->pricingReference = $pricingReference;
         return $this;
@@ -1694,9 +1694,9 @@ class LineItemType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge
      */
-    public function addToAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
+    public function addToAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge $allowanceCharge)
     {
         $this->allowanceCharge[] = $allowanceCharge;
         return $this;
@@ -1754,7 +1754,7 @@ class LineItemType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[]
      */
     public function getAllowanceCharge()
     {
@@ -1773,7 +1773,7 @@ class LineItemType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AllowanceCharge[] $allowanceCharge
      * @return self
      */
     public function setAllowanceCharge(?array $allowanceCharge = null)
@@ -1794,7 +1794,7 @@ class LineItemType
      *  Price
      *  Price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price
      */
     public function getPrice()
     {
@@ -1813,10 +1813,10 @@ class LineItemType
      *  Price
      *  Price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price
      * @return self
      */
-    public function setPrice(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
+    public function setPrice(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Price $price = null)
     {
         $this->price = $price;
         return $this;
@@ -1834,7 +1834,7 @@ class LineItemType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item
      */
     public function getItem()
     {
@@ -1853,10 +1853,10 @@ class LineItemType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item
      * @return self
      */
-    public function setItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
+    public function setItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Item $item)
     {
         $this->item = $item;
         return $this;
@@ -1876,9 +1876,9 @@ class LineItemType
      *  Line Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem $subLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem $subLineItem
      */
-    public function addToSubLineItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem $subLineItem)
+    public function addToSubLineItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem $subLineItem)
     {
         $this->subLineItem[] = $subLineItem;
         return $this;
@@ -1939,7 +1939,7 @@ class LineItemType
      *  Line Item
      *  Line Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[]
      */
     public function getSubLineItem()
     {
@@ -1959,7 +1959,7 @@ class LineItemType
      *  Line Item
      *  Line Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[] $subLineItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubLineItem[] $subLineItem
      * @return self
      */
     public function setSubLineItem(?array $subLineItem = null)
@@ -1981,7 +1981,7 @@ class LineItemType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod
      */
     public function getWarrantyValidityPeriod()
     {
@@ -2001,10 +2001,10 @@ class LineItemType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      * @return self
      */
-    public function setWarrantyValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
+    public function setWarrantyValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
     {
         $this->warrantyValidityPeriod = $warrantyValidityPeriod;
         return $this;
@@ -2023,7 +2023,7 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty
      */
     public function getWarrantyParty()
     {
@@ -2043,10 +2043,10 @@ class LineItemType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty
      * @return self
      */
-    public function setWarrantyParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty = null)
+    public function setWarrantyParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\WarrantyParty $warrantyParty = null)
     {
         $this->warrantyParty = $warrantyParty;
         return $this;
@@ -2065,9 +2065,9 @@ class LineItemType
      *  Tax Total
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal
      */
-    public function addToTaxTotal(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
+    public function addToTaxTotal(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal $taxTotal)
     {
         $this->taxTotal[] = $taxTotal;
         return $this;
@@ -2125,7 +2125,7 @@ class LineItemType
      *  Tax Total
      *  Tax Total
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[]
      */
     public function getTaxTotal()
     {
@@ -2144,7 +2144,7 @@ class LineItemType
      *  Tax Total
      *  Tax Total
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TaxTotal[] $taxTotal
      * @return self
      */
     public function setTaxTotal(?array $taxTotal = null)
@@ -2166,7 +2166,7 @@ class LineItemType
      *  Price Extension
      *  Price Extension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension
      */
     public function getItemPriceExtension()
     {
@@ -2186,10 +2186,10 @@ class LineItemType
      *  Price Extension
      *  Price Extension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension
      * @return self
      */
-    public function setItemPriceExtension(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension = null)
+    public function setItemPriceExtension(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ItemPriceExtension $itemPriceExtension = null)
     {
         $this->itemPriceExtension = $itemPriceExtension;
         return $this;
@@ -2208,9 +2208,9 @@ class LineItemType
      *  Line Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference $lineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference $lineReference
      */
-    public function addToLineReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference $lineReference)
+    public function addToLineReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference $lineReference)
     {
         $this->lineReference[] = $lineReference;
         return $this;
@@ -2268,7 +2268,7 @@ class LineItemType
      *  Line Reference
      *  Line Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[]
      */
     public function getLineReference()
     {
@@ -2287,7 +2287,7 @@ class LineItemType
      *  Line Reference
      *  Line Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[] $lineReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LineReference[] $lineReference
      * @return self
      */
     public function setLineReference(?array $lineReference = null)

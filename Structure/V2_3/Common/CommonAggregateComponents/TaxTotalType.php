@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TaxTotalType
@@ -16,7 +16,7 @@ class TaxTotalType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount
      */
     private $taxAmount = null;
 
@@ -44,7 +44,7 @@ class TaxTotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
      */
     private $calculationSequenceNumeric = null;
 
@@ -58,7 +58,7 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount
      */
     private $roundingAmount = null;
 
@@ -103,7 +103,7 @@ class TaxTotalType
      *  Tax Subtotal
      *  Tax Subtotal
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[] $taxSubtotal
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[] $taxSubtotal
      */
     private $taxSubtotal = [
         
@@ -115,9 +115,9 @@ class TaxTotalType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -154,7 +154,7 @@ class TaxTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -166,7 +166,7 @@ class TaxTotalType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -187,7 +187,7 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount
      */
     public function getTaxAmount()
     {
@@ -206,10 +206,10 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount
      * @return self
      */
-    public function setTaxAmount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount)
+    public function setTaxAmount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TaxAmount $taxAmount)
     {
         $this->taxAmount = $taxAmount;
         return $this;
@@ -227,7 +227,7 @@ class TaxTotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric
      */
     public function getCalculationSequenceNumeric()
     {
@@ -246,10 +246,10 @@ class TaxTotalType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric
      * @return self
      */
-    public function setCalculationSequenceNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric = null)
+    public function setCalculationSequenceNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationSequenceNumeric $calculationSequenceNumeric = null)
     {
         $this->calculationSequenceNumeric = $calculationSequenceNumeric;
         return $this;
@@ -267,7 +267,7 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount
      */
     public function getRoundingAmount()
     {
@@ -286,10 +286,10 @@ class TaxTotalType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount
      * @return self
      */
-    public function setRoundingAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount = null)
+    public function setRoundingAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RoundingAmount $roundingAmount = null)
     {
         $this->roundingAmount = $roundingAmount;
         return $this;
@@ -394,9 +394,9 @@ class TaxTotalType
      *  Tax Subtotal
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal $taxSubtotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal $taxSubtotal
      */
-    public function addToTaxSubtotal(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal $taxSubtotal)
+    public function addToTaxSubtotal(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal $taxSubtotal)
     {
         $this->taxSubtotal[] = $taxSubtotal;
         return $this;
@@ -454,7 +454,7 @@ class TaxTotalType
      *  Tax Subtotal
      *  Tax Subtotal
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[]
      */
     public function getTaxSubtotal()
     {
@@ -473,7 +473,7 @@ class TaxTotalType
      *  Tax Subtotal
      *  Tax Subtotal
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[] $taxSubtotal
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TaxSubtotal[] $taxSubtotal
      * @return self
      */
     public function setTaxSubtotal(?array $taxSubtotal = null)

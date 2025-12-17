@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing CrewPersonEffectType
@@ -16,7 +16,7 @@ class CrewPersonEffectType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class CrewPersonEffectType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[] $effectDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[] $effectDescription
      */
     private $effectDescription = [
         
@@ -47,7 +47,7 @@ class CrewPersonEffectType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
      */
     private $crewPerson = null;
 
@@ -57,9 +57,9 @@ class CrewPersonEffectType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -96,7 +96,7 @@ class CrewPersonEffectType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -108,7 +108,7 @@ class CrewPersonEffectType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -130,9 +130,9 @@ class CrewPersonEffectType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription $effectDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription $effectDescription
      */
-    public function addToEffectDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription $effectDescription)
+    public function addToEffectDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription $effectDescription)
     {
         $this->effectDescription[] = $effectDescription;
         return $this;
@@ -190,7 +190,7 @@ class CrewPersonEffectType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[]
      */
     public function getEffectDescription()
     {
@@ -209,7 +209,7 @@ class CrewPersonEffectType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[] $effectDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EffectDescription[] $effectDescription
      * @return self
      */
     public function setEffectDescription(array $effectDescription)
@@ -231,7 +231,7 @@ class CrewPersonEffectType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson
      */
     public function getCrewPerson()
     {
@@ -251,10 +251,10 @@ class CrewPersonEffectType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson
      * @return self
      */
-    public function setCrewPerson(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson = null)
+    public function setCrewPerson(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CrewPerson $crewPerson = null)
     {
         $this->crewPerson = $crewPerson;
         return $this;

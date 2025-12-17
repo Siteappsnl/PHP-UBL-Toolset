@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AttachmentType
@@ -24,7 +24,7 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
      */
     private $embeddedDocumentBinaryObject = null;
 
@@ -38,7 +38,7 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference
      */
     private $externalReference = null;
 
@@ -55,7 +55,7 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject
      */
     public function getEmbeddedDocumentBinaryObject()
     {
@@ -75,10 +75,10 @@ class AttachmentType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject
      * @return self
      */
-    public function setEmbeddedDocumentBinaryObject(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject = null)
+    public function setEmbeddedDocumentBinaryObject(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmbeddedDocumentBinaryObject $embeddedDocumentBinaryObject = null)
     {
         $this->embeddedDocumentBinaryObject = $embeddedDocumentBinaryObject;
         return $this;
@@ -96,7 +96,7 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference
      */
     public function getExternalReference()
     {
@@ -115,10 +115,10 @@ class AttachmentType
      *  External Reference
      *  External Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference
      * @return self
      */
-    public function setExternalReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference = null)
+    public function setExternalReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExternalReference $externalReference = null)
     {
         $this->externalReference = $externalReference;
         return $this;

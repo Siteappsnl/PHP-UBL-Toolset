@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ReminderLineType
@@ -23,7 +23,7 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -53,7 +53,7 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -83,7 +83,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount
      */
     private $debitLineAmount = null;
 
@@ -98,7 +98,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount
      */
     private $creditLineAmount = null;
 
@@ -112,7 +112,7 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      */
     private $accountingCostCode = null;
 
@@ -126,7 +126,7 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      */
     private $accountingCost = null;
 
@@ -141,7 +141,7 @@ class ReminderLineType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
      */
     private $penaltySurchargePercent = null;
 
@@ -155,7 +155,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -169,7 +169,7 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode
      */
     private $paymentPurposeCode = null;
 
@@ -184,7 +184,7 @@ class ReminderLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[] $reminderPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[] $reminderPeriod
      */
     private $reminderPeriod = [
         
@@ -200,7 +200,7 @@ class ReminderLineType
      *  Billing Reference
      *  Billing Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[] $billingReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[] $billingReference
      */
     private $billingReference = [
         
@@ -216,7 +216,7 @@ class ReminderLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      */
     private $exchangeRate = null;
 
@@ -232,7 +232,7 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -251,10 +251,10 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -273,9 +273,9 @@ class ReminderLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -333,7 +333,7 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -352,7 +352,7 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -373,7 +373,7 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -392,10 +392,10 @@ class ReminderLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -456,7 +456,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount
      */
     public function getDebitLineAmount()
     {
@@ -476,10 +476,10 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount
      * @return self
      */
-    public function setDebitLineAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount = null)
+    public function setDebitLineAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DebitLineAmount $debitLineAmount = null)
     {
         $this->debitLineAmount = $debitLineAmount;
         return $this;
@@ -498,7 +498,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount
      */
     public function getCreditLineAmount()
     {
@@ -518,10 +518,10 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount
      * @return self
      */
-    public function setCreditLineAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount = null)
+    public function setCreditLineAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CreditLineAmount $creditLineAmount = null)
     {
         $this->creditLineAmount = $creditLineAmount;
         return $this;
@@ -539,7 +539,7 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode
      */
     public function getAccountingCostCode()
     {
@@ -558,10 +558,10 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode
      * @return self
      */
-    public function setAccountingCostCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
+    public function setAccountingCostCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCostCode $accountingCostCode = null)
     {
         $this->accountingCostCode = $accountingCostCode;
         return $this;
@@ -579,7 +579,7 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost
      */
     public function getAccountingCost()
     {
@@ -598,10 +598,10 @@ class ReminderLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost
      * @return self
      */
-    public function setAccountingCost(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
+    public function setAccountingCost(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountingCost $accountingCost = null)
     {
         $this->accountingCost = $accountingCost;
         return $this;
@@ -620,7 +620,7 @@ class ReminderLineType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent
      */
     public function getPenaltySurchargePercent()
     {
@@ -640,10 +640,10 @@ class ReminderLineType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
      * @return self
      */
-    public function setPenaltySurchargePercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent = null)
+    public function setPenaltySurchargePercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent = null)
     {
         $this->penaltySurchargePercent = $penaltySurchargePercent;
         return $this;
@@ -661,7 +661,7 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -680,10 +680,10 @@ class ReminderLineType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -701,7 +701,7 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode
      */
     public function getPaymentPurposeCode()
     {
@@ -720,10 +720,10 @@ class ReminderLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode
      * @return self
      */
-    public function setPaymentPurposeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode = null)
+    public function setPaymentPurposeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPurposeCode $paymentPurposeCode = null)
     {
         $this->paymentPurposeCode = $paymentPurposeCode;
         return $this;
@@ -743,9 +743,9 @@ class ReminderLineType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod $reminderPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod $reminderPeriod
      */
-    public function addToReminderPeriod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod $reminderPeriod)
+    public function addToReminderPeriod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod $reminderPeriod)
     {
         $this->reminderPeriod[] = $reminderPeriod;
         return $this;
@@ -806,7 +806,7 @@ class ReminderLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[]
      */
     public function getReminderPeriod()
     {
@@ -826,7 +826,7 @@ class ReminderLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[] $reminderPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReminderPeriod[] $reminderPeriod
      * @return self
      */
     public function setReminderPeriod(?array $reminderPeriod = null)
@@ -848,9 +848,9 @@ class ReminderLineType
      *  Billing Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference $billingReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference $billingReference
      */
-    public function addToBillingReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference $billingReference)
+    public function addToBillingReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference $billingReference)
     {
         $this->billingReference[] = $billingReference;
         return $this;
@@ -908,7 +908,7 @@ class ReminderLineType
      *  Billing Reference
      *  Billing Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[]
      */
     public function getBillingReference()
     {
@@ -927,7 +927,7 @@ class ReminderLineType
      *  Billing Reference
      *  Billing Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[] $billingReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillingReference[] $billingReference
      * @return self
      */
     public function setBillingReference(?array $billingReference = null)
@@ -948,7 +948,7 @@ class ReminderLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate
      */
     public function getExchangeRate()
     {
@@ -967,10 +967,10 @@ class ReminderLineType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      * @return self
      */
-    public function setExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate = null)
+    public function setExchangeRate(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate = null)
     {
         $this->exchangeRate = $exchangeRate;
         return $this;

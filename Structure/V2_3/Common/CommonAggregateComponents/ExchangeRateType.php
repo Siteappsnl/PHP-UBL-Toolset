@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ExchangeRateType
@@ -16,7 +16,7 @@ class ExchangeRateType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -32,7 +32,7 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode
      */
     private $sourceCurrencyCode = null;
 
@@ -47,7 +47,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate
      */
     private $sourceCurrencyBaseRate = null;
 
@@ -63,7 +63,7 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode
      */
     private $targetCurrencyCode = null;
 
@@ -78,7 +78,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate
      */
     private $targetCurrencyBaseRate = null;
 
@@ -92,7 +92,7 @@ class ExchangeRateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID
      */
     private $exchangeMarketID = null;
 
@@ -106,7 +106,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate
      */
     private $calculationRate = null;
 
@@ -121,7 +121,7 @@ class ExchangeRateType
      *  Operator
      *  Operator_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode
      */
     private $mathematicOperatorCode = null;
 
@@ -150,7 +150,7 @@ class ExchangeRateType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract
      */
     private $foreignExchangeContract = null;
 
@@ -160,9 +160,9 @@ class ExchangeRateType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -199,7 +199,7 @@ class ExchangeRateType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -211,7 +211,7 @@ class ExchangeRateType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -234,7 +234,7 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode
      */
     public function getSourceCurrencyCode()
     {
@@ -255,10 +255,10 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode
      * @return self
      */
-    public function setSourceCurrencyCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode)
+    public function setSourceCurrencyCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyCode $sourceCurrencyCode)
     {
         $this->sourceCurrencyCode = $sourceCurrencyCode;
         return $this;
@@ -277,7 +277,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate
      */
     public function getSourceCurrencyBaseRate()
     {
@@ -297,10 +297,10 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate
      * @return self
      */
-    public function setSourceCurrencyBaseRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate = null)
+    public function setSourceCurrencyBaseRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SourceCurrencyBaseRate $sourceCurrencyBaseRate = null)
     {
         $this->sourceCurrencyBaseRate = $sourceCurrencyBaseRate;
         return $this;
@@ -320,7 +320,7 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode
      */
     public function getTargetCurrencyCode()
     {
@@ -341,10 +341,10 @@ class ExchangeRateType
      *  Currency
      *  Currency_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode
      * @return self
      */
-    public function setTargetCurrencyCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode)
+    public function setTargetCurrencyCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyCode $targetCurrencyCode)
     {
         $this->targetCurrencyCode = $targetCurrencyCode;
         return $this;
@@ -363,7 +363,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate
      */
     public function getTargetCurrencyBaseRate()
     {
@@ -383,10 +383,10 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate
      * @return self
      */
-    public function setTargetCurrencyBaseRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate = null)
+    public function setTargetCurrencyBaseRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TargetCurrencyBaseRate $targetCurrencyBaseRate = null)
     {
         $this->targetCurrencyBaseRate = $targetCurrencyBaseRate;
         return $this;
@@ -404,7 +404,7 @@ class ExchangeRateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID
      */
     public function getExchangeMarketID()
     {
@@ -423,10 +423,10 @@ class ExchangeRateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID
      * @return self
      */
-    public function setExchangeMarketID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID = null)
+    public function setExchangeMarketID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExchangeMarketID $exchangeMarketID = null)
     {
         $this->exchangeMarketID = $exchangeMarketID;
         return $this;
@@ -444,7 +444,7 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate
      */
     public function getCalculationRate()
     {
@@ -463,10 +463,10 @@ class ExchangeRateType
      *  Rate
      *  Rate. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate
      * @return self
      */
-    public function setCalculationRate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate = null)
+    public function setCalculationRate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\CalculationRate $calculationRate = null)
     {
         $this->calculationRate = $calculationRate;
         return $this;
@@ -485,7 +485,7 @@ class ExchangeRateType
      *  Operator
      *  Operator_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode
      */
     public function getMathematicOperatorCode()
     {
@@ -505,10 +505,10 @@ class ExchangeRateType
      *  Operator
      *  Operator_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode
      * @return self
      */
-    public function setMathematicOperatorCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode = null)
+    public function setMathematicOperatorCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MathematicOperatorCode $mathematicOperatorCode = null)
     {
         $this->mathematicOperatorCode = $mathematicOperatorCode;
         return $this;
@@ -567,7 +567,7 @@ class ExchangeRateType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract
      */
     public function getForeignExchangeContract()
     {
@@ -587,10 +587,10 @@ class ExchangeRateType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract
      * @return self
      */
-    public function setForeignExchangeContract(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract = null)
+    public function setForeignExchangeContract(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ForeignExchangeContract $foreignExchangeContract = null)
     {
         $this->foreignExchangeContract = $foreignExchangeContract;
         return $this;

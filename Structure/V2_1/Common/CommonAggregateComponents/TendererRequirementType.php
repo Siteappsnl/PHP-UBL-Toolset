@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TendererRequirementType
@@ -23,7 +23,7 @@ class TendererRequirementType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[] $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[] $name
      */
     private $name = [
         
@@ -40,7 +40,7 @@ class TendererRequirementType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode
      */
     private $tendererRequirementTypeCode = null;
 
@@ -54,7 +54,7 @@ class TendererRequirementType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -71,7 +71,7 @@ class TendererRequirementType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference
      */
     private $legalReference = null;
 
@@ -86,7 +86,7 @@ class TendererRequirementType
      *  Evidence
      *  Evidence
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
      */
     private $suggestedEvidence = [
         
@@ -105,9 +105,9 @@ class TendererRequirementType
      *  Name. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
-    public function addToName(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
+    public function addToName(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name)
     {
         $this->name[] = $name;
         return $this;
@@ -165,7 +165,7 @@ class TendererRequirementType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[]
      */
     public function getName()
     {
@@ -184,7 +184,7 @@ class TendererRequirementType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[] $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name[] $name
      * @return self
      */
     public function setName(?array $name = null)
@@ -206,7 +206,7 @@ class TendererRequirementType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode
      */
     public function getTendererRequirementTypeCode()
     {
@@ -226,10 +226,10 @@ class TendererRequirementType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode
      * @return self
      */
-    public function setTendererRequirementTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode = null)
+    public function setTendererRequirementTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TendererRequirementTypeCode $tendererRequirementTypeCode = null)
     {
         $this->tendererRequirementTypeCode = $tendererRequirementTypeCode;
         return $this;
@@ -248,9 +248,9 @@ class TendererRequirementType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -308,7 +308,7 @@ class TendererRequirementType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -327,7 +327,7 @@ class TendererRequirementType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -349,7 +349,7 @@ class TendererRequirementType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference
      */
     public function getLegalReference()
     {
@@ -369,10 +369,10 @@ class TendererRequirementType
      *  Text. Type
      *  Art. 45 2 b
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference
      * @return self
      */
-    public function setLegalReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference = null)
+    public function setLegalReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LegalReference $legalReference = null)
     {
         $this->legalReference = $legalReference;
         return $this;
@@ -392,9 +392,9 @@ class TendererRequirementType
      *  Evidence
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence
      */
-    public function addToSuggestedEvidence(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence)
+    public function addToSuggestedEvidence(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence $suggestedEvidence)
     {
         $this->suggestedEvidence[] = $suggestedEvidence;
         return $this;
@@ -455,7 +455,7 @@ class TendererRequirementType
      *  Evidence
      *  Evidence
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[]
      */
     public function getSuggestedEvidence()
     {
@@ -475,7 +475,7 @@ class TendererRequirementType
      *  Evidence
      *  Evidence
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SuggestedEvidence[] $suggestedEvidence
      * @return self
      */
     public function setSuggestedEvidence(?array $suggestedEvidence = null)

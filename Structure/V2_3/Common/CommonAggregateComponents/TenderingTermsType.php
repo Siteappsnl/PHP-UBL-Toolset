@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderingTermsType
@@ -16,7 +16,7 @@ class TenderingTermsType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TenderingTermsType
      *  Code. Type
      *  Price, Multiple criteria
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode
      */
     private $awardingMethodTypeCode = null;
 
@@ -46,7 +46,7 @@ class TenderingTermsType
      *  Code. Type
      *  Unit prices, global price
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode
      */
     private $priceEvaluationCode = null;
 
@@ -61,7 +61,7 @@ class TenderingTermsType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity
      */
     private $maximumVariantQuantity = null;
 
@@ -91,7 +91,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[] $acceptedVariantsDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[] $acceptedVariantsDescription
      */
     private $acceptedVariantsDescription = [
         
@@ -107,7 +107,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode
      */
     private $variantConstraintCode = null;
 
@@ -122,7 +122,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[] $priceRevisionFormulaDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[] $priceRevisionFormulaDescription
      */
     private $priceRevisionFormulaDescription = [
         
@@ -139,7 +139,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode
      */
     private $fundingProgramCode = null;
 
@@ -154,7 +154,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[] $fundingProgram
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[] $fundingProgram
      */
     private $fundingProgram = [
         
@@ -171,7 +171,7 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount
      */
     private $maximumAdvertisementAmount = null;
 
@@ -185,7 +185,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -201,7 +201,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode
      */
     private $paymentFrequencyCode = null;
 
@@ -217,7 +217,7 @@ class TenderingTermsType
      *  Identifier. Type
      *  Web site
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI
      */
     private $economicOperatorRegistryURI = null;
 
@@ -245,7 +245,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode
      */
     private $requiredCurriculaCode = null;
 
@@ -290,7 +290,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[] $recurringProcurementDescription
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[] $recurringProcurementDescription
      */
     private $recurringProcurementDescription = [
         
@@ -307,7 +307,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[] $estimatedTimingFurtherPublication
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[] $estimatedTimingFurtherPublication
      */
     private $estimatedTimingFurtherPublication = [
         
@@ -324,7 +324,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[] $additionalConditions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[] $additionalConditions
      */
     private $additionalConditions = [
         
@@ -355,7 +355,7 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount
      */
     private $documentationFeeAmount = null;
 
@@ -369,7 +369,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode
      */
     private $multipleTendersCode = null;
 
@@ -384,7 +384,7 @@ class TenderingTermsType
      *  Clause
      *  Clause
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[] $penaltyClause
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[] $penaltyClause
      */
     private $penaltyClause = [
         
@@ -401,7 +401,7 @@ class TenderingTermsType
      *  Financial Guarantee
      *  Financial Guarantee
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[] $requiredFinancialGuarantee
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[] $requiredFinancialGuarantee
      */
     private $requiredFinancialGuarantee = [
         
@@ -418,7 +418,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[] $procurementLegislationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[] $procurementLegislationDocumentReference
      */
     private $procurementLegislationDocumentReference = [
         
@@ -435,7 +435,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[] $fiscalLegislationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[] $fiscalLegislationDocumentReference
      */
     private $fiscalLegislationDocumentReference = [
         
@@ -452,7 +452,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[] $environmentalLegislationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[] $environmentalLegislationDocumentReference
      */
     private $environmentalLegislationDocumentReference = [
         
@@ -469,7 +469,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[] $employmentLegislationDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[] $employmentLegislationDocumentReference
      */
     private $employmentLegislationDocumentReference = [
         
@@ -486,7 +486,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[] $contractualDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[] $contractualDocumentReference
      */
     private $contractualDocumentReference = [
         
@@ -503,7 +503,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[] $callForTendersDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[] $callForTendersDocumentReference
      */
     private $callForTendersDocumentReference = [
         
@@ -520,7 +520,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      */
     private $warrantyValidityPeriod = null;
 
@@ -534,7 +534,7 @@ class TenderingTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      */
     private $paymentTerms = [
         
@@ -550,7 +550,7 @@ class TenderingTermsType
      *  Tenderer Qualification Request
      *  Tenderer Qualification Request
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[] $tendererQualificationRequest
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[] $tendererQualificationRequest
      */
     private $tendererQualificationRequest = [
         
@@ -567,7 +567,7 @@ class TenderingTermsType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[] $allowedSubcontractTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[] $allowedSubcontractTerms
      */
     private $allowedSubcontractTerms = [
         
@@ -584,7 +584,7 @@ class TenderingTermsType
      *  Tender Preparation
      *  Curricula required, Experience required, ....
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[] $tenderPreparation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[] $tenderPreparation
      */
     private $tenderPreparation = [
         
@@ -600,7 +600,7 @@ class TenderingTermsType
      *  Contract Execution Requirement
      *  Contract Execution Requirement
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[] $contractExecutionRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[] $contractExecutionRequirement
      */
     private $contractExecutionRequirement = [
         
@@ -616,7 +616,7 @@ class TenderingTermsType
      *  Awarding Terms
      *  Awarding Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms
      */
     private $awardingTerms = null;
 
@@ -631,7 +631,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty
      */
     private $additionalInformationParty = null;
 
@@ -646,7 +646,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty
      */
     private $documentProviderParty = null;
 
@@ -661,7 +661,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty
      */
     private $tenderRecipientParty = null;
 
@@ -676,7 +676,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty
      */
     private $contractResponsibleParty = null;
 
@@ -691,7 +691,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[] $tenderEvaluationParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[] $tenderEvaluationParty
      */
     private $tenderEvaluationParty = [
         
@@ -708,7 +708,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty
      */
     private $qualificationRequestRecipientParty = null;
 
@@ -723,7 +723,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod
      */
     private $tenderValidityPeriod = null;
 
@@ -738,7 +738,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod
      */
     private $contractAcceptancePeriod = null;
 
@@ -752,7 +752,7 @@ class TenderingTermsType
      *  Appeal Terms
      *  Appeal Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms
      */
     private $appealTerms = null;
 
@@ -766,7 +766,7 @@ class TenderingTermsType
      *  Language
      *  Language
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
      */
     private $language = [
         
@@ -782,7 +782,7 @@ class TenderingTermsType
      *  Budget Account Line
      *  Budget Account Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[] $budgetAccountLine
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[] $budgetAccountLine
      */
     private $budgetAccountLine = [
         
@@ -799,7 +799,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference
      */
     private $replacedNoticeDocumentReference = null;
 
@@ -813,7 +813,7 @@ class TenderingTermsType
      *  Lot Distribution
      *  Lot Distribution
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution
      */
     private $lotDistribution = null;
 
@@ -827,7 +827,7 @@ class TenderingTermsType
      *  Post Award Process
      *  Post Award Process
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess
      */
     private $postAwardProcess = null;
 
@@ -841,7 +841,7 @@ class TenderingTermsType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
      */
     private $economicOperatorShortList = null;
 
@@ -855,7 +855,7 @@ class TenderingTermsType
      *  Security Clearance Term
      *  Security Clearance Term
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[] $securityClearanceTerm
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[] $securityClearanceTerm
      */
     private $securityClearanceTerm = [
         
@@ -867,9 +867,9 @@ class TenderingTermsType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -906,7 +906,7 @@ class TenderingTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -918,7 +918,7 @@ class TenderingTermsType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -940,7 +940,7 @@ class TenderingTermsType
      *  Code. Type
      *  Price, Multiple criteria
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode
      */
     public function getAwardingMethodTypeCode()
     {
@@ -960,10 +960,10 @@ class TenderingTermsType
      *  Code. Type
      *  Price, Multiple criteria
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode
      * @return self
      */
-    public function setAwardingMethodTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode = null)
+    public function setAwardingMethodTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AwardingMethodTypeCode $awardingMethodTypeCode = null)
     {
         $this->awardingMethodTypeCode = $awardingMethodTypeCode;
         return $this;
@@ -982,7 +982,7 @@ class TenderingTermsType
      *  Code. Type
      *  Unit prices, global price
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode
      */
     public function getPriceEvaluationCode()
     {
@@ -1002,10 +1002,10 @@ class TenderingTermsType
      *  Code. Type
      *  Unit prices, global price
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode
      * @return self
      */
-    public function setPriceEvaluationCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode = null)
+    public function setPriceEvaluationCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceEvaluationCode $priceEvaluationCode = null)
     {
         $this->priceEvaluationCode = $priceEvaluationCode;
         return $this;
@@ -1024,7 +1024,7 @@ class TenderingTermsType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity
      */
     public function getMaximumVariantQuantity()
     {
@@ -1044,10 +1044,10 @@ class TenderingTermsType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity
      * @return self
      */
-    public function setMaximumVariantQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity = null)
+    public function setMaximumVariantQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumVariantQuantity $maximumVariantQuantity = null)
     {
         $this->maximumVariantQuantity = $maximumVariantQuantity;
         return $this;
@@ -1109,9 +1109,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription $acceptedVariantsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription $acceptedVariantsDescription
      */
-    public function addToAcceptedVariantsDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription $acceptedVariantsDescription)
+    public function addToAcceptedVariantsDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription $acceptedVariantsDescription)
     {
         $this->acceptedVariantsDescription[] = $acceptedVariantsDescription;
         return $this;
@@ -1172,7 +1172,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[]
      */
     public function getAcceptedVariantsDescription()
     {
@@ -1192,7 +1192,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[] $acceptedVariantsDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AcceptedVariantsDescription[] $acceptedVariantsDescription
      * @return self
      */
     public function setAcceptedVariantsDescription(?array $acceptedVariantsDescription = null)
@@ -1213,7 +1213,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode
      */
     public function getVariantConstraintCode()
     {
@@ -1232,10 +1232,10 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode
      * @return self
      */
-    public function setVariantConstraintCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode = null)
+    public function setVariantConstraintCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\VariantConstraintCode $variantConstraintCode = null)
     {
         $this->variantConstraintCode = $variantConstraintCode;
         return $this;
@@ -1255,9 +1255,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription $priceRevisionFormulaDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription $priceRevisionFormulaDescription
      */
-    public function addToPriceRevisionFormulaDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription $priceRevisionFormulaDescription)
+    public function addToPriceRevisionFormulaDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription $priceRevisionFormulaDescription)
     {
         $this->priceRevisionFormulaDescription[] = $priceRevisionFormulaDescription;
         return $this;
@@ -1318,7 +1318,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[]
      */
     public function getPriceRevisionFormulaDescription()
     {
@@ -1338,7 +1338,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[] $priceRevisionFormulaDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PriceRevisionFormulaDescription[] $priceRevisionFormulaDescription
      * @return self
      */
     public function setPriceRevisionFormulaDescription(?array $priceRevisionFormulaDescription = null)
@@ -1360,7 +1360,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode
      */
     public function getFundingProgramCode()
     {
@@ -1380,10 +1380,10 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode
      * @return self
      */
-    public function setFundingProgramCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode = null)
+    public function setFundingProgramCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgramCode $fundingProgramCode = null)
     {
         $this->fundingProgramCode = $fundingProgramCode;
         return $this;
@@ -1403,9 +1403,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram $fundingProgram
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram $fundingProgram
      */
-    public function addToFundingProgram(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram $fundingProgram)
+    public function addToFundingProgram(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram $fundingProgram)
     {
         $this->fundingProgram[] = $fundingProgram;
         return $this;
@@ -1466,7 +1466,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[]
      */
     public function getFundingProgram()
     {
@@ -1486,7 +1486,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[] $fundingProgram
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FundingProgram[] $fundingProgram
      * @return self
      */
     public function setFundingProgram(?array $fundingProgram = null)
@@ -1508,7 +1508,7 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount
      */
     public function getMaximumAdvertisementAmount()
     {
@@ -1528,10 +1528,10 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount
      * @return self
      */
-    public function setMaximumAdvertisementAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount = null)
+    public function setMaximumAdvertisementAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumAdvertisementAmount $maximumAdvertisementAmount = null)
     {
         $this->maximumAdvertisementAmount = $maximumAdvertisementAmount;
         return $this;
@@ -1550,9 +1550,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1610,7 +1610,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1629,7 +1629,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1650,7 +1650,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode
      */
     public function getPaymentFrequencyCode()
     {
@@ -1669,10 +1669,10 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode
      * @return self
      */
-    public function setPaymentFrequencyCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode = null)
+    public function setPaymentFrequencyCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentFrequencyCode $paymentFrequencyCode = null)
     {
         $this->paymentFrequencyCode = $paymentFrequencyCode;
         return $this;
@@ -1692,7 +1692,7 @@ class TenderingTermsType
      *  Identifier. Type
      *  Web site
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI
      */
     public function getEconomicOperatorRegistryURI()
     {
@@ -1713,10 +1713,10 @@ class TenderingTermsType
      *  Identifier. Type
      *  Web site
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI
      * @return self
      */
-    public function setEconomicOperatorRegistryURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI = null)
+    public function setEconomicOperatorRegistryURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EconomicOperatorRegistryURI $economicOperatorRegistryURI = null)
     {
         $this->economicOperatorRegistryURI = $economicOperatorRegistryURI;
         return $this;
@@ -1774,7 +1774,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode
      */
     public function getRequiredCurriculaCode()
     {
@@ -1793,10 +1793,10 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode
      * @return self
      */
-    public function setRequiredCurriculaCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode = null)
+    public function setRequiredCurriculaCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RequiredCurriculaCode $requiredCurriculaCode = null)
     {
         $this->requiredCurriculaCode = $requiredCurriculaCode;
         return $this;
@@ -1900,9 +1900,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription $recurringProcurementDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription $recurringProcurementDescription
      */
-    public function addToRecurringProcurementDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription $recurringProcurementDescription)
+    public function addToRecurringProcurementDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription $recurringProcurementDescription)
     {
         $this->recurringProcurementDescription[] = $recurringProcurementDescription;
         return $this;
@@ -1963,7 +1963,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[]
      */
     public function getRecurringProcurementDescription()
     {
@@ -1983,7 +1983,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[] $recurringProcurementDescription
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\RecurringProcurementDescription[] $recurringProcurementDescription
      * @return self
      */
     public function setRecurringProcurementDescription(?array $recurringProcurementDescription = null)
@@ -2006,9 +2006,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication $estimatedTimingFurtherPublication
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication $estimatedTimingFurtherPublication
      */
-    public function addToEstimatedTimingFurtherPublication(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication $estimatedTimingFurtherPublication)
+    public function addToEstimatedTimingFurtherPublication(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication $estimatedTimingFurtherPublication)
     {
         $this->estimatedTimingFurtherPublication[] = $estimatedTimingFurtherPublication;
         return $this;
@@ -2069,7 +2069,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[]
      */
     public function getEstimatedTimingFurtherPublication()
     {
@@ -2089,7 +2089,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[] $estimatedTimingFurtherPublication
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\EstimatedTimingFurtherPublication[] $estimatedTimingFurtherPublication
      * @return self
      */
     public function setEstimatedTimingFurtherPublication(?array $estimatedTimingFurtherPublication = null)
@@ -2112,9 +2112,9 @@ class TenderingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions $additionalConditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions $additionalConditions
      */
-    public function addToAdditionalConditions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions $additionalConditions)
+    public function addToAdditionalConditions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions $additionalConditions)
     {
         $this->additionalConditions[] = $additionalConditions;
         return $this;
@@ -2175,7 +2175,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[]
      */
     public function getAdditionalConditions()
     {
@@ -2195,7 +2195,7 @@ class TenderingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[] $additionalConditions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\AdditionalConditions[] $additionalConditions
      * @return self
      */
     public function setAdditionalConditions(?array $additionalConditions = null)
@@ -2258,7 +2258,7 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount
      */
     public function getDocumentationFeeAmount()
     {
@@ -2277,10 +2277,10 @@ class TenderingTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount
      * @return self
      */
-    public function setDocumentationFeeAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount = null)
+    public function setDocumentationFeeAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\DocumentationFeeAmount $documentationFeeAmount = null)
     {
         $this->documentationFeeAmount = $documentationFeeAmount;
         return $this;
@@ -2298,7 +2298,7 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode
      */
     public function getMultipleTendersCode()
     {
@@ -2317,10 +2317,10 @@ class TenderingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode
      * @return self
      */
-    public function setMultipleTendersCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode = null)
+    public function setMultipleTendersCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MultipleTendersCode $multipleTendersCode = null)
     {
         $this->multipleTendersCode = $multipleTendersCode;
         return $this;
@@ -2340,9 +2340,9 @@ class TenderingTermsType
      *  Clause
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause $penaltyClause
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause $penaltyClause
      */
-    public function addToPenaltyClause(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause $penaltyClause)
+    public function addToPenaltyClause(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause $penaltyClause)
     {
         $this->penaltyClause[] = $penaltyClause;
         return $this;
@@ -2403,7 +2403,7 @@ class TenderingTermsType
      *  Clause
      *  Clause
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[]
      */
     public function getPenaltyClause()
     {
@@ -2423,7 +2423,7 @@ class TenderingTermsType
      *  Clause
      *  Clause
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[] $penaltyClause
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PenaltyClause[] $penaltyClause
      * @return self
      */
     public function setPenaltyClause(?array $penaltyClause = null)
@@ -2446,9 +2446,9 @@ class TenderingTermsType
      *  Financial Guarantee
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee $requiredFinancialGuarantee
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee $requiredFinancialGuarantee
      */
-    public function addToRequiredFinancialGuarantee(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee $requiredFinancialGuarantee)
+    public function addToRequiredFinancialGuarantee(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee $requiredFinancialGuarantee)
     {
         $this->requiredFinancialGuarantee[] = $requiredFinancialGuarantee;
         return $this;
@@ -2509,7 +2509,7 @@ class TenderingTermsType
      *  Financial Guarantee
      *  Financial Guarantee
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[]
      */
     public function getRequiredFinancialGuarantee()
     {
@@ -2529,7 +2529,7 @@ class TenderingTermsType
      *  Financial Guarantee
      *  Financial Guarantee
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[] $requiredFinancialGuarantee
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredFinancialGuarantee[] $requiredFinancialGuarantee
      * @return self
      */
     public function setRequiredFinancialGuarantee(?array $requiredFinancialGuarantee = null)
@@ -2552,9 +2552,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference $procurementLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference $procurementLegislationDocumentReference
      */
-    public function addToProcurementLegislationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference $procurementLegislationDocumentReference)
+    public function addToProcurementLegislationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference $procurementLegislationDocumentReference)
     {
         $this->procurementLegislationDocumentReference[] = $procurementLegislationDocumentReference;
         return $this;
@@ -2615,7 +2615,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[]
      */
     public function getProcurementLegislationDocumentReference()
     {
@@ -2635,7 +2635,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[] $procurementLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcurementLegislationDocumentReference[] $procurementLegislationDocumentReference
      * @return self
      */
     public function setProcurementLegislationDocumentReference(?array $procurementLegislationDocumentReference = null)
@@ -2658,9 +2658,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference $fiscalLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference $fiscalLegislationDocumentReference
      */
-    public function addToFiscalLegislationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference $fiscalLegislationDocumentReference)
+    public function addToFiscalLegislationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference $fiscalLegislationDocumentReference)
     {
         $this->fiscalLegislationDocumentReference[] = $fiscalLegislationDocumentReference;
         return $this;
@@ -2721,7 +2721,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[]
      */
     public function getFiscalLegislationDocumentReference()
     {
@@ -2741,7 +2741,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[] $fiscalLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\FiscalLegislationDocumentReference[] $fiscalLegislationDocumentReference
      * @return self
      */
     public function setFiscalLegislationDocumentReference(?array $fiscalLegislationDocumentReference = null)
@@ -2764,9 +2764,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference $environmentalLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference $environmentalLegislationDocumentReference
      */
-    public function addToEnvironmentalLegislationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference $environmentalLegislationDocumentReference)
+    public function addToEnvironmentalLegislationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference $environmentalLegislationDocumentReference)
     {
         $this->environmentalLegislationDocumentReference[] = $environmentalLegislationDocumentReference;
         return $this;
@@ -2827,7 +2827,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[]
      */
     public function getEnvironmentalLegislationDocumentReference()
     {
@@ -2847,7 +2847,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[] $environmentalLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EnvironmentalLegislationDocumentReference[] $environmentalLegislationDocumentReference
      * @return self
      */
     public function setEnvironmentalLegislationDocumentReference(?array $environmentalLegislationDocumentReference = null)
@@ -2870,9 +2870,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference $employmentLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference $employmentLegislationDocumentReference
      */
-    public function addToEmploymentLegislationDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference $employmentLegislationDocumentReference)
+    public function addToEmploymentLegislationDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference $employmentLegislationDocumentReference)
     {
         $this->employmentLegislationDocumentReference[] = $employmentLegislationDocumentReference;
         return $this;
@@ -2933,7 +2933,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[]
      */
     public function getEmploymentLegislationDocumentReference()
     {
@@ -2953,7 +2953,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[] $employmentLegislationDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EmploymentLegislationDocumentReference[] $employmentLegislationDocumentReference
      * @return self
      */
     public function setEmploymentLegislationDocumentReference(?array $employmentLegislationDocumentReference = null)
@@ -2976,9 +2976,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference $contractualDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference $contractualDocumentReference
      */
-    public function addToContractualDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference $contractualDocumentReference)
+    public function addToContractualDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference $contractualDocumentReference)
     {
         $this->contractualDocumentReference[] = $contractualDocumentReference;
         return $this;
@@ -3039,7 +3039,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[]
      */
     public function getContractualDocumentReference()
     {
@@ -3059,7 +3059,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[] $contractualDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractualDocumentReference[] $contractualDocumentReference
      * @return self
      */
     public function setContractualDocumentReference(?array $contractualDocumentReference = null)
@@ -3082,9 +3082,9 @@ class TenderingTermsType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference
      */
-    public function addToCallForTendersDocumentReference(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference)
+    public function addToCallForTendersDocumentReference(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference $callForTendersDocumentReference)
     {
         $this->callForTendersDocumentReference[] = $callForTendersDocumentReference;
         return $this;
@@ -3145,7 +3145,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[]
      */
     public function getCallForTendersDocumentReference()
     {
@@ -3165,7 +3165,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[] $callForTendersDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CallForTendersDocumentReference[] $callForTendersDocumentReference
      * @return self
      */
     public function setCallForTendersDocumentReference(?array $callForTendersDocumentReference = null)
@@ -3187,7 +3187,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod
      */
     public function getWarrantyValidityPeriod()
     {
@@ -3207,10 +3207,10 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod
      * @return self
      */
-    public function setWarrantyValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
+    public function setWarrantyValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\WarrantyValidityPeriod $warrantyValidityPeriod = null)
     {
         $this->warrantyValidityPeriod = $warrantyValidityPeriod;
         return $this;
@@ -3229,9 +3229,9 @@ class TenderingTermsType
      *  Payment Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
-    public function addToPaymentTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
+    public function addToPaymentTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms $paymentTerms)
     {
         $this->paymentTerms[] = $paymentTerms;
         return $this;
@@ -3289,7 +3289,7 @@ class TenderingTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[]
      */
     public function getPaymentTerms()
     {
@@ -3308,7 +3308,7 @@ class TenderingTermsType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentTerms[] $paymentTerms
      * @return self
      */
     public function setPaymentTerms(?array $paymentTerms = null)
@@ -3330,9 +3330,9 @@ class TenderingTermsType
      *  Tenderer Qualification Request
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest $tendererQualificationRequest
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest $tendererQualificationRequest
      */
-    public function addToTendererQualificationRequest(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest $tendererQualificationRequest)
+    public function addToTendererQualificationRequest(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest $tendererQualificationRequest)
     {
         $this->tendererQualificationRequest[] = $tendererQualificationRequest;
         return $this;
@@ -3390,7 +3390,7 @@ class TenderingTermsType
      *  Tenderer Qualification Request
      *  Tenderer Qualification Request
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[]
      */
     public function getTendererQualificationRequest()
     {
@@ -3409,7 +3409,7 @@ class TenderingTermsType
      *  Tenderer Qualification Request
      *  Tenderer Qualification Request
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[] $tendererQualificationRequest
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TendererQualificationRequest[] $tendererQualificationRequest
      * @return self
      */
     public function setTendererQualificationRequest(?array $tendererQualificationRequest = null)
@@ -3432,9 +3432,9 @@ class TenderingTermsType
      *  Subcontract Terms
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms $allowedSubcontractTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms $allowedSubcontractTerms
      */
-    public function addToAllowedSubcontractTerms(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms $allowedSubcontractTerms)
+    public function addToAllowedSubcontractTerms(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms $allowedSubcontractTerms)
     {
         $this->allowedSubcontractTerms[] = $allowedSubcontractTerms;
         return $this;
@@ -3495,7 +3495,7 @@ class TenderingTermsType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[]
      */
     public function getAllowedSubcontractTerms()
     {
@@ -3515,7 +3515,7 @@ class TenderingTermsType
      *  Subcontract Terms
      *  Subcontract Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[] $allowedSubcontractTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AllowedSubcontractTerms[] $allowedSubcontractTerms
      * @return self
      */
     public function setAllowedSubcontractTerms(?array $allowedSubcontractTerms = null)
@@ -3538,9 +3538,9 @@ class TenderingTermsType
      *  Curricula required, Experience required, ....
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation $tenderPreparation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation $tenderPreparation
      */
-    public function addToTenderPreparation(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation $tenderPreparation)
+    public function addToTenderPreparation(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation $tenderPreparation)
     {
         $this->tenderPreparation[] = $tenderPreparation;
         return $this;
@@ -3601,7 +3601,7 @@ class TenderingTermsType
      *  Tender Preparation
      *  Curricula required, Experience required, ....
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[]
      */
     public function getTenderPreparation()
     {
@@ -3621,7 +3621,7 @@ class TenderingTermsType
      *  Tender Preparation
      *  Curricula required, Experience required, ....
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[] $tenderPreparation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderPreparation[] $tenderPreparation
      * @return self
      */
     public function setTenderPreparation(?array $tenderPreparation = null)
@@ -3643,9 +3643,9 @@ class TenderingTermsType
      *  Contract Execution Requirement
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement $contractExecutionRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement $contractExecutionRequirement
      */
-    public function addToContractExecutionRequirement(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement $contractExecutionRequirement)
+    public function addToContractExecutionRequirement(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement $contractExecutionRequirement)
     {
         $this->contractExecutionRequirement[] = $contractExecutionRequirement;
         return $this;
@@ -3703,7 +3703,7 @@ class TenderingTermsType
      *  Contract Execution Requirement
      *  Contract Execution Requirement
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[]
      */
     public function getContractExecutionRequirement()
     {
@@ -3722,7 +3722,7 @@ class TenderingTermsType
      *  Contract Execution Requirement
      *  Contract Execution Requirement
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[] $contractExecutionRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractExecutionRequirement[] $contractExecutionRequirement
      * @return self
      */
     public function setContractExecutionRequirement(?array $contractExecutionRequirement = null)
@@ -3743,7 +3743,7 @@ class TenderingTermsType
      *  Awarding Terms
      *  Awarding Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms
      */
     public function getAwardingTerms()
     {
@@ -3762,10 +3762,10 @@ class TenderingTermsType
      *  Awarding Terms
      *  Awarding Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms
      * @return self
      */
-    public function setAwardingTerms(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms = null)
+    public function setAwardingTerms(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AwardingTerms $awardingTerms = null)
     {
         $this->awardingTerms = $awardingTerms;
         return $this;
@@ -3784,7 +3784,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty
      */
     public function getAdditionalInformationParty()
     {
@@ -3804,10 +3804,10 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty
      * @return self
      */
-    public function setAdditionalInformationParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty = null)
+    public function setAdditionalInformationParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AdditionalInformationParty $additionalInformationParty = null)
     {
         $this->additionalInformationParty = $additionalInformationParty;
         return $this;
@@ -3826,7 +3826,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty
      */
     public function getDocumentProviderParty()
     {
@@ -3846,10 +3846,10 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty
      * @return self
      */
-    public function setDocumentProviderParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty = null)
+    public function setDocumentProviderParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\DocumentProviderParty $documentProviderParty = null)
     {
         $this->documentProviderParty = $documentProviderParty;
         return $this;
@@ -3868,7 +3868,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty
      */
     public function getTenderRecipientParty()
     {
@@ -3888,10 +3888,10 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty
      * @return self
      */
-    public function setTenderRecipientParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty = null)
+    public function setTenderRecipientParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderRecipientParty $tenderRecipientParty = null)
     {
         $this->tenderRecipientParty = $tenderRecipientParty;
         return $this;
@@ -3910,7 +3910,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty
      */
     public function getContractResponsibleParty()
     {
@@ -3930,10 +3930,10 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty
      * @return self
      */
-    public function setContractResponsibleParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty = null)
+    public function setContractResponsibleParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractResponsibleParty $contractResponsibleParty = null)
     {
         $this->contractResponsibleParty = $contractResponsibleParty;
         return $this;
@@ -3953,9 +3953,9 @@ class TenderingTermsType
      *  Party
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty $tenderEvaluationParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty $tenderEvaluationParty
      */
-    public function addToTenderEvaluationParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty $tenderEvaluationParty)
+    public function addToTenderEvaluationParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty $tenderEvaluationParty)
     {
         $this->tenderEvaluationParty[] = $tenderEvaluationParty;
         return $this;
@@ -4016,7 +4016,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[]
      */
     public function getTenderEvaluationParty()
     {
@@ -4036,7 +4036,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[] $tenderEvaluationParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderEvaluationParty[] $tenderEvaluationParty
      * @return self
      */
     public function setTenderEvaluationParty(?array $tenderEvaluationParty = null)
@@ -4058,7 +4058,7 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty
      */
     public function getQualificationRequestRecipientParty()
     {
@@ -4078,10 +4078,10 @@ class TenderingTermsType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty
      * @return self
      */
-    public function setQualificationRequestRecipientParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty = null)
+    public function setQualificationRequestRecipientParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\QualificationRequestRecipientParty $qualificationRequestRecipientParty = null)
     {
         $this->qualificationRequestRecipientParty = $qualificationRequestRecipientParty;
         return $this;
@@ -4100,7 +4100,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod
      */
     public function getTenderValidityPeriod()
     {
@@ -4120,10 +4120,10 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod
      * @return self
      */
-    public function setTenderValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod = null)
+    public function setTenderValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderValidityPeriod $tenderValidityPeriod = null)
     {
         $this->tenderValidityPeriod = $tenderValidityPeriod;
         return $this;
@@ -4142,7 +4142,7 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod
      */
     public function getContractAcceptancePeriod()
     {
@@ -4162,10 +4162,10 @@ class TenderingTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod
      * @return self
      */
-    public function setContractAcceptancePeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod = null)
+    public function setContractAcceptancePeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ContractAcceptancePeriod $contractAcceptancePeriod = null)
     {
         $this->contractAcceptancePeriod = $contractAcceptancePeriod;
         return $this;
@@ -4183,7 +4183,7 @@ class TenderingTermsType
      *  Appeal Terms
      *  Appeal Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms
      */
     public function getAppealTerms()
     {
@@ -4202,10 +4202,10 @@ class TenderingTermsType
      *  Appeal Terms
      *  Appeal Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms
      * @return self
      */
-    public function setAppealTerms(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms = null)
+    public function setAppealTerms(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\AppealTerms $appealTerms = null)
     {
         $this->appealTerms = $appealTerms;
         return $this;
@@ -4224,9 +4224,9 @@ class TenderingTermsType
      *  Language
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language
      */
-    public function addToLanguage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language)
+    public function addToLanguage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language)
     {
         $this->language[] = $language;
         return $this;
@@ -4284,7 +4284,7 @@ class TenderingTermsType
      *  Language
      *  Language
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[]
      */
     public function getLanguage()
     {
@@ -4303,7 +4303,7 @@ class TenderingTermsType
      *  Language
      *  Language
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
      * @return self
      */
     public function setLanguage(?array $language = null)
@@ -4325,9 +4325,9 @@ class TenderingTermsType
      *  Budget Account Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine $budgetAccountLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine $budgetAccountLine
      */
-    public function addToBudgetAccountLine(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine $budgetAccountLine)
+    public function addToBudgetAccountLine(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine $budgetAccountLine)
     {
         $this->budgetAccountLine[] = $budgetAccountLine;
         return $this;
@@ -4385,7 +4385,7 @@ class TenderingTermsType
      *  Budget Account Line
      *  Budget Account Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[]
      */
     public function getBudgetAccountLine()
     {
@@ -4404,7 +4404,7 @@ class TenderingTermsType
      *  Budget Account Line
      *  Budget Account Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[] $budgetAccountLine
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\BudgetAccountLine[] $budgetAccountLine
      * @return self
      */
     public function setBudgetAccountLine(?array $budgetAccountLine = null)
@@ -4426,7 +4426,7 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference
      */
     public function getReplacedNoticeDocumentReference()
     {
@@ -4446,10 +4446,10 @@ class TenderingTermsType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference
      * @return self
      */
-    public function setReplacedNoticeDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference = null)
+    public function setReplacedNoticeDocumentReference(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ReplacedNoticeDocumentReference $replacedNoticeDocumentReference = null)
     {
         $this->replacedNoticeDocumentReference = $replacedNoticeDocumentReference;
         return $this;
@@ -4467,7 +4467,7 @@ class TenderingTermsType
      *  Lot Distribution
      *  Lot Distribution
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution
      */
     public function getLotDistribution()
     {
@@ -4486,10 +4486,10 @@ class TenderingTermsType
      *  Lot Distribution
      *  Lot Distribution
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution
      * @return self
      */
-    public function setLotDistribution(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution = null)
+    public function setLotDistribution(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LotDistribution $lotDistribution = null)
     {
         $this->lotDistribution = $lotDistribution;
         return $this;
@@ -4507,7 +4507,7 @@ class TenderingTermsType
      *  Post Award Process
      *  Post Award Process
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess
      */
     public function getPostAwardProcess()
     {
@@ -4526,10 +4526,10 @@ class TenderingTermsType
      *  Post Award Process
      *  Post Award Process
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess
      * @return self
      */
-    public function setPostAwardProcess(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess = null)
+    public function setPostAwardProcess(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PostAwardProcess $postAwardProcess = null)
     {
         $this->postAwardProcess = $postAwardProcess;
         return $this;
@@ -4547,7 +4547,7 @@ class TenderingTermsType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList
      */
     public function getEconomicOperatorShortList()
     {
@@ -4566,10 +4566,10 @@ class TenderingTermsType
      *  Economic Operator Short List
      *  Economic Operator Short List
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList
      * @return self
      */
-    public function setEconomicOperatorShortList(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList = null)
+    public function setEconomicOperatorShortList(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\EconomicOperatorShortList $economicOperatorShortList = null)
     {
         $this->economicOperatorShortList = $economicOperatorShortList;
         return $this;
@@ -4588,9 +4588,9 @@ class TenderingTermsType
      *  Security Clearance Term
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm $securityClearanceTerm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm $securityClearanceTerm
      */
-    public function addToSecurityClearanceTerm(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm $securityClearanceTerm)
+    public function addToSecurityClearanceTerm(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm $securityClearanceTerm)
     {
         $this->securityClearanceTerm[] = $securityClearanceTerm;
         return $this;
@@ -4648,7 +4648,7 @@ class TenderingTermsType
      *  Security Clearance Term
      *  Security Clearance Term
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[]
      */
     public function getSecurityClearanceTerm()
     {
@@ -4667,7 +4667,7 @@ class TenderingTermsType
      *  Security Clearance Term
      *  Security Clearance Term
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[] $securityClearanceTerm
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityClearanceTerm[] $securityClearanceTerm
      * @return self
      */
     public function setSecurityClearanceTerm(?array $securityClearanceTerm = null)

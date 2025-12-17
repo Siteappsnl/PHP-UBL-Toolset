@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PortCallRecordType
@@ -17,7 +17,7 @@ class PortCallRecordType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class PortCallRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class PortCallRecordType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode
      */
     private $securityLevelCode = null;
 
@@ -59,7 +59,7 @@ class PortCallRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[] $securityMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[] $securityMeasure
      */
     private $securityMeasure = [
         
@@ -76,7 +76,7 @@ class PortCallRecordType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation
      */
     private $portFacilityLocation = null;
 
@@ -90,7 +90,7 @@ class PortCallRecordType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -100,9 +100,9 @@ class PortCallRecordType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -139,7 +139,7 @@ class PortCallRecordType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -151,7 +151,7 @@ class PortCallRecordType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -172,7 +172,7 @@ class PortCallRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -191,10 +191,10 @@ class PortCallRecordType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -212,7 +212,7 @@ class PortCallRecordType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode
      */
     public function getSecurityLevelCode()
     {
@@ -231,10 +231,10 @@ class PortCallRecordType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode
      * @return self
      */
-    public function setSecurityLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode = null)
+    public function setSecurityLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SecurityLevelCode $securityLevelCode = null)
     {
         $this->securityLevelCode = $securityLevelCode;
         return $this;
@@ -253,9 +253,9 @@ class PortCallRecordType
      *  Security Measure
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure $securityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure $securityMeasure
      */
-    public function addToSecurityMeasure(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure $securityMeasure)
+    public function addToSecurityMeasure(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure $securityMeasure)
     {
         $this->securityMeasure[] = $securityMeasure;
         return $this;
@@ -313,7 +313,7 @@ class PortCallRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[]
      */
     public function getSecurityMeasure()
     {
@@ -332,7 +332,7 @@ class PortCallRecordType
      *  Security Measure
      *  Security Measure
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[] $securityMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SecurityMeasure[] $securityMeasure
      * @return self
      */
     public function setSecurityMeasure(?array $securityMeasure = null)
@@ -354,7 +354,7 @@ class PortCallRecordType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation
      */
     public function getPortFacilityLocation()
     {
@@ -374,10 +374,10 @@ class PortCallRecordType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation
      * @return self
      */
-    public function setPortFacilityLocation(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation = null)
+    public function setPortFacilityLocation(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PortFacilityLocation $portFacilityLocation = null)
     {
         $this->portFacilityLocation = $portFacilityLocation;
         return $this;
@@ -395,7 +395,7 @@ class PortCallRecordType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -414,10 +414,10 @@ class PortCallRecordType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;

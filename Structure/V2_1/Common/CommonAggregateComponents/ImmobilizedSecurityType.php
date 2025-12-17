@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ImmobilizedSecurityType
@@ -23,7 +23,7 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID
      */
     private $immobilizationCertificateID = null;
 
@@ -37,7 +37,7 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID
      */
     private $securityID = null;
 
@@ -65,7 +65,7 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount
      */
     private $faceValueAmount = null;
 
@@ -79,7 +79,7 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount
      */
     private $marketValueAmount = null;
 
@@ -93,7 +93,7 @@ class ImmobilizedSecurityType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity
      */
     private $sharesNumberQuantity = null;
 
@@ -108,7 +108,7 @@ class ImmobilizedSecurityType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -124,7 +124,7 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID
      */
     public function getImmobilizationCertificateID()
     {
@@ -143,10 +143,10 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID
      * @return self
      */
-    public function setImmobilizationCertificateID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID = null)
+    public function setImmobilizationCertificateID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ImmobilizationCertificateID $immobilizationCertificateID = null)
     {
         $this->immobilizationCertificateID = $immobilizationCertificateID;
         return $this;
@@ -164,7 +164,7 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID
      */
     public function getSecurityID()
     {
@@ -183,10 +183,10 @@ class ImmobilizedSecurityType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID
      * @return self
      */
-    public function setSecurityID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID = null)
+    public function setSecurityID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SecurityID $securityID = null)
     {
         $this->securityID = $securityID;
         return $this;
@@ -244,7 +244,7 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount
      */
     public function getFaceValueAmount()
     {
@@ -263,10 +263,10 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount
      * @return self
      */
-    public function setFaceValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount = null)
+    public function setFaceValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FaceValueAmount $faceValueAmount = null)
     {
         $this->faceValueAmount = $faceValueAmount;
         return $this;
@@ -284,7 +284,7 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount
      */
     public function getMarketValueAmount()
     {
@@ -303,10 +303,10 @@ class ImmobilizedSecurityType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount
      * @return self
      */
-    public function setMarketValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount = null)
+    public function setMarketValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarketValueAmount $marketValueAmount = null)
     {
         $this->marketValueAmount = $marketValueAmount;
         return $this;
@@ -324,7 +324,7 @@ class ImmobilizedSecurityType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity
      */
     public function getSharesNumberQuantity()
     {
@@ -343,10 +343,10 @@ class ImmobilizedSecurityType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity
      * @return self
      */
-    public function setSharesNumberQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity = null)
+    public function setSharesNumberQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SharesNumberQuantity $sharesNumberQuantity = null)
     {
         $this->sharesNumberQuantity = $sharesNumberQuantity;
         return $this;
@@ -365,7 +365,7 @@ class ImmobilizedSecurityType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -385,10 +385,10 @@ class ImmobilizedSecurityType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;

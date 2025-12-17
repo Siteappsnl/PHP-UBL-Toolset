@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing CRLValuesType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class CRLValuesType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedCRLValue
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedCRLValue
      */
     private $encapsulatedCRLValue = [
         
@@ -21,9 +21,9 @@ class CRLValuesType
      * Adds as encapsulatedCRLValue
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue
      */
-    public function addToEncapsulatedCRLValue(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue)
+    public function addToEncapsulatedCRLValue(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $encapsulatedCRLValue)
     {
         $this->encapsulatedCRLValue[] = $encapsulatedCRLValue;
         return $this;
@@ -54,7 +54,7 @@ class CRLValuesType
     /**
      * Gets as encapsulatedCRLValue
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getEncapsulatedCRLValue()
     {
@@ -64,7 +64,7 @@ class CRLValuesType
     /**
      * Sets a new encapsulatedCRLValue
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedCRLValue
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $encapsulatedCRLValue
      * @return self
      */
     public function setEncapsulatedCRLValue(array $encapsulatedCRLValue)

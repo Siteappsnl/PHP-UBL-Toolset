@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PaymentMeansType
@@ -16,7 +16,7 @@ class PaymentMeansType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -45,7 +45,7 @@ class PaymentMeansType
      *  Payment Means
      *  Payment Means_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode
      */
     private $paymentMeansCode = null;
 
@@ -73,7 +73,7 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode
      */
     private $paymentChannelCode = null;
 
@@ -87,7 +87,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID
      */
     private $instructionID = null;
 
@@ -102,7 +102,7 @@ class PaymentMeansType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[] $instructionNote
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[] $instructionNote
      */
     private $instructionNote = [
         
@@ -118,7 +118,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[] $paymentID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[] $paymentID
      */
     private $paymentID = [
         
@@ -134,7 +134,7 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode
      */
     private $chargeBearerCode = null;
 
@@ -149,7 +149,7 @@ class PaymentMeansType
      *  Code. Type
      *  SEPA, SDVA, URGP, SVDE
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode
      */
     private $serviceLevelCode = null;
 
@@ -163,7 +163,7 @@ class PaymentMeansType
      *  Card Account
      *  Card Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[] $cardAccount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[] $cardAccount
      */
     private $cardAccount = [
         
@@ -180,7 +180,7 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
      */
     private $payerFinancialAccount = null;
 
@@ -195,7 +195,7 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount
      */
     private $payeeFinancialAccount = null;
 
@@ -209,7 +209,7 @@ class PaymentMeansType
      *  Credit Account
      *  Credit Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount
      */
     private $creditAccount = null;
 
@@ -223,7 +223,7 @@ class PaymentMeansType
      *  Payment Mandate
      *  Payment Mandate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate
      */
     private $paymentMandate = null;
 
@@ -237,7 +237,7 @@ class PaymentMeansType
      *  Trade Financing
      *  Trade Financing
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing
      */
     private $tradeFinancing = null;
 
@@ -252,7 +252,7 @@ class PaymentMeansType
      *  Document Distribution
      *  Document Distribution
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[] $remittanceDocumentDistribution
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[] $remittanceDocumentDistribution
      */
     private $remittanceDocumentDistribution = [
         
@@ -264,9 +264,9 @@ class PaymentMeansType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -303,7 +303,7 @@ class PaymentMeansType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -315,7 +315,7 @@ class PaymentMeansType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -336,7 +336,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -355,10 +355,10 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -377,7 +377,7 @@ class PaymentMeansType
      *  Payment Means
      *  Payment Means_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode
      */
     public function getPaymentMeansCode()
     {
@@ -397,10 +397,10 @@ class PaymentMeansType
      *  Payment Means
      *  Payment Means_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode
      * @return self
      */
-    public function setPaymentMeansCode(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode)
+    public function setPaymentMeansCode(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentMeansCode $paymentMeansCode)
     {
         $this->paymentMeansCode = $paymentMeansCode;
         return $this;
@@ -458,7 +458,7 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode
      */
     public function getPaymentChannelCode()
     {
@@ -477,10 +477,10 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode
      * @return self
      */
-    public function setPaymentChannelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode = null)
+    public function setPaymentChannelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentChannelCode $paymentChannelCode = null)
     {
         $this->paymentChannelCode = $paymentChannelCode;
         return $this;
@@ -498,7 +498,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID
      */
     public function getInstructionID()
     {
@@ -517,10 +517,10 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID
      * @return self
      */
-    public function setInstructionID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID = null)
+    public function setInstructionID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionID $instructionID = null)
     {
         $this->instructionID = $instructionID;
         return $this;
@@ -540,9 +540,9 @@ class PaymentMeansType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote $instructionNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote $instructionNote
      */
-    public function addToInstructionNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote $instructionNote)
+    public function addToInstructionNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote $instructionNote)
     {
         $this->instructionNote[] = $instructionNote;
         return $this;
@@ -603,7 +603,7 @@ class PaymentMeansType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[]
      */
     public function getInstructionNote()
     {
@@ -623,7 +623,7 @@ class PaymentMeansType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[] $instructionNote
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\InstructionNote[] $instructionNote
      * @return self
      */
     public function setInstructionNote(?array $instructionNote = null)
@@ -645,9 +645,9 @@ class PaymentMeansType
      *  Identifier. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID $paymentID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID $paymentID
      */
-    public function addToPaymentID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID $paymentID)
+    public function addToPaymentID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID $paymentID)
     {
         $this->paymentID[] = $paymentID;
         return $this;
@@ -705,7 +705,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[]
      */
     public function getPaymentID()
     {
@@ -724,7 +724,7 @@ class PaymentMeansType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[] $paymentID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PaymentID[] $paymentID
      * @return self
      */
     public function setPaymentID(?array $paymentID = null)
@@ -745,7 +745,7 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode
      */
     public function getChargeBearerCode()
     {
@@ -764,10 +764,10 @@ class PaymentMeansType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode
      * @return self
      */
-    public function setChargeBearerCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode = null)
+    public function setChargeBearerCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ChargeBearerCode $chargeBearerCode = null)
     {
         $this->chargeBearerCode = $chargeBearerCode;
         return $this;
@@ -786,7 +786,7 @@ class PaymentMeansType
      *  Code. Type
      *  SEPA, SDVA, URGP, SVDE
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode
      */
     public function getServiceLevelCode()
     {
@@ -806,10 +806,10 @@ class PaymentMeansType
      *  Code. Type
      *  SEPA, SDVA, URGP, SVDE
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode
      * @return self
      */
-    public function setServiceLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode = null)
+    public function setServiceLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ServiceLevelCode $serviceLevelCode = null)
     {
         $this->serviceLevelCode = $serviceLevelCode;
         return $this;
@@ -828,9 +828,9 @@ class PaymentMeansType
      *  Card Account
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount $cardAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount $cardAccount
      */
-    public function addToCardAccount(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount $cardAccount)
+    public function addToCardAccount(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount $cardAccount)
     {
         $this->cardAccount[] = $cardAccount;
         return $this;
@@ -888,7 +888,7 @@ class PaymentMeansType
      *  Card Account
      *  Card Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[]
      */
     public function getCardAccount()
     {
@@ -907,7 +907,7 @@ class PaymentMeansType
      *  Card Account
      *  Card Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[] $cardAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CardAccount[] $cardAccount
      * @return self
      */
     public function setCardAccount(?array $cardAccount = null)
@@ -929,7 +929,7 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount
      */
     public function getPayerFinancialAccount()
     {
@@ -949,10 +949,10 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
      * @return self
      */
-    public function setPayerFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount = null)
+    public function setPayerFinancialAccount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount = null)
     {
         $this->payerFinancialAccount = $payerFinancialAccount;
         return $this;
@@ -971,7 +971,7 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount
      */
     public function getPayeeFinancialAccount()
     {
@@ -991,10 +991,10 @@ class PaymentMeansType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount
      * @return self
      */
-    public function setPayeeFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount = null)
+    public function setPayeeFinancialAccount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayeeFinancialAccount $payeeFinancialAccount = null)
     {
         $this->payeeFinancialAccount = $payeeFinancialAccount;
         return $this;
@@ -1012,7 +1012,7 @@ class PaymentMeansType
      *  Credit Account
      *  Credit Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount
      */
     public function getCreditAccount()
     {
@@ -1031,10 +1031,10 @@ class PaymentMeansType
      *  Credit Account
      *  Credit Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount
      * @return self
      */
-    public function setCreditAccount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount = null)
+    public function setCreditAccount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CreditAccount $creditAccount = null)
     {
         $this->creditAccount = $creditAccount;
         return $this;
@@ -1052,7 +1052,7 @@ class PaymentMeansType
      *  Payment Mandate
      *  Payment Mandate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate
      */
     public function getPaymentMandate()
     {
@@ -1071,10 +1071,10 @@ class PaymentMeansType
      *  Payment Mandate
      *  Payment Mandate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate
      * @return self
      */
-    public function setPaymentMandate(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate = null)
+    public function setPaymentMandate(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentMandate $paymentMandate = null)
     {
         $this->paymentMandate = $paymentMandate;
         return $this;
@@ -1092,7 +1092,7 @@ class PaymentMeansType
      *  Trade Financing
      *  Trade Financing
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing
      */
     public function getTradeFinancing()
     {
@@ -1111,10 +1111,10 @@ class PaymentMeansType
      *  Trade Financing
      *  Trade Financing
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing
      * @return self
      */
-    public function setTradeFinancing(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing = null)
+    public function setTradeFinancing(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TradeFinancing $tradeFinancing = null)
     {
         $this->tradeFinancing = $tradeFinancing;
         return $this;
@@ -1134,9 +1134,9 @@ class PaymentMeansType
      *  Document Distribution
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution $remittanceDocumentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution $remittanceDocumentDistribution
      */
-    public function addToRemittanceDocumentDistribution(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution $remittanceDocumentDistribution)
+    public function addToRemittanceDocumentDistribution(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution $remittanceDocumentDistribution)
     {
         $this->remittanceDocumentDistribution[] = $remittanceDocumentDistribution;
         return $this;
@@ -1197,7 +1197,7 @@ class PaymentMeansType
      *  Document Distribution
      *  Document Distribution
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[]
      */
     public function getRemittanceDocumentDistribution()
     {
@@ -1217,7 +1217,7 @@ class PaymentMeansType
      *  Document Distribution
      *  Document Distribution
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[] $remittanceDocumentDistribution
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RemittanceDocumentDistribution[] $remittanceDocumentDistribution
      * @return self
      */
     public function setRemittanceDocumentDistribution(?array $remittanceDocumentDistribution = null)

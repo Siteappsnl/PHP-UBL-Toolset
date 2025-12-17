@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing LegislationType
@@ -16,7 +16,7 @@ class LegislationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[] $title
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[] $title
      */
     private $title = [
         
@@ -60,7 +60,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -76,7 +76,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[] $jurisdictionLevel
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[] $jurisdictionLevel
      */
     private $jurisdictionLevel = [
         
@@ -92,7 +92,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[] $article
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[] $article
      */
     private $article = [
         
@@ -108,7 +108,7 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[] $uRI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[] $uRI
      */
     private $uRI = [
         
@@ -124,7 +124,7 @@ class LegislationType
      *  Language
      *  Language
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
      */
     private $language = [
         
@@ -141,7 +141,7 @@ class LegislationType
      *  Address
      *  Address
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      */
     private $jurisdictionRegionAddress = [
         
@@ -153,9 +153,9 @@ class LegislationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -192,7 +192,7 @@ class LegislationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -204,7 +204,7 @@ class LegislationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -225,7 +225,7 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -244,10 +244,10 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -266,9 +266,9 @@ class LegislationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title $title
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title $title
      */
-    public function addToTitle(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title $title)
+    public function addToTitle(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title $title)
     {
         $this->title[] = $title;
         return $this;
@@ -326,7 +326,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[]
      */
     public function getTitle()
     {
@@ -345,7 +345,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[] $title
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Title[] $title
      * @return self
      */
     public function setTitle(?array $title = null)
@@ -367,9 +367,9 @@ class LegislationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -427,7 +427,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -446,7 +446,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -468,9 +468,9 @@ class LegislationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel $jurisdictionLevel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel $jurisdictionLevel
      */
-    public function addToJurisdictionLevel(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel $jurisdictionLevel)
+    public function addToJurisdictionLevel(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel $jurisdictionLevel)
     {
         $this->jurisdictionLevel[] = $jurisdictionLevel;
         return $this;
@@ -528,7 +528,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[]
      */
     public function getJurisdictionLevel()
     {
@@ -547,7 +547,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[] $jurisdictionLevel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\JurisdictionLevel[] $jurisdictionLevel
      * @return self
      */
     public function setJurisdictionLevel(?array $jurisdictionLevel = null)
@@ -569,9 +569,9 @@ class LegislationType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article $article
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article $article
      */
-    public function addToArticle(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article $article)
+    public function addToArticle(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article $article)
     {
         $this->article[] = $article;
         return $this;
@@ -629,7 +629,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[]
      */
     public function getArticle()
     {
@@ -648,7 +648,7 @@ class LegislationType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[] $article
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Article[] $article
      * @return self
      */
     public function setArticle(?array $article = null)
@@ -670,9 +670,9 @@ class LegislationType
      *  Identifier. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI
      */
-    public function addToURI(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
+    public function addToURI(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI $uRI)
     {
         $this->uRI[] = $uRI;
         return $this;
@@ -730,7 +730,7 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[]
      */
     public function getURI()
     {
@@ -749,7 +749,7 @@ class LegislationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[] $uRI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\URI[] $uRI
      * @return self
      */
     public function setURI(?array $uRI = null)
@@ -771,9 +771,9 @@ class LegislationType
      *  Language
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language
      */
-    public function addToLanguage(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language)
+    public function addToLanguage(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language $language)
     {
         $this->language[] = $language;
         return $this;
@@ -831,7 +831,7 @@ class LegislationType
      *  Language
      *  Language
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[]
      */
     public function getLanguage()
     {
@@ -850,7 +850,7 @@ class LegislationType
      *  Language
      *  Language
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Language[] $language
      * @return self
      */
     public function setLanguage(?array $language = null)
@@ -873,9 +873,9 @@ class LegislationType
      *  Address
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
      */
-    public function addToJurisdictionRegionAddress(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
+    public function addToJurisdictionRegionAddress(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
     {
         $this->jurisdictionRegionAddress[] = $jurisdictionRegionAddress;
         return $this;
@@ -936,7 +936,7 @@ class LegislationType
      *  Address
      *  Address
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
      */
     public function getJurisdictionRegionAddress()
     {
@@ -956,7 +956,7 @@ class LegislationType
      *  Address
      *  Address
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      * @return self
      */
     public function setJurisdictionRegionAddress(?array $jurisdictionRegionAddress = null)

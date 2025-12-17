@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing EventCommentType
@@ -23,7 +23,7 @@ class EventCommentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
      */
     private $comment = null;
 
@@ -67,7 +67,7 @@ class EventCommentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment
      */
     public function getComment()
     {
@@ -86,10 +86,10 @@ class EventCommentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment
      * @return self
      */
-    public function setComment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment)
+    public function setComment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Comment $comment)
     {
         $this->comment = $comment;
         return $this;

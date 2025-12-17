@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing GoodsProcessingType
@@ -16,7 +16,7 @@ class GoodsProcessingType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class GoodsProcessingType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class GoodsProcessingType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      */
     private $typeCode = null;
 
@@ -58,7 +58,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,7 +74,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -90,7 +90,7 @@ class GoodsProcessingType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -105,7 +105,7 @@ class GoodsProcessingType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty
      */
     private $processingParty = null;
 
@@ -119,7 +119,7 @@ class GoodsProcessingType
      *  Criterion Item
      *  Criterion Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
      */
     private $criterionItem = [
         
@@ -136,7 +136,7 @@ class GoodsProcessingType
      *  Goods Processing
      *  Goods Processing
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[] $subGoodsProcessing
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[] $subGoodsProcessing
      */
     private $subGoodsProcessing = [
         
@@ -148,9 +148,9 @@ class GoodsProcessingType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -187,7 +187,7 @@ class GoodsProcessingType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -199,7 +199,7 @@ class GoodsProcessingType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -220,7 +220,7 @@ class GoodsProcessingType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -239,10 +239,10 @@ class GoodsProcessingType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -260,7 +260,7 @@ class GoodsProcessingType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode
      */
     public function getTypeCode()
     {
@@ -279,10 +279,10 @@ class GoodsProcessingType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode
      * @return self
      */
-    public function setTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
+    public function setTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\TypeCode $typeCode = null)
     {
         $this->typeCode = $typeCode;
         return $this;
@@ -301,9 +301,9 @@ class GoodsProcessingType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -361,7 +361,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -380,7 +380,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -402,9 +402,9 @@ class GoodsProcessingType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -462,7 +462,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -481,7 +481,7 @@ class GoodsProcessingType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -502,7 +502,7 @@ class GoodsProcessingType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -521,10 +521,10 @@ class GoodsProcessingType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
+    public function setPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period = null)
     {
         $this->period = $period;
         return $this;
@@ -543,7 +543,7 @@ class GoodsProcessingType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty
      */
     public function getProcessingParty()
     {
@@ -563,10 +563,10 @@ class GoodsProcessingType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty
      * @return self
      */
-    public function setProcessingParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty = null)
+    public function setProcessingParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ProcessingParty $processingParty = null)
     {
         $this->processingParty = $processingParty;
         return $this;
@@ -585,9 +585,9 @@ class GoodsProcessingType
      *  Criterion Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem
      */
-    public function addToCriterionItem(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem)
+    public function addToCriterionItem(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem $criterionItem)
     {
         $this->criterionItem[] = $criterionItem;
         return $this;
@@ -645,7 +645,7 @@ class GoodsProcessingType
      *  Criterion Item
      *  Criterion Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[]
      */
     public function getCriterionItem()
     {
@@ -664,7 +664,7 @@ class GoodsProcessingType
      *  Criterion Item
      *  Criterion Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CriterionItem[] $criterionItem
      * @return self
      */
     public function setCriterionItem(?array $criterionItem = null)
@@ -687,9 +687,9 @@ class GoodsProcessingType
      *  Goods Processing
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing $subGoodsProcessing
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing $subGoodsProcessing
      */
-    public function addToSubGoodsProcessing(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing $subGoodsProcessing)
+    public function addToSubGoodsProcessing(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing $subGoodsProcessing)
     {
         $this->subGoodsProcessing[] = $subGoodsProcessing;
         return $this;
@@ -750,7 +750,7 @@ class GoodsProcessingType
      *  Goods Processing
      *  Goods Processing
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[]
      */
     public function getSubGoodsProcessing()
     {
@@ -770,7 +770,7 @@ class GoodsProcessingType
      *  Goods Processing
      *  Goods Processing
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[] $subGoodsProcessing
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubGoodsProcessing[] $subGoodsProcessing
      * @return self
      */
     public function setSubGoodsProcessing(?array $subGoodsProcessing = null)

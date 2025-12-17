@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CreditAccountType
@@ -24,7 +24,7 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID
      */
     private $accountID = null;
 
@@ -41,7 +41,7 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID
      */
     public function getAccountID()
     {
@@ -61,10 +61,10 @@ class CreditAccountType
      *  Identifier. Type
      *  Customer Code 29
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID
      * @return self
      */
-    public function setAccountID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID)
+    public function setAccountID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AccountID $accountID)
     {
         $this->accountID = $accountID;
         return $this;

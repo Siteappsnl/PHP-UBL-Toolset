@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ExceptionCriteriaLineType
@@ -23,7 +23,7 @@ class ExceptionCriteriaLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class ExceptionCriteriaLineType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -53,7 +53,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode
      */
     private $thresholdValueComparisonCode = null;
 
@@ -68,7 +68,7 @@ class ExceptionCriteriaLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
      */
     private $thresholdQuantity = null;
 
@@ -82,7 +82,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
      */
     private $exceptionStatusCode = null;
 
@@ -97,7 +97,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
      */
     private $collaborationPriorityCode = null;
 
@@ -112,7 +112,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode
      */
     private $exceptionResolutionCode = null;
 
@@ -126,7 +126,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      */
     private $supplyChainActivityTypeCode = null;
 
@@ -140,7 +140,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      */
     private $performanceMetricTypeCode = null;
 
@@ -155,7 +155,7 @@ class ExceptionCriteriaLineType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
      */
     private $effectivePeriod = null;
 
@@ -170,7 +170,7 @@ class ExceptionCriteriaLineType
      *  Item
      *  Item
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[] $supplyItem
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[] $supplyItem
      */
     private $supplyItem = [
         
@@ -186,7 +186,7 @@ class ExceptionCriteriaLineType
      *  Forecast Exception Criterion Line
      *  Forecast Exception Criterion Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine
      */
     private $forecastExceptionCriterionLine = null;
 
@@ -202,7 +202,7 @@ class ExceptionCriteriaLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -221,10 +221,10 @@ class ExceptionCriteriaLineType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -243,9 +243,9 @@ class ExceptionCriteriaLineType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -303,7 +303,7 @@ class ExceptionCriteriaLineType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -322,7 +322,7 @@ class ExceptionCriteriaLineType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -343,7 +343,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode
      */
     public function getThresholdValueComparisonCode()
     {
@@ -362,10 +362,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode
      * @return self
      */
-    public function setThresholdValueComparisonCode(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode)
+    public function setThresholdValueComparisonCode(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdValueComparisonCode $thresholdValueComparisonCode)
     {
         $this->thresholdValueComparisonCode = $thresholdValueComparisonCode;
         return $this;
@@ -384,7 +384,7 @@ class ExceptionCriteriaLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity
      */
     public function getThresholdQuantity()
     {
@@ -404,10 +404,10 @@ class ExceptionCriteriaLineType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity
      * @return self
      */
-    public function setThresholdQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity)
+    public function setThresholdQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ThresholdQuantity $thresholdQuantity)
     {
         $this->thresholdQuantity = $thresholdQuantity;
         return $this;
@@ -425,7 +425,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode
      */
     public function getExceptionStatusCode()
     {
@@ -444,10 +444,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode
      * @return self
      */
-    public function setExceptionStatusCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode = null)
+    public function setExceptionStatusCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionStatusCode $exceptionStatusCode = null)
     {
         $this->exceptionStatusCode = $exceptionStatusCode;
         return $this;
@@ -466,7 +466,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode
      */
     public function getCollaborationPriorityCode()
     {
@@ -486,10 +486,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode
      * @return self
      */
-    public function setCollaborationPriorityCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode = null)
+    public function setCollaborationPriorityCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CollaborationPriorityCode $collaborationPriorityCode = null)
     {
         $this->collaborationPriorityCode = $collaborationPriorityCode;
         return $this;
@@ -508,7 +508,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode
      */
     public function getExceptionResolutionCode()
     {
@@ -528,10 +528,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode
      * @return self
      */
-    public function setExceptionResolutionCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode = null)
+    public function setExceptionResolutionCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ExceptionResolutionCode $exceptionResolutionCode = null)
     {
         $this->exceptionResolutionCode = $exceptionResolutionCode;
         return $this;
@@ -549,7 +549,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode
      */
     public function getSupplyChainActivityTypeCode()
     {
@@ -568,10 +568,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode
      * @return self
      */
-    public function setSupplyChainActivityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
+    public function setSupplyChainActivityTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SupplyChainActivityTypeCode $supplyChainActivityTypeCode = null)
     {
         $this->supplyChainActivityTypeCode = $supplyChainActivityTypeCode;
         return $this;
@@ -589,7 +589,7 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode
      */
     public function getPerformanceMetricTypeCode()
     {
@@ -608,10 +608,10 @@ class ExceptionCriteriaLineType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode
      * @return self
      */
-    public function setPerformanceMetricTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
+    public function setPerformanceMetricTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformanceMetricTypeCode $performanceMetricTypeCode = null)
     {
         $this->performanceMetricTypeCode = $performanceMetricTypeCode;
         return $this;
@@ -630,7 +630,7 @@ class ExceptionCriteriaLineType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod
      */
     public function getEffectivePeriod()
     {
@@ -650,10 +650,10 @@ class ExceptionCriteriaLineType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod
      * @return self
      */
-    public function setEffectivePeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod = null)
+    public function setEffectivePeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EffectivePeriod $effectivePeriod = null)
     {
         $this->effectivePeriod = $effectivePeriod;
         return $this;
@@ -673,9 +673,9 @@ class ExceptionCriteriaLineType
      *  Item
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem
      */
-    public function addToSupplyItem(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem)
+    public function addToSupplyItem(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem $supplyItem)
     {
         $this->supplyItem[] = $supplyItem;
         return $this;
@@ -736,7 +736,7 @@ class ExceptionCriteriaLineType
      *  Item
      *  Item
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[]
      */
     public function getSupplyItem()
     {
@@ -756,7 +756,7 @@ class ExceptionCriteriaLineType
      *  Item
      *  Item
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[] $supplyItem
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SupplyItem[] $supplyItem
      * @return self
      */
     public function setSupplyItem(array $supplyItem)
@@ -777,7 +777,7 @@ class ExceptionCriteriaLineType
      *  Forecast Exception Criterion Line
      *  Forecast Exception Criterion Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine
      */
     public function getForecastExceptionCriterionLine()
     {
@@ -796,10 +796,10 @@ class ExceptionCriteriaLineType
      *  Forecast Exception Criterion Line
      *  Forecast Exception Criterion Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine
      * @return self
      */
-    public function setForecastExceptionCriterionLine(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine = null)
+    public function setForecastExceptionCriterionLine(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ForecastExceptionCriterionLine $forecastExceptionCriterionLine = null)
     {
         $this->forecastExceptionCriterionLine = $forecastExceptionCriterionLine;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ResponseType
@@ -16,7 +16,7 @@ class ResponseType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID
      */
     private $referenceID = null;
 
@@ -44,7 +44,7 @@ class ResponseType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
      */
     private $responseCode = null;
 
@@ -58,7 +58,7 @@ class ResponseType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -102,7 +102,7 @@ class ResponseType
      *  Status
      *  Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
      */
     private $status = [
         
@@ -114,9 +114,9 @@ class ResponseType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -153,7 +153,7 @@ class ResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -165,7 +165,7 @@ class ResponseType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -186,7 +186,7 @@ class ResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID
      */
     public function getReferenceID()
     {
@@ -205,10 +205,10 @@ class ResponseType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID
      * @return self
      */
-    public function setReferenceID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID = null)
+    public function setReferenceID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ReferenceID $referenceID = null)
     {
         $this->referenceID = $referenceID;
         return $this;
@@ -226,7 +226,7 @@ class ResponseType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode
      */
     public function getResponseCode()
     {
@@ -245,10 +245,10 @@ class ResponseType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
      * @return self
      */
-    public function setResponseCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode = null)
+    public function setResponseCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode = null)
     {
         $this->responseCode = $responseCode;
         return $this;
@@ -267,9 +267,9 @@ class ResponseType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -327,7 +327,7 @@ class ResponseType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -346,7 +346,7 @@ class ResponseType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -448,9 +448,9 @@ class ResponseType
      *  Status
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status
      */
-    public function addToStatus(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status)
+    public function addToStatus(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status $status)
     {
         $this->status[] = $status;
         return $this;
@@ -508,7 +508,7 @@ class ResponseType
      *  Status
      *  Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[]
      */
     public function getStatus()
     {
@@ -527,7 +527,7 @@ class ResponseType
      *  Status
      *  Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Status[] $status
      * @return self
      */
     public function setStatus(?array $status = null)

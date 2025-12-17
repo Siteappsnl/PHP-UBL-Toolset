@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ContractingActivityType
@@ -23,7 +23,7 @@ class ContractingActivityType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode
      */
     private $activityTypeCode = null;
 
@@ -37,7 +37,7 @@ class ContractingActivityType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType
      */
     private $activityType = null;
 
@@ -53,7 +53,7 @@ class ContractingActivityType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode
      */
     public function getActivityTypeCode()
     {
@@ -72,10 +72,10 @@ class ContractingActivityType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode
      * @return self
      */
-    public function setActivityTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode = null)
+    public function setActivityTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityTypeCode $activityTypeCode = null)
     {
         $this->activityTypeCode = $activityTypeCode;
         return $this;
@@ -93,7 +93,7 @@ class ContractingActivityType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType
      */
     public function getActivityType()
     {
@@ -112,10 +112,10 @@ class ContractingActivityType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType
      * @return self
      */
-    public function setActivityType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType = null)
+    public function setActivityType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ActivityType $activityType = null)
     {
         $this->activityType = $activityType;
         return $this;

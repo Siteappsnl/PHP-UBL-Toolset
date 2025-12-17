@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing CertIDListType
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class CertIDListType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $cert
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $cert
      */
     private $cert = [
         
@@ -21,9 +21,9 @@ class CertIDListType
      * Adds as cert
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert
      */
-    public function addToCert(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert)
+    public function addToCert(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType $cert)
     {
         $this->cert[] = $cert;
         return $this;
@@ -54,7 +54,7 @@ class CertIDListType
     /**
      * Gets as cert
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[]
      */
     public function getCert()
     {
@@ -64,7 +64,7 @@ class CertIDListType
     /**
      * Sets a new cert
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $cert
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\CertIDType[] $cert
      * @return self
      */
     public function setCert(array $cert)

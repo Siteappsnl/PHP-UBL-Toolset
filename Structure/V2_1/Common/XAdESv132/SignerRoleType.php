@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132;
 
 /**
  * Class representing SignerRoleType
@@ -11,12 +11,12 @@ namespace ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132;
 class SignerRoleType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRoles
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRoles
      */
     private $claimedRoles = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRoles
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRoles
      */
     private $certifiedRoles = null;
 
@@ -24,9 +24,9 @@ class SignerRoleType
      * Adds as claimedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole
      */
-    public function addToClaimedRoles(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole)
+    public function addToClaimedRoles(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType $claimedRole)
     {
         $this->claimedRoles[] = $claimedRole;
         return $this;
@@ -57,7 +57,7 @@ class SignerRoleType
     /**
      * Gets as claimedRoles
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[]
      */
     public function getClaimedRoles()
     {
@@ -67,7 +67,7 @@ class SignerRoleType
     /**
      * Sets a new claimedRoles
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRoles
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\AnyType[] $claimedRoles
      * @return self
      */
     public function setClaimedRoles(?array $claimedRoles = null)
@@ -80,9 +80,9 @@ class SignerRoleType
      * Adds as certifiedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole
      */
-    public function addToCertifiedRoles(\ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole)
+    public function addToCertifiedRoles(\Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType $certifiedRole)
     {
         $this->certifiedRoles[] = $certifiedRole;
         return $this;
@@ -113,7 +113,7 @@ class SignerRoleType
     /**
      * Gets as certifiedRoles
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[]
      */
     public function getCertifiedRoles()
     {
@@ -123,7 +123,7 @@ class SignerRoleType
     /**
      * Sets a new certifiedRoles
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRoles
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\XAdESv132\EncapsulatedPKIDataType[] $certifiedRoles
      * @return self
      */
     public function setCertifiedRoles(?array $certifiedRoles = null)

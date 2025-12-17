@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing PaymentTermsType
@@ -23,7 +23,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -37,7 +37,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[] $paymentMeansID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[] $paymentMeansID
      */
     private $paymentMeansID = [
         
@@ -53,7 +53,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID
      */
     private $prepaidPaymentReferenceID = null;
 
@@ -67,7 +67,7 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -84,7 +84,7 @@ class PaymentTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode
      */
     private $referenceEventCode = null;
 
@@ -99,7 +99,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent
      */
     private $settlementDiscountPercent = null;
 
@@ -114,7 +114,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
      */
     private $penaltySurchargePercent = null;
 
@@ -128,7 +128,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent
      */
     private $paymentPercent = null;
 
@@ -142,7 +142,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -157,7 +157,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount
      */
     private $settlementDiscountAmount = null;
 
@@ -172,7 +172,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount
      */
     private $penaltyAmount = null;
 
@@ -186,7 +186,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI
      */
     private $paymentTermsDetailsURI = null;
 
@@ -229,7 +229,7 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
      */
     private $invoicingPartyReference = null;
 
@@ -244,7 +244,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod
      */
     private $settlementPeriod = null;
 
@@ -259,7 +259,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod
      */
     private $penaltyPeriod = null;
 
@@ -273,7 +273,7 @@ class PaymentTermsType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      */
     private $exchangeRate = null;
 
@@ -288,7 +288,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -304,7 +304,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -323,10 +323,10 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -345,9 +345,9 @@ class PaymentTermsType
      *  Identifier. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID $paymentMeansID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID $paymentMeansID
      */
-    public function addToPaymentMeansID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID $paymentMeansID)
+    public function addToPaymentMeansID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID $paymentMeansID)
     {
         $this->paymentMeansID[] = $paymentMeansID;
         return $this;
@@ -405,7 +405,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[]
      */
     public function getPaymentMeansID()
     {
@@ -424,7 +424,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[] $paymentMeansID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentMeansID[] $paymentMeansID
      * @return self
      */
     public function setPaymentMeansID(?array $paymentMeansID = null)
@@ -445,7 +445,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID
      */
     public function getPrepaidPaymentReferenceID()
     {
@@ -464,10 +464,10 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID
      * @return self
      */
-    public function setPrepaidPaymentReferenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID = null)
+    public function setPrepaidPaymentReferenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrepaidPaymentReferenceID $prepaidPaymentReferenceID = null)
     {
         $this->prepaidPaymentReferenceID = $prepaidPaymentReferenceID;
         return $this;
@@ -486,9 +486,9 @@ class PaymentTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -546,7 +546,7 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -565,7 +565,7 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -587,7 +587,7 @@ class PaymentTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode
      */
     public function getReferenceEventCode()
     {
@@ -607,10 +607,10 @@ class PaymentTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode
      * @return self
      */
-    public function setReferenceEventCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode = null)
+    public function setReferenceEventCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ReferenceEventCode $referenceEventCode = null)
     {
         $this->referenceEventCode = $referenceEventCode;
         return $this;
@@ -629,7 +629,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent
      */
     public function getSettlementDiscountPercent()
     {
@@ -649,10 +649,10 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent
      * @return self
      */
-    public function setSettlementDiscountPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent = null)
+    public function setSettlementDiscountPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountPercent $settlementDiscountPercent = null)
     {
         $this->settlementDiscountPercent = $settlementDiscountPercent;
         return $this;
@@ -671,7 +671,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent
      */
     public function getPenaltySurchargePercent()
     {
@@ -691,10 +691,10 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent
      * @return self
      */
-    public function setPenaltySurchargePercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent = null)
+    public function setPenaltySurchargePercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltySurchargePercent $penaltySurchargePercent = null)
     {
         $this->penaltySurchargePercent = $penaltySurchargePercent;
         return $this;
@@ -712,7 +712,7 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent
      */
     public function getPaymentPercent()
     {
@@ -731,10 +731,10 @@ class PaymentTermsType
      *  Percent
      *  Percent. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent
      * @return self
      */
-    public function setPaymentPercent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent = null)
+    public function setPaymentPercent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentPercent $paymentPercent = null)
     {
         $this->paymentPercent = $paymentPercent;
         return $this;
@@ -752,7 +752,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -771,10 +771,10 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -793,7 +793,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount
      */
     public function getSettlementDiscountAmount()
     {
@@ -813,10 +813,10 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount
      * @return self
      */
-    public function setSettlementDiscountAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount = null)
+    public function setSettlementDiscountAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SettlementDiscountAmount $settlementDiscountAmount = null)
     {
         $this->settlementDiscountAmount = $settlementDiscountAmount;
         return $this;
@@ -835,7 +835,7 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount
      */
     public function getPenaltyAmount()
     {
@@ -855,10 +855,10 @@ class PaymentTermsType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount
      * @return self
      */
-    public function setPenaltyAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount = null)
+    public function setPenaltyAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PenaltyAmount $penaltyAmount = null)
     {
         $this->penaltyAmount = $penaltyAmount;
         return $this;
@@ -876,7 +876,7 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI
      */
     public function getPaymentTermsDetailsURI()
     {
@@ -895,10 +895,10 @@ class PaymentTermsType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI
      * @return self
      */
-    public function setPaymentTermsDetailsURI(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI = null)
+    public function setPaymentTermsDetailsURI(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentTermsDetailsURI $paymentTermsDetailsURI = null)
     {
         $this->paymentTermsDetailsURI = $paymentTermsDetailsURI;
         return $this;
@@ -997,7 +997,7 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference
      */
     public function getInvoicingPartyReference()
     {
@@ -1017,10 +1017,10 @@ class PaymentTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference
      * @return self
      */
-    public function setInvoicingPartyReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference = null)
+    public function setInvoicingPartyReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InvoicingPartyReference $invoicingPartyReference = null)
     {
         $this->invoicingPartyReference = $invoicingPartyReference;
         return $this;
@@ -1039,7 +1039,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod
      */
     public function getSettlementPeriod()
     {
@@ -1059,10 +1059,10 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod
      * @return self
      */
-    public function setSettlementPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod = null)
+    public function setSettlementPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SettlementPeriod $settlementPeriod = null)
     {
         $this->settlementPeriod = $settlementPeriod;
         return $this;
@@ -1081,7 +1081,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod
      */
     public function getPenaltyPeriod()
     {
@@ -1101,10 +1101,10 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod
      * @return self
      */
-    public function setPenaltyPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod = null)
+    public function setPenaltyPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PenaltyPeriod $penaltyPeriod = null)
     {
         $this->penaltyPeriod = $penaltyPeriod;
         return $this;
@@ -1122,7 +1122,7 @@ class PaymentTermsType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate
      */
     public function getExchangeRate()
     {
@@ -1141,10 +1141,10 @@ class PaymentTermsType
      *  Exchange Rate
      *  Exchange Rate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate
      * @return self
      */
-    public function setExchangeRate(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate = null)
+    public function setExchangeRate(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExchangeRate $exchangeRate = null)
     {
         $this->exchangeRate = $exchangeRate;
         return $this;
@@ -1163,7 +1163,7 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -1183,10 +1183,10 @@ class PaymentTermsType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;

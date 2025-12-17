@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionReportReferenceType
@@ -25,7 +25,7 @@ class ConsumptionReportReferenceType
      *  Identifier. Type
      *  n/a
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID
      */
     private $consumptionReportID = null;
 
@@ -40,7 +40,7 @@ class ConsumptionReportReferenceType
      *  Text. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      */
     private $consumptionType = null;
 
@@ -55,7 +55,7 @@ class ConsumptionReportReferenceType
      *  Code. Type
      *  Consumption
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      */
     private $consumptionTypeCode = null;
 
@@ -71,7 +71,7 @@ class ConsumptionReportReferenceType
      *  Quantity. Type
      *  20479.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
      */
     private $totalConsumedQuantity = null;
 
@@ -85,7 +85,7 @@ class ConsumptionReportReferenceType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -103,7 +103,7 @@ class ConsumptionReportReferenceType
      *  Identifier. Type
      *  n/a
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID
      */
     public function getConsumptionReportID()
     {
@@ -124,10 +124,10 @@ class ConsumptionReportReferenceType
      *  Identifier. Type
      *  n/a
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID
      * @return self
      */
-    public function setConsumptionReportID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID)
+    public function setConsumptionReportID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionReportID $consumptionReportID)
     {
         $this->consumptionReportID = $consumptionReportID;
         return $this;
@@ -146,7 +146,7 @@ class ConsumptionReportReferenceType
      *  Text. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType
      */
     public function getConsumptionType()
     {
@@ -166,10 +166,10 @@ class ConsumptionReportReferenceType
      *  Text. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType
      * @return self
      */
-    public function setConsumptionType(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
+    public function setConsumptionType(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionType $consumptionType = null)
     {
         $this->consumptionType = $consumptionType;
         return $this;
@@ -188,7 +188,7 @@ class ConsumptionReportReferenceType
      *  Code. Type
      *  Consumption
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode
      */
     public function getConsumptionTypeCode()
     {
@@ -208,10 +208,10 @@ class ConsumptionReportReferenceType
      *  Code. Type
      *  Consumption
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode
      * @return self
      */
-    public function setConsumptionTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
+    public function setConsumptionTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsumptionTypeCode $consumptionTypeCode = null)
     {
         $this->consumptionTypeCode = $consumptionTypeCode;
         return $this;
@@ -231,7 +231,7 @@ class ConsumptionReportReferenceType
      *  Quantity. Type
      *  20479.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity
      */
     public function getTotalConsumedQuantity()
     {
@@ -252,10 +252,10 @@ class ConsumptionReportReferenceType
      *  Quantity. Type
      *  20479.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity
      * @return self
      */
-    public function setTotalConsumedQuantity(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity)
+    public function setTotalConsumedQuantity(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalConsumedQuantity $totalConsumedQuantity)
     {
         $this->totalConsumedQuantity = $totalConsumedQuantity;
         return $this;
@@ -273,7 +273,7 @@ class ConsumptionReportReferenceType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -292,10 +292,10 @@ class ConsumptionReportReferenceType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period)
+    public function setPeriod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Period $period)
     {
         $this->period = $period;
         return $this;

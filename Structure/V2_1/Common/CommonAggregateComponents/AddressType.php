@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AddressType
@@ -24,7 +24,7 @@ class AddressType
      *  Identifier. Type
      *  DetailsKey
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -38,7 +38,7 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode
      */
     private $addressTypeCode = null;
 
@@ -52,7 +52,7 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode
      */
     private $addressFormatCode = null;
 
@@ -68,7 +68,7 @@ class AddressType
      *  PostBox, PO Box
      *  123
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox
      */
     private $postbox = null;
 
@@ -84,7 +84,7 @@ class AddressType
      *  SubPremiseNumber
      *  30
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor
      */
     private $floor = null;
 
@@ -100,7 +100,7 @@ class AddressType
      *  SubPremiseNumber
      *  Reception
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room
      */
     private $room = null;
 
@@ -116,7 +116,7 @@ class AddressType
      *  Thoroughfare
      *  Kwun Tong Road
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName
      */
     private $streetName = null;
 
@@ -133,7 +133,7 @@ class AddressType
      *  Thoroughfare
      *  Cnr Aberdeen Road
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName
      */
     private $additionalStreetName = null;
 
@@ -148,7 +148,7 @@ class AddressType
      *  Name. Type
      *  Seabird
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName
      */
     private $blockName = null;
 
@@ -164,7 +164,7 @@ class AddressType
      *  BuildingName
      *  Plot 421
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName
      */
     private $buildingName = null;
 
@@ -180,7 +180,7 @@ class AddressType
      *  PremiseNumber
      *  388
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber
      */
     private $buildingNumber = null;
 
@@ -196,7 +196,7 @@ class AddressType
      *  Text. Type
      *  MailStop
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail
      */
     private $inhouseMail = null;
 
@@ -212,7 +212,7 @@ class AddressType
      *  Department
      *  Accounts Payable
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department
      */
     private $department = null;
 
@@ -226,7 +226,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention
      */
     private $markAttention = null;
 
@@ -240,7 +240,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare
      */
     private $markCare = null;
 
@@ -254,7 +254,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification
      */
     private $plotIdentification = null;
 
@@ -268,7 +268,7 @@ class AddressType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName
      */
     private $citySubdivisionName = null;
 
@@ -284,7 +284,7 @@ class AddressType
      *  LocalityName
      *  Hong Kong
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName
      */
     private $cityName = null;
 
@@ -301,7 +301,7 @@ class AddressType
      *  PostalCodeNumber
      *  SW11 4EW 2500 GG
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone
      */
     private $postalZone = null;
 
@@ -317,7 +317,7 @@ class AddressType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity
      */
     private $countrySubentity = null;
 
@@ -332,7 +332,7 @@ class AddressType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
      */
     private $countrySubentityCode = null;
 
@@ -348,7 +348,7 @@ class AddressType
      *  LocalityName, Economic Zone
      *  European Union
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region
      */
     private $region = null;
 
@@ -364,7 +364,7 @@ class AddressType
      *  LocalityName, Area
      *  East Coast
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district
      */
     private $district = null;
 
@@ -379,7 +379,7 @@ class AddressType
      *  Text. Type
      *  +8:00 -3:00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset
      */
     private $timezoneOffset = null;
 
@@ -393,7 +393,7 @@ class AddressType
      *  Address Line
      *  Address Line
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[] $addressLine
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[] $addressLine
      */
     private $addressLine = [
         
@@ -409,7 +409,7 @@ class AddressType
      *  Country
      *  Country
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country
      */
     private $country = null;
 
@@ -423,7 +423,7 @@ class AddressType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
      */
     private $locationCoordinate = [
         
@@ -442,7 +442,7 @@ class AddressType
      *  Identifier. Type
      *  DetailsKey
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -462,10 +462,10 @@ class AddressType
      *  Identifier. Type
      *  DetailsKey
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -483,7 +483,7 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode
      */
     public function getAddressTypeCode()
     {
@@ -502,10 +502,10 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode
      * @return self
      */
-    public function setAddressTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode = null)
+    public function setAddressTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressTypeCode $addressTypeCode = null)
     {
         $this->addressTypeCode = $addressTypeCode;
         return $this;
@@ -523,7 +523,7 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode
      */
     public function getAddressFormatCode()
     {
@@ -542,10 +542,10 @@ class AddressType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode
      * @return self
      */
-    public function setAddressFormatCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode = null)
+    public function setAddressFormatCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AddressFormatCode $addressFormatCode = null)
     {
         $this->addressFormatCode = $addressFormatCode;
         return $this;
@@ -565,7 +565,7 @@ class AddressType
      *  PostBox, PO Box
      *  123
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox
      */
     public function getPostbox()
     {
@@ -586,10 +586,10 @@ class AddressType
      *  PostBox, PO Box
      *  123
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox
      * @return self
      */
-    public function setPostbox(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox = null)
+    public function setPostbox(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Postbox $postbox = null)
     {
         $this->postbox = $postbox;
         return $this;
@@ -609,7 +609,7 @@ class AddressType
      *  SubPremiseNumber
      *  30
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor
      */
     public function getFloor()
     {
@@ -630,10 +630,10 @@ class AddressType
      *  SubPremiseNumber
      *  30
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor
      * @return self
      */
-    public function setFloor(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor = null)
+    public function setFloor(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Floor $floor = null)
     {
         $this->floor = $floor;
         return $this;
@@ -653,7 +653,7 @@ class AddressType
      *  SubPremiseNumber
      *  Reception
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room
      */
     public function getRoom()
     {
@@ -674,10 +674,10 @@ class AddressType
      *  SubPremiseNumber
      *  Reception
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room
      * @return self
      */
-    public function setRoom(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room = null)
+    public function setRoom(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Room $room = null)
     {
         $this->room = $room;
         return $this;
@@ -697,7 +697,7 @@ class AddressType
      *  Thoroughfare
      *  Kwun Tong Road
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName
      */
     public function getStreetName()
     {
@@ -718,10 +718,10 @@ class AddressType
      *  Thoroughfare
      *  Kwun Tong Road
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName
      * @return self
      */
-    public function setStreetName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName = null)
+    public function setStreetName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\StreetName $streetName = null)
     {
         $this->streetName = $streetName;
         return $this;
@@ -742,7 +742,7 @@ class AddressType
      *  Thoroughfare
      *  Cnr Aberdeen Road
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName
      */
     public function getAdditionalStreetName()
     {
@@ -764,10 +764,10 @@ class AddressType
      *  Thoroughfare
      *  Cnr Aberdeen Road
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName
      * @return self
      */
-    public function setAdditionalStreetName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName = null)
+    public function setAdditionalStreetName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\AdditionalStreetName $additionalStreetName = null)
     {
         $this->additionalStreetName = $additionalStreetName;
         return $this;
@@ -786,7 +786,7 @@ class AddressType
      *  Name. Type
      *  Seabird
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName
      */
     public function getBlockName()
     {
@@ -806,10 +806,10 @@ class AddressType
      *  Name. Type
      *  Seabird
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName
      * @return self
      */
-    public function setBlockName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName = null)
+    public function setBlockName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BlockName $blockName = null)
     {
         $this->blockName = $blockName;
         return $this;
@@ -829,7 +829,7 @@ class AddressType
      *  BuildingName
      *  Plot 421
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName
      */
     public function getBuildingName()
     {
@@ -850,10 +850,10 @@ class AddressType
      *  BuildingName
      *  Plot 421
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName
      * @return self
      */
-    public function setBuildingName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName = null)
+    public function setBuildingName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingName $buildingName = null)
     {
         $this->buildingName = $buildingName;
         return $this;
@@ -873,7 +873,7 @@ class AddressType
      *  PremiseNumber
      *  388
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber
      */
     public function getBuildingNumber()
     {
@@ -894,10 +894,10 @@ class AddressType
      *  PremiseNumber
      *  388
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber
      * @return self
      */
-    public function setBuildingNumber(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber = null)
+    public function setBuildingNumber(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BuildingNumber $buildingNumber = null)
     {
         $this->buildingNumber = $buildingNumber;
         return $this;
@@ -917,7 +917,7 @@ class AddressType
      *  Text. Type
      *  MailStop
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail
      */
     public function getInhouseMail()
     {
@@ -938,10 +938,10 @@ class AddressType
      *  Text. Type
      *  MailStop
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail
      * @return self
      */
-    public function setInhouseMail(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail = null)
+    public function setInhouseMail(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InhouseMail $inhouseMail = null)
     {
         $this->inhouseMail = $inhouseMail;
         return $this;
@@ -961,7 +961,7 @@ class AddressType
      *  Department
      *  Accounts Payable
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department
      */
     public function getDepartment()
     {
@@ -982,10 +982,10 @@ class AddressType
      *  Department
      *  Accounts Payable
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department
      * @return self
      */
-    public function setDepartment(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department = null)
+    public function setDepartment(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Department $department = null)
     {
         $this->department = $department;
         return $this;
@@ -1003,7 +1003,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention
      */
     public function getMarkAttention()
     {
@@ -1022,10 +1022,10 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention
      * @return self
      */
-    public function setMarkAttention(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention = null)
+    public function setMarkAttention(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkAttention $markAttention = null)
     {
         $this->markAttention = $markAttention;
         return $this;
@@ -1043,7 +1043,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare
      */
     public function getMarkCare()
     {
@@ -1062,10 +1062,10 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare
      * @return self
      */
-    public function setMarkCare(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare = null)
+    public function setMarkCare(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\MarkCare $markCare = null)
     {
         $this->markCare = $markCare;
         return $this;
@@ -1083,7 +1083,7 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification
      */
     public function getPlotIdentification()
     {
@@ -1102,10 +1102,10 @@ class AddressType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification
      * @return self
      */
-    public function setPlotIdentification(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification = null)
+    public function setPlotIdentification(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PlotIdentification $plotIdentification = null)
     {
         $this->plotIdentification = $plotIdentification;
         return $this;
@@ -1123,7 +1123,7 @@ class AddressType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName
      */
     public function getCitySubdivisionName()
     {
@@ -1142,10 +1142,10 @@ class AddressType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName
      * @return self
      */
-    public function setCitySubdivisionName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName = null)
+    public function setCitySubdivisionName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CitySubdivisionName $citySubdivisionName = null)
     {
         $this->citySubdivisionName = $citySubdivisionName;
         return $this;
@@ -1165,7 +1165,7 @@ class AddressType
      *  LocalityName
      *  Hong Kong
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName
      */
     public function getCityName()
     {
@@ -1186,10 +1186,10 @@ class AddressType
      *  LocalityName
      *  Hong Kong
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName
      * @return self
      */
-    public function setCityName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName = null)
+    public function setCityName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CityName $cityName = null)
     {
         $this->cityName = $cityName;
         return $this;
@@ -1210,7 +1210,7 @@ class AddressType
      *  PostalCodeNumber
      *  SW11 4EW 2500 GG
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone
      */
     public function getPostalZone()
     {
@@ -1232,10 +1232,10 @@ class AddressType
      *  PostalCodeNumber
      *  SW11 4EW 2500 GG
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone
      * @return self
      */
-    public function setPostalZone(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone = null)
+    public function setPostalZone(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PostalZone $postalZone = null)
     {
         $this->postalZone = $postalZone;
         return $this;
@@ -1255,7 +1255,7 @@ class AddressType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity
      */
     public function getCountrySubentity()
     {
@@ -1276,10 +1276,10 @@ class AddressType
      *  AdministrativeArea, State, Country, Shire, Canton
      *  Florida , Tamilnadu
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity
      * @return self
      */
-    public function setCountrySubentity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity = null)
+    public function setCountrySubentity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentity $countrySubentity = null)
     {
         $this->countrySubentity = $countrySubentity;
         return $this;
@@ -1298,7 +1298,7 @@ class AddressType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode
      */
     public function getCountrySubentityCode()
     {
@@ -1318,10 +1318,10 @@ class AddressType
      *  Code. Type
      *  AdministrativeAreaCode, State Code
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode
      * @return self
      */
-    public function setCountrySubentityCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode = null)
+    public function setCountrySubentityCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CountrySubentityCode $countrySubentityCode = null)
     {
         $this->countrySubentityCode = $countrySubentityCode;
         return $this;
@@ -1341,7 +1341,7 @@ class AddressType
      *  LocalityName, Economic Zone
      *  European Union
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region
      */
     public function getRegion()
     {
@@ -1362,10 +1362,10 @@ class AddressType
      *  LocalityName, Economic Zone
      *  European Union
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region
      * @return self
      */
-    public function setRegion(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region = null)
+    public function setRegion(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Region $region = null)
     {
         $this->region = $region;
         return $this;
@@ -1385,7 +1385,7 @@ class AddressType
      *  LocalityName, Area
      *  East Coast
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District
      */
     public function getDistrict()
     {
@@ -1406,10 +1406,10 @@ class AddressType
      *  LocalityName, Area
      *  East Coast
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district
      * @return self
      */
-    public function setDistrict(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district = null)
+    public function setDistrict(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\District $district = null)
     {
         $this->district = $district;
         return $this;
@@ -1428,7 +1428,7 @@ class AddressType
      *  Text. Type
      *  +8:00 -3:00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset
      */
     public function getTimezoneOffset()
     {
@@ -1448,10 +1448,10 @@ class AddressType
      *  Text. Type
      *  +8:00 -3:00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset
      * @return self
      */
-    public function setTimezoneOffset(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset = null)
+    public function setTimezoneOffset(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TimezoneOffset $timezoneOffset = null)
     {
         $this->timezoneOffset = $timezoneOffset;
         return $this;
@@ -1470,9 +1470,9 @@ class AddressType
      *  Address Line
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine $addressLine
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine $addressLine
      */
-    public function addToAddressLine(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine $addressLine)
+    public function addToAddressLine(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine $addressLine)
     {
         $this->addressLine[] = $addressLine;
         return $this;
@@ -1530,7 +1530,7 @@ class AddressType
      *  Address Line
      *  Address Line
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[]
      */
     public function getAddressLine()
     {
@@ -1549,7 +1549,7 @@ class AddressType
      *  Address Line
      *  Address Line
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[] $addressLine
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AddressLine[] $addressLine
      * @return self
      */
     public function setAddressLine(?array $addressLine = null)
@@ -1570,7 +1570,7 @@ class AddressType
      *  Country
      *  Country
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country
      */
     public function getCountry()
     {
@@ -1589,10 +1589,10 @@ class AddressType
      *  Country
      *  Country
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country
      * @return self
      */
-    public function setCountry(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country = null)
+    public function setCountry(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Country $country = null)
     {
         $this->country = $country;
         return $this;
@@ -1611,9 +1611,9 @@ class AddressType
      *  Location Coordinate
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate
      */
-    public function addToLocationCoordinate(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate)
+    public function addToLocationCoordinate(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate $locationCoordinate)
     {
         $this->locationCoordinate[] = $locationCoordinate;
         return $this;
@@ -1671,7 +1671,7 @@ class AddressType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[]
      */
     public function getLocationCoordinate()
     {
@@ -1690,7 +1690,7 @@ class AddressType
      *  Location Coordinate
      *  Location Coordinate
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LocationCoordinate[] $locationCoordinate
      * @return self
      */
     public function setLocationCoordinate(?array $locationCoordinate = null)

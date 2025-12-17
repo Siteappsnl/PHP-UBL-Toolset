@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CorporateRegistrationSchemeType
@@ -24,7 +24,7 @@ class CorporateRegistrationSchemeType
      *  Identifier. Type
      *  ASIC in Australia
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class CorporateRegistrationSchemeType
      *  Name. Type
      *  Australian Securities and Investment Commission in Australia
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -54,7 +54,7 @@ class CorporateRegistrationSchemeType
      *  Code. Type
      *  ACN
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode
      */
     private $corporateRegistrationTypeCode = null;
 
@@ -70,7 +70,7 @@ class CorporateRegistrationSchemeType
      *  Address
      *  England , Wales
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      */
     private $jurisdictionRegionAddress = [
         
@@ -89,7 +89,7 @@ class CorporateRegistrationSchemeType
      *  Identifier. Type
      *  ASIC in Australia
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -109,10 +109,10 @@ class CorporateRegistrationSchemeType
      *  Identifier. Type
      *  ASIC in Australia
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -131,7 +131,7 @@ class CorporateRegistrationSchemeType
      *  Name. Type
      *  Australian Securities and Investment Commission in Australia
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -151,10 +151,10 @@ class CorporateRegistrationSchemeType
      *  Name. Type
      *  Australian Securities and Investment Commission in Australia
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -173,7 +173,7 @@ class CorporateRegistrationSchemeType
      *  Code. Type
      *  ACN
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode
      */
     public function getCorporateRegistrationTypeCode()
     {
@@ -193,10 +193,10 @@ class CorporateRegistrationSchemeType
      *  Code. Type
      *  ACN
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode
      * @return self
      */
-    public function setCorporateRegistrationTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode = null)
+    public function setCorporateRegistrationTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CorporateRegistrationTypeCode $corporateRegistrationTypeCode = null)
     {
         $this->corporateRegistrationTypeCode = $corporateRegistrationTypeCode;
         return $this;
@@ -217,9 +217,9 @@ class CorporateRegistrationSchemeType
      *  England , Wales
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress
      */
-    public function addToJurisdictionRegionAddress(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
+    public function addToJurisdictionRegionAddress(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress $jurisdictionRegionAddress)
     {
         $this->jurisdictionRegionAddress[] = $jurisdictionRegionAddress;
         return $this;
@@ -283,7 +283,7 @@ class CorporateRegistrationSchemeType
      *  Address
      *  England , Wales
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[]
      */
     public function getJurisdictionRegionAddress()
     {
@@ -304,7 +304,7 @@ class CorporateRegistrationSchemeType
      *  Address
      *  England , Wales
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\JurisdictionRegionAddress[] $jurisdictionRegionAddress
      * @return self
      */
     public function setJurisdictionRegionAddress(?array $jurisdictionRegionAddress = null)

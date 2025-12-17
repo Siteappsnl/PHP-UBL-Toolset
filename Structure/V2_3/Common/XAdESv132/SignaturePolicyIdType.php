@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing SignaturePolicyIdType
@@ -11,29 +11,29 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class SignaturePolicyIdType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId
      */
     private $sigPolicyId = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      */
     private $transforms = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash
      */
     private $sigPolicyHash = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifiers
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifiers
      */
     private $sigPolicyQualifiers = null;
 
     /**
      * Gets as sigPolicyId
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType
      */
     public function getSigPolicyId()
     {
@@ -43,10 +43,10 @@ class SignaturePolicyIdType
     /**
      * Sets a new sigPolicyId
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId
      * @return self
      */
-    public function setSigPolicyId(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId)
+    public function setSigPolicyId(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\ObjectIdentifierType $sigPolicyId)
     {
         $this->sigPolicyId = $sigPolicyId;
         return $this;
@@ -56,9 +56,9 @@ class SignaturePolicyIdType
      * Adds as transform
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform
      */
-    public function addToTransforms(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
+    public function addToTransforms(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform $transform)
     {
         $this->transforms[] = $transform;
         return $this;
@@ -89,7 +89,7 @@ class SignaturePolicyIdType
     /**
      * Gets as transforms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[]
      */
     public function getTransforms()
     {
@@ -99,7 +99,7 @@ class SignaturePolicyIdType
     /**
      * Sets a new transforms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\Transform[] $transforms
      * @return self
      */
     public function setTransforms(?array $transforms = null)
@@ -111,7 +111,7 @@ class SignaturePolicyIdType
     /**
      * Gets as sigPolicyHash
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType
      */
     public function getSigPolicyHash()
     {
@@ -121,10 +121,10 @@ class SignaturePolicyIdType
     /**
      * Sets a new sigPolicyHash
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash
      * @return self
      */
-    public function setSigPolicyHash(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash)
+    public function setSigPolicyHash(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\DigestAlgAndValueType $sigPolicyHash)
     {
         $this->sigPolicyHash = $sigPolicyHash;
         return $this;
@@ -134,9 +134,9 @@ class SignaturePolicyIdType
      * Adds as sigPolicyQualifier
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier
      */
-    public function addToSigPolicyQualifiers(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier)
+    public function addToSigPolicyQualifiers(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType $sigPolicyQualifier)
     {
         $this->sigPolicyQualifiers[] = $sigPolicyQualifier;
         return $this;
@@ -167,7 +167,7 @@ class SignaturePolicyIdType
     /**
      * Gets as sigPolicyQualifiers
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[]
      */
     public function getSigPolicyQualifiers()
     {
@@ -177,7 +177,7 @@ class SignaturePolicyIdType
     /**
      * Sets a new sigPolicyQualifiers
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifiers
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\AnyType[] $sigPolicyQualifiers
      * @return self
      */
     public function setSigPolicyQualifiers(?array $sigPolicyQualifiers = null)

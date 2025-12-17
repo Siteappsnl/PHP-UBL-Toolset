@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132;
 
 /**
  * Class representing CertifiedRolesListTypeV2Type
@@ -11,7 +11,7 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132;
 class CertifiedRolesListTypeV2Type
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRole
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRole
      */
     private $certifiedRole = [
         
@@ -21,9 +21,9 @@ class CertifiedRolesListTypeV2Type
      * Adds as certifiedRole
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole
      */
-    public function addToCertifiedRole(\ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole)
+    public function addToCertifiedRole(\Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type $certifiedRole)
     {
         $this->certifiedRole[] = $certifiedRole;
         return $this;
@@ -54,7 +54,7 @@ class CertifiedRolesListTypeV2Type
     /**
      * Gets as certifiedRole
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[]
      */
     public function getCertifiedRole()
     {
@@ -64,7 +64,7 @@ class CertifiedRolesListTypeV2Type
     /**
      * Sets a new certifiedRole
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRole
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XAdESv132\CertifiedRoleTypeV2Type[] $certifiedRole
      * @return self
      */
     public function setCertifiedRole(array $certifiedRole)

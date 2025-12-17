@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Maindoc\TransportationStatusRequest;
+namespace Siteapps\UblToolset\Structure\V2_1\Maindoc\TransportationStatusRequest;
 
 /**
  * Class representing TransportationStatusRequestType
@@ -16,7 +16,7 @@ class TransportationStatusRequestType
     /**
      * A container for all extensions present in the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      */
     private $uBLVersionID = null;
 
@@ -46,7 +46,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  NES
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      */
     private $customizationID = null;
 
@@ -61,7 +61,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      */
     private $profileID = null;
 
@@ -76,7 +76,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      */
     private $profileExecutionID = null;
 
@@ -90,7 +90,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -105,7 +105,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      */
     private $carrierAssignedID = null;
 
@@ -119,7 +119,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      */
     private $uUID = null;
 
@@ -161,7 +161,7 @@ class TransportationStatusRequestType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -175,7 +175,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -191,7 +191,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      */
     private $note = [
         
@@ -207,7 +207,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
      */
     private $shippingOrderID = null;
 
@@ -222,7 +222,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
      */
     private $otherInstruction = null;
 
@@ -236,7 +236,7 @@ class TransportationStatusRequestType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode
      */
     private $transportationStatusTypeCode = null;
 
@@ -251,7 +251,7 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      */
     private $senderParty = null;
 
@@ -266,7 +266,7 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      */
     private $receiverParty = null;
 
@@ -281,7 +281,7 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference
      */
     private $transportExecutionPlanDocumentReference = null;
 
@@ -295,7 +295,7 @@ class TransportationStatusRequestType
      *  Consignment
      *  Consignment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[] $consignment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[] $consignment
      */
     private $consignment = [
         
@@ -311,7 +311,7 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      */
     private $documentReference = [
         
@@ -327,7 +327,7 @@ class TransportationStatusRequestType
      *  Signature
      *  Signature
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      */
     private $signature = [
         
@@ -344,7 +344,7 @@ class TransportationStatusRequestType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[] $requestedStatusLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[] $requestedStatusLocation
      */
     private $requestedStatusLocation = [
         
@@ -361,7 +361,7 @@ class TransportationStatusRequestType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[] $requestedStatusPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[] $requestedStatusPeriod
      */
     private $requestedStatusPeriod = [
         
@@ -373,9 +373,9 @@ class TransportationStatusRequestType
      * A container for all extensions present in the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -412,7 +412,7 @@ class TransportationStatusRequestType
      *
      * A container for all extensions present in the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -424,7 +424,7 @@ class TransportationStatusRequestType
      *
      * A container for all extensions present in the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -446,7 +446,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID
      */
     public function getUBLVersionID()
     {
@@ -466,10 +466,10 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  2.0.5
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID
      * @return self
      */
-    public function setUBLVersionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
+    public function setUBLVersionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UBLVersionID $uBLVersionID = null)
     {
         $this->uBLVersionID = $uBLVersionID;
         return $this;
@@ -488,7 +488,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  NES
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID
      */
     public function getCustomizationID()
     {
@@ -508,10 +508,10 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  NES
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID
      * @return self
      */
-    public function setCustomizationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
+    public function setCustomizationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomizationID $customizationID = null)
     {
         $this->customizationID = $customizationID;
         return $this;
@@ -530,7 +530,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID
      */
     public function getProfileID()
     {
@@ -550,10 +550,10 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BasicProcurementProcess
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID
      * @return self
      */
-    public function setProfileID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
+    public function setProfileID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileID $profileID = null)
     {
         $this->profileID = $profileID;
         return $this;
@@ -572,7 +572,7 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID
      */
     public function getProfileExecutionID()
     {
@@ -592,10 +592,10 @@ class TransportationStatusRequestType
      *  Identifier. Type
      *  BPP-1001
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID
      * @return self
      */
-    public function setProfileExecutionID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
+    public function setProfileExecutionID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ProfileExecutionID $profileExecutionID = null)
     {
         $this->profileExecutionID = $profileExecutionID;
         return $this;
@@ -613,7 +613,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -632,10 +632,10 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -654,7 +654,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
      */
     public function getCarrierAssignedID()
     {
@@ -674,10 +674,10 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      * @return self
      */
-    public function setCarrierAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
+    public function setCarrierAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
     {
         $this->carrierAssignedID = $carrierAssignedID;
         return $this;
@@ -695,7 +695,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID
      */
     public function getUUID()
     {
@@ -714,10 +714,10 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID
      * @return self
      */
-    public function setUUID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
+    public function setUUID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\UUID $uUID = null)
     {
         $this->uUID = $uUID;
         return $this;
@@ -815,7 +815,7 @@ class TransportationStatusRequestType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -834,10 +834,10 @@ class TransportationStatusRequestType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -856,9 +856,9 @@ class TransportationStatusRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -916,7 +916,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -935,7 +935,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -957,9 +957,9 @@ class TransportationStatusRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note
      */
-    public function addToNote(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
+    public function addToNote(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note $note)
     {
         $this->note[] = $note;
         return $this;
@@ -1017,7 +1017,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[]
      */
     public function getNote()
     {
@@ -1036,7 +1036,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Note[] $note
      * @return self
      */
     public function setNote(?array $note = null)
@@ -1057,7 +1057,7 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID
      */
     public function getShippingOrderID()
     {
@@ -1076,10 +1076,10 @@ class TransportationStatusRequestType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID
      * @return self
      */
-    public function setShippingOrderID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID = null)
+    public function setShippingOrderID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingOrderID $shippingOrderID = null)
     {
         $this->shippingOrderID = $shippingOrderID;
         return $this;
@@ -1098,7 +1098,7 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction
      */
     public function getOtherInstruction()
     {
@@ -1118,10 +1118,10 @@ class TransportationStatusRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction
      * @return self
      */
-    public function setOtherInstruction(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction = null)
+    public function setOtherInstruction(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OtherInstruction $otherInstruction = null)
     {
         $this->otherInstruction = $otherInstruction;
         return $this;
@@ -1139,7 +1139,7 @@ class TransportationStatusRequestType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode
      */
     public function getTransportationStatusTypeCode()
     {
@@ -1158,10 +1158,10 @@ class TransportationStatusRequestType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode
      * @return self
      */
-    public function setTransportationStatusTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode = null)
+    public function setTransportationStatusTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TransportationStatusTypeCode $transportationStatusTypeCode = null)
     {
         $this->transportationStatusTypeCode = $transportationStatusTypeCode;
         return $this;
@@ -1180,7 +1180,7 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty
      */
     public function getSenderParty()
     {
@@ -1200,10 +1200,10 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty
      * @return self
      */
-    public function setSenderParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty = null)
+    public function setSenderParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SenderParty $senderParty = null)
     {
         $this->senderParty = $senderParty;
         return $this;
@@ -1222,7 +1222,7 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty
      */
     public function getReceiverParty()
     {
@@ -1242,10 +1242,10 @@ class TransportationStatusRequestType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty
      * @return self
      */
-    public function setReceiverParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty = null)
+    public function setReceiverParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ReceiverParty $receiverParty = null)
     {
         $this->receiverParty = $receiverParty;
         return $this;
@@ -1264,7 +1264,7 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference
      */
     public function getTransportExecutionPlanDocumentReference()
     {
@@ -1284,10 +1284,10 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference
      * @return self
      */
-    public function setTransportExecutionPlanDocumentReference(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference = null)
+    public function setTransportExecutionPlanDocumentReference(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportExecutionPlanDocumentReference $transportExecutionPlanDocumentReference = null)
     {
         $this->transportExecutionPlanDocumentReference = $transportExecutionPlanDocumentReference;
         return $this;
@@ -1306,9 +1306,9 @@ class TransportationStatusRequestType
      *  Consignment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment $consignment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment $consignment
      */
-    public function addToConsignment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment $consignment)
+    public function addToConsignment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment $consignment)
     {
         $this->consignment[] = $consignment;
         return $this;
@@ -1366,7 +1366,7 @@ class TransportationStatusRequestType
      *  Consignment
      *  Consignment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[]
      */
     public function getConsignment()
     {
@@ -1385,7 +1385,7 @@ class TransportationStatusRequestType
      *  Consignment
      *  Consignment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[] $consignment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Consignment[] $consignment
      * @return self
      */
     public function setConsignment(?array $consignment = null)
@@ -1407,9 +1407,9 @@ class TransportationStatusRequestType
      *  Document Reference
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference
      */
-    public function addToDocumentReference(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
+    public function addToDocumentReference(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference $documentReference)
     {
         $this->documentReference[] = $documentReference;
         return $this;
@@ -1467,7 +1467,7 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[]
      */
     public function getDocumentReference()
     {
@@ -1486,7 +1486,7 @@ class TransportationStatusRequestType
      *  Document Reference
      *  Document Reference
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DocumentReference[] $documentReference
      * @return self
      */
     public function setDocumentReference(?array $documentReference = null)
@@ -1508,9 +1508,9 @@ class TransportationStatusRequestType
      *  Signature
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature
      */
-    public function addToSignature(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
+    public function addToSignature(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature $signature)
     {
         $this->signature[] = $signature;
         return $this;
@@ -1568,7 +1568,7 @@ class TransportationStatusRequestType
      *  Signature
      *  Signature
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[]
      */
     public function getSignature()
     {
@@ -1587,7 +1587,7 @@ class TransportationStatusRequestType
      *  Signature
      *  Signature
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Signature[] $signature
      * @return self
      */
     public function setSignature(?array $signature = null)
@@ -1610,9 +1610,9 @@ class TransportationStatusRequestType
      *  Location
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation $requestedStatusLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation $requestedStatusLocation
      */
-    public function addToRequestedStatusLocation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation $requestedStatusLocation)
+    public function addToRequestedStatusLocation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation $requestedStatusLocation)
     {
         $this->requestedStatusLocation[] = $requestedStatusLocation;
         return $this;
@@ -1673,7 +1673,7 @@ class TransportationStatusRequestType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[]
      */
     public function getRequestedStatusLocation()
     {
@@ -1693,7 +1693,7 @@ class TransportationStatusRequestType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[] $requestedStatusLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusLocation[] $requestedStatusLocation
      * @return self
      */
     public function setRequestedStatusLocation(?array $requestedStatusLocation = null)
@@ -1716,9 +1716,9 @@ class TransportationStatusRequestType
      *  Period
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod $requestedStatusPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod $requestedStatusPeriod
      */
-    public function addToRequestedStatusPeriod(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod $requestedStatusPeriod)
+    public function addToRequestedStatusPeriod(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod $requestedStatusPeriod)
     {
         $this->requestedStatusPeriod[] = $requestedStatusPeriod;
         return $this;
@@ -1779,7 +1779,7 @@ class TransportationStatusRequestType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[]
      */
     public function getRequestedStatusPeriod()
     {
@@ -1799,7 +1799,7 @@ class TransportationStatusRequestType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[] $requestedStatusPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedStatusPeriod[] $requestedStatusPeriod
      * @return self
      */
     public function setRequestedStatusPeriod(?array $requestedStatusPeriod = null)

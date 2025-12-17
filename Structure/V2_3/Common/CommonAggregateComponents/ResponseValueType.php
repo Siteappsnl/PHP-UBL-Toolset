@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ResponseValueType
@@ -16,7 +16,7 @@ class ResponseValueType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -60,7 +60,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[] $response
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[] $response
      */
     private $response = [
         
@@ -76,7 +76,7 @@ class ResponseValueType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount
      */
     private $responseAmount = null;
 
@@ -90,7 +90,7 @@ class ResponseValueType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject
      */
     private $responseBinaryObject = null;
 
@@ -104,7 +104,7 @@ class ResponseValueType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
      */
     private $responseCode = null;
 
@@ -132,7 +132,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID
      */
     private $responseID = null;
 
@@ -160,7 +160,7 @@ class ResponseValueType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure
      */
     private $responseMeasure = null;
 
@@ -174,7 +174,7 @@ class ResponseValueType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric
      */
     private $responseNumeric = null;
 
@@ -188,7 +188,7 @@ class ResponseValueType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity
      */
     private $responseQuantity = null;
 
@@ -216,7 +216,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI
      */
     private $responseURI = null;
 
@@ -226,9 +226,9 @@ class ResponseValueType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -265,7 +265,7 @@ class ResponseValueType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -277,7 +277,7 @@ class ResponseValueType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -298,7 +298,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -317,10 +317,10 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -339,9 +339,9 @@ class ResponseValueType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -399,7 +399,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -418,7 +418,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -440,9 +440,9 @@ class ResponseValueType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response $response
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response $response
      */
-    public function addToResponse(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response $response)
+    public function addToResponse(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response $response)
     {
         $this->response[] = $response;
         return $this;
@@ -500,7 +500,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[]
      */
     public function getResponse()
     {
@@ -519,7 +519,7 @@ class ResponseValueType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[] $response
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Response[] $response
      * @return self
      */
     public function setResponse(?array $response = null)
@@ -540,7 +540,7 @@ class ResponseValueType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount
      */
     public function getResponseAmount()
     {
@@ -559,10 +559,10 @@ class ResponseValueType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount
      * @return self
      */
-    public function setResponseAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount = null)
+    public function setResponseAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseAmount $responseAmount = null)
     {
         $this->responseAmount = $responseAmount;
         return $this;
@@ -580,7 +580,7 @@ class ResponseValueType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject
      */
     public function getResponseBinaryObject()
     {
@@ -599,10 +599,10 @@ class ResponseValueType
      *  Binary Object
      *  Binary Object. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject
      * @return self
      */
-    public function setResponseBinaryObject(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject = null)
+    public function setResponseBinaryObject(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseBinaryObject $responseBinaryObject = null)
     {
         $this->responseBinaryObject = $responseBinaryObject;
         return $this;
@@ -620,7 +620,7 @@ class ResponseValueType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode
      */
     public function getResponseCode()
     {
@@ -639,10 +639,10 @@ class ResponseValueType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode
      * @return self
      */
-    public function setResponseCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode = null)
+    public function setResponseCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseCode $responseCode = null)
     {
         $this->responseCode = $responseCode;
         return $this;
@@ -700,7 +700,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID
      */
     public function getResponseID()
     {
@@ -719,10 +719,10 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID
      * @return self
      */
-    public function setResponseID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID = null)
+    public function setResponseID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseID $responseID = null)
     {
         $this->responseID = $responseID;
         return $this;
@@ -780,7 +780,7 @@ class ResponseValueType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure
      */
     public function getResponseMeasure()
     {
@@ -799,10 +799,10 @@ class ResponseValueType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure
      * @return self
      */
-    public function setResponseMeasure(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure = null)
+    public function setResponseMeasure(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseMeasure $responseMeasure = null)
     {
         $this->responseMeasure = $responseMeasure;
         return $this;
@@ -820,7 +820,7 @@ class ResponseValueType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric
      */
     public function getResponseNumeric()
     {
@@ -839,10 +839,10 @@ class ResponseValueType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric
      * @return self
      */
-    public function setResponseNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric = null)
+    public function setResponseNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseNumeric $responseNumeric = null)
     {
         $this->responseNumeric = $responseNumeric;
         return $this;
@@ -860,7 +860,7 @@ class ResponseValueType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity
      */
     public function getResponseQuantity()
     {
@@ -879,10 +879,10 @@ class ResponseValueType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity
      * @return self
      */
-    public function setResponseQuantity(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity = null)
+    public function setResponseQuantity(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseQuantity $responseQuantity = null)
     {
         $this->responseQuantity = $responseQuantity;
         return $this;
@@ -940,7 +940,7 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI
      */
     public function getResponseURI()
     {
@@ -959,10 +959,10 @@ class ResponseValueType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI
      * @return self
      */
-    public function setResponseURI(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI = null)
+    public function setResponseURI(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ResponseURI $responseURI = null)
     {
         $this->responseURI = $responseURI;
         return $this;

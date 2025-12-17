@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsumptionHistoryType
@@ -16,7 +16,7 @@ class ConsumptionHistoryType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  61722x
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber
      */
     private $meterNumber = null;
 
@@ -46,7 +46,7 @@ class ConsumptionHistoryType
      *  Quantity. Type
      *  7621.00
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      */
     private $quantity = null;
 
@@ -60,7 +60,7 @@ class ConsumptionHistoryType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      */
     private $amount = null;
 
@@ -75,7 +75,7 @@ class ConsumptionHistoryType
      *  Code. Type
      *  B
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode
      */
     private $consumptionLevelCode = null;
 
@@ -90,7 +90,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  Average
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel
      */
     private $consumptionLevel = null;
 
@@ -105,7 +105,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  2004/2005
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -121,7 +121,7 @@ class ConsumptionHistoryType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      */
     private $period = null;
 
@@ -131,9 +131,9 @@ class ConsumptionHistoryType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -170,7 +170,7 @@ class ConsumptionHistoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -182,7 +182,7 @@ class ConsumptionHistoryType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -204,7 +204,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  61722x
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber
      */
     public function getMeterNumber()
     {
@@ -224,10 +224,10 @@ class ConsumptionHistoryType
      *  Text. Type
      *  61722x
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber
      * @return self
      */
-    public function setMeterNumber(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
+    public function setMeterNumber(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MeterNumber $meterNumber = null)
     {
         $this->meterNumber = $meterNumber;
         return $this;
@@ -246,7 +246,7 @@ class ConsumptionHistoryType
      *  Quantity. Type
      *  7621.00
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity
      */
     public function getQuantity()
     {
@@ -266,10 +266,10 @@ class ConsumptionHistoryType
      *  Quantity. Type
      *  7621.00
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity
      * @return self
      */
-    public function setQuantity(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity)
+    public function setQuantity(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Quantity $quantity)
     {
         $this->quantity = $quantity;
         return $this;
@@ -287,7 +287,7 @@ class ConsumptionHistoryType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount
      */
     public function getAmount()
     {
@@ -306,10 +306,10 @@ class ConsumptionHistoryType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount
      * @return self
      */
-    public function setAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount = null)
+    public function setAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Amount $amount = null)
     {
         $this->amount = $amount;
         return $this;
@@ -328,7 +328,7 @@ class ConsumptionHistoryType
      *  Code. Type
      *  B
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode
      */
     public function getConsumptionLevelCode()
     {
@@ -348,10 +348,10 @@ class ConsumptionHistoryType
      *  Code. Type
      *  B
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode
      * @return self
      */
-    public function setConsumptionLevelCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode = null)
+    public function setConsumptionLevelCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevelCode $consumptionLevelCode = null)
     {
         $this->consumptionLevelCode = $consumptionLevelCode;
         return $this;
@@ -370,7 +370,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  Average
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel
      */
     public function getConsumptionLevel()
     {
@@ -390,10 +390,10 @@ class ConsumptionHistoryType
      *  Text. Type
      *  Average
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel
      * @return self
      */
-    public function setConsumptionLevel(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel = null)
+    public function setConsumptionLevel(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ConsumptionLevel $consumptionLevel = null)
     {
         $this->consumptionLevel = $consumptionLevel;
         return $this;
@@ -413,9 +413,9 @@ class ConsumptionHistoryType
      *  2004/2005
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -476,7 +476,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  2004/2005
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -496,7 +496,7 @@ class ConsumptionHistoryType
      *  Text. Type
      *  2004/2005
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -517,7 +517,7 @@ class ConsumptionHistoryType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period
      */
     public function getPeriod()
     {
@@ -536,10 +536,10 @@ class ConsumptionHistoryType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period
      * @return self
      */
-    public function setPeriod(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
+    public function setPeriod(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Period $period)
     {
         $this->period = $period;
         return $this;

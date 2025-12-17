@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset;
+namespace Siteapps\UblToolset;
 
 use JMS\Serializer\SerializerBuilder;
 use JMS\Serializer\SerializerInterface;
@@ -40,7 +40,7 @@ class UblParser
         [$type, $version] = self::detectTypeAndVersionFromXml($xml);
         $serializer = self::getSerializer($version);
 
-        $fqcn = "ECSSolutions\\UblToolset\\Structure\\{$version}\\Maindoc\\{$type}\\{$type}";
+        $fqcn = "Siteapps\\UblToolset\\Structure\\{$version}\\Maindoc\\{$type}\\{$type}";
 
         return $serializer->deserialize($xml, $fqcn, 'xml');
     }
@@ -92,7 +92,7 @@ class UblParser
             ), self::$timezone);
 
             $builder = SerializerBuilder::create();
-            $builder->addMetadataDir($path, "ECSSolutions\\UblToolset");
+            $builder->addMetadataDir($path, "Siteapps\\UblToolset");
             $builder->setSerializationVisitor('xml', $ublFactory);
             $builder->setPropertyNamingStrategy(new IdenticalPropertyNamingStrategy());
             $builder->configureHandlers(function (HandlerRegistryInterface $handler) use ($builder, $ublFactory){

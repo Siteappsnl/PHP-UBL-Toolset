@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 
 /**
  * Class representing ECParametersType
@@ -11,12 +11,12 @@ namespace ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema;
 class ECParametersType
 {
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID
      */
     private $fieldID = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve
      */
     private $curve = null;
 
@@ -36,14 +36,14 @@ class ECParametersType
     private $coFactor = null;
 
     /**
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData
      */
     private $validationData = null;
 
     /**
      * Gets as fieldID
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType
      */
     public function getFieldID()
     {
@@ -53,10 +53,10 @@ class ECParametersType
     /**
      * Sets a new fieldID
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID
      * @return self
      */
-    public function setFieldID(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID)
+    public function setFieldID(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\FieldIDType $fieldID)
     {
         $this->fieldID = $fieldID;
         return $this;
@@ -65,7 +65,7 @@ class ECParametersType
     /**
      * Gets as curve
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType
      */
     public function getCurve()
     {
@@ -75,10 +75,10 @@ class ECParametersType
     /**
      * Sets a new curve
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve
      * @return self
      */
-    public function setCurve(\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve)
+    public function setCurve(\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\CurveType $curve)
     {
         $this->curve = $curve;
         return $this;
@@ -153,7 +153,7 @@ class ECParametersType
     /**
      * Gets as validationData
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType
      */
     public function getValidationData()
     {
@@ -163,10 +163,10 @@ class ECParametersType
     /**
      * Sets a new validationData
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData
      * @return self
      */
-    public function setValidationData(?\ECSSolutions\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData = null)
+    public function setValidationData(?\Siteapps\UblToolset\Structure\V2_3\Common\XmldsigCoreSchema\ECValidationDataType $validationData = null)
     {
         $this->validationData = $validationData;
         return $this;

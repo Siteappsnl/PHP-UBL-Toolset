@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing CardAccountType
@@ -25,7 +25,7 @@ class CardAccountType
      *  Identifier. Type
      *  4558 XXXX XXXX XXXX (a real card number)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID
      */
     private $primaryAccountNumberID = null;
 
@@ -40,7 +40,7 @@ class CardAccountType
      *  Identifier. Type
      *  VISA, MasterCard, American Express
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID
      */
     private $networkID = null;
 
@@ -55,7 +55,7 @@ class CardAccountType
      *  Code. Type
      *  Debit Card, Credit Card, Procurement Card
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode
      */
     private $cardTypeCode = null;
 
@@ -97,7 +97,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID
      */
     private $issuerID = null;
 
@@ -111,7 +111,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID
      */
     private $issueNumberID = null;
 
@@ -125,7 +125,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID
      */
     private $cV2ID = null;
 
@@ -140,7 +140,7 @@ class CardAccountType
      *  Chip
      *  Chip_ Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode
      */
     private $cardChipCode = null;
 
@@ -155,7 +155,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID
      */
     private $chipApplicationID = null;
 
@@ -169,7 +169,7 @@ class CardAccountType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName
      */
     private $holderName = null;
 
@@ -187,7 +187,7 @@ class CardAccountType
      *  Identifier. Type
      *  4558 XXXX XXXX XXXX (a real card number)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID
      */
     public function getPrimaryAccountNumberID()
     {
@@ -208,10 +208,10 @@ class CardAccountType
      *  Identifier. Type
      *  4558 XXXX XXXX XXXX (a real card number)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID
      * @return self
      */
-    public function setPrimaryAccountNumberID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID)
+    public function setPrimaryAccountNumberID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrimaryAccountNumberID $primaryAccountNumberID)
     {
         $this->primaryAccountNumberID = $primaryAccountNumberID;
         return $this;
@@ -230,7 +230,7 @@ class CardAccountType
      *  Identifier. Type
      *  VISA, MasterCard, American Express
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID
      */
     public function getNetworkID()
     {
@@ -250,10 +250,10 @@ class CardAccountType
      *  Identifier. Type
      *  VISA, MasterCard, American Express
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID
      * @return self
      */
-    public function setNetworkID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID)
+    public function setNetworkID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetworkID $networkID)
     {
         $this->networkID = $networkID;
         return $this;
@@ -272,7 +272,7 @@ class CardAccountType
      *  Code. Type
      *  Debit Card, Credit Card, Procurement Card
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode
      */
     public function getCardTypeCode()
     {
@@ -292,10 +292,10 @@ class CardAccountType
      *  Code. Type
      *  Debit Card, Credit Card, Procurement Card
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode
      * @return self
      */
-    public function setCardTypeCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode = null)
+    public function setCardTypeCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardTypeCode $cardTypeCode = null)
     {
         $this->cardTypeCode = $cardTypeCode;
         return $this;
@@ -393,7 +393,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID
      */
     public function getIssuerID()
     {
@@ -412,10 +412,10 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID
      * @return self
      */
-    public function setIssuerID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID = null)
+    public function setIssuerID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssuerID $issuerID = null)
     {
         $this->issuerID = $issuerID;
         return $this;
@@ -433,7 +433,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID
      */
     public function getIssueNumberID()
     {
@@ -452,10 +452,10 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID
      * @return self
      */
-    public function setIssueNumberID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID = null)
+    public function setIssueNumberID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\IssueNumberID $issueNumberID = null)
     {
         $this->issueNumberID = $issueNumberID;
         return $this;
@@ -473,7 +473,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID
      */
     public function getCV2ID()
     {
@@ -492,10 +492,10 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID
      * @return self
      */
-    public function setCV2ID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID = null)
+    public function setCV2ID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CV2ID $cV2ID = null)
     {
         $this->cV2ID = $cV2ID;
         return $this;
@@ -514,7 +514,7 @@ class CardAccountType
      *  Chip
      *  Chip_ Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode
      */
     public function getCardChipCode()
     {
@@ -534,10 +534,10 @@ class CardAccountType
      *  Chip
      *  Chip_ Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode
      * @return self
      */
-    public function setCardChipCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode = null)
+    public function setCardChipCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CardChipCode $cardChipCode = null)
     {
         $this->cardChipCode = $cardChipCode;
         return $this;
@@ -556,7 +556,7 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID
      */
     public function getChipApplicationID()
     {
@@ -576,10 +576,10 @@ class CardAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID
      * @return self
      */
-    public function setChipApplicationID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID = null)
+    public function setChipApplicationID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChipApplicationID $chipApplicationID = null)
     {
         $this->chipApplicationID = $chipApplicationID;
         return $this;
@@ -597,7 +597,7 @@ class CardAccountType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName
      */
     public function getHolderName()
     {
@@ -616,10 +616,10 @@ class CardAccountType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName
      * @return self
      */
-    public function setHolderName(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName = null)
+    public function setHolderName(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HolderName $holderName = null)
     {
         $this->holderName = $holderName;
         return $this;

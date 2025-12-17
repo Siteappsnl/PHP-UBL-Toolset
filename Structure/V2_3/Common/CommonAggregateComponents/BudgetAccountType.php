@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing BudgetAccountType
@@ -16,7 +16,7 @@ class BudgetAccountType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class BudgetAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class BudgetAccountType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric
      */
     private $budgetYearNumeric = null;
 
@@ -59,7 +59,7 @@ class BudgetAccountType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme
      */
     private $requiredClassificationScheme = null;
 
@@ -69,9 +69,9 @@ class BudgetAccountType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -108,7 +108,7 @@ class BudgetAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -120,7 +120,7 @@ class BudgetAccountType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -141,7 +141,7 @@ class BudgetAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -160,10 +160,10 @@ class BudgetAccountType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -181,7 +181,7 @@ class BudgetAccountType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric
      */
     public function getBudgetYearNumeric()
     {
@@ -200,10 +200,10 @@ class BudgetAccountType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric
      * @return self
      */
-    public function setBudgetYearNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric = null)
+    public function setBudgetYearNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BudgetYearNumeric $budgetYearNumeric = null)
     {
         $this->budgetYearNumeric = $budgetYearNumeric;
         return $this;
@@ -222,7 +222,7 @@ class BudgetAccountType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme
      */
     public function getRequiredClassificationScheme()
     {
@@ -242,10 +242,10 @@ class BudgetAccountType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme
      * @return self
      */
-    public function setRequiredClassificationScheme(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme = null)
+    public function setRequiredClassificationScheme(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\RequiredClassificationScheme $requiredClassificationScheme = null)
     {
         $this->requiredClassificationScheme = $requiredClassificationScheme;
         return $this;

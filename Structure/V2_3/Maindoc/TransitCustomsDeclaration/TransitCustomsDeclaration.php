@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Maindoc\TransitCustomsDeclaration;
+namespace Siteapps\UblToolset\Structure\V2_3\Maindoc\TransitCustomsDeclaration;
 
 /**
  * Class representing TransitCustomsDeclaration

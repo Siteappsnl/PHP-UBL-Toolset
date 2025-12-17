@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing TenderingCriterionPropertyGroupType
@@ -16,7 +16,7 @@ class TenderingCriterionPropertyGroupType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class TenderingCriterionPropertyGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class TenderingCriterionPropertyGroupType
      *  Name
      *  Name. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      */
     private $name = null;
 
@@ -58,7 +58,7 @@ class TenderingCriterionPropertyGroupType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -74,7 +74,7 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode
      */
     private $propertyGroupTypeCode = null;
 
@@ -102,7 +102,7 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode
      */
     private $fulfilmentIndicatorTypeCode = null;
 
@@ -116,7 +116,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property
      *  Tendering Criterion Property
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[] $tenderingCriterionProperty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[] $tenderingCriterionProperty
      */
     private $tenderingCriterionProperty = [
         
@@ -133,7 +133,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property Group
      *  Tendering Criterion Property Group
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[] $subsidiaryTenderingCriterionPropertyGroup
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[] $subsidiaryTenderingCriterionPropertyGroup
      */
     private $subsidiaryTenderingCriterionPropertyGroup = [
         
@@ -145,9 +145,9 @@ class TenderingCriterionPropertyGroupType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -184,7 +184,7 @@ class TenderingCriterionPropertyGroupType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -196,7 +196,7 @@ class TenderingCriterionPropertyGroupType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -217,7 +217,7 @@ class TenderingCriterionPropertyGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -236,10 +236,10 @@ class TenderingCriterionPropertyGroupType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -257,7 +257,7 @@ class TenderingCriterionPropertyGroupType
      *  Name
      *  Name. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name
      */
     public function getName()
     {
@@ -276,10 +276,10 @@ class TenderingCriterionPropertyGroupType
      *  Name
      *  Name. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name
      * @return self
      */
-    public function setName(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
+    public function setName(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Name $name = null)
     {
         $this->name = $name;
         return $this;
@@ -298,9 +298,9 @@ class TenderingCriterionPropertyGroupType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -358,7 +358,7 @@ class TenderingCriterionPropertyGroupType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -377,7 +377,7 @@ class TenderingCriterionPropertyGroupType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -398,7 +398,7 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode
      */
     public function getPropertyGroupTypeCode()
     {
@@ -417,10 +417,10 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode
      * @return self
      */
-    public function setPropertyGroupTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode = null)
+    public function setPropertyGroupTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\PropertyGroupTypeCode $propertyGroupTypeCode = null)
     {
         $this->propertyGroupTypeCode = $propertyGroupTypeCode;
         return $this;
@@ -478,7 +478,7 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode
      */
     public function getFulfilmentIndicatorTypeCode()
     {
@@ -497,10 +497,10 @@ class TenderingCriterionPropertyGroupType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode
      * @return self
      */
-    public function setFulfilmentIndicatorTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode = null)
+    public function setFulfilmentIndicatorTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\FulfilmentIndicatorTypeCode $fulfilmentIndicatorTypeCode = null)
     {
         $this->fulfilmentIndicatorTypeCode = $fulfilmentIndicatorTypeCode;
         return $this;
@@ -519,9 +519,9 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty $tenderingCriterionProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty $tenderingCriterionProperty
      */
-    public function addToTenderingCriterionProperty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty $tenderingCriterionProperty)
+    public function addToTenderingCriterionProperty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty $tenderingCriterionProperty)
     {
         $this->tenderingCriterionProperty[] = $tenderingCriterionProperty;
         return $this;
@@ -579,7 +579,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property
      *  Tendering Criterion Property
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[]
      */
     public function getTenderingCriterionProperty()
     {
@@ -598,7 +598,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property
      *  Tendering Criterion Property
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[] $tenderingCriterionProperty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TenderingCriterionProperty[] $tenderingCriterionProperty
      * @return self
      */
     public function setTenderingCriterionProperty(array $tenderingCriterionProperty)
@@ -621,9 +621,9 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property Group
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup $subsidiaryTenderingCriterionPropertyGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup $subsidiaryTenderingCriterionPropertyGroup
      */
-    public function addToSubsidiaryTenderingCriterionPropertyGroup(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup $subsidiaryTenderingCriterionPropertyGroup)
+    public function addToSubsidiaryTenderingCriterionPropertyGroup(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup $subsidiaryTenderingCriterionPropertyGroup)
     {
         $this->subsidiaryTenderingCriterionPropertyGroup[] = $subsidiaryTenderingCriterionPropertyGroup;
         return $this;
@@ -684,7 +684,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property Group
      *  Tendering Criterion Property Group
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[]
      */
     public function getSubsidiaryTenderingCriterionPropertyGroup()
     {
@@ -704,7 +704,7 @@ class TenderingCriterionPropertyGroupType
      *  Tendering Criterion Property Group
      *  Tendering Criterion Property Group
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[] $subsidiaryTenderingCriterionPropertyGroup
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SubsidiaryTenderingCriterionPropertyGroup[] $subsidiaryTenderingCriterionPropertyGroup
      * @return self
      */
     public function setSubsidiaryTenderingCriterionPropertyGroup(?array $subsidiaryTenderingCriterionPropertyGroup = null)

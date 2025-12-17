@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing ConsignmentType
@@ -24,7 +24,7 @@ class ConsignmentType
      *  Identifier. Type
      *  Unique consignment reference number (UCR)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -39,7 +39,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      */
     private $carrierAssignedID = null;
 
@@ -54,7 +54,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID
      */
     private $consigneeAssignedID = null;
 
@@ -69,7 +69,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID
      */
     private $consignorAssignedID = null;
 
@@ -84,7 +84,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID
      */
     private $freightForwarderAssignedID = null;
 
@@ -99,7 +99,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID
      */
     private $brokerAssignedID = null;
 
@@ -114,7 +114,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID
      */
     private $contractedCarrierAssignedID = null;
 
@@ -129,7 +129,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID
      */
     private $performingCarrierAssignedID = null;
 
@@ -144,7 +144,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[] $summaryDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[] $summaryDescription
      */
     private $summaryDescription = [
         
@@ -161,7 +161,7 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount
      */
     private $totalInvoiceAmount = null;
 
@@ -176,7 +176,7 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
      */
     private $declaredCustomsValueAmount = null;
 
@@ -190,7 +190,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[] $tariffDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[] $tariffDescription
      */
     private $tariffDescription = [
         
@@ -207,7 +207,7 @@ class ConsignmentType
      *  Code. Type
      *  Tariff code number (WCO ID 145)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode
      */
     private $tariffCode = null;
 
@@ -222,7 +222,7 @@ class ConsignmentType
      *  Amount. Type
      *  Insurance Cost
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount
      */
     private $insurancePremiumAmount = null;
 
@@ -239,7 +239,7 @@ class ConsignmentType
      *  Total gross weight (WCO ID 131)
      *  Total cube of all goods items referred to as one consignment.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
      */
     private $grossWeightMeasure = null;
 
@@ -254,7 +254,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      */
     private $netWeightMeasure = null;
 
@@ -269,7 +269,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
      */
     private $netNetWeightMeasure = null;
 
@@ -285,7 +285,7 @@ class ConsignmentType
      *  Measure. Type
      *  Chargeable Weight. Basis.Measure
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
      */
     private $chargeableWeightMeasure = null;
 
@@ -301,7 +301,7 @@ class ConsignmentType
      *  Measure. Type
      *  Cube
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
      */
     private $grossVolumeMeasure = null;
 
@@ -316,7 +316,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      */
     private $netVolumeMeasure = null;
 
@@ -331,7 +331,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure
      */
     private $loadingLengthMeasure = null;
 
@@ -345,7 +345,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
      */
     private $remarks = [
         
@@ -507,7 +507,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[] $carrierServiceInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[] $carrierServiceInstructions
      */
     private $carrierServiceInstructions = [
         
@@ -524,7 +524,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[] $customsClearanceServiceInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[] $customsClearanceServiceInstructions
      */
     private $customsClearanceServiceInstructions = [
         
@@ -541,7 +541,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[] $forwarderServiceInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[] $forwarderServiceInstructions
      */
     private $forwarderServiceInstructions = [
         
@@ -558,7 +558,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[] $specialServiceInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[] $specialServiceInstructions
      */
     private $specialServiceInstructions = [
         
@@ -574,7 +574,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
      */
     private $sequenceID = null;
 
@@ -588,7 +588,7 @@ class ConsignmentType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode
      */
     private $shippingPriorityLevelCode = null;
 
@@ -603,7 +603,7 @@ class ConsignmentType
      *  Code. Type
      *  Special Handling
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode
      */
     private $handlingCode = null;
 
@@ -618,7 +618,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
      */
     private $handlingInstructions = [
         
@@ -634,7 +634,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[] $information
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[] $information
      */
     private $information = [
         
@@ -651,7 +651,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
      */
     private $totalGoodsItemQuantity = null;
 
@@ -667,7 +667,7 @@ class ConsignmentType
      *  Quantity. Type
      *  Number of THUs
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity
      */
     private $totalTransportHandlingUnitQuantity = null;
 
@@ -683,7 +683,7 @@ class ConsignmentType
      *  Amount. Type
      *  Value Insured
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
      */
     private $insuranceValueAmount = null;
 
@@ -699,7 +699,7 @@ class ConsignmentType
      *  Amount. Type
      *  Declared value for carriage, Interest in delivery
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
      */
     private $declaredForCarriageValueAmount = null;
 
@@ -715,7 +715,7 @@ class ConsignmentType
      *  Amount. Type
      *  Statistical Value
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
      */
     private $declaredStatisticsValueAmount = null;
 
@@ -731,7 +731,7 @@ class ConsignmentType
      *  Amount. Type
      *  FOB Value
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
      */
     private $freeOnBoardValueAmount = null;
 
@@ -746,7 +746,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[] $specialInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[] $specialInstructions
      */
     private $specialInstructions = [
         
@@ -778,7 +778,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[] $deliveryInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[] $deliveryInstructions
      */
     private $deliveryInstructions = [
         
@@ -795,7 +795,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity
      */
     private $consignmentQuantity = null;
 
@@ -826,7 +826,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[] $haulageInstructions
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[] $haulageInstructions
      */
     private $haulageInstructions = [
         
@@ -843,7 +843,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
      */
     private $loadingSequenceID = null;
 
@@ -857,7 +857,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity
      */
     private $childConsignmentQuantity = null;
 
@@ -872,7 +872,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity
      */
     private $totalPackagesQuantity = null;
 
@@ -887,7 +887,7 @@ class ConsignmentType
      *  Shipment
      *  Shipment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[] $consolidatedShipment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[] $consolidatedShipment
      */
     private $consolidatedShipment = [
         
@@ -903,7 +903,7 @@ class ConsignmentType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
      */
     private $customsDeclaration = [
         
@@ -920,7 +920,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent
      */
     private $requestedPickupTransportEvent = null;
 
@@ -935,7 +935,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent
      */
     private $requestedDeliveryTransportEvent = null;
 
@@ -950,7 +950,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent
      */
     private $plannedPickupTransportEvent = null;
 
@@ -965,7 +965,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent
      */
     private $plannedDeliveryTransportEvent = null;
 
@@ -979,7 +979,7 @@ class ConsignmentType
      *  Status
      *  Status
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[] $status
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[] $status
      */
     private $status = [
         
@@ -996,7 +996,7 @@ class ConsignmentType
      *  Consignment
      *  Consignment
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[] $childConsignment
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[] $childConsignment
      */
     private $childConsignment = [
         
@@ -1014,7 +1014,7 @@ class ConsignmentType
      *  Party
      *  Consignee (WCO ID 51 and 52)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      */
     private $consigneeParty = null;
 
@@ -1030,7 +1030,7 @@ class ConsignmentType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty
      */
     private $exporterParty = null;
 
@@ -1046,7 +1046,7 @@ class ConsignmentType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      */
     private $consignorParty = null;
 
@@ -1062,7 +1062,7 @@ class ConsignmentType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty
      */
     private $importerParty = null;
 
@@ -1078,7 +1078,7 @@ class ConsignmentType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      */
     private $carrierParty = null;
 
@@ -1094,7 +1094,7 @@ class ConsignmentType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      */
     private $freightForwarderParty = null;
 
@@ -1110,7 +1110,7 @@ class ConsignmentType
      *  Party
      *  WCO ID 57 and 58
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
      */
     private $notifyParty = null;
 
@@ -1125,7 +1125,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty
      */
     private $originalDespatchParty = null;
 
@@ -1140,7 +1140,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty
      */
     private $finalDeliveryParty = null;
 
@@ -1155,7 +1155,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty
      */
     private $performingCarrierParty = null;
 
@@ -1170,7 +1170,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty
      */
     private $substituteCarrierParty = null;
 
@@ -1185,7 +1185,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty
      */
     private $logisticsOperatorParty = null;
 
@@ -1200,7 +1200,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty
      */
     private $transportAdvisorParty = null;
 
@@ -1215,7 +1215,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty
      */
     private $hazardousItemNotificationParty = null;
 
@@ -1230,7 +1230,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty
      */
     private $insuranceParty = null;
 
@@ -1245,7 +1245,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty
      */
     private $mortgageHolderParty = null;
 
@@ -1260,7 +1260,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty
      */
     private $billOfLadingHolderParty = null;
 
@@ -1276,7 +1276,7 @@ class ConsignmentType
      *  Country
      *  Country of origin (WCO ID 062)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry
      */
     private $originalDepartureCountry = null;
 
@@ -1292,7 +1292,7 @@ class ConsignmentType
      *  Country
      *  Ultimate Destination Country, Country of Final Arrival, Country of Destination
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry
      */
     private $finalDestinationCountry = null;
 
@@ -1308,7 +1308,7 @@ class ConsignmentType
      *  Country
      *  Country(ies) of routing (WCO ID 064)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[] $transitCountry
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[] $transitCountry
      */
     private $transitCountry = [
         
@@ -1325,7 +1325,7 @@ class ConsignmentType
      *  Contract
      *  Contract
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract
      */
     private $transportContract = null;
 
@@ -1339,7 +1339,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
      */
     private $transportEvent = [
         
@@ -1357,7 +1357,7 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService
      */
     private $originalDespatchTransportationService = null;
 
@@ -1373,7 +1373,7 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService
      */
     private $finalDeliveryTransportationService = null;
 
@@ -1388,7 +1388,7 @@ class ConsignmentType
      *  Delivery Terms
      *  Trade Terms, INCOTERMS
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      */
     private $deliveryTerms = null;
 
@@ -1402,7 +1402,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      */
     private $paymentTerms = null;
 
@@ -1417,7 +1417,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms
      */
     private $collectPaymentTerms = null;
 
@@ -1432,7 +1432,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms
      */
     private $disbursementPaymentTerms = null;
 
@@ -1447,7 +1447,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms
      */
     private $prepaidPaymentTerms = null;
 
@@ -1463,7 +1463,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      */
     private $freightAllowanceCharge = [
         
@@ -1480,7 +1480,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[] $extraAllowanceCharge
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[] $extraAllowanceCharge
      */
     private $extraAllowanceCharge = [
         
@@ -1497,7 +1497,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[] $mainCarriageShipmentStage
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[] $mainCarriageShipmentStage
      */
     private $mainCarriageShipmentStage = [
         
@@ -1514,7 +1514,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[] $preCarriageShipmentStage
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[] $preCarriageShipmentStage
      */
     private $preCarriageShipmentStage = [
         
@@ -1531,7 +1531,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[] $onCarriageShipmentStage
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[] $onCarriageShipmentStage
      */
     private $onCarriageShipmentStage = [
         
@@ -1547,7 +1547,7 @@ class ConsignmentType
      *  Transport Handling Unit
      *  Transport Handling Unit
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[] $transportHandlingUnit
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[] $transportHandlingUnit
      */
     private $transportHandlingUnit = [
         
@@ -1564,7 +1564,7 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation
      */
     private $firstArrivalPortLocation = null;
 
@@ -1579,7 +1579,7 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation
      */
     private $lastExitPortLocation = null;
 
@@ -1596,7 +1596,7 @@ class ConsignmentType
      *  Identifier. Type
      *  Unique consignment reference number (UCR)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -1616,10 +1616,10 @@ class ConsignmentType
      *  Identifier. Type
      *  Unique consignment reference number (UCR)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -1638,7 +1638,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID
      */
     public function getCarrierAssignedID()
     {
@@ -1658,10 +1658,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID
      * @return self
      */
-    public function setCarrierAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
+    public function setCarrierAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierAssignedID $carrierAssignedID = null)
     {
         $this->carrierAssignedID = $carrierAssignedID;
         return $this;
@@ -1680,7 +1680,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID
      */
     public function getConsigneeAssignedID()
     {
@@ -1700,10 +1700,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID
      * @return self
      */
-    public function setConsigneeAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID = null)
+    public function setConsigneeAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsigneeAssignedID $consigneeAssignedID = null)
     {
         $this->consigneeAssignedID = $consigneeAssignedID;
         return $this;
@@ -1722,7 +1722,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID
      */
     public function getConsignorAssignedID()
     {
@@ -1742,10 +1742,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID
      * @return self
      */
-    public function setConsignorAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID = null)
+    public function setConsignorAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignorAssignedID $consignorAssignedID = null)
     {
         $this->consignorAssignedID = $consignorAssignedID;
         return $this;
@@ -1764,7 +1764,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID
      */
     public function getFreightForwarderAssignedID()
     {
@@ -1784,10 +1784,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID
      * @return self
      */
-    public function setFreightForwarderAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID = null)
+    public function setFreightForwarderAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreightForwarderAssignedID $freightForwarderAssignedID = null)
     {
         $this->freightForwarderAssignedID = $freightForwarderAssignedID;
         return $this;
@@ -1806,7 +1806,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID
      */
     public function getBrokerAssignedID()
     {
@@ -1826,10 +1826,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID
      * @return self
      */
-    public function setBrokerAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID = null)
+    public function setBrokerAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\BrokerAssignedID $brokerAssignedID = null)
     {
         $this->brokerAssignedID = $brokerAssignedID;
         return $this;
@@ -1848,7 +1848,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID
      */
     public function getContractedCarrierAssignedID()
     {
@@ -1868,10 +1868,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID
      * @return self
      */
-    public function setContractedCarrierAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID = null)
+    public function setContractedCarrierAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ContractedCarrierAssignedID $contractedCarrierAssignedID = null)
     {
         $this->contractedCarrierAssignedID = $contractedCarrierAssignedID;
         return $this;
@@ -1890,7 +1890,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID
      */
     public function getPerformingCarrierAssignedID()
     {
@@ -1910,10 +1910,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID
      * @return self
      */
-    public function setPerformingCarrierAssignedID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID = null)
+    public function setPerformingCarrierAssignedID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PerformingCarrierAssignedID $performingCarrierAssignedID = null)
     {
         $this->performingCarrierAssignedID = $performingCarrierAssignedID;
         return $this;
@@ -1933,9 +1933,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription $summaryDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription $summaryDescription
      */
-    public function addToSummaryDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription $summaryDescription)
+    public function addToSummaryDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription $summaryDescription)
     {
         $this->summaryDescription[] = $summaryDescription;
         return $this;
@@ -1996,7 +1996,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[]
      */
     public function getSummaryDescription()
     {
@@ -2016,7 +2016,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[] $summaryDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SummaryDescription[] $summaryDescription
      * @return self
      */
     public function setSummaryDescription(?array $summaryDescription = null)
@@ -2038,7 +2038,7 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount
      */
     public function getTotalInvoiceAmount()
     {
@@ -2058,10 +2058,10 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount
      * @return self
      */
-    public function setTotalInvoiceAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount = null)
+    public function setTotalInvoiceAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalInvoiceAmount $totalInvoiceAmount = null)
     {
         $this->totalInvoiceAmount = $totalInvoiceAmount;
         return $this;
@@ -2080,7 +2080,7 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount
      */
     public function getDeclaredCustomsValueAmount()
     {
@@ -2100,10 +2100,10 @@ class ConsignmentType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount
      * @return self
      */
-    public function setDeclaredCustomsValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount = null)
+    public function setDeclaredCustomsValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredCustomsValueAmount $declaredCustomsValueAmount = null)
     {
         $this->declaredCustomsValueAmount = $declaredCustomsValueAmount;
         return $this;
@@ -2122,9 +2122,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription $tariffDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription $tariffDescription
      */
-    public function addToTariffDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription $tariffDescription)
+    public function addToTariffDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription $tariffDescription)
     {
         $this->tariffDescription[] = $tariffDescription;
         return $this;
@@ -2182,7 +2182,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[]
      */
     public function getTariffDescription()
     {
@@ -2201,7 +2201,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[] $tariffDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffDescription[] $tariffDescription
      * @return self
      */
     public function setTariffDescription(?array $tariffDescription = null)
@@ -2223,7 +2223,7 @@ class ConsignmentType
      *  Code. Type
      *  Tariff code number (WCO ID 145)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode
      */
     public function getTariffCode()
     {
@@ -2243,10 +2243,10 @@ class ConsignmentType
      *  Code. Type
      *  Tariff code number (WCO ID 145)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode
      * @return self
      */
-    public function setTariffCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode = null)
+    public function setTariffCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TariffCode $tariffCode = null)
     {
         $this->tariffCode = $tariffCode;
         return $this;
@@ -2265,7 +2265,7 @@ class ConsignmentType
      *  Amount. Type
      *  Insurance Cost
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount
      */
     public function getInsurancePremiumAmount()
     {
@@ -2285,10 +2285,10 @@ class ConsignmentType
      *  Amount. Type
      *  Insurance Cost
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount
      * @return self
      */
-    public function setInsurancePremiumAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount = null)
+    public function setInsurancePremiumAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsurancePremiumAmount $insurancePremiumAmount = null)
     {
         $this->insurancePremiumAmount = $insurancePremiumAmount;
         return $this;
@@ -2309,7 +2309,7 @@ class ConsignmentType
      *  Total gross weight (WCO ID 131)
      *  Total cube of all goods items referred to as one consignment.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure
      */
     public function getGrossWeightMeasure()
     {
@@ -2331,10 +2331,10 @@ class ConsignmentType
      *  Total gross weight (WCO ID 131)
      *  Total cube of all goods items referred to as one consignment.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure
      * @return self
      */
-    public function setGrossWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure = null)
+    public function setGrossWeightMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossWeightMeasure $grossWeightMeasure = null)
     {
         $this->grossWeightMeasure = $grossWeightMeasure;
         return $this;
@@ -2353,7 +2353,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure
      */
     public function getNetWeightMeasure()
     {
@@ -2373,10 +2373,10 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure
      * @return self
      */
-    public function setNetWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
+    public function setNetWeightMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetWeightMeasure $netWeightMeasure = null)
     {
         $this->netWeightMeasure = $netWeightMeasure;
         return $this;
@@ -2395,7 +2395,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure
      */
     public function getNetNetWeightMeasure()
     {
@@ -2415,10 +2415,10 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure
      * @return self
      */
-    public function setNetNetWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure = null)
+    public function setNetNetWeightMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetNetWeightMeasure $netNetWeightMeasure = null)
     {
         $this->netNetWeightMeasure = $netNetWeightMeasure;
         return $this;
@@ -2438,7 +2438,7 @@ class ConsignmentType
      *  Measure. Type
      *  Chargeable Weight. Basis.Measure
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure
      */
     public function getChargeableWeightMeasure()
     {
@@ -2459,10 +2459,10 @@ class ConsignmentType
      *  Measure. Type
      *  Chargeable Weight. Basis.Measure
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure
      * @return self
      */
-    public function setChargeableWeightMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure = null)
+    public function setChargeableWeightMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChargeableWeightMeasure $chargeableWeightMeasure = null)
     {
         $this->chargeableWeightMeasure = $chargeableWeightMeasure;
         return $this;
@@ -2482,7 +2482,7 @@ class ConsignmentType
      *  Measure. Type
      *  Cube
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure
      */
     public function getGrossVolumeMeasure()
     {
@@ -2503,10 +2503,10 @@ class ConsignmentType
      *  Measure. Type
      *  Cube
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure
      * @return self
      */
-    public function setGrossVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure = null)
+    public function setGrossVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\GrossVolumeMeasure $grossVolumeMeasure = null)
     {
         $this->grossVolumeMeasure = $grossVolumeMeasure;
         return $this;
@@ -2525,7 +2525,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure
      */
     public function getNetVolumeMeasure()
     {
@@ -2545,10 +2545,10 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure
      * @return self
      */
-    public function setNetVolumeMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
+    public function setNetVolumeMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\NetVolumeMeasure $netVolumeMeasure = null)
     {
         $this->netVolumeMeasure = $netVolumeMeasure;
         return $this;
@@ -2567,7 +2567,7 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure
      */
     public function getLoadingLengthMeasure()
     {
@@ -2587,10 +2587,10 @@ class ConsignmentType
      *  Measure
      *  Measure. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure
      * @return self
      */
-    public function setLoadingLengthMeasure(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure = null)
+    public function setLoadingLengthMeasure(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingLengthMeasure $loadingLengthMeasure = null)
     {
         $this->loadingLengthMeasure = $loadingLengthMeasure;
         return $this;
@@ -2609,9 +2609,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks
      */
-    public function addToRemarks(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks)
+    public function addToRemarks(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks $remarks)
     {
         $this->remarks[] = $remarks;
         return $this;
@@ -2669,7 +2669,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[]
      */
     public function getRemarks()
     {
@@ -2688,7 +2688,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Remarks[] $remarks
      * @return self
      */
     public function setRemarks(?array $remarks = null)
@@ -3109,9 +3109,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions $carrierServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions $carrierServiceInstructions
      */
-    public function addToCarrierServiceInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions $carrierServiceInstructions)
+    public function addToCarrierServiceInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions $carrierServiceInstructions)
     {
         $this->carrierServiceInstructions[] = $carrierServiceInstructions;
         return $this;
@@ -3172,7 +3172,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[]
      */
     public function getCarrierServiceInstructions()
     {
@@ -3192,7 +3192,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[] $carrierServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CarrierServiceInstructions[] $carrierServiceInstructions
      * @return self
      */
     public function setCarrierServiceInstructions(?array $carrierServiceInstructions = null)
@@ -3215,9 +3215,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions $customsClearanceServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions $customsClearanceServiceInstructions
      */
-    public function addToCustomsClearanceServiceInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions $customsClearanceServiceInstructions)
+    public function addToCustomsClearanceServiceInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions $customsClearanceServiceInstructions)
     {
         $this->customsClearanceServiceInstructions[] = $customsClearanceServiceInstructions;
         return $this;
@@ -3278,7 +3278,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[]
      */
     public function getCustomsClearanceServiceInstructions()
     {
@@ -3298,7 +3298,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[] $customsClearanceServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CustomsClearanceServiceInstructions[] $customsClearanceServiceInstructions
      * @return self
      */
     public function setCustomsClearanceServiceInstructions(?array $customsClearanceServiceInstructions = null)
@@ -3321,9 +3321,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions $forwarderServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions $forwarderServiceInstructions
      */
-    public function addToForwarderServiceInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions $forwarderServiceInstructions)
+    public function addToForwarderServiceInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions $forwarderServiceInstructions)
     {
         $this->forwarderServiceInstructions[] = $forwarderServiceInstructions;
         return $this;
@@ -3384,7 +3384,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[]
      */
     public function getForwarderServiceInstructions()
     {
@@ -3404,7 +3404,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[] $forwarderServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ForwarderServiceInstructions[] $forwarderServiceInstructions
      * @return self
      */
     public function setForwarderServiceInstructions(?array $forwarderServiceInstructions = null)
@@ -3427,9 +3427,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions $specialServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions $specialServiceInstructions
      */
-    public function addToSpecialServiceInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions $specialServiceInstructions)
+    public function addToSpecialServiceInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions $specialServiceInstructions)
     {
         $this->specialServiceInstructions[] = $specialServiceInstructions;
         return $this;
@@ -3490,7 +3490,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[]
      */
     public function getSpecialServiceInstructions()
     {
@@ -3510,7 +3510,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[] $specialServiceInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialServiceInstructions[] $specialServiceInstructions
      * @return self
      */
     public function setSpecialServiceInstructions(?array $specialServiceInstructions = null)
@@ -3531,7 +3531,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID
      */
     public function getSequenceID()
     {
@@ -3550,10 +3550,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID
      * @return self
      */
-    public function setSequenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID = null)
+    public function setSequenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SequenceID $sequenceID = null)
     {
         $this->sequenceID = $sequenceID;
         return $this;
@@ -3571,7 +3571,7 @@ class ConsignmentType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode
      */
     public function getShippingPriorityLevelCode()
     {
@@ -3590,10 +3590,10 @@ class ConsignmentType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode
      * @return self
      */
-    public function setShippingPriorityLevelCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode = null)
+    public function setShippingPriorityLevelCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ShippingPriorityLevelCode $shippingPriorityLevelCode = null)
     {
         $this->shippingPriorityLevelCode = $shippingPriorityLevelCode;
         return $this;
@@ -3612,7 +3612,7 @@ class ConsignmentType
      *  Code. Type
      *  Special Handling
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode
      */
     public function getHandlingCode()
     {
@@ -3632,10 +3632,10 @@ class ConsignmentType
      *  Code. Type
      *  Special Handling
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode
      * @return self
      */
-    public function setHandlingCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode = null)
+    public function setHandlingCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingCode $handlingCode = null)
     {
         $this->handlingCode = $handlingCode;
         return $this;
@@ -3655,9 +3655,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions
      */
-    public function addToHandlingInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions)
+    public function addToHandlingInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions $handlingInstructions)
     {
         $this->handlingInstructions[] = $handlingInstructions;
         return $this;
@@ -3718,7 +3718,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[]
      */
     public function getHandlingInstructions()
     {
@@ -3738,7 +3738,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HandlingInstructions[] $handlingInstructions
      * @return self
      */
     public function setHandlingInstructions(?array $handlingInstructions = null)
@@ -3760,9 +3760,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information $information
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information $information
      */
-    public function addToInformation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information $information)
+    public function addToInformation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information $information)
     {
         $this->information[] = $information;
         return $this;
@@ -3820,7 +3820,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[]
      */
     public function getInformation()
     {
@@ -3839,7 +3839,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[] $information
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Information[] $information
      * @return self
      */
     public function setInformation(?array $information = null)
@@ -3861,7 +3861,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity
      */
     public function getTotalGoodsItemQuantity()
     {
@@ -3881,10 +3881,10 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity
      * @return self
      */
-    public function setTotalGoodsItemQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity = null)
+    public function setTotalGoodsItemQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalGoodsItemQuantity $totalGoodsItemQuantity = null)
     {
         $this->totalGoodsItemQuantity = $totalGoodsItemQuantity;
         return $this;
@@ -3904,7 +3904,7 @@ class ConsignmentType
      *  Quantity. Type
      *  Number of THUs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity
      */
     public function getTotalTransportHandlingUnitQuantity()
     {
@@ -3925,10 +3925,10 @@ class ConsignmentType
      *  Quantity. Type
      *  Number of THUs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity
      * @return self
      */
-    public function setTotalTransportHandlingUnitQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity = null)
+    public function setTotalTransportHandlingUnitQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalTransportHandlingUnitQuantity $totalTransportHandlingUnitQuantity = null)
     {
         $this->totalTransportHandlingUnitQuantity = $totalTransportHandlingUnitQuantity;
         return $this;
@@ -3948,7 +3948,7 @@ class ConsignmentType
      *  Amount. Type
      *  Value Insured
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount
      */
     public function getInsuranceValueAmount()
     {
@@ -3969,10 +3969,10 @@ class ConsignmentType
      *  Amount. Type
      *  Value Insured
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount
      * @return self
      */
-    public function setInsuranceValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount = null)
+    public function setInsuranceValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\InsuranceValueAmount $insuranceValueAmount = null)
     {
         $this->insuranceValueAmount = $insuranceValueAmount;
         return $this;
@@ -3992,7 +3992,7 @@ class ConsignmentType
      *  Amount. Type
      *  Declared value for carriage, Interest in delivery
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount
      */
     public function getDeclaredForCarriageValueAmount()
     {
@@ -4013,10 +4013,10 @@ class ConsignmentType
      *  Amount. Type
      *  Declared value for carriage, Interest in delivery
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount
      * @return self
      */
-    public function setDeclaredForCarriageValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount = null)
+    public function setDeclaredForCarriageValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredForCarriageValueAmount $declaredForCarriageValueAmount = null)
     {
         $this->declaredForCarriageValueAmount = $declaredForCarriageValueAmount;
         return $this;
@@ -4036,7 +4036,7 @@ class ConsignmentType
      *  Amount. Type
      *  Statistical Value
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount
      */
     public function getDeclaredStatisticsValueAmount()
     {
@@ -4057,10 +4057,10 @@ class ConsignmentType
      *  Amount. Type
      *  Statistical Value
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount
      * @return self
      */
-    public function setDeclaredStatisticsValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount = null)
+    public function setDeclaredStatisticsValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeclaredStatisticsValueAmount $declaredStatisticsValueAmount = null)
     {
         $this->declaredStatisticsValueAmount = $declaredStatisticsValueAmount;
         return $this;
@@ -4080,7 +4080,7 @@ class ConsignmentType
      *  Amount. Type
      *  FOB Value
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount
      */
     public function getFreeOnBoardValueAmount()
     {
@@ -4101,10 +4101,10 @@ class ConsignmentType
      *  Amount. Type
      *  FOB Value
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount
      * @return self
      */
-    public function setFreeOnBoardValueAmount(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount = null)
+    public function setFreeOnBoardValueAmount(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\FreeOnBoardValueAmount $freeOnBoardValueAmount = null)
     {
         $this->freeOnBoardValueAmount = $freeOnBoardValueAmount;
         return $this;
@@ -4124,9 +4124,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions $specialInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions $specialInstructions
      */
-    public function addToSpecialInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions $specialInstructions)
+    public function addToSpecialInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions $specialInstructions)
     {
         $this->specialInstructions[] = $specialInstructions;
         return $this;
@@ -4187,7 +4187,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[]
      */
     public function getSpecialInstructions()
     {
@@ -4207,7 +4207,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[] $specialInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\SpecialInstructions[] $specialInstructions
      * @return self
      */
     public function setSpecialInstructions(?array $specialInstructions = null)
@@ -4272,9 +4272,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions $deliveryInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions $deliveryInstructions
      */
-    public function addToDeliveryInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions $deliveryInstructions)
+    public function addToDeliveryInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions $deliveryInstructions)
     {
         $this->deliveryInstructions[] = $deliveryInstructions;
         return $this;
@@ -4335,7 +4335,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[]
      */
     public function getDeliveryInstructions()
     {
@@ -4355,7 +4355,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[] $deliveryInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\DeliveryInstructions[] $deliveryInstructions
      * @return self
      */
     public function setDeliveryInstructions(?array $deliveryInstructions = null)
@@ -4377,7 +4377,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity
      */
     public function getConsignmentQuantity()
     {
@@ -4397,10 +4397,10 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity
      * @return self
      */
-    public function setConsignmentQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity = null)
+    public function setConsignmentQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ConsignmentQuantity $consignmentQuantity = null)
     {
         $this->consignmentQuantity = $consignmentQuantity;
         return $this;
@@ -4464,9 +4464,9 @@ class ConsignmentType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions $haulageInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions $haulageInstructions
      */
-    public function addToHaulageInstructions(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions $haulageInstructions)
+    public function addToHaulageInstructions(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions $haulageInstructions)
     {
         $this->haulageInstructions[] = $haulageInstructions;
         return $this;
@@ -4527,7 +4527,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[]
      */
     public function getHaulageInstructions()
     {
@@ -4547,7 +4547,7 @@ class ConsignmentType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[] $haulageInstructions
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\HaulageInstructions[] $haulageInstructions
      * @return self
      */
     public function setHaulageInstructions(?array $haulageInstructions = null)
@@ -4569,7 +4569,7 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID
      */
     public function getLoadingSequenceID()
     {
@@ -4589,10 +4589,10 @@ class ConsignmentType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID
      * @return self
      */
-    public function setLoadingSequenceID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID = null)
+    public function setLoadingSequenceID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LoadingSequenceID $loadingSequenceID = null)
     {
         $this->loadingSequenceID = $loadingSequenceID;
         return $this;
@@ -4610,7 +4610,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity
      */
     public function getChildConsignmentQuantity()
     {
@@ -4629,10 +4629,10 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity
      * @return self
      */
-    public function setChildConsignmentQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity = null)
+    public function setChildConsignmentQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\ChildConsignmentQuantity $childConsignmentQuantity = null)
     {
         $this->childConsignmentQuantity = $childConsignmentQuantity;
         return $this;
@@ -4651,7 +4651,7 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity
      */
     public function getTotalPackagesQuantity()
     {
@@ -4671,10 +4671,10 @@ class ConsignmentType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity
      * @return self
      */
-    public function setTotalPackagesQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity = null)
+    public function setTotalPackagesQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TotalPackagesQuantity $totalPackagesQuantity = null)
     {
         $this->totalPackagesQuantity = $totalPackagesQuantity;
         return $this;
@@ -4694,9 +4694,9 @@ class ConsignmentType
      *  Shipment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment $consolidatedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment $consolidatedShipment
      */
-    public function addToConsolidatedShipment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment $consolidatedShipment)
+    public function addToConsolidatedShipment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment $consolidatedShipment)
     {
         $this->consolidatedShipment[] = $consolidatedShipment;
         return $this;
@@ -4757,7 +4757,7 @@ class ConsignmentType
      *  Shipment
      *  Shipment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[]
      */
     public function getConsolidatedShipment()
     {
@@ -4777,7 +4777,7 @@ class ConsignmentType
      *  Shipment
      *  Shipment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[] $consolidatedShipment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsolidatedShipment[] $consolidatedShipment
      * @return self
      */
     public function setConsolidatedShipment(?array $consolidatedShipment = null)
@@ -4799,9 +4799,9 @@ class ConsignmentType
      *  Customs Declaration
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration
      */
-    public function addToCustomsDeclaration(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
+    public function addToCustomsDeclaration(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration $customsDeclaration)
     {
         $this->customsDeclaration[] = $customsDeclaration;
         return $this;
@@ -4859,7 +4859,7 @@ class ConsignmentType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[]
      */
     public function getCustomsDeclaration()
     {
@@ -4878,7 +4878,7 @@ class ConsignmentType
      *  Customs Declaration
      *  Customs Declaration
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CustomsDeclaration[] $customsDeclaration
      * @return self
      */
     public function setCustomsDeclaration(?array $customsDeclaration = null)
@@ -4900,7 +4900,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent
      */
     public function getRequestedPickupTransportEvent()
     {
@@ -4920,10 +4920,10 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent
      * @return self
      */
-    public function setRequestedPickupTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent = null)
+    public function setRequestedPickupTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedPickupTransportEvent $requestedPickupTransportEvent = null)
     {
         $this->requestedPickupTransportEvent = $requestedPickupTransportEvent;
         return $this;
@@ -4942,7 +4942,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent
      */
     public function getRequestedDeliveryTransportEvent()
     {
@@ -4962,10 +4962,10 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent
      * @return self
      */
-    public function setRequestedDeliveryTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent = null)
+    public function setRequestedDeliveryTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequestedDeliveryTransportEvent $requestedDeliveryTransportEvent = null)
     {
         $this->requestedDeliveryTransportEvent = $requestedDeliveryTransportEvent;
         return $this;
@@ -4984,7 +4984,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent
      */
     public function getPlannedPickupTransportEvent()
     {
@@ -5004,10 +5004,10 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent
      * @return self
      */
-    public function setPlannedPickupTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent = null)
+    public function setPlannedPickupTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedPickupTransportEvent $plannedPickupTransportEvent = null)
     {
         $this->plannedPickupTransportEvent = $plannedPickupTransportEvent;
         return $this;
@@ -5026,7 +5026,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent
      */
     public function getPlannedDeliveryTransportEvent()
     {
@@ -5046,10 +5046,10 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent
      * @return self
      */
-    public function setPlannedDeliveryTransportEvent(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent = null)
+    public function setPlannedDeliveryTransportEvent(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PlannedDeliveryTransportEvent $plannedDeliveryTransportEvent = null)
     {
         $this->plannedDeliveryTransportEvent = $plannedDeliveryTransportEvent;
         return $this;
@@ -5068,9 +5068,9 @@ class ConsignmentType
      *  Status
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status $status
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status $status
      */
-    public function addToStatus(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status $status)
+    public function addToStatus(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status $status)
     {
         $this->status[] = $status;
         return $this;
@@ -5128,7 +5128,7 @@ class ConsignmentType
      *  Status
      *  Status
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[]
      */
     public function getStatus()
     {
@@ -5147,7 +5147,7 @@ class ConsignmentType
      *  Status
      *  Status
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[] $status
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\Status[] $status
      * @return self
      */
     public function setStatus(?array $status = null)
@@ -5170,9 +5170,9 @@ class ConsignmentType
      *  Consignment
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment $childConsignment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment $childConsignment
      */
-    public function addToChildConsignment(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment $childConsignment)
+    public function addToChildConsignment(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment $childConsignment)
     {
         $this->childConsignment[] = $childConsignment;
         return $this;
@@ -5233,7 +5233,7 @@ class ConsignmentType
      *  Consignment
      *  Consignment
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[]
      */
     public function getChildConsignment()
     {
@@ -5253,7 +5253,7 @@ class ConsignmentType
      *  Consignment
      *  Consignment
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[] $childConsignment
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ChildConsignment[] $childConsignment
      * @return self
      */
     public function setChildConsignment(?array $childConsignment = null)
@@ -5276,7 +5276,7 @@ class ConsignmentType
      *  Party
      *  Consignee (WCO ID 51 and 52)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty
      */
     public function getConsigneeParty()
     {
@@ -5297,10 +5297,10 @@ class ConsignmentType
      *  Party
      *  Consignee (WCO ID 51 and 52)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty
      * @return self
      */
-    public function setConsigneeParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
+    public function setConsigneeParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsigneeParty $consigneeParty = null)
     {
         $this->consigneeParty = $consigneeParty;
         return $this;
@@ -5320,7 +5320,7 @@ class ConsignmentType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty
      */
     public function getExporterParty()
     {
@@ -5341,10 +5341,10 @@ class ConsignmentType
      *  Party
      *  Exporter (WCO ID 41 and 42)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty
      * @return self
      */
-    public function setExporterParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
+    public function setExporterParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExporterParty $exporterParty = null)
     {
         $this->exporterParty = $exporterParty;
         return $this;
@@ -5364,7 +5364,7 @@ class ConsignmentType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty
      */
     public function getConsignorParty()
     {
@@ -5385,10 +5385,10 @@ class ConsignmentType
      *  Party
      *  Consignor (WCO ID 71 and 72)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty
      * @return self
      */
-    public function setConsignorParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
+    public function setConsignorParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ConsignorParty $consignorParty = null)
     {
         $this->consignorParty = $consignorParty;
         return $this;
@@ -5408,7 +5408,7 @@ class ConsignmentType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty
      */
     public function getImporterParty()
     {
@@ -5429,10 +5429,10 @@ class ConsignmentType
      *  Party
      *  Importer (WCO ID 39 and 40)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty
      * @return self
      */
-    public function setImporterParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
+    public function setImporterParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ImporterParty $importerParty = null)
     {
         $this->importerParty = $importerParty;
         return $this;
@@ -5452,7 +5452,7 @@ class ConsignmentType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty
      */
     public function getCarrierParty()
     {
@@ -5473,10 +5473,10 @@ class ConsignmentType
      *  Party
      *  Transport Company, Shipping Line, NVOCC, Airline, Haulier, Courier, Carrier (WCO ID 49 and 50)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty
      * @return self
      */
-    public function setCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
+    public function setCarrierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CarrierParty $carrierParty = null)
     {
         $this->carrierParty = $carrierParty;
         return $this;
@@ -5496,7 +5496,7 @@ class ConsignmentType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty
      */
     public function getFreightForwarderParty()
     {
@@ -5517,10 +5517,10 @@ class ConsignmentType
      *  Party
      *  Consolidator (WCO ID 192 AND 193)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty
      * @return self
      */
-    public function setFreightForwarderParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
+    public function setFreightForwarderParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightForwarderParty $freightForwarderParty = null)
     {
         $this->freightForwarderParty = $freightForwarderParty;
         return $this;
@@ -5540,7 +5540,7 @@ class ConsignmentType
      *  Party
      *  WCO ID 57 and 58
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty
      */
     public function getNotifyParty()
     {
@@ -5561,10 +5561,10 @@ class ConsignmentType
      *  Party
      *  WCO ID 57 and 58
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty
      * @return self
      */
-    public function setNotifyParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty = null)
+    public function setNotifyParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\NotifyParty $notifyParty = null)
     {
         $this->notifyParty = $notifyParty;
         return $this;
@@ -5583,7 +5583,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty
      */
     public function getOriginalDespatchParty()
     {
@@ -5603,10 +5603,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty
      * @return self
      */
-    public function setOriginalDespatchParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty = null)
+    public function setOriginalDespatchParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchParty $originalDespatchParty = null)
     {
         $this->originalDespatchParty = $originalDespatchParty;
         return $this;
@@ -5625,7 +5625,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty
      */
     public function getFinalDeliveryParty()
     {
@@ -5645,10 +5645,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty
      * @return self
      */
-    public function setFinalDeliveryParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty = null)
+    public function setFinalDeliveryParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryParty $finalDeliveryParty = null)
     {
         $this->finalDeliveryParty = $finalDeliveryParty;
         return $this;
@@ -5667,7 +5667,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty
      */
     public function getPerformingCarrierParty()
     {
@@ -5687,10 +5687,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty
      * @return self
      */
-    public function setPerformingCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty = null)
+    public function setPerformingCarrierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PerformingCarrierParty $performingCarrierParty = null)
     {
         $this->performingCarrierParty = $performingCarrierParty;
         return $this;
@@ -5709,7 +5709,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty
      */
     public function getSubstituteCarrierParty()
     {
@@ -5729,10 +5729,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty
      * @return self
      */
-    public function setSubstituteCarrierParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty = null)
+    public function setSubstituteCarrierParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SubstituteCarrierParty $substituteCarrierParty = null)
     {
         $this->substituteCarrierParty = $substituteCarrierParty;
         return $this;
@@ -5751,7 +5751,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty
      */
     public function getLogisticsOperatorParty()
     {
@@ -5771,10 +5771,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty
      * @return self
      */
-    public function setLogisticsOperatorParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty = null)
+    public function setLogisticsOperatorParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LogisticsOperatorParty $logisticsOperatorParty = null)
     {
         $this->logisticsOperatorParty = $logisticsOperatorParty;
         return $this;
@@ -5793,7 +5793,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty
      */
     public function getTransportAdvisorParty()
     {
@@ -5813,10 +5813,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty
      * @return self
      */
-    public function setTransportAdvisorParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty = null)
+    public function setTransportAdvisorParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportAdvisorParty $transportAdvisorParty = null)
     {
         $this->transportAdvisorParty = $transportAdvisorParty;
         return $this;
@@ -5835,7 +5835,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty
      */
     public function getHazardousItemNotificationParty()
     {
@@ -5855,10 +5855,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty
      * @return self
      */
-    public function setHazardousItemNotificationParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty = null)
+    public function setHazardousItemNotificationParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\HazardousItemNotificationParty $hazardousItemNotificationParty = null)
     {
         $this->hazardousItemNotificationParty = $hazardousItemNotificationParty;
         return $this;
@@ -5877,7 +5877,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty
      */
     public function getInsuranceParty()
     {
@@ -5897,10 +5897,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty
      * @return self
      */
-    public function setInsuranceParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty = null)
+    public function setInsuranceParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\InsuranceParty $insuranceParty = null)
     {
         $this->insuranceParty = $insuranceParty;
         return $this;
@@ -5919,7 +5919,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty
      */
     public function getMortgageHolderParty()
     {
@@ -5939,10 +5939,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty
      * @return self
      */
-    public function setMortgageHolderParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty = null)
+    public function setMortgageHolderParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MortgageHolderParty $mortgageHolderParty = null)
     {
         $this->mortgageHolderParty = $mortgageHolderParty;
         return $this;
@@ -5961,7 +5961,7 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty
      */
     public function getBillOfLadingHolderParty()
     {
@@ -5981,10 +5981,10 @@ class ConsignmentType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty
      * @return self
      */
-    public function setBillOfLadingHolderParty(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty = null)
+    public function setBillOfLadingHolderParty(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\BillOfLadingHolderParty $billOfLadingHolderParty = null)
     {
         $this->billOfLadingHolderParty = $billOfLadingHolderParty;
         return $this;
@@ -6004,7 +6004,7 @@ class ConsignmentType
      *  Country
      *  Country of origin (WCO ID 062)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry
      */
     public function getOriginalDepartureCountry()
     {
@@ -6025,10 +6025,10 @@ class ConsignmentType
      *  Country
      *  Country of origin (WCO ID 062)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry
      * @return self
      */
-    public function setOriginalDepartureCountry(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry = null)
+    public function setOriginalDepartureCountry(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDepartureCountry $originalDepartureCountry = null)
     {
         $this->originalDepartureCountry = $originalDepartureCountry;
         return $this;
@@ -6048,7 +6048,7 @@ class ConsignmentType
      *  Country
      *  Ultimate Destination Country, Country of Final Arrival, Country of Destination
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry
      */
     public function getFinalDestinationCountry()
     {
@@ -6069,10 +6069,10 @@ class ConsignmentType
      *  Country
      *  Ultimate Destination Country, Country of Final Arrival, Country of Destination
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry
      * @return self
      */
-    public function setFinalDestinationCountry(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry = null)
+    public function setFinalDestinationCountry(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDestinationCountry $finalDestinationCountry = null)
     {
         $this->finalDestinationCountry = $finalDestinationCountry;
         return $this;
@@ -6093,9 +6093,9 @@ class ConsignmentType
      *  Country(ies) of routing (WCO ID 064)
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry $transitCountry
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry $transitCountry
      */
-    public function addToTransitCountry(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry $transitCountry)
+    public function addToTransitCountry(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry $transitCountry)
     {
         $this->transitCountry[] = $transitCountry;
         return $this;
@@ -6159,7 +6159,7 @@ class ConsignmentType
      *  Country
      *  Country(ies) of routing (WCO ID 064)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[]
      */
     public function getTransitCountry()
     {
@@ -6180,7 +6180,7 @@ class ConsignmentType
      *  Country
      *  Country(ies) of routing (WCO ID 064)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[] $transitCountry
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransitCountry[] $transitCountry
      * @return self
      */
     public function setTransitCountry(?array $transitCountry = null)
@@ -6202,7 +6202,7 @@ class ConsignmentType
      *  Contract
      *  Contract
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract
      */
     public function getTransportContract()
     {
@@ -6222,10 +6222,10 @@ class ConsignmentType
      *  Contract
      *  Contract
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract
      * @return self
      */
-    public function setTransportContract(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract = null)
+    public function setTransportContract(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportContract $transportContract = null)
     {
         $this->transportContract = $transportContract;
         return $this;
@@ -6244,9 +6244,9 @@ class ConsignmentType
      *  Transport Event
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent $transportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent $transportEvent
      */
-    public function addToTransportEvent(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent $transportEvent)
+    public function addToTransportEvent(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent $transportEvent)
     {
         $this->transportEvent[] = $transportEvent;
         return $this;
@@ -6304,7 +6304,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[]
      */
     public function getTransportEvent()
     {
@@ -6323,7 +6323,7 @@ class ConsignmentType
      *  Transport Event
      *  Transport Event
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportEvent[] $transportEvent
      * @return self
      */
     public function setTransportEvent(?array $transportEvent = null)
@@ -6346,7 +6346,7 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService
      */
     public function getOriginalDespatchTransportationService()
     {
@@ -6367,10 +6367,10 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService
      * @return self
      */
-    public function setOriginalDespatchTransportationService(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService = null)
+    public function setOriginalDespatchTransportationService(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OriginalDespatchTransportationService $originalDespatchTransportationService = null)
     {
         $this->originalDespatchTransportationService = $originalDespatchTransportationService;
         return $this;
@@ -6390,7 +6390,7 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService
      */
     public function getFinalDeliveryTransportationService()
     {
@@ -6411,10 +6411,10 @@ class ConsignmentType
      *  Transportation Service
      *  Door-to-door , Pier-to-door
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService
      * @return self
      */
-    public function setFinalDeliveryTransportationService(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService = null)
+    public function setFinalDeliveryTransportationService(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinalDeliveryTransportationService $finalDeliveryTransportationService = null)
     {
         $this->finalDeliveryTransportationService = $finalDeliveryTransportationService;
         return $this;
@@ -6433,7 +6433,7 @@ class ConsignmentType
      *  Delivery Terms
      *  Trade Terms, INCOTERMS
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms
      */
     public function getDeliveryTerms()
     {
@@ -6453,10 +6453,10 @@ class ConsignmentType
      *  Delivery Terms
      *  Trade Terms, INCOTERMS
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms
      * @return self
      */
-    public function setDeliveryTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms = null)
+    public function setDeliveryTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DeliveryTerms $deliveryTerms = null)
     {
         $this->deliveryTerms = $deliveryTerms;
         return $this;
@@ -6474,7 +6474,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms
      */
     public function getPaymentTerms()
     {
@@ -6493,10 +6493,10 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms
      * @return self
      */
-    public function setPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms = null)
+    public function setPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PaymentTerms $paymentTerms = null)
     {
         $this->paymentTerms = $paymentTerms;
         return $this;
@@ -6515,7 +6515,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms
      */
     public function getCollectPaymentTerms()
     {
@@ -6535,10 +6535,10 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms
      * @return self
      */
-    public function setCollectPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms = null)
+    public function setCollectPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\CollectPaymentTerms $collectPaymentTerms = null)
     {
         $this->collectPaymentTerms = $collectPaymentTerms;
         return $this;
@@ -6557,7 +6557,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms
      */
     public function getDisbursementPaymentTerms()
     {
@@ -6577,10 +6577,10 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms
      * @return self
      */
-    public function setDisbursementPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms = null)
+    public function setDisbursementPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\DisbursementPaymentTerms $disbursementPaymentTerms = null)
     {
         $this->disbursementPaymentTerms = $disbursementPaymentTerms;
         return $this;
@@ -6599,7 +6599,7 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms
      */
     public function getPrepaidPaymentTerms()
     {
@@ -6619,10 +6619,10 @@ class ConsignmentType
      *  Payment Terms
      *  Payment Terms
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms
      * @return self
      */
-    public function setPrepaidPaymentTerms(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms = null)
+    public function setPrepaidPaymentTerms(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PrepaidPaymentTerms $prepaidPaymentTerms = null)
     {
         $this->prepaidPaymentTerms = $prepaidPaymentTerms;
         return $this;
@@ -6643,9 +6643,9 @@ class ConsignmentType
      *  Freight Costs
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge
      */
-    public function addToFreightAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
+    public function addToFreightAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge $freightAllowanceCharge)
     {
         $this->freightAllowanceCharge[] = $freightAllowanceCharge;
         return $this;
@@ -6709,7 +6709,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[]
      */
     public function getFreightAllowanceCharge()
     {
@@ -6730,7 +6730,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Freight Costs
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FreightAllowanceCharge[] $freightAllowanceCharge
      * @return self
      */
     public function setFreightAllowanceCharge(?array $freightAllowanceCharge = null)
@@ -6753,9 +6753,9 @@ class ConsignmentType
      *  Allowance Charge
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge $extraAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge $extraAllowanceCharge
      */
-    public function addToExtraAllowanceCharge(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge $extraAllowanceCharge)
+    public function addToExtraAllowanceCharge(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge $extraAllowanceCharge)
     {
         $this->extraAllowanceCharge[] = $extraAllowanceCharge;
         return $this;
@@ -6816,7 +6816,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[]
      */
     public function getExtraAllowanceCharge()
     {
@@ -6836,7 +6836,7 @@ class ConsignmentType
      *  Allowance Charge
      *  Allowance Charge
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[] $extraAllowanceCharge
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\ExtraAllowanceCharge[] $extraAllowanceCharge
      * @return self
      */
     public function setExtraAllowanceCharge(?array $extraAllowanceCharge = null)
@@ -6859,9 +6859,9 @@ class ConsignmentType
      *  Shipment Stage
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage $mainCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage $mainCarriageShipmentStage
      */
-    public function addToMainCarriageShipmentStage(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage $mainCarriageShipmentStage)
+    public function addToMainCarriageShipmentStage(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage $mainCarriageShipmentStage)
     {
         $this->mainCarriageShipmentStage[] = $mainCarriageShipmentStage;
         return $this;
@@ -6922,7 +6922,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[]
      */
     public function getMainCarriageShipmentStage()
     {
@@ -6942,7 +6942,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[] $mainCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\MainCarriageShipmentStage[] $mainCarriageShipmentStage
      * @return self
      */
     public function setMainCarriageShipmentStage(?array $mainCarriageShipmentStage = null)
@@ -6965,9 +6965,9 @@ class ConsignmentType
      *  Shipment Stage
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage $preCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage $preCarriageShipmentStage
      */
-    public function addToPreCarriageShipmentStage(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage $preCarriageShipmentStage)
+    public function addToPreCarriageShipmentStage(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage $preCarriageShipmentStage)
     {
         $this->preCarriageShipmentStage[] = $preCarriageShipmentStage;
         return $this;
@@ -7028,7 +7028,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[]
      */
     public function getPreCarriageShipmentStage()
     {
@@ -7048,7 +7048,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[] $preCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\PreCarriageShipmentStage[] $preCarriageShipmentStage
      * @return self
      */
     public function setPreCarriageShipmentStage(?array $preCarriageShipmentStage = null)
@@ -7071,9 +7071,9 @@ class ConsignmentType
      *  Shipment Stage
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage $onCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage $onCarriageShipmentStage
      */
-    public function addToOnCarriageShipmentStage(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage $onCarriageShipmentStage)
+    public function addToOnCarriageShipmentStage(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage $onCarriageShipmentStage)
     {
         $this->onCarriageShipmentStage[] = $onCarriageShipmentStage;
         return $this;
@@ -7134,7 +7134,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[]
      */
     public function getOnCarriageShipmentStage()
     {
@@ -7154,7 +7154,7 @@ class ConsignmentType
      *  Shipment Stage
      *  Shipment Stage
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[] $onCarriageShipmentStage
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\OnCarriageShipmentStage[] $onCarriageShipmentStage
      * @return self
      */
     public function setOnCarriageShipmentStage(?array $onCarriageShipmentStage = null)
@@ -7176,9 +7176,9 @@ class ConsignmentType
      *  Transport Handling Unit
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit $transportHandlingUnit
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit $transportHandlingUnit
      */
-    public function addToTransportHandlingUnit(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit $transportHandlingUnit)
+    public function addToTransportHandlingUnit(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit $transportHandlingUnit)
     {
         $this->transportHandlingUnit[] = $transportHandlingUnit;
         return $this;
@@ -7236,7 +7236,7 @@ class ConsignmentType
      *  Transport Handling Unit
      *  Transport Handling Unit
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[]
      */
     public function getTransportHandlingUnit()
     {
@@ -7255,7 +7255,7 @@ class ConsignmentType
      *  Transport Handling Unit
      *  Transport Handling Unit
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[] $transportHandlingUnit
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TransportHandlingUnit[] $transportHandlingUnit
      * @return self
      */
     public function setTransportHandlingUnit(?array $transportHandlingUnit = null)
@@ -7277,7 +7277,7 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation
      */
     public function getFirstArrivalPortLocation()
     {
@@ -7297,10 +7297,10 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation
      * @return self
      */
-    public function setFirstArrivalPortLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation = null)
+    public function setFirstArrivalPortLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FirstArrivalPortLocation $firstArrivalPortLocation = null)
     {
         $this->firstArrivalPortLocation = $firstArrivalPortLocation;
         return $this;
@@ -7319,7 +7319,7 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation
      */
     public function getLastExitPortLocation()
     {
@@ -7339,10 +7339,10 @@ class ConsignmentType
      *  Location
      *  Location
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation
      * @return self
      */
-    public function setLastExitPortLocation(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation = null)
+    public function setLastExitPortLocation(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\LastExitPortLocation $lastExitPortLocation = null)
     {
         $this->lastExitPortLocation = $lastExitPortLocation;
         return $this;

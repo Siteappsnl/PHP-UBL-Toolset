@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ParticipantPartyType
@@ -16,7 +16,7 @@ class ParticipantPartyType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -90,7 +90,7 @@ class ParticipantPartyType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      */
     private $party = null;
 
@@ -105,7 +105,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact
      */
     private $legalContact = null;
 
@@ -120,7 +120,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact
      */
     private $technicalContact = null;
 
@@ -135,7 +135,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact
      */
     private $supportContact = null;
 
@@ -150,7 +150,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact
      */
     private $commercialContact = null;
 
@@ -160,9 +160,9 @@ class ParticipantPartyType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -199,7 +199,7 @@ class ParticipantPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -211,7 +211,7 @@ class ParticipantPartyType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -400,7 +400,7 @@ class ParticipantPartyType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party
      */
     public function getParty()
     {
@@ -419,10 +419,10 @@ class ParticipantPartyType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party
      * @return self
      */
-    public function setParty(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
+    public function setParty(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Party $party)
     {
         $this->party = $party;
         return $this;
@@ -441,7 +441,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact
      */
     public function getLegalContact()
     {
@@ -461,10 +461,10 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact
      * @return self
      */
-    public function setLegalContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact = null)
+    public function setLegalContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\LegalContact $legalContact = null)
     {
         $this->legalContact = $legalContact;
         return $this;
@@ -483,7 +483,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact
      */
     public function getTechnicalContact()
     {
@@ -503,10 +503,10 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact
      * @return self
      */
-    public function setTechnicalContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact = null)
+    public function setTechnicalContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\TechnicalContact $technicalContact = null)
     {
         $this->technicalContact = $technicalContact;
         return $this;
@@ -525,7 +525,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact
      */
     public function getSupportContact()
     {
@@ -545,10 +545,10 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact
      * @return self
      */
-    public function setSupportContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact = null)
+    public function setSupportContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\SupportContact $supportContact = null)
     {
         $this->supportContact = $supportContact;
         return $this;
@@ -567,7 +567,7 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact
      */
     public function getCommercialContact()
     {
@@ -587,10 +587,10 @@ class ParticipantPartyType
      *  Contact
      *  Contact
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact
      * @return self
      */
-    public function setCommercialContact(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact = null)
+    public function setCommercialContact(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\CommercialContact $commercialContact = null)
     {
         $this->commercialContact = $commercialContact;
         return $this;

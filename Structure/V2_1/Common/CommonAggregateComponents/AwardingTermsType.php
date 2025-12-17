@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing AwardingTermsType
@@ -23,7 +23,7 @@ class AwardingTermsType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode
      */
     private $weightingAlgorithmCode = null;
 
@@ -37,7 +37,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -54,7 +54,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[] $technicalCommitteeDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[] $technicalCommitteeDescription
      */
     private $technicalCommitteeDescription = [
         
@@ -71,7 +71,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[] $lowTendersDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[] $lowTendersDescription
      */
     private $lowTendersDescription = [
         
@@ -101,7 +101,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[] $prizeDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[] $prizeDescription
      */
     private $prizeDescription = [
         
@@ -117,7 +117,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[] $paymentDescription
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[] $paymentDescription
      */
     private $paymentDescription = [
         
@@ -161,7 +161,7 @@ class AwardingTermsType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[] $awardingCriterion
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[] $awardingCriterion
      */
     private $awardingCriterion = [
         
@@ -178,7 +178,7 @@ class AwardingTermsType
      *  Person
      *  Person
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[] $technicalCommitteePerson
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[] $technicalCommitteePerson
      */
     private $technicalCommitteePerson = [
         
@@ -196,7 +196,7 @@ class AwardingTermsType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode
      */
     public function getWeightingAlgorithmCode()
     {
@@ -215,10 +215,10 @@ class AwardingTermsType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode
      * @return self
      */
-    public function setWeightingAlgorithmCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode = null)
+    public function setWeightingAlgorithmCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\WeightingAlgorithmCode $weightingAlgorithmCode = null)
     {
         $this->weightingAlgorithmCode = $weightingAlgorithmCode;
         return $this;
@@ -237,9 +237,9 @@ class AwardingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -297,7 +297,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -316,7 +316,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -339,9 +339,9 @@ class AwardingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription $technicalCommitteeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription $technicalCommitteeDescription
      */
-    public function addToTechnicalCommitteeDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription $technicalCommitteeDescription)
+    public function addToTechnicalCommitteeDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription $technicalCommitteeDescription)
     {
         $this->technicalCommitteeDescription[] = $technicalCommitteeDescription;
         return $this;
@@ -402,7 +402,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[]
      */
     public function getTechnicalCommitteeDescription()
     {
@@ -422,7 +422,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[] $technicalCommitteeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TechnicalCommitteeDescription[] $technicalCommitteeDescription
      * @return self
      */
     public function setTechnicalCommitteeDescription(?array $technicalCommitteeDescription = null)
@@ -445,9 +445,9 @@ class AwardingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription $lowTendersDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription $lowTendersDescription
      */
-    public function addToLowTendersDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription $lowTendersDescription)
+    public function addToLowTendersDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription $lowTendersDescription)
     {
         $this->lowTendersDescription[] = $lowTendersDescription;
         return $this;
@@ -508,7 +508,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[]
      */
     public function getLowTendersDescription()
     {
@@ -528,7 +528,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[] $lowTendersDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\LowTendersDescription[] $lowTendersDescription
      * @return self
      */
     public function setLowTendersDescription(?array $lowTendersDescription = null)
@@ -590,9 +590,9 @@ class AwardingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription $prizeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription $prizeDescription
      */
-    public function addToPrizeDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription $prizeDescription)
+    public function addToPrizeDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription $prizeDescription)
     {
         $this->prizeDescription[] = $prizeDescription;
         return $this;
@@ -650,7 +650,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[]
      */
     public function getPrizeDescription()
     {
@@ -669,7 +669,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[] $prizeDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PrizeDescription[] $prizeDescription
      * @return self
      */
     public function setPrizeDescription(?array $prizeDescription = null)
@@ -691,9 +691,9 @@ class AwardingTermsType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription $paymentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription $paymentDescription
      */
-    public function addToPaymentDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription $paymentDescription)
+    public function addToPaymentDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription $paymentDescription)
     {
         $this->paymentDescription[] = $paymentDescription;
         return $this;
@@ -751,7 +751,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[]
      */
     public function getPaymentDescription()
     {
@@ -770,7 +770,7 @@ class AwardingTermsType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[] $paymentDescription
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PaymentDescription[] $paymentDescription
      * @return self
      */
     public function setPaymentDescription(?array $paymentDescription = null)
@@ -872,9 +872,9 @@ class AwardingTermsType
      *  Awarding Criterion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion $awardingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion $awardingCriterion
      */
-    public function addToAwardingCriterion(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion $awardingCriterion)
+    public function addToAwardingCriterion(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion $awardingCriterion)
     {
         $this->awardingCriterion[] = $awardingCriterion;
         return $this;
@@ -932,7 +932,7 @@ class AwardingTermsType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[]
      */
     public function getAwardingCriterion()
     {
@@ -951,7 +951,7 @@ class AwardingTermsType
      *  Awarding Criterion
      *  Awarding Criterion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[] $awardingCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\AwardingCriterion[] $awardingCriterion
      * @return self
      */
     public function setAwardingCriterion(?array $awardingCriterion = null)
@@ -974,9 +974,9 @@ class AwardingTermsType
      *  Person
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson $technicalCommitteePerson
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson $technicalCommitteePerson
      */
-    public function addToTechnicalCommitteePerson(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson $technicalCommitteePerson)
+    public function addToTechnicalCommitteePerson(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson $technicalCommitteePerson)
     {
         $this->technicalCommitteePerson[] = $technicalCommitteePerson;
         return $this;
@@ -1037,7 +1037,7 @@ class AwardingTermsType
      *  Person
      *  Person
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[]
      */
     public function getTechnicalCommitteePerson()
     {
@@ -1057,7 +1057,7 @@ class AwardingTermsType
      *  Person
      *  Person
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[] $technicalCommitteePerson
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalCommitteePerson[] $technicalCommitteePerson
      * @return self
      */
     public function setTechnicalCommitteePerson(?array $technicalCommitteePerson = null)

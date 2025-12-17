@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing TendererQualificationRequestType
@@ -23,7 +23,7 @@ class TendererQualificationRequestType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
      */
     private $companyLegalFormCode = null;
 
@@ -37,7 +37,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
      */
     private $companyLegalForm = null;
 
@@ -51,7 +51,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
      */
     private $personalSituation = [
         
@@ -67,7 +67,7 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
      */
     private $operatingYearsQuantity = null;
 
@@ -81,7 +81,7 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
      */
     private $employeeQuantity = null;
 
@@ -95,7 +95,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      */
     private $description = [
         
@@ -112,7 +112,7 @@ class TendererQualificationRequestType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[] $requiredBusinessClassificationScheme
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[] $requiredBusinessClassificationScheme
      */
     private $requiredBusinessClassificationScheme = [
         
@@ -129,7 +129,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[] $technicalEvaluationCriterion
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[] $technicalEvaluationCriterion
      */
     private $technicalEvaluationCriterion = [
         
@@ -146,7 +146,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[] $financialEvaluationCriterion
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[] $financialEvaluationCriterion
      */
     private $financialEvaluationCriterion = [
         
@@ -164,7 +164,7 @@ class TendererQualificationRequestType
      *  Tenderer Requirement
      *  Preregistration in a Business Registry
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[] $specificTendererRequirement
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[] $specificTendererRequirement
      */
     private $specificTendererRequirement = [
         
@@ -180,7 +180,7 @@ class TendererQualificationRequestType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[] $economicOperatorRole
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[] $economicOperatorRole
      */
     private $economicOperatorRole = [
         
@@ -198,7 +198,7 @@ class TendererQualificationRequestType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode
      */
     public function getCompanyLegalFormCode()
     {
@@ -217,10 +217,10 @@ class TendererQualificationRequestType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode
      * @return self
      */
-    public function setCompanyLegalFormCode(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode = null)
+    public function setCompanyLegalFormCode(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalFormCode $companyLegalFormCode = null)
     {
         $this->companyLegalFormCode = $companyLegalFormCode;
         return $this;
@@ -238,7 +238,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm
      */
     public function getCompanyLegalForm()
     {
@@ -257,10 +257,10 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm
      * @return self
      */
-    public function setCompanyLegalForm(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm = null)
+    public function setCompanyLegalForm(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\CompanyLegalForm $companyLegalForm = null)
     {
         $this->companyLegalForm = $companyLegalForm;
         return $this;
@@ -279,9 +279,9 @@ class TendererQualificationRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation
      */
-    public function addToPersonalSituation(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation)
+    public function addToPersonalSituation(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation $personalSituation)
     {
         $this->personalSituation[] = $personalSituation;
         return $this;
@@ -339,7 +339,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[]
      */
     public function getPersonalSituation()
     {
@@ -358,7 +358,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\PersonalSituation[] $personalSituation
      * @return self
      */
     public function setPersonalSituation(?array $personalSituation = null)
@@ -379,7 +379,7 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity
      */
     public function getOperatingYearsQuantity()
     {
@@ -398,10 +398,10 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity
      * @return self
      */
-    public function setOperatingYearsQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity = null)
+    public function setOperatingYearsQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\OperatingYearsQuantity $operatingYearsQuantity = null)
     {
         $this->operatingYearsQuantity = $operatingYearsQuantity;
         return $this;
@@ -419,7 +419,7 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity
      */
     public function getEmployeeQuantity()
     {
@@ -438,10 +438,10 @@ class TendererQualificationRequestType
      *  Quantity
      *  Quantity. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity
      * @return self
      */
-    public function setEmployeeQuantity(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity = null)
+    public function setEmployeeQuantity(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\EmployeeQuantity $employeeQuantity = null)
     {
         $this->employeeQuantity = $employeeQuantity;
         return $this;
@@ -460,9 +460,9 @@ class TendererQualificationRequestType
      *  Text. Type
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description
      */
-    public function addToDescription(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
+    public function addToDescription(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description $description)
     {
         $this->description[] = $description;
         return $this;
@@ -520,7 +520,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[]
      */
     public function getDescription()
     {
@@ -539,7 +539,7 @@ class TendererQualificationRequestType
      *  Text
      *  Text. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\Description[] $description
      * @return self
      */
     public function setDescription(?array $description = null)
@@ -562,9 +562,9 @@ class TendererQualificationRequestType
      *  Classification Scheme
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme $requiredBusinessClassificationScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme $requiredBusinessClassificationScheme
      */
-    public function addToRequiredBusinessClassificationScheme(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme $requiredBusinessClassificationScheme)
+    public function addToRequiredBusinessClassificationScheme(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme $requiredBusinessClassificationScheme)
     {
         $this->requiredBusinessClassificationScheme[] = $requiredBusinessClassificationScheme;
         return $this;
@@ -625,7 +625,7 @@ class TendererQualificationRequestType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[]
      */
     public function getRequiredBusinessClassificationScheme()
     {
@@ -645,7 +645,7 @@ class TendererQualificationRequestType
      *  Classification Scheme
      *  Classification Scheme
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[] $requiredBusinessClassificationScheme
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\RequiredBusinessClassificationScheme[] $requiredBusinessClassificationScheme
      * @return self
      */
     public function setRequiredBusinessClassificationScheme(?array $requiredBusinessClassificationScheme = null)
@@ -668,9 +668,9 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion $technicalEvaluationCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion $technicalEvaluationCriterion
      */
-    public function addToTechnicalEvaluationCriterion(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion $technicalEvaluationCriterion)
+    public function addToTechnicalEvaluationCriterion(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion $technicalEvaluationCriterion)
     {
         $this->technicalEvaluationCriterion[] = $technicalEvaluationCriterion;
         return $this;
@@ -731,7 +731,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[]
      */
     public function getTechnicalEvaluationCriterion()
     {
@@ -751,7 +751,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[] $technicalEvaluationCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\TechnicalEvaluationCriterion[] $technicalEvaluationCriterion
      * @return self
      */
     public function setTechnicalEvaluationCriterion(?array $technicalEvaluationCriterion = null)
@@ -774,9 +774,9 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion $financialEvaluationCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion $financialEvaluationCriterion
      */
-    public function addToFinancialEvaluationCriterion(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion $financialEvaluationCriterion)
+    public function addToFinancialEvaluationCriterion(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion $financialEvaluationCriterion)
     {
         $this->financialEvaluationCriterion[] = $financialEvaluationCriterion;
         return $this;
@@ -837,7 +837,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[]
      */
     public function getFinancialEvaluationCriterion()
     {
@@ -857,7 +857,7 @@ class TendererQualificationRequestType
      *  Evaluation Criterion
      *  Evaluation Criterion
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[] $financialEvaluationCriterion
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\FinancialEvaluationCriterion[] $financialEvaluationCriterion
      * @return self
      */
     public function setFinancialEvaluationCriterion(?array $financialEvaluationCriterion = null)
@@ -881,9 +881,9 @@ class TendererQualificationRequestType
      *  Preregistration in a Business Registry
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement $specificTendererRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement $specificTendererRequirement
      */
-    public function addToSpecificTendererRequirement(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement $specificTendererRequirement)
+    public function addToSpecificTendererRequirement(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement $specificTendererRequirement)
     {
         $this->specificTendererRequirement[] = $specificTendererRequirement;
         return $this;
@@ -947,7 +947,7 @@ class TendererQualificationRequestType
      *  Tenderer Requirement
      *  Preregistration in a Business Registry
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[]
      */
     public function getSpecificTendererRequirement()
     {
@@ -968,7 +968,7 @@ class TendererQualificationRequestType
      *  Tenderer Requirement
      *  Preregistration in a Business Registry
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[] $specificTendererRequirement
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\SpecificTendererRequirement[] $specificTendererRequirement
      * @return self
      */
     public function setSpecificTendererRequirement(?array $specificTendererRequirement = null)
@@ -990,9 +990,9 @@ class TendererQualificationRequestType
      *  Economic Operator Role
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole
      */
-    public function addToEconomicOperatorRole(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole)
+    public function addToEconomicOperatorRole(\Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole $economicOperatorRole)
     {
         $this->economicOperatorRole[] = $economicOperatorRole;
         return $this;
@@ -1050,7 +1050,7 @@ class TendererQualificationRequestType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[]
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[]
      */
     public function getEconomicOperatorRole()
     {
@@ -1069,7 +1069,7 @@ class TendererQualificationRequestType
      *  Economic Operator Role
      *  Economic Operator Role
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[] $economicOperatorRole
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents\EconomicOperatorRole[] $economicOperatorRole
      * @return self
      */
     public function setEconomicOperatorRole(?array $economicOperatorRole = null)

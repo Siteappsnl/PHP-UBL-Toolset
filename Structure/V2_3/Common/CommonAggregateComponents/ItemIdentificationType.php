@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing ItemIdentificationType
@@ -16,7 +16,7 @@ class ItemIdentificationType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -31,7 +31,7 @@ class ItemIdentificationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -46,7 +46,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID
      */
     private $extendedID = null;
 
@@ -61,7 +61,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID
      */
     private $barcodeSymbologyID = null;
 
@@ -76,7 +76,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID
      */
     private $issuerScopeID = null;
 
@@ -90,7 +90,7 @@ class ItemIdentificationType
      *  Physical Attribute
      *  Physical Attribute
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[] $physicalAttribute
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[] $physicalAttribute
      */
     private $physicalAttribute = [
         
@@ -107,7 +107,7 @@ class ItemIdentificationType
      *  Dimension
      *  Dimension
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      */
     private $measurementDimension = [
         
@@ -124,7 +124,7 @@ class ItemIdentificationType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      */
     private $issuerParty = null;
 
@@ -134,9 +134,9 @@ class ItemIdentificationType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -173,7 +173,7 @@ class ItemIdentificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -185,7 +185,7 @@ class ItemIdentificationType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -207,7 +207,7 @@ class ItemIdentificationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -227,10 +227,10 @@ class ItemIdentificationType
      *  Identifier. Type
      *  CUST001 3333-44-123
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
+    public function setID(\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD)
     {
         $this->iD = $iD;
         return $this;
@@ -249,7 +249,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID
      */
     public function getExtendedID()
     {
@@ -269,10 +269,10 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID
      * @return self
      */
-    public function setExtendedID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID = null)
+    public function setExtendedID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ExtendedID $extendedID = null)
     {
         $this->extendedID = $extendedID;
         return $this;
@@ -291,7 +291,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID
      */
     public function getBarcodeSymbologyID()
     {
@@ -311,10 +311,10 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID
      * @return self
      */
-    public function setBarcodeSymbologyID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID = null)
+    public function setBarcodeSymbologyID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\BarcodeSymbologyID $barcodeSymbologyID = null)
     {
         $this->barcodeSymbologyID = $barcodeSymbologyID;
         return $this;
@@ -333,7 +333,7 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID
      */
     public function getIssuerScopeID()
     {
@@ -353,10 +353,10 @@ class ItemIdentificationType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID
      * @return self
      */
-    public function setIssuerScopeID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID = null)
+    public function setIssuerScopeID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\IssuerScopeID $issuerScopeID = null)
     {
         $this->issuerScopeID = $issuerScopeID;
         return $this;
@@ -375,9 +375,9 @@ class ItemIdentificationType
      *  Physical Attribute
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute $physicalAttribute
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute $physicalAttribute
      */
-    public function addToPhysicalAttribute(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute $physicalAttribute)
+    public function addToPhysicalAttribute(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute $physicalAttribute)
     {
         $this->physicalAttribute[] = $physicalAttribute;
         return $this;
@@ -435,7 +435,7 @@ class ItemIdentificationType
      *  Physical Attribute
      *  Physical Attribute
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[]
      */
     public function getPhysicalAttribute()
     {
@@ -454,7 +454,7 @@ class ItemIdentificationType
      *  Physical Attribute
      *  Physical Attribute
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[] $physicalAttribute
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PhysicalAttribute[] $physicalAttribute
      * @return self
      */
     public function setPhysicalAttribute(?array $physicalAttribute = null)
@@ -477,9 +477,9 @@ class ItemIdentificationType
      *  Dimension
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension
      */
-    public function addToMeasurementDimension(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
+    public function addToMeasurementDimension(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension $measurementDimension)
     {
         $this->measurementDimension[] = $measurementDimension;
         return $this;
@@ -540,7 +540,7 @@ class ItemIdentificationType
      *  Dimension
      *  Dimension
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[]
      */
     public function getMeasurementDimension()
     {
@@ -560,7 +560,7 @@ class ItemIdentificationType
      *  Dimension
      *  Dimension
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\MeasurementDimension[] $measurementDimension
      * @return self
      */
     public function setMeasurementDimension(?array $measurementDimension = null)
@@ -582,7 +582,7 @@ class ItemIdentificationType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty
      */
     public function getIssuerParty()
     {
@@ -602,10 +602,10 @@ class ItemIdentificationType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty
      * @return self
      */
-    public function setIssuerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
+    public function setIssuerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\IssuerParty $issuerParty = null)
     {
         $this->issuerParty = $issuerParty;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_1\Common\CommonAggregateComponents;
 
 /**
  * Class representing RailTransportType
@@ -24,7 +24,7 @@ class RailTransportType
      *  Identifier. Type
      *  Train Number (WCO ID 167)
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID
      */
     private $trainID = null;
 
@@ -38,7 +38,7 @@ class RailTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID
+     * @var \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID
      */
     private $railCarID = null;
 
@@ -55,7 +55,7 @@ class RailTransportType
      *  Identifier. Type
      *  Train Number (WCO ID 167)
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID
      */
     public function getTrainID()
     {
@@ -75,10 +75,10 @@ class RailTransportType
      *  Identifier. Type
      *  Train Number (WCO ID 167)
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID
      * @return self
      */
-    public function setTrainID(\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID)
+    public function setTrainID(\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\TrainID $trainID)
     {
         $this->trainID = $trainID;
         return $this;
@@ -96,7 +96,7 @@ class RailTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID
+     * @return \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID
      */
     public function getRailCarID()
     {
@@ -115,10 +115,10 @@ class RailTransportType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID
+     * @param \Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID
      * @return self
      */
-    public function setRailCarID(?\ECSSolutions\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID = null)
+    public function setRailCarID(?\Siteapps\UblToolset\Structure\V2_1\Common\CommonBasicComponents\RailCarID $railCarID = null)
     {
         $this->railCarID = $railCarID;
         return $this;

@@ -1,6 +1,6 @@
 <?php
 
-namespace ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
+namespace Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents;
 
 /**
  * Class representing PaymentMandateType
@@ -16,7 +16,7 @@ class PaymentMandateType
     /**
      * A container for extensions foreign to the document.
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      */
     private $uBLExtensions = null;
 
@@ -30,7 +30,7 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      */
     private $iD = null;
 
@@ -44,7 +44,7 @@ class PaymentMandateType
      *  Code
      *  Code. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode
      */
     private $mandateTypeCode = null;
 
@@ -58,7 +58,7 @@ class PaymentMandateType
      *  Numeric
      *  Numeric. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric
      */
     private $maximumPaymentInstructionsNumeric = null;
 
@@ -73,7 +73,7 @@ class PaymentMandateType
      *  Amount
      *  Amount. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount
      */
     private $maximumPaidAmount = null;
 
@@ -87,7 +87,7 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID
      */
     private $signatureID = null;
 
@@ -102,7 +102,7 @@ class PaymentMandateType
      *  Party
      *  Party
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty
      */
     private $payerParty = null;
 
@@ -117,7 +117,7 @@ class PaymentMandateType
      *  Financial Account
      *  Financial Account
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
      */
     private $payerFinancialAccount = null;
 
@@ -132,7 +132,7 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      */
     private $validityPeriod = null;
 
@@ -147,7 +147,7 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod
      */
     private $paymentReversalPeriod = null;
 
@@ -161,7 +161,7 @@ class PaymentMandateType
      *  Clause
      *  Clause
      *
-     * @var \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[] $clause
+     * @var \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[] $clause
      */
     private $clause = [
         
@@ -173,9 +173,9 @@ class PaymentMandateType
      * A container for extensions foreign to the document.
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension
      */
-    public function addToUBLExtensions(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
+    public function addToUBLExtensions(\Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension $uBLExtension)
     {
         $this->uBLExtensions[] = $uBLExtension;
         return $this;
@@ -212,7 +212,7 @@ class PaymentMandateType
      *
      * A container for extensions foreign to the document.
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[]
      */
     public function getUBLExtensions()
     {
@@ -224,7 +224,7 @@ class PaymentMandateType
      *
      * A container for extensions foreign to the document.
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonExtensionComponents\UBLExtension[] $uBLExtensions
      * @return self
      */
     public function setUBLExtensions(?array $uBLExtensions = null)
@@ -245,7 +245,7 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID
      */
     public function getID()
     {
@@ -264,10 +264,10 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD
      * @return self
      */
-    public function setID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
+    public function setID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\ID $iD = null)
     {
         $this->iD = $iD;
         return $this;
@@ -285,7 +285,7 @@ class PaymentMandateType
      *  Code
      *  Code. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode
      */
     public function getMandateTypeCode()
     {
@@ -304,10 +304,10 @@ class PaymentMandateType
      *  Code
      *  Code. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode
      * @return self
      */
-    public function setMandateTypeCode(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode = null)
+    public function setMandateTypeCode(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MandateTypeCode $mandateTypeCode = null)
     {
         $this->mandateTypeCode = $mandateTypeCode;
         return $this;
@@ -325,7 +325,7 @@ class PaymentMandateType
      *  Numeric
      *  Numeric. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric
      */
     public function getMaximumPaymentInstructionsNumeric()
     {
@@ -344,10 +344,10 @@ class PaymentMandateType
      *  Numeric
      *  Numeric. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric
      * @return self
      */
-    public function setMaximumPaymentInstructionsNumeric(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric = null)
+    public function setMaximumPaymentInstructionsNumeric(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaymentInstructionsNumeric $maximumPaymentInstructionsNumeric = null)
     {
         $this->maximumPaymentInstructionsNumeric = $maximumPaymentInstructionsNumeric;
         return $this;
@@ -366,7 +366,7 @@ class PaymentMandateType
      *  Amount
      *  Amount. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount
      */
     public function getMaximumPaidAmount()
     {
@@ -386,10 +386,10 @@ class PaymentMandateType
      *  Amount
      *  Amount. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount
      * @return self
      */
-    public function setMaximumPaidAmount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount = null)
+    public function setMaximumPaidAmount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\MaximumPaidAmount $maximumPaidAmount = null)
     {
         $this->maximumPaidAmount = $maximumPaidAmount;
         return $this;
@@ -407,7 +407,7 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID
      */
     public function getSignatureID()
     {
@@ -426,10 +426,10 @@ class PaymentMandateType
      *  Identifier
      *  Identifier. Type
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID
      * @return self
      */
-    public function setSignatureID(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID = null)
+    public function setSignatureID(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonBasicComponents\SignatureID $signatureID = null)
     {
         $this->signatureID = $signatureID;
         return $this;
@@ -448,7 +448,7 @@ class PaymentMandateType
      *  Party
      *  Party
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty
      */
     public function getPayerParty()
     {
@@ -468,10 +468,10 @@ class PaymentMandateType
      *  Party
      *  Party
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty
      * @return self
      */
-    public function setPayerParty(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty = null)
+    public function setPayerParty(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerParty $payerParty = null)
     {
         $this->payerParty = $payerParty;
         return $this;
@@ -490,7 +490,7 @@ class PaymentMandateType
      *  Financial Account
      *  Financial Account
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount
      */
     public function getPayerFinancialAccount()
     {
@@ -510,10 +510,10 @@ class PaymentMandateType
      *  Financial Account
      *  Financial Account
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount
      * @return self
      */
-    public function setPayerFinancialAccount(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount = null)
+    public function setPayerFinancialAccount(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PayerFinancialAccount $payerFinancialAccount = null)
     {
         $this->payerFinancialAccount = $payerFinancialAccount;
         return $this;
@@ -532,7 +532,7 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod
      */
     public function getValidityPeriod()
     {
@@ -552,10 +552,10 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod
      * @return self
      */
-    public function setValidityPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
+    public function setValidityPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\ValidityPeriod $validityPeriod = null)
     {
         $this->validityPeriod = $validityPeriod;
         return $this;
@@ -574,7 +574,7 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod
      */
     public function getPaymentReversalPeriod()
     {
@@ -594,10 +594,10 @@ class PaymentMandateType
      *  Period
      *  Period
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod
      * @return self
      */
-    public function setPaymentReversalPeriod(?\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod = null)
+    public function setPaymentReversalPeriod(?\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\PaymentReversalPeriod $paymentReversalPeriod = null)
     {
         $this->paymentReversalPeriod = $paymentReversalPeriod;
         return $this;
@@ -616,9 +616,9 @@ class PaymentMandateType
      *  Clause
      *
      * @return self
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause $clause
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause $clause
      */
-    public function addToClause(\ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause $clause)
+    public function addToClause(\Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause $clause)
     {
         $this->clause[] = $clause;
         return $this;
@@ -676,7 +676,7 @@ class PaymentMandateType
      *  Clause
      *  Clause
      *
-     * @return \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[]
+     * @return \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[]
      */
     public function getClause()
     {
@@ -695,7 +695,7 @@ class PaymentMandateType
      *  Clause
      *  Clause
      *
-     * @param \ECSSolutions\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[] $clause
+     * @param \Siteapps\UblToolset\Structure\V2_3\Common\CommonAggregateComponents\Clause[] $clause
      * @return self
      */
     public function setClause(?array $clause = null)
